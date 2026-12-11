@@ -1,0 +1,101 @@
+[vigilante] GPU: libre (737 MiB ocupados por el escritorio, 54 �C)
+datos: 48000 trazos para entrenar, 2402 para vigilar (1 s)
+par�metros de la mano v4: 878025 | tarjeta: Quadro GP100
+arranco con 10 tensores de la v1 (entrada y GRU)
+�poca 1: nll -0.357 (prueba -1.143)  levantar 0.0677 (0.0230)  tiempo 3.157 (2.863)  0.1 min
+�poca 2: nll -0.844 (prueba -1.172)  levantar 0.0348 (0.0190)  tiempo 2.849 (2.740)  0.3 min
+�poca 3: nll -1.028 (prueba -1.551)  levantar 0.0301 (0.0157)  tiempo 2.765 (2.664)  0.5 min
+�poca 4: nll -1.127 (prueba -1.383)  levantar 0.0276 (0.0138)  tiempo 2.700 (2.638)  0.7 min
+�poca 5: nll -1.194 (prueba -1.635)  levantar 0.0261 (0.0138)  tiempo 2.654 (2.571)  0.9 min
+�poca 6: nll -1.237 (prueba -1.699)  levantar 0.0248 (0.0124)  tiempo 2.625 (2.547)  1.0 min
+�poca 7: nll -1.272 (prueba -1.675)  levantar 0.0242 (0.0124)  tiempo 2.601 (2.517)  1.2 min
+�poca 8: nll -1.319 (prueba -1.772)  levantar 0.0234 (0.0119)  tiempo 2.583 (2.496)  1.4 min
+�poca 9: nll -1.340 (prueba -1.750)  levantar 0.0232 (0.0114)  tiempo 2.568 (2.491)  1.6 min
+�poca 10: nll -1.377 (prueba -1.786)  levantar 0.0226 (0.0112)  tiempo 2.555 (2.470)  1.8 min
+�poca 11: nll -1.396 (prueba -1.798)  levantar 0.0219 (0.0111)  tiempo 2.544 (2.461)  2.0 min
+punto de control guardado: paso 4149, cada 120 s
+�poca 12: nll -1.412 (prueba -1.830)  levantar 0.0222 (0.0110)  tiempo 2.535 (2.451)  2.2 min
+�poca 13: nll -1.433 (prueba -1.824)  levantar 0.0213 (0.0107)  tiempo 2.527 (2.446)  2.4 min
+�poca 14: nll -1.448 (prueba -1.859)  levantar 0.0211 (0.0107)  tiempo 2.520 (2.438)  2.6 min
+�poca 15: nll -1.464 (prueba -1.871)  levantar 0.0208 (0.0104)  tiempo 2.513 (2.433)  2.8 min
+�poca 16: nll -1.473 (prueba -1.866)  levantar 0.0208 (0.0105)  tiempo 2.509 (2.428)  3.0 min
+�poca 17: nll -1.484 (prueba -1.884)  levantar 0.0205 (0.0103)  tiempo 2.504 (2.423)  3.2 min
+�poca 18: nll -1.493 (prueba -1.885)  levantar 0.0205 (0.0101)  tiempo 2.499 (2.420)  3.3 min
+�poca 19: nll -1.502 (prueba -1.895)  levantar 0.0203 (0.0102)  tiempo 2.495 (2.415)  3.5 min
+�poca 20: nll -1.508 (prueba -1.892)  levantar 0.0201 (0.0101)  tiempo 2.492 (2.415)  3.7 min
+�poca 21: nll -1.514 (prueba -1.899)  levantar 0.0199 (0.0100)  tiempo 2.489 (2.411)  3.9 min
+punto de control guardado: paso 8115, cada 120 s
+�poca 22: nll -1.519 (prueba -1.915)  levantar 0.0198 (0.0099)  tiempo 2.487 (2.407)  4.1 min
+�poca 23: nll -1.525 (prueba -1.917)  levantar 0.0198 (0.0099)  tiempo 2.484 (2.405)  4.3 min
+�poca 24: nll -1.527 (prueba -1.921)  levantar 0.0195 (0.0098)  tiempo 2.483 (2.405)  4.4 min
+�poca 25: nll -1.531 (prueba -1.921)  levantar 0.0195 (0.0099)  tiempo 2.480 (2.404)  4.6 min
+�poca 26: nll -1.534 (prueba -1.915)  levantar 0.0195 (0.0098)  tiempo 2.479 (2.401)  4.7 min
+�poca 27: nll -1.537 (prueba -1.920)  levantar 0.0193 (0.0099)  tiempo 2.477 (2.399)  4.8 min
+�poca 28: nll -1.538 (prueba -1.926)  levantar 0.0194 (0.0098)  tiempo 2.476 (2.399)  5.0 min
+�poca 29: nll -1.543 (prueba -1.922)  levantar 0.0192 (0.0097)  tiempo 2.474 (2.397)  5.2 min
+�poca 30: nll -1.543 (prueba -1.930)  levantar 0.0193 (0.0097)  tiempo 2.473 (2.396)  5.3 min
+�poca 31: nll -1.546 (prueba -1.928)  levantar 0.0193 (0.0097)  tiempo 2.471 (2.393)  5.5 min
+�poca 32: nll -1.546 (prueba -1.932)  levantar 0.0190 (0.0097)  tiempo 2.471 (2.392)  5.6 min
+�poca 33: nll -1.550 (prueba -1.928)  levantar 0.0191 (0.0096)  tiempo 2.469 (2.392)  5.8 min
+�poca 34: nll -1.552 (prueba -1.933)  levantar 0.0190 (0.0097)  tiempo 2.467 (2.390)  5.9 min
+punto de control guardado: paso 13015, cada 120 s
+�poca 35: nll -1.555 (prueba -1.938)  levantar 0.0189 (0.0096)  tiempo 2.466 (2.389)  6.1 min
+�poca 36: nll -1.556 (prueba -1.944)  levantar 0.0189 (0.0095)  tiempo 2.464 (2.388)  6.3 min
+�poca 37: nll -1.557 (prueba -1.929)  levantar 0.0189 (0.0096)  tiempo 2.463 (2.386)  6.4 min
+�poca 38: nll -1.561 (prueba -1.936)  levantar 0.0190 (0.0095)  tiempo 2.462 (2.386)  6.6 min
+�poca 39: nll -1.561 (prueba -1.931)  levantar 0.0188 (0.0095)  tiempo 2.460 (2.384)  6.8 min
+�poca 40: nll -1.563 (prueba -1.942)  levantar 0.0187 (0.0095)  tiempo 2.460 (2.384)  6.9 min
+�poca 41: nll -1.565 (prueba -1.946)  levantar 0.0187 (0.0094)  tiempo 2.459 (2.382)  7.1 min
+�poca 42: nll -1.568 (prueba -1.950)  levantar 0.0186 (0.0094)  tiempo 2.457 (2.380)  7.2 min
+�poca 43: nll -1.569 (prueba -1.943)  levantar 0.0186 (0.0094)  tiempo 2.456 (2.381)  7.3 min
+[entrenamiento] la tarjeta est� caliente: pausa para enfriar
+[entrenamiento] sigo despu�s de 12 s de pausa
+�poca 44: nll -1.570 (prueba -1.941)  levantar 0.0186 (0.0094)  tiempo 2.455 (2.378)  7.7 min
+�poca 45: nll -1.572 (prueba -1.950)  levantar 0.0185 (0.0094)  tiempo 2.454 (2.377)  7.8 min
+�poca 46: nll -1.575 (prueba -1.953)  levantar 0.0185 (0.0094)  tiempo 2.452 (2.377)  8.0 min
+punto de control guardado: paso 17289, cada 120 s
+�poca 47: nll -1.577 (prueba -1.939)  levantar 0.0184 (0.0093)  tiempo 2.452 (2.377)  8.2 min
+�poca 48: nll -1.578 (prueba -1.941)  levantar 0.0183 (0.0093)  tiempo 2.451 (2.376)  8.4 min
+�poca 49: nll -1.579 (prueba -1.952)  levantar 0.0184 (0.0092)  tiempo 2.449 (2.374)  8.6 min
+�poca 50: nll -1.582 (prueba -1.943)  levantar 0.0182 (0.0092)  tiempo 2.448 (2.374)  8.8 min
+�poca 51: nll -1.584 (prueba -1.955)  levantar 0.0182 (0.0093)  tiempo 2.447 (2.372)  9.0 min
+�poca 52: nll -1.584 (prueba -1.956)  levantar 0.0182 (0.0094)  tiempo 2.447 (2.370)  9.2 min
+�poca 53: nll -1.587 (prueba -1.956)  levantar 0.0181 (0.0092)  tiempo 2.445 (2.370)  9.3 min
+�poca 54: nll -1.589 (prueba -1.957)  levantar 0.0180 (0.0092)  tiempo 2.445 (2.369)  9.5 min
+�poca 55: nll -1.589 (prueba -1.962)  levantar 0.0180 (0.0092)  tiempo 2.443 (2.369)  9.6 min
+�poca 56: nll -1.590 (prueba -1.963)  levantar 0.0181 (0.0092)  tiempo 2.442 (2.369)  9.8 min
+punto de control guardado: paso 21333, cada 120 s
+�poca 57: nll -1.590 (prueba -1.967)  levantar 0.0179 (0.0091)  tiempo 2.441 (2.366)  10.0 min
+�poca 58: nll -1.593 (prueba -1.968)  levantar 0.0180 (0.0091)  tiempo 2.441 (2.366)  10.2 min
+�poca 59: nll -1.595 (prueba -1.970)  levantar 0.0179 (0.0091)  tiempo 2.440 (2.365)  10.4 min
+�poca 60: nll -1.595 (prueba -1.970)  levantar 0.0179 (0.0091)  tiempo 2.439 (2.364)  10.6 min
+�poca 61: nll -1.598 (prueba -1.970)  levantar 0.0177 (0.0091)  tiempo 2.438 (2.363)  10.8 min
+�poca 62: nll -1.600 (prueba -1.970)  levantar 0.0178 (0.0091)  tiempo 2.437 (2.363)  11.0 min
+�poca 63: nll -1.601 (prueba -1.972)  levantar 0.0178 (0.0091)  tiempo 2.436 (2.361)  11.1 min
+�poca 64: nll -1.600 (prueba -1.974)  levantar 0.0177 (0.0090)  tiempo 2.436 (2.360)  11.4 min
+�poca 65: nll -1.605 (prueba -1.962)  levantar 0.0176 (0.0090)  tiempo 2.434 (2.360)  11.5 min
+�poca 66: nll -1.603 (prueba -1.976)  levantar 0.0177 (0.0090)  tiempo 2.433 (2.361)  11.7 min
+�poca 67: nll -1.604 (prueba -1.976)  levantar 0.0176 (0.0090)  tiempo 2.432 (2.359)  11.9 min
+punto de control guardado: paso 25267, cada 120 s
+�poca 68: nll -1.606 (prueba -1.973)  levantar 0.0175 (0.0090)  tiempo 2.432 (2.359)  12.1 min
+�poca 69: nll -1.609 (prueba -1.977)  levantar 0.0174 (0.0090)  tiempo 2.431 (2.358)  12.3 min
+�poca 70: nll -1.610 (prueba -1.971)  levantar 0.0174 (0.0090)  tiempo 2.431 (2.356)  12.5 min
+�poca 71: nll -1.609 (prueba -1.980)  levantar 0.0174 (0.0090)  tiempo 2.430 (2.357)  12.7 min
+�poca 72: nll -1.611 (prueba -1.981)  levantar 0.0174 (0.0089)  tiempo 2.429 (2.355)  12.9 min
+�poca 73: nll -1.613 (prueba -1.967)  levantar 0.0175 (0.0089)  tiempo 2.428 (2.357)  13.0 min
+�poca 74: nll -1.614 (prueba -1.977)  levantar 0.0173 (0.0089)  tiempo 2.427 (2.355)  13.2 min
+�poca 75: nll -1.615 (prueba -1.974)  levantar 0.0172 (0.0089)  tiempo 2.426 (2.355)  13.3 min
+�poca 76: nll -1.617 (prueba -1.975)  levantar 0.0172 (0.0088)  tiempo 2.426 (2.352)  13.5 min
+�poca 77: nll -1.616 (prueba -1.969)  levantar 0.0172 (0.0089)  tiempo 2.424 (2.353)  13.6 min
+�poca 78: nll -1.619 (prueba -1.977)  levantar 0.0173 (0.0090)  tiempo 2.424 (2.352)  13.8 min
+�poca 79: nll -1.619 (prueba -1.981)  levantar 0.0172 (0.0088)  tiempo 2.424 (2.352)  14.0 min
+punto de control guardado: paso 29626, cada 120 s
+�poca 80: nll -1.622 (prueba -1.976)  levantar 0.0172 (0.0088)  tiempo 2.423 (2.350)  14.2 min
+�poca 81: nll -1.623 (prueba -1.990)  levantar 0.0169 (0.0088)  tiempo 2.422 (2.349)  14.3 min
+�poca 82: nll -1.623 (prueba -1.988)  levantar 0.0169 (0.0088)  tiempo 2.422 (2.350)  14.5 min
+�poca 83: nll -1.624 (prueba -1.990)  levantar 0.0171 (0.0088)  tiempo 2.421 (2.349)  14.7 min
+�poca 84: nll -1.626 (prueba -1.989)  levantar 0.0170 (0.0087)  tiempo 2.420 (2.348)  14.9 min
+�poca 85: nll -1.628 (prueba -1.992)  levantar 0.0170 (0.0087)  tiempo 2.419 (2.347)  15.0 min
+�poca 86: nll -1.625 (prueba -1.991)  levantar 0.0172 (0.0088)  tiempo 2.420 (2.347)  15.2 min
+punto de control guardado: paso 32229, fin; 12 s en pausa para enfriar
+[vigilante] fin. c�digo=3221226505  temperatura m�xima=80 �C  consumo m�ximo=200 W  duraci�n=921 s  CSV=C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/nivel_1_mano/gpu_entreno_v4.csv

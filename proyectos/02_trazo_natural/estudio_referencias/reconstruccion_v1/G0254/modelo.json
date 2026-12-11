@@ -1,0 +1,347 @@
+{
+ "id": "G0254",
+ "objeto": "silla",
+ "obra": "Kiki's Delivery Service · Studio Ghibli",
+ "fuente": "https://www.ghibli.jp/gallery/majo004.jpg",
+ "diseno": {
+  "panel": false,
+  "riel": true,
+  "cruz": false,
+  "listones": 0,
+  "largueros": [
+   "atras"
+  ],
+  "previas": [
+   {
+    "num": "D",
+    "den": "W",
+    "media": 0.9,
+    "sd": 0.1,
+    "fuente": "la vista casi de espaldas no deja medir el fondo; se toma la proporción fondo/ancho de la silla de Kiki G0256 (343/380 = 0.90), de la misma película"
+   },
+   {
+    "num": "s_ob",
+    "media": 0.0,
+    "sd": 25.0,
+    "fuente": "el vuelo del asiento hacia atrás no se ve; se supone al ras de las patas traseras"
+   },
+   {
+    "num": "lf_dz",
+    "media": 0.0,
+    "sd": 20.0,
+    "fuente": "desde atrás no se ve si las patas delanteras se abren hacia el frente; se suponen casi rectas"
+   },
+   {
+    "num": "lb_dz",
+    "media": 0.0,
+    "sd": 25.0,
+    "fuente": "desde atrás no se ve si las patas traseras se abren hacia atrás; se suponen casi rectas"
+   }
+  ]
+ },
+ "escala": "[SUPUESTO] asiento a 450 mm del piso; todo lo demás es proporción medida",
+ "medidas": {
+  "ts": {
+   "grupo": "Asiento",
+   "valor": 35.7,
+   "error_tipico": 29.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "grueso del asiento"
+  },
+  "s_ox": {
+   "grupo": "Asiento",
+   "valor": 10.0,
+   "error_tipico": 37.5,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento a los lados"
+  },
+  "s_ob": {
+   "grupo": "Asiento",
+   "valor": -0.1,
+   "error_tipico": 59.4,
+   "unidad": "mm",
+   "estado": "supuesto",
+   "que_es": "vuelo del asiento atrás (hacia el respaldo)",
+   "supuesto_de": "el vuelo del asiento hacia atrás no se ve; se supone al ras de las patas traseras"
+  },
+  "s_of": {
+   "grupo": "Asiento",
+   "valor": 0.0,
+   "error_tipico": 40.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento al frente"
+  },
+  "ha": {
+   "grupo": "Asiento",
+   "valor": 39.6,
+   "error_tipico": 29.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "alto del faldón bajo el asiento"
+  },
+  "ia": {
+   "grupo": "Asiento",
+   "valor": 4.3,
+   "error_tipico": 15.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "remetido del faldón respecto a la cara de la pata"
+  },
+  "W": {
+   "grupo": "Cuerpo",
+   "valor": 406.6,
+   "error_tipico": 16.0,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho exterior entre patas traseras, bajo el asiento"
+  },
+  "Wf": {
+   "grupo": "Cuerpo",
+   "valor": 418.0,
+   "error_tipico": 14.7,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho exterior entre patas delanteras, bajo el asiento"
+  },
+  "D": {
+   "grupo": "Cuerpo",
+   "valor": 370.3,
+   "error_tipico": 177.7,
+   "unidad": "mm",
+   "estado": "supuesto",
+   "que_es": "fondo exterior entre patas, bajo el asiento",
+   "supuesto_de": "la vista casi de espaldas no deja medir el fondo; se toma la proporción fondo/ancho de la silla de Kiki G0256 (343/380 = 0.90), de la misma película"
+  },
+  "lb_x": {
+   "grupo": "Patas traseras",
+   "valor": 39.2,
+   "error_tipico": 4.3,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "pata trasera: ancho (x) arriba"
+  },
+  "lb_z": {
+   "grupo": "Patas traseras",
+   "valor": 58.8,
+   "error_tipico": 34.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: fondo (z) arriba"
+  },
+  "lb_k": {
+   "grupo": "Patas traseras",
+   "valor": 0.905,
+   "error_tipico": 0.13,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: adelgazamiento abajo (abajo/arriba)"
+  },
+  "lb_dx": {
+   "grupo": "Patas traseras",
+   "valor": -2.2,
+   "error_tipico": 2.9,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "pata trasera: abre hacia afuera en el piso"
+  },
+  "lb_dz": {
+   "grupo": "Patas traseras",
+   "valor": -0.6,
+   "error_tipico": 43.0,
+   "unidad": "mm",
+   "estado": "supuesto",
+   "que_es": "pata trasera: abre hacia atrás en el piso",
+   "supuesto_de": "desde atrás no se ve si las patas traseras se abren hacia atrás; se suponen casi rectas"
+  },
+  "lf_x": {
+   "grupo": "Patas delanteras",
+   "valor": 32.2,
+   "error_tipico": 6.2,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: ancho (x) arriba"
+  },
+  "lf_z": {
+   "grupo": "Patas delanteras",
+   "valor": 78.3,
+   "error_tipico": 33.9,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: fondo (z) arriba"
+  },
+  "lf_k": {
+   "grupo": "Patas delanteras",
+   "valor": 1.137,
+   "error_tipico": 0.246,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: adelgazamiento abajo"
+  },
+  "lf_dx": {
+   "grupo": "Patas delanteras",
+   "valor": 0.6,
+   "error_tipico": 4.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: abre hacia afuera en el piso"
+  },
+  "lf_dz": {
+   "grupo": "Patas delanteras",
+   "valor": 0.6,
+   "error_tipico": 45.9,
+   "unidad": "mm",
+   "estado": "supuesto",
+   "que_es": "pata delantera: abre hacia el frente en el piso",
+   "supuesto_de": "desde atrás no se ve si las patas delanteras se abren hacia el frente; se suponen casi rectas"
+  },
+  "p_k": {
+   "grupo": "Respaldo",
+   "valor": 0.862,
+   "error_tipico": 0.181,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "poste del respaldo: grosor arriba / abajo"
+  },
+  "p_dz": {
+   "grupo": "Respaldo",
+   "valor": 101.0,
+   "error_tipico": 88.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "poste del respaldo: inclinación hacia atrás (arriba)"
+  },
+  "Ht": {
+   "grupo": "Respaldo",
+   "valor": 978.5,
+   "error_tipico": 20.1,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "alto total (borde de arriba del panel)"
+  },
+  "yr": {
+   "grupo": "Respaldo",
+   "valor": 583.2,
+   "error_tipico": 10.2,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "altura del centro del riel bajo la cruz"
+  },
+  "hr": {
+   "grupo": "Respaldo",
+   "valor": 39.7,
+   "error_tipico": 5.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "alto del riel bajo la cruz"
+  },
+  "tr": {
+   "grupo": "Respaldo",
+   "valor": 25.0,
+   "error_tipico": 31.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "grueso del riel bajo la cruz"
+  },
+  "ysa": {
+   "grupo": "Travesaños de abajo",
+   "valor": 140.9,
+   "error_tipico": 5.7,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "larguero de atrás: altura del centro"
+  },
+  "hsa": {
+   "grupo": "Travesaños de abajo",
+   "valor": 23.4,
+   "error_tipico": 5.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "larguero de atrás: alto"
+  },
+  "wsa": {
+   "grupo": "Travesaños de abajo",
+   "valor": 18.6,
+   "error_tipico": 31.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "larguero de atrás: ancho"
+  }
+ },
+ "lectura_facil": {
+  "alto_asiento_mm": 450.0,
+  "alto_total_mm": 978.5,
+  "ancho_patas_atras_mm": 406.6,
+  "ancho_patas_frente_mm": 418.0,
+  "ancho_asiento_mm": 438.0,
+  "fondo_asiento_mm": 370.3,
+  "respaldo_inclinacion_grados": 10.8,
+  "pata_trasera_abre_atras_grados": -0.1,
+  "pata_trasera_abre_lado_grados": -0.3,
+  "pata_delantera_abre_frente_grados": 0.1,
+  "pata_delantera_abre_lado_grados": 0.1,
+  "alto_respaldo_sobre_asiento_mm": 528.5
+ },
+ "camara": {
+  "cx": -1127.453,
+  "cy": 1052.408,
+  "cz": 5614.861,
+  "yaw": -2.787,
+  "pitch": 1.544,
+  "roll": -0.465,
+  "logf": 3.214
+ },
+ "camara_error_tipico": {
+  "cx": 332.519,
+  "cy": 296.078,
+  "cz": 3288.221,
+  "yaw": 4.054,
+  "pitch": 3.135,
+  "roll": 0.722,
+  "logf": 0.26
+ },
+ "ajuste": {
+  "rms_marcas_px": 1.59,
+  "ruido_estimado_px": 1.51,
+  "tinta": {
+   "ronda": -1,
+   "muestras": 4601,
+   "mediana_px": 2.0100341079566015,
+   "media_px": 3.3673463896474956,
+   "cerca_2px": 0.4981525755270593,
+   "tinta_explicada": 0.9028591724382881
+  },
+  "residuos_por_marca": {
+   "pata_ti_base_a": 0.69,
+   "pata_ti_base_b": 0.97,
+   "pata_td_base_a": 0.41,
+   "pata_td_base_b": 0.04,
+   "pata_fi_base_a": 0.43,
+   "pata_fi_base_b": 0.45,
+   "pata_fd_base_a": 0.86,
+   "pata_fd_base_b": 1.41,
+   "poste_i_tope": 7.29,
+   "poste_d_tope": 6.37,
+   "asiento_arriba": 0.28,
+   "faldon_t_abajo": 0.05,
+   "riel_arriba": 0.22,
+   "riel_abajo": 0.09,
+   "larguero_t_arriba": 0.04,
+   "larguero_t_abajo": 0.03,
+   "pata_ti_a": 0.61,
+   "pata_ti_b": 0.97,
+   "pata_td_a": 0.39,
+   "pata_td_b": 0.59,
+   "pata_fi_a": 0.43,
+   "pata_fi_b": 0.47,
+   "pata_fd_a": 1.33,
+   "pata_fd_b": 1.36,
+   "poste_i_a": 1.09,
+   "poste_i_b": 1.42,
+   "poste_d_a": 1.35,
+   "poste_d_b": 0.94
+  }
+ }
+}

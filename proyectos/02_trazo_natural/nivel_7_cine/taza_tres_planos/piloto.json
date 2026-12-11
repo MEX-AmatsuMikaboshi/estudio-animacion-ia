@@ -1,0 +1,600 @@
+[
+  {
+    "cuadro": 0,
+    "tiempo_s": 0.0,
+    "fase": "inicio",
+    "plano": "01",
+    "centro_px": [
+      539.7246313508809,
+      120.63830601597112
+    ],
+    "taza_caja_px": [
+      [
+        498.7477493828828,
+        94.2323543674579
+      ],
+      [
+        565.5608970902654,
+        147.7276405712156
+      ]
+    ],
+    "margen_marco_px": 94.2323543674579,
+    "muestras": {
+      "guias": 46078,
+      "tinta": 73386
+    },
+    "empates": {
+      "guias": 4258,
+      "tinta": 18
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 60,
+      "por_la_mano": 60,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 30.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.11684712801004848,
+      "media_pct": 0.22973441337553693,
+      "p95_pct": 0.75333529853873,
+      "diametro_px": 50.861830534306385,
+      "puntos_tinta": 1006
+    },
+    "guias_de_taza_visibles": 957,
+    "color": [
+      6549,
+      4446,
+      25
+    ],
+    "mascara": {
+      "muestras": 1589,
+      "empates": 1,
+      "desacuerdos": 0,
+      "sobre_objeto": 385
+    }
+  },
+  {
+    "cuadro": 16,
+    "tiempo_s": 0.6666666666666666,
+    "fase": "deslizamiento",
+    "plano": "01",
+    "centro_px": [
+      615.4345327564382,
+      129.07272108216296
+    ],
+    "taza_caja_px": [
+      [
+        572.5114157058265,
+        101.9256179183763
+      ],
+      [
+        642.5405443111505,
+        156.93965501912294
+      ]
+    ],
+    "margen_marco_px": 101.9256179183763,
+    "muestras": {
+      "guias": 45005,
+      "tinta": 70257
+    },
+    "empates": {
+      "guias": 4262,
+      "tinta": 18
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 59,
+      "por_la_mano": 59,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 32.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.12805599591466338,
+      "media_pct": 0.24464141547638757,
+      "p95_pct": 0.782345787282083,
+      "diametro_px": 52.344365186614596,
+      "puntos_tinta": 852
+    },
+    "guias_de_taza_visibles": 972,
+    "color": [
+      7298,
+      4367,
+      27
+    ],
+    "mascara": {
+      "muestras": 1589,
+      "empates": 1,
+      "desacuerdos": 0,
+      "sobre_objeto": 384
+    }
+  },
+  {
+    "cuadro": 18,
+    "tiempo_s": 0.75,
+    "fase": "deslizamiento",
+    "plano": "02",
+    "centro_px": [
+      504.1083494812253,
+      95.55620466368367
+    ],
+    "taza_caja_px": [
+      [
+        446.26440771305556,
+        56.127736129123605
+      ],
+      [
+        547.3020150925186,
+        137.17768322771235
+      ]
+    ],
+    "margen_marco_px": 56.127736129123605,
+    "muestras": {
+      "guias": 52295,
+      "tinta": 64242
+    },
+    "empates": {
+      "guias": 8129,
+      "tinta": 13
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 63,
+      "por_la_mano": 63,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 46.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.17794416635763594,
+      "media_pct": 0.2070865146746568,
+      "p95_pct": 0.5716924161439723,
+      "diametro_px": 85.92745241629811,
+      "puntos_tinta": 1003
+    },
+    "guias_de_taza_visibles": 1272,
+    "color": [
+      12127,
+      16173,
+      12
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 555
+    }
+  },
+  {
+    "cuadro": 36,
+    "tiempo_s": 1.5,
+    "fase": "borde",
+    "plano": "02",
+    "centro_px": [
+      638.0576005208289,
+      144.95525627778164
+    ],
+    "taza_caja_px": [
+      [
+        579.0123601798825,
+        82.95578115777414
+      ],
+      [
+        698.3097414772653,
+        204.25593837390807
+      ]
+    ],
+    "margen_marco_px": 82.95578115777414,
+    "muestras": {
+      "guias": 57924,
+      "tinta": 70421
+    },
+    "empates": {
+      "guias": 7837,
+      "tinta": 0
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 55,
+      "por_la_mano": 55,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 55.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.25138573112613277,
+      "media_pct": 0.2678288837730928,
+      "p95_pct": 0.8629253748408618,
+      "diametro_px": 93.86057529893198,
+      "puntos_tinta": 874
+    },
+    "guias_de_taza_visibles": 1584,
+    "color": [
+      18929,
+      20647,
+      88
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 555
+    }
+  },
+  {
+    "cuadro": 42,
+    "tiempo_s": 1.75,
+    "fase": "caída",
+    "plano": "02",
+    "centro_px": [
+      690.9929391785794,
+      416.00357344575093
+    ],
+    "taza_caja_px": [
+      [
+        635.7108082719493,
+        340.19705408554034
+      ],
+      [
+        745.2199318464573,
+        466.09262024545046
+      ]
+    ],
+    "margen_marco_px": 73.90737975454954,
+    "muestras": {
+      "guias": 51196,
+      "tinta": 59189
+    },
+    "empates": {
+      "guias": 7828,
+      "tinta": 0
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 57,
+      "por_la_mano": 57,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.17133071435633931,
+      "media_pct": 0.18616691942965097,
+      "p95_pct": 0.7163440915950344,
+      "diametro_px": 92.03069744143347,
+      "puntos_tinta": 1141
+    },
+    "guias_de_taza_visibles": 1576,
+    "color": [
+      17838,
+      17047,
+      3813
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 577
+    }
+  },
+  {
+    "cuadro": 44,
+    "tiempo_s": 1.8333333333333333,
+    "fase": "primer golpe",
+    "plano": "03",
+    "centro_px": [
+      606.2261357572938,
+      366.2530155653727
+    ],
+    "taza_caja_px": [
+      [
+        442.3327158837629,
+        140.01371394050284
+      ],
+      [
+        763.0707826982133,
+        519.9029579841415
+      ]
+    ],
+    "margen_marco_px": 20.097042015858506,
+    "muestras": {
+      "guias": 16011,
+      "tinta": 2321
+    },
+    "empates": {
+      "guias": 1108,
+      "tinta": 0
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 72,
+      "por_la_mano": 72,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 174.8,
+      "cortos_intentados": 6,
+      "cortos_rescatados": 6,
+      "arcos_intentados": 1,
+      "arcos_rescatados": 1
+    },
+    "forma": {
+      "media_px": 0.45384729160689236,
+      "media_pct": 0.16774272322217573,
+      "p95_pct": 0.6156913115585594,
+      "diametro_px": 270.56153786520457,
+      "puntos_tinta": 1529
+    },
+    "guias_de_taza_visibles": 3952,
+    "color": [
+      142852,
+      148766,
+      32746
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 441
+    }
+  },
+  {
+    "cuadro": 46,
+    "tiempo_s": 1.9166666666666667,
+    "fase": "rebote",
+    "plano": "03",
+    "centro_px": [
+      656.6651550752703,
+      322.03852572751407
+    ],
+    "taza_caja_px": [
+      [
+        489.8983889575689,
+        88.1340862581676
+      ],
+      [
+        815.7492065535,
+        474.2934448796259
+      ]
+    ],
+    "margen_marco_px": 65.7065551203741,
+    "muestras": {
+      "guias": 15322,
+      "tinta": 1710
+    },
+    "empates": {
+      "guias": 1136,
+      "tinta": 0
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 79,
+      "por_la_mano": 79,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        2,
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.6,
+      "cortos_intentados": 3,
+      "cortos_rescatados": 3,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.5130699370726043,
+      "media_pct": 0.18482295482981617,
+      "p95_pct": 0.5416275355916469,
+      "diametro_px": 277.60076530809494,
+      "puntos_tinta": 1322
+    },
+    "guias_de_taza_visibles": 3999,
+    "color": [
+      146444,
+      160024,
+      34453
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 458
+    }
+  },
+  {
+    "cuadro": 52,
+    "tiempo_s": 2.1666666666666665,
+    "fase": "rueda",
+    "plano": "03",
+    "centro_px": [
+      695.4404442716874,
+      374.28428922044407
+    ],
+    "taza_caja_px": [
+      [
+        533.9110316755683,
+        159.82289388157267
+      ],
+      [
+        849.53871120303,
+        521.9424846631
+      ]
+    ],
+    "margen_marco_px": 18.057515336899996,
+    "muestras": {
+      "guias": 16032,
+      "tinta": 2631
+    },
+    "empates": {
+      "guias": 1092,
+      "tinta": 0
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 68,
+      "por_la_mano": 68,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 166.6,
+      "cortos_intentados": 5,
+      "cortos_rescatados": 5,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.47661341106632715,
+      "media_pct": 0.17603207965562753,
+      "p95_pct": 0.6193330619339389,
+      "diametro_px": 270.75372397958853,
+      "puntos_tinta": 1288
+    },
+    "guias_de_taza_visibles": 3982,
+    "color": [
+      139341,
+      146228,
+      35475
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 437
+    }
+  },
+  {
+    "cuadro": 80,
+    "tiempo_s": 3.3333333333333335,
+    "fase": "reposo",
+    "plano": "03",
+    "centro_px": [
+      725.6215022214718,
+      364.5591245361545
+    ],
+    "taza_caja_px": [
+      [
+        569.5722587279034,
+        208.31927107155917
+      ],
+      [
+        874.7144885874646,
+        507.3969085954934
+      ]
+    ],
+    "margen_marco_px": 32.603091404506586,
+    "muestras": {
+      "guias": 16253,
+      "tinta": 3692
+    },
+    "empates": {
+      "guias": 1055,
+      "tinta": 0
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "tinta": {
+      "trazos": 73,
+      "por_la_mano": 73,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 140.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0
+    },
+    "forma": {
+      "media_px": 0.529904249692341,
+      "media_pct": 0.20187651732430326,
+      "p95_pct": 0.6423618306987652,
+      "diametro_px": 262.48929628654116,
+      "puntos_tinta": 1193
+    },
+    "guias_de_taza_visibles": 3556,
+    "color": [
+      127693,
+      132501,
+      31550
+    ],
+    "mascara": {
+      "muestras": 1590,
+      "empates": 0,
+      "desacuerdos": 0,
+      "sobre_objeto": 416
+    }
+  }
+]

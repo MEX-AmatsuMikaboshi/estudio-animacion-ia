@@ -1,0 +1,443 @@
+{
+  "tela": {
+    "pasos": 216,
+    "dt_s": 0.011111111111111112,
+    "nodos": 625,
+    "flexion": 0.14,
+    "margen_nodos_mm": 2.5,
+    "cambio_maximo_ultimo_paso_mm": 0.010370756304582583,
+    "correccion_maxima_de_pose_mm": 12.49150580806632,
+    "suavizado_del_desplazamiento_en_celdas": 0,
+    "fraccion_de_guia_horizontal": 0,
+    "cruces_propios": {
+      "pares_candidatos": 6895,
+      "pares_con_cruce": 0,
+      "indices": []
+    },
+    "estiramiento_p95_pct": 7.189164644284627,
+    "estiramiento_maximo_pct": 12.240359578568082,
+    "triangulos": 1152,
+    "altura_mm": 945.5800768020156,
+    "contactos": {
+      "cortinero_barra": {
+        "triangulos_interiores": 0,
+        "candidatos": 17,
+        "muestras": 51840,
+        "holgura_muestreada_mm": 1.199999999999818
+      },
+      "cortinero_soporte_-1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 931.9472977879611
+      },
+      "cortinero_soporte_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 51840,
+        "holgura_muestreada_mm": 32.994059894673455
+      },
+      "pared_fisica": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 49.085906498420854
+      },
+      "cama_travesaño": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 786.4199231979844
+      },
+      "cama_cabecera": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 156.29492319798442
+      },
+      "cama_costado_-1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1171.8756368349773
+      },
+      "cama_costado_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 758.7811549349314
+      },
+      "cama_frente": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 2154.908058455779
+      },
+      "cama_pata_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 2282.483694050702
+      },
+      "cama_pata_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1213.7172818304418
+      },
+      "cama_pata_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 2119.9653337008717
+      },
+      "cama_pata_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 870.4199231979844
+      },
+      "cama_colchon_blando": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 586.4199231979844
+      },
+      "cama_cobija": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 635.5438289346458
+      },
+      "cama_almohada_blanda_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 515.3713002097372
+      },
+      "cama_almohada_blanda_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 485.61992319798446
+      },
+      "buro_costado_-1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 669.2044197112186
+      },
+      "buro_costado_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 851.1812921774606
+      },
+      "buro_cubierta": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 649.912885264717
+      },
+      "buro_travesano": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 844.9446518016882
+      },
+      "buro_repisa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1076.0475540970526
+      },
+      "buro_trasera": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 674.6802825210407
+      },
+      "buro_frente_cajon": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 800.578618487579
+      },
+      "buro_tirador": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 897.1812748699931
+      },
+      "lampara_base": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 657.44875238227
+      },
+      "lampara_soporte": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 391.4318279211907
+      },
+      "lampara_pantalla": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 235.80456133700028
+      },
+      "lampara_foco": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 344.23143318236697
+      },
+      "lampara_varilla_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 423.81116844682543
+      },
+      "lampara_varilla_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 382.60133222131094
+      },
+      "lampara_varilla_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 363.0788365257771
+      },
+      "ropero_costado_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 765.473206541064
+      },
+      "ropero_costado_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1526.5232065410637
+      },
+      "ropero_dorso": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 785.473206541064
+      },
+      "ropero_tapa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 785.473206541064
+      },
+      "ropero_piso": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1322.0552527214238
+      },
+      "ropero_entrepaño": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 785.473206541064
+      },
+      "ropero_barra": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 800.302095684149
+      },
+      "ropero_puerta_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 883.830893642831
+      },
+      "ropero_tirador_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1189.184932441273
+      },
+      "ropero_puerta_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1254.6549759292534
+      },
+      "ropero_tirador_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1330.4837586606095
+      },
+      "celular_cuerpo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 766.7272468983296
+      },
+      "celular_modulo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 782.7800195795234
+      },
+      "silla_asiento": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1634.6276974938173
+      },
+      "silla_pata_frente_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 2121.0227190143178
+      },
+      "silla_poste_trasero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1605.6392288601605
+      },
+      "silla_larguero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1774.6246622062358
+      },
+      "silla_pata_frente_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 2217.417249836586
+      },
+      "silla_poste_trasero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1728.1352006487227
+      },
+      "silla_larguero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1887.680997767111
+      },
+      "silla_riel_inferior": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1629.1026305286232
+      },
+      "silla_travesano_superior": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1497.668074296928
+      },
+      "silla_barrote_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1649.3280774913364
+      },
+      "silla_barrote_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1680.792126019344
+      },
+      "silla_barrote_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1717.1660474677417
+      },
+      "silla_faldon_delantero": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 2031.0686835784907
+      }
+    },
+    "holgura_sobre_piso_mm": 1156.4199231979844
+  },
+  "plano": {
+    "unidad": "mm",
+    "proposito": "Mostrar el volumen de la cama y el apoyo de los muebles en una recámara",
+    "cuadro": [
+      1920,
+      1080
+    ],
+    "ojo_inicio": [
+      1539.842234231815,
+      1992.4185156590916,
+      -3342.90221879091
+    ],
+    "ojo_fin": [
+      1340,
+      2040,
+      -3400
+    ],
+    "mira": [
+      20,
+      825,
+      585
+    ],
+    "campo_horizontal_grados": 59,
+    "dibujos": 32,
+    "dibujos_por_segundo": 12,
+    "semilla": 4350,
+    "pared_z": 1815,
+    "pared_x": -1950,
+    "alto_cuarto": 2540,
+    "muebles": {
+      "cama": [
+        -660,
+        720
+      ],
+      "buro": [
+        458,
+        1490
+      ],
+      "lampara_buro": [
+        424,
+        1570
+      ],
+      "ropero": [
+        1240,
+        1510
+      ],
+      "celular": [
+        509,
+        1353
+      ],
+      "silla": [
+        1605,
+        610
+      ]
+    },
+    "buro_apertura_mm": 0,
+    "ropero_aperturas_grados": [
+      0,
+      14
+    ]
+  },
+  "visibilidad": 368119,
+  "desacuerdos": 0,
+  "nuevos_trazos": [
+    [
+      "buro_costado_1",
+      "veta_material_0"
+    ],
+    [
+      "buro_costado_1",
+      "veta_material_1"
+    ],
+    [
+      "buro_cubierta",
+      "veta_material_0"
+    ],
+    [
+      "buro_cubierta",
+      "veta_material_0"
+    ],
+    [
+      "buro_cubierta",
+      "veta_material_1"
+    ],
+    [
+      "buro_cubierta",
+      "veta_material_1"
+    ],
+    [
+      "buro_cubierta",
+      "veta_material_2"
+    ],
+    [
+      "buro_cubierta",
+      "veta_material_2"
+    ],
+    [
+      "buro_frente_cajon",
+      "veta_material_0"
+    ],
+    [
+      "buro_frente_cajon",
+      "veta_material_1"
+    ],
+    [
+      "ropero_puerta_0",
+      "veta_material_0"
+    ],
+    [
+      "ropero_puerta_0",
+      "veta_material_1"
+    ],
+    [
+      "ropero_puerta_0",
+      "veta_material_2"
+    ],
+    [
+      "ropero_puerta_0",
+      "veta_material_3"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_0"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_0"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_0"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_1"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_1"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_2"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_2"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_2"
+    ],
+    [
+      "ropero_puerta_1",
+      "veta_material_3"
+    ],
+    [
+      "cuarto_juntas_y_ventana",
+      "brillo_vidrio_ventana_0"
+    ],
+    [
+      "cuarto_juntas_y_ventana",
+      "brillo_vidrio_ventana_1"
+    ],
+    [
+      "cuarto_juntas_y_ventana",
+      "brillo_vidrio_ventana_2"
+    ],
+    [
+      "cuarto_juntas_y_ventana",
+      "brillo_vidrio_ventana_3"
+    ],
+    [
+      "cuarto_juntas_y_ventana",
+      "brillo_vidrio_ventana_4"
+    ],
+    [
+      "cuarto_juntas_y_ventana",
+      "brillo_vidrio_ventana_5"
+    ]
+  ],
+  "trazos_de_tela": 12
+}

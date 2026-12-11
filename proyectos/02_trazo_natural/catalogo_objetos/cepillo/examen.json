@@ -1,0 +1,8937 @@
+{
+  "guion": {
+    "id": "cepillo",
+    "nombre": "Cepillo de dientes de dos filas",
+    "constructor": "cepillo_flexible",
+    "unidad": "mm",
+    "mm_por_unidad": 10,
+    "semilla": 60232,
+    "parametros": {
+      "perfil_longitudinal": [
+        [
+          -112.5,
+          6.5,
+          0.5,
+          0.9
+        ],
+        [
+          -110.5,
+          6.5,
+          2.7,
+          4.6
+        ],
+        [
+          -105.0,
+          6.3,
+          4.1,
+          7.6
+        ],
+        [
+          -85.5,
+          5.6,
+          4.3,
+          8.6
+        ],
+        [
+          -62.5,
+          4.8,
+          4.1,
+          7.8
+        ],
+        [
+          -38.5,
+          3.9,
+          3.5,
+          5.4
+        ],
+        [
+          -20.5,
+          3.3,
+          2.7,
+          3.8
+        ],
+        [
+          -8.0,
+          3.3,
+          2.7,
+          4.3
+        ],
+        [
+          3.0,
+          3.5,
+          4.3,
+          7.0
+        ],
+        [
+          9.5,
+          3.5,
+          4.3,
+          9.4
+        ],
+        [
+          26.0,
+          3.5,
+          4.3,
+          10.2
+        ],
+        [
+          36.5,
+          3.5,
+          4.3,
+          9.6
+        ],
+        [
+          41.8,
+          3.5,
+          3.6,
+          7.0
+        ],
+        [
+          44.8,
+          3.7,
+          2.0,
+          4.5
+        ],
+        [
+          45.8,
+          3.9,
+          0.4,
+          1.0
+        ]
+      ],
+      "raices": [
+        [
+          6.8,
+          -4.9
+        ],
+        [
+          12.1,
+          -4.8
+        ],
+        [
+          18.1,
+          -5.3
+        ],
+        [
+          24.0,
+          -5.0
+        ],
+        [
+          30.3,
+          -5.2
+        ],
+        [
+          36.4,
+          -4.6
+        ],
+        [
+          8.4,
+          4.0
+        ],
+        [
+          14.8,
+          4.4
+        ],
+        [
+          20.8,
+          4.2
+        ],
+        [
+          27.1,
+          4.5
+        ],
+        [
+          33.3,
+          3.8
+        ],
+        [
+          38.3,
+          4.1
+        ]
+      ],
+      "largos": [
+        16.4,
+        16.9,
+        17.0,
+        16.6,
+        17.3,
+        16.8,
+        16.3,
+        16.6,
+        17.1,
+        16.8,
+        16.7,
+        16.4
+      ],
+      "radio_cerda": 0.25
+    },
+    "camara": {
+      "giro_inicial": 20,
+      "alturas_hoja": [
+        -25,
+        8,
+        52
+      ],
+      "dibujos_por_segundo": 12
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 170,
+    "vistas_distintas": 175,
+    "muestras": 230548,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.36314558614201015,
+    "retorno": {
+      "regreso a la altura": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      },
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 5544,
+    "de_la_mano": 5544,
+    "video": {
+      "cuadros": 210,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "largo_cuerpo_mm": 158.3,
+    "ancho_cabezal_mm": 20.4,
+    "cerdas": 12,
+    "largo_cerda_mm": [
+      16.3,
+      17.3
+    ],
+    "diametro_cerda_mm": 0.5
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Cepillo de dientes de dos filas",
+      "n_dibujos": 175,
+      "n_trazos": 5008,
+      "n_rasgos_medidos": 12,
+      "total": 84.9,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 86.3,
+          "ks": 0.137,
+          "n": 4572,
+          "mediana": 0.5313,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.902
+        },
+        "cv_vel": {
+          "nota": 97.3,
+          "ks": 0.027,
+          "n": 4404,
+          "mediana": 0.711,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.895
+        },
+        "pos_pico": {
+          "nota": 80.1,
+          "ks": 0.199,
+          "n": 4404,
+          "mediana": 0.6875,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.899
+        },
+        "ley_potencia_pendiente": {
+          "nota": 86.2,
+          "ks": 0.138,
+          "n": 2051,
+          "mediana": -0.3754,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.863
+        },
+        "resid_isocronia": {
+          "nota": 79.9,
+          "ks": 0.201,
+          "n": 4404,
+          "mediana": -0.0105,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.959
+        },
+        "picos_por_unidad": {
+          "nota": 68.5,
+          "ks": 0.315,
+          "n": 2062,
+          "mediana": 6.4477,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.993
+        },
+        "temblor_rms": {
+          "nota": 80.5,
+          "ks": 0.195,
+          "n": 838,
+          "mediana": 0.0031,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.993
+        },
+        "vel_inicio_rel": {
+          "nota": 86.7,
+          "ks": 0.133,
+          "n": 4572,
+          "mediana": 0.2004,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "vel_final_rel": {
+          "nota": 79.2,
+          "ks": 0.208,
+          "n": 4572,
+          "mediana": 0.7738,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.862
+        },
+        "gancho_inicio_grados": {
+          "nota": 91.9,
+          "ks": 0.081,
+          "n": 4572,
+          "mediana": 22.8167,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.897
+        },
+        "gancho_final_grados": {
+          "nota": 90.0,
+          "ks": 0.1,
+          "n": 4572,
+          "mediana": 9.5319,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.862
+        },
+        "pausa_ms": {
+          "nota": 92.3,
+          "ks": 0.077,
+          "n": 4833,
+          "mediana": 830.2168,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.947
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 5008,
+          "tasa": 0.8740015974440895
+        }
+      },
+      "exactitud_equilibrada": 0.866766277907308
+    }
+  },
+  "hoja": [
+    {
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19874001614361475,
+      "muestras": 5510,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1152,
+        "tinta": 4358
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 20,
+      "altura": -25
+    },
+    {
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 87.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21218755602676173,
+      "muestras": 6126,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 18,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1180,
+        "tinta": 4946
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 65,
+      "altura": -25
+    },
+    {
+      "trazos": 46,
+      "por_la_mano": 46,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 77.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1835991914999611,
+      "muestras": 6327,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 26,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 20,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1192,
+        "tinta": 5135
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 110,
+      "altura": -25
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 163.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1940256730756895,
+      "muestras": 5193,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1185,
+        "tinta": 4008
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 155,
+      "altura": -25
+    },
+    {
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 169.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1659322603070156,
+      "muestras": 1389,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 383,
+        "tinta": 1006
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 200,
+      "altura": -25
+    },
+    {
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 95.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21141690219060272,
+      "muestras": 2151,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 16,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 538,
+        "tinta": 1613
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 245,
+      "altura": -25
+    },
+    {
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 97.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19376936578121734,
+      "muestras": 2045,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 26,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 575,
+        "tinta": 1470
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 290,
+      "altura": -25
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 163.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19096871449730257,
+      "muestras": 1756,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 408,
+        "tinta": 1348
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 335,
+      "altura": -25
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 170.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2138321895143519,
+      "muestras": 394,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 195,
+        "tinta": 199
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 20,
+      "altura": 8
+    },
+    {
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18308245872947101,
+      "muestras": 643,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 309,
+        "tinta": 334
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 65,
+      "altura": 8
+    },
+    {
+      "trazos": 42,
+      "por_la_mano": 42,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18858777750404407,
+      "muestras": 542,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 21,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 348,
+        "tinta": 194
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 110,
+      "altura": 8
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 165.7,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16770562012396534,
+      "muestras": 375,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 207,
+        "tinta": 168
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 155,
+      "altura": 8
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 171.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19373806146499456,
+      "muestras": 876,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 325,
+        "tinta": 551
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 200,
+      "altura": 8
+    },
+    {
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19871090275279052,
+      "muestras": 4455,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1154,
+        "tinta": 3301
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 245,
+      "altura": 8
+    },
+    {
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1925085870442514,
+      "muestras": 4027,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1214,
+        "tinta": 2813
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 290,
+      "altura": 8
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 166.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19978632191132328,
+      "muestras": 1330,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 389,
+        "tinta": 941
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 335,
+      "altura": 8
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 172.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15842759439636153,
+      "muestras": 1043,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 502,
+        "tinta": 541
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 20,
+      "altura": 52
+    },
+    {
+      "trazos": 21,
+      "por_la_mano": 21,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 139.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.23686224395383454,
+      "muestras": 667,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 577,
+        "tinta": 90
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 65,
+      "altura": 52
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 144.8,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17129042706403483,
+      "muestras": 641,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 26,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 625,
+        "tinta": 16
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 110,
+      "altura": 52
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 167.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19516678453259326,
+      "muestras": 1020,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 516,
+        "tinta": 504
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 155,
+      "altura": 52
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 173.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16878092817578785,
+      "muestras": 1558,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 943
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 200,
+      "altura": 52
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 131.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.24331035469394977,
+      "muestras": 898,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 604,
+        "tinta": 294
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 245,
+      "altura": 52
+    },
+    {
+      "trazos": 22,
+      "por_la_mano": 22,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 136.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.24491198998014002,
+      "muestras": 946,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 617,
+        "tinta": 329
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 290,
+      "altura": 52
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17898307138297634,
+      "muestras": 1627,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 1012
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 335,
+      "altura": 52
+    }
+  ],
+  "vuelta": [
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 170.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2138321895143519,
+      "muestras": 394,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 195,
+        "tinta": 199
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 20,
+      "altura": 8,
+      "cuadro": 0,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 165.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1522338055754906,
+      "muestras": 544,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 376,
+        "tinta": 168
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 25.0,
+      "altura": 8,
+      "cuadro": 1,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 159.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16739505081827472,
+      "muestras": 426,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 237,
+        "tinta": 189
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 30.0,
+      "altura": 8,
+      "cuadro": 2,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 152.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18966327615526343,
+      "muestras": 440,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 198,
+        "tinta": 242
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 35.0,
+      "altura": 8,
+      "cuadro": 3,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 144.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2170960160730955,
+      "muestras": 505,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 219,
+        "tinta": 286
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 40.0,
+      "altura": 8,
+      "cuadro": 4,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19361886626560804,
+      "muestras": 566,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 261,
+        "tinta": 305
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 45.0,
+      "altura": 8,
+      "cuadro": 5,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19027043869983698,
+      "muestras": 620,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 266,
+        "tinta": 354
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 50.0,
+      "altura": 8,
+      "cuadro": 6,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 113.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20233660404059753,
+      "muestras": 622,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 16,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 280,
+        "tinta": 342
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 55.0,
+      "altura": 8,
+      "cuadro": 7,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 101.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2645625766022206,
+      "muestras": 615,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 271,
+        "tinta": 344
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 60.0,
+      "altura": 8,
+      "cuadro": 8,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18308245872947101,
+      "muestras": 643,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 309,
+        "tinta": 334
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 65.0,
+      "altura": 8,
+      "cuadro": 9,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2161703519501655,
+      "muestras": 611,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 21,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 351,
+        "tinta": 260
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 70.0,
+      "altura": 8,
+      "cuadro": 10,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 50,
+      "por_la_mano": 50,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 62.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1933610004709665,
+      "muestras": 594,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 26,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 384,
+        "tinta": 210
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 75.0,
+      "altura": 8,
+      "cuadro": 11,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 48,
+      "por_la_mano": 48,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2567636438491516,
+      "muestras": 508,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 29,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 385,
+        "tinta": 123
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 80.0,
+      "altura": 8,
+      "cuadro": 12,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 45,
+      "por_la_mano": 45,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2807647759865491,
+      "muestras": 446,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 26,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 382,
+        "tinta": 64
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 85.0,
+      "altura": 8,
+      "cuadro": 13,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 45,
+      "por_la_mano": 45,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.36314558614201015,
+      "muestras": 435,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 26,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 413,
+        "tinta": 22
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 90.0,
+      "altura": 8,
+      "cuadro": 14,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 47,
+      "por_la_mano": 47,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2864627293326646,
+      "muestras": 456,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 26,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 410,
+        "tinta": 46
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 95.0,
+      "altura": 8,
+      "cuadro": 15,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 50,
+      "por_la_mano": 50,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21942980373867102,
+      "muestras": 426,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 27,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 371,
+        "tinta": 55
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 100.0,
+      "altura": 8,
+      "cuadro": 16,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 48,
+      "por_la_mano": 48,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 62.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19419106162018976,
+      "muestras": 529,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 25,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 23,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 378,
+        "tinta": 151
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 105.0,
+      "altura": 8,
+      "cuadro": 17,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 42,
+      "por_la_mano": 42,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18858777750404407,
+      "muestras": 542,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 21,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 348,
+        "tinta": 194
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 110.0,
+      "altura": 8,
+      "cuadro": 18,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 39,
+      "por_la_mano": 39,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21641169375573266,
+      "muestras": 566,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 317,
+        "tinta": 249
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 115.0,
+      "altura": 8,
+      "cuadro": 19,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 45,
+      "por_la_mano": 45,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 101.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18760121003839064,
+      "muestras": 616,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 27,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 18,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 318,
+        "tinta": 298
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 120.0,
+      "altura": 8,
+      "cuadro": 20,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 39,
+      "por_la_mano": 39,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 113.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18640711408515975,
+      "muestras": 679,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 336,
+        "tinta": 343
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 125.0,
+      "altura": 8,
+      "cuadro": 21,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.14951489656131553,
+      "muestras": 496,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 260,
+        "tinta": 236
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 130.0,
+      "altura": 8,
+      "cuadro": 22,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20295833133385774,
+      "muestras": 513,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 240,
+        "tinta": 273
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 135.0,
+      "altura": 8,
+      "cuadro": 23,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 144.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17738094658716005,
+      "muestras": 492,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 230,
+        "tinta": 262
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 140.0,
+      "altura": 8,
+      "cuadro": 24,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 152.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19676229383289492,
+      "muestras": 394,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 195,
+        "tinta": 199
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 145.0,
+      "altura": 8,
+      "cuadro": 25,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 159.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19644324413443653,
+      "muestras": 397,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 216,
+        "tinta": 181
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 150.0,
+      "altura": 8,
+      "cuadro": 26,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 165.7,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16770562012396534,
+      "muestras": 375,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 207,
+        "tinta": 168
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 155.0,
+      "altura": 8,
+      "cuadro": 27,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 170.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18783948905296363,
+      "muestras": 328,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 180,
+        "tinta": 148
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 160.0,
+      "altura": 8,
+      "cuadro": 28,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 174.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19870447681636685,
+      "muestras": 296,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 178,
+        "tinta": 118
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 165.0,
+      "altura": 8,
+      "cuadro": 29,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2037706129152788,
+      "muestras": 234,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 146,
+        "tinta": 88
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 170.0,
+      "altura": 8,
+      "cuadro": 30,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 179.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19960425620646655,
+      "muestras": 210,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 144,
+        "tinta": 66
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 175.0,
+      "altura": 8,
+      "cuadro": 31,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 180.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20969196715109267,
+      "muestras": 192,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 125,
+        "tinta": 67
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 180.0,
+      "altura": 8,
+      "cuadro": 32,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 179.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18275903504252317,
+      "muestras": 171,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 120,
+        "tinta": 51
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 185.0,
+      "altura": 8,
+      "cuadro": 33,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 178.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2098057067854937,
+      "muestras": 188,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 12,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 123,
+        "tinta": 65
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 190.0,
+      "altura": 8,
+      "cuadro": 34,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 175.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17826456798665083,
+      "muestras": 481,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 207,
+        "tinta": 274
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 195.0,
+      "altura": 8,
+      "cuadro": 35,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 171.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19373806146499456,
+      "muestras": 876,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 325,
+        "tinta": 551
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 200.0,
+      "altura": 8,
+      "cuadro": 36,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 166.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16417313309229625,
+      "muestras": 1444,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 517,
+        "tinta": 927
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 205.0,
+      "altura": 8,
+      "cuadro": 37,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 160.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19823996555796994,
+      "muestras": 1907,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 521,
+        "tinta": 1386
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 210.0,
+      "altura": 8,
+      "cuadro": 38,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 152.6,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18841308929141565,
+      "muestras": 2208,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 640,
+        "tinta": 1568
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 215.0,
+      "altura": 8,
+      "cuadro": 39,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 143.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17793762741501984,
+      "muestras": 2518,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 729,
+        "tinta": 1789
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 220.0,
+      "altura": 8,
+      "cuadro": 40,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 134.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16147151417165115,
+      "muestras": 2915,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 20,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 843,
+        "tinta": 2072
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 225.0,
+      "altura": 8,
+      "cuadro": 41,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18921229108035698,
+      "muestras": 3330,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 20,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 938,
+        "tinta": 2392
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 230.0,
+      "altura": 8,
+      "cuadro": 42,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 113.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18864297557925755,
+      "muestras": 3837,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1013,
+        "tinta": 2824
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 235.0,
+      "altura": 8,
+      "cuadro": 43,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 101.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19439770082243765,
+      "muestras": 4191,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1119,
+        "tinta": 3072
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 240.0,
+      "altura": 8,
+      "cuadro": 44,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19871090275279052,
+      "muestras": 4455,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1154,
+        "tinta": 3301
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 245.0,
+      "altura": 8,
+      "cuadro": 45,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.195566119463954,
+      "muestras": 4194,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1203,
+        "tinta": 2991
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 250.0,
+      "altura": 8,
+      "cuadro": 46,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 62.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20429934851489528,
+      "muestras": 3918,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1249,
+        "tinta": 2669
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 255.0,
+      "altura": 8,
+      "cuadro": 47,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 47,
+      "por_la_mano": 47,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 48.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19673158714692293,
+      "muestras": 3453,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 28,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 19,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1273,
+        "tinta": 2180
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 260.0,
+      "altura": 8,
+      "cuadro": 48,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 34.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20709898030387824,
+      "muestras": 2667,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1314,
+        "tinta": 1353
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 265.0,
+      "altura": 8,
+      "cuadro": 49,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 26.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.23128634105973508,
+      "muestras": 1367,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 0,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 27,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 0,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1367,
+        "tinta": 0
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 270.0,
+      "altura": 8,
+      "cuadro": 50,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 34.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2204603153826898,
+      "muestras": 2712,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1326,
+        "tinta": 1386
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 275.0,
+      "altura": 8,
+      "cuadro": 51,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 45,
+      "por_la_mano": 45,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 48.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2035054328870103,
+      "muestras": 3660,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 21,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1263,
+        "tinta": 2397
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 280.0,
+      "altura": 8,
+      "cuadro": 52,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 62.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20031968008461928,
+      "muestras": 4069,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 20,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 18,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1257,
+        "tinta": 2812
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 285.0,
+      "altura": 8,
+      "cuadro": 53,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1925085870442514,
+      "muestras": 4027,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 17,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1214,
+        "tinta": 2813
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 290.0,
+      "altura": 8,
+      "cuadro": 54,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1774811893684433,
+      "muestras": 4116,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1142,
+        "tinta": 2974
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 295.0,
+      "altura": 8,
+      "cuadro": 55,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 101.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1843648470306312,
+      "muestras": 4070,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1073,
+        "tinta": 2997
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 300.0,
+      "altura": 8,
+      "cuadro": 56,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 113.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19777159785203074,
+      "muestras": 3560,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 995,
+        "tinta": 2565
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 305.0,
+      "altura": 8,
+      "cuadro": 57,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19447477509233635,
+      "muestras": 3223,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 894,
+        "tinta": 2329
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 310.0,
+      "altura": 8,
+      "cuadro": 58,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 134.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18433036091206464,
+      "muestras": 3162,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 817,
+        "tinta": 2345
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 315.0,
+      "altura": 8,
+      "cuadro": 59,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 143.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16399430247789498,
+      "muestras": 2489,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 799,
+        "tinta": 1690
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 320.0,
+      "altura": 8,
+      "cuadro": 60,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 152.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20799519369221195,
+      "muestras": 2088,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 692,
+        "tinta": 1396
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 325.0,
+      "altura": 8,
+      "cuadro": 61,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 160.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19803501603592913,
+      "muestras": 1713,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 490,
+        "tinta": 1223
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 330.0,
+      "altura": 8,
+      "cuadro": 62,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 166.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19978632191132328,
+      "muestras": 1330,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 389,
+        "tinta": 941
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 335.0,
+      "altura": 8,
+      "cuadro": 63,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 171.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18743083528442003,
+      "muestras": 836,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 304,
+        "tinta": 532
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 340.0,
+      "altura": 8,
+      "cuadro": 64,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 175.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17994251434498876,
+      "muestras": 471,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 202,
+        "tinta": 269
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 345.0,
+      "altura": 8,
+      "cuadro": 65,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        2,
+        2,
+        1
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 178.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 1,
+      "arcos_rescatados": 1,
+      "forma_media_pct": 0.16928406004425497,
+      "muestras": 194,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 12,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 116,
+        "tinta": 78
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 350.0,
+      "altura": 8,
+      "cuadro": 66,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        3,
+        2,
+        1
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 179.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 1,
+      "arcos_rescatados": 1,
+      "forma_media_pct": 0.15039499956737992,
+      "muestras": 126,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 12,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 104,
+        "tinta": 22
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 355.0,
+      "altura": 8,
+      "cuadro": 67,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        7,
+        2,
+        2,
+        2
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 180.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 2,
+      "arcos_rescatados": 2,
+      "forma_media_pct": 0.19410688269990078,
+      "muestras": 136,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 12,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 99,
+        "tinta": 37
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 360.0,
+      "altura": 8,
+      "cuadro": 68,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        2,
+        2,
+        2
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 179.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 2,
+      "arcos_rescatados": 2,
+      "forma_media_pct": 0.2022792908830354,
+      "muestras": 199,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 12,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 106,
+        "tinta": 93
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 365.0,
+      "altura": 8,
+      "cuadro": 69,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 2,
+      "arcos_rescatados": 2,
+      "forma_media_pct": 0.18892455809492348,
+      "muestras": 211,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 11,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 122,
+        "tinta": 89
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 370.0,
+      "altura": 8,
+      "cuadro": 70,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 174.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21301659403974404,
+      "muestras": 267,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 153,
+        "tinta": 114
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 375.0,
+      "altura": 8,
+      "cuadro": 71,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 170.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2138321895143519,
+      "muestras": 394,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 195,
+        "tinta": 199
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 380,
+      "altura": 8,
+      "cuadro": 72,
+      "fase": "regreso a la altura"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 170.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2067338000615447,
+      "muestras": 363,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 192,
+        "tinta": 171
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 380.0,
+      "altura": 8.222800925925926,
+      "cuadro": 73,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 165.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17671138671331543,
+      "muestras": 398,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 242,
+        "tinta": 156
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 385.0,
+      "altura": 8.86574074074074,
+      "cuadro": 74,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 159.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17250313787593252,
+      "muestras": 387,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 13,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 200,
+        "tinta": 187
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 390.0,
+      "altura": 9.890625,
+      "cuadro": 75,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 152.7,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17971974169988955,
+      "muestras": 655,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 275,
+        "tinta": 380
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 395.0,
+      "altura": 11.25925925925926,
+      "cuadro": 76,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 144.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19341223417013034,
+      "muestras": 810,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 12,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 315,
+        "tinta": 495
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 400.0,
+      "altura": 12.933449074074076,
+      "cuadro": 77,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.22399252004932013,
+      "muestras": 1053,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 430,
+        "tinta": 623
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 405.0,
+      "altura": 14.875,
+      "cuadro": 78,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 125.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 1,
+      "arcos_rescatados": 1,
+      "forma_media_pct": 0.21601826211891598,
+      "muestras": 1163,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 441,
+        "tinta": 722
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 410.0,
+      "altura": 17.045717592592595,
+      "cuadro": 79,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 113.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20285122343241513,
+      "muestras": 1442,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 14,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 536,
+        "tinta": 906
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 415.0,
+      "altura": 19.407407407407405,
+      "cuadro": 80,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 101.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18019453846281458,
+      "muestras": 1674,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 26,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 15,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 671,
+        "tinta": 1003
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 420.0,
+      "altura": 21.921875,
+      "cuadro": 81,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 92.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20065829519010886,
+      "muestras": 1836,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 12,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 16,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 788,
+        "tinta": 1048
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 425.0,
+      "altura": 24.550925925925927,
+      "cuadro": 82,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 100.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21610937067789673,
+      "muestras": 1648,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 10,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 10,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 907,
+        "tinta": 741
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 430.0,
+      "altura": 27.25636574074074,
+      "cuadro": 83,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 108.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1644122040207644,
+      "muestras": 1443,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 9,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 9,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 932,
+        "tinta": 511
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 435.0,
+      "altura": 30.0,
+      "cuadro": 84,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 115.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.23717305382832102,
+      "muestras": 1110,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 7,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 8,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 975,
+        "tinta": 135
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 440.0,
+      "altura": 32.74363425925925,
+      "cuadro": 85,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 122.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2710665872610412,
+      "muestras": 1044,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 4,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 4,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 999,
+        "tinta": 45
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 445.0,
+      "altura": 35.449074074074076,
+      "cuadro": 86,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 127.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15393094406602278,
+      "muestras": 1112,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 4,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 4,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1075,
+        "tinta": 37
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 450.0,
+      "altura": 38.078125,
+      "cuadro": 87,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 132.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21361268109660625,
+      "muestras": 1121,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 1089,
+        "tinta": 32
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 455.0,
+      "altura": 40.59259259259259,
+      "cuadro": 88,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 136.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20491252827243198,
+      "muestras": 1050,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 997,
+        "tinta": 53
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 460.0,
+      "altura": 42.95428240740741,
+      "cuadro": 89,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 137.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.2191471832743589,
+      "muestras": 703,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 640,
+        "tinta": 63
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 465.0,
+      "altura": 45.125,
+      "cuadro": 90,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 138.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16433789558198414,
+      "muestras": 619,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 20,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 559,
+        "tinta": 60
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 470.0,
+      "altura": 47.066550925925924,
+      "cuadro": 91,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 18,
+      "por_la_mano": 18,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 136.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20898465810223893,
+      "muestras": 665,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 567,
+        "tinta": 98
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 475.0,
+      "altura": 48.74074074074075,
+      "cuadro": 92,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 133.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.11162093388559283,
+      "muestras": 765,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 5,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 5,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 576,
+        "tinta": 189
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 480.0,
+      "altura": 50.109375,
+      "cuadro": 93,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 129.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17686873454604704,
+      "muestras": 905,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 25,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 577,
+        "tinta": 328
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 485.0,
+      "altura": 51.13425925925926,
+      "cuadro": 94,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18173073588964364,
+      "muestras": 946,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 552,
+        "tinta": 394
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 490.0,
+      "altura": 51.777199074074076,
+      "cuadro": 95,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17521979621947376,
+      "muestras": 992,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 551,
+        "tinta": 441
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 495.0,
+      "altura": 52.0,
+      "cuadro": 96,
+      "fase": "subiendo"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 145.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15031428566586183,
+      "muestras": 1064,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 25,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 580,
+        "tinta": 484
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 500.0,
+      "altura": 52,
+      "cuadro": 97,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 153.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19313385435630873,
+      "muestras": 1061,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 561,
+        "tinta": 500
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 505.0,
+      "altura": 52,
+      "cuadro": 98,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 161.4,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16981465035986415,
+      "muestras": 1109,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 601,
+        "tinta": 508
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 510.0,
+      "altura": 52,
+      "cuadro": 99,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 167.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19516678453259326,
+      "muestras": 1020,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 516,
+        "tinta": 504
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 515.0,
+      "altura": 52,
+      "cuadro": 100,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 172.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1788414864313133,
+      "muestras": 988,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 519,
+        "tinta": 469
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 520.0,
+      "altura": 52,
+      "cuadro": 101,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19417332779398533,
+      "muestras": 864,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 480,
+        "tinta": 384
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 525.0,
+      "altura": 52,
+      "cuadro": 102,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 22,
+      "por_la_mano": 22,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 180.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19926065535780482,
+      "muestras": 682,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 468,
+        "tinta": 214
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 530.0,
+      "altura": 52,
+      "cuadro": 103,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 22,
+      "por_la_mano": 22,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 182.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19804906567551198,
+      "muestras": 533,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 16,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 450,
+        "tinta": 83
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 535.0,
+      "altura": 52,
+      "cuadro": 104,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 183.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17178739701832146,
+      "muestras": 437,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 406,
+        "tinta": 31
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 540.0,
+      "altura": 52,
+      "cuadro": 105,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 182.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16820851807819173,
+      "muestras": 1359,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 561,
+        "tinta": 798
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 545.0,
+      "altura": 52,
+      "cuadro": 106,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 180.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19197080792477128,
+      "muestras": 1571,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 606,
+        "tinta": 965
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 550.0,
+      "altura": 52,
+      "cuadro": 107,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17363563727900413,
+      "muestras": 1560,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 612,
+        "tinta": 948
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 555.0,
+      "altura": 52,
+      "cuadro": 108,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 173.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16878092817578785,
+      "muestras": 1558,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 943
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 560.0,
+      "altura": 52,
+      "cuadro": 109,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16631220724497248,
+      "muestras": 1526,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 613,
+        "tinta": 913
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 565.0,
+      "altura": 52,
+      "cuadro": 110,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 161.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 1,
+      "arcos_rescatados": 1,
+      "forma_media_pct": 0.16880623296425668,
+      "muestras": 1472,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 604,
+        "tinta": 868
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 570.0,
+      "altura": 52,
+      "cuadro": 111,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 153.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18241486152884895,
+      "muestras": 1450,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 600,
+        "tinta": 850
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 575.0,
+      "altura": 52,
+      "cuadro": 112,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 145.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18463677774003612,
+      "muestras": 1391,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 621,
+        "tinta": 770
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 580.0,
+      "altura": 52,
+      "cuadro": 113,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19888039597669416,
+      "muestras": 1321,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 590,
+        "tinta": 731
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 585.0,
+      "altura": 52,
+      "cuadro": 114,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1544168245958848,
+      "muestras": 1346,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 28,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 691,
+        "tinta": 655
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 590.0,
+      "altura": 52,
+      "cuadro": 115,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 120.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17679689571399104,
+      "muestras": 1151,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 26,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 621,
+        "tinta": 530
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 595.0,
+      "altura": 52,
+      "cuadro": 116,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 126.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18334040211093386,
+      "muestras": 1014,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 4,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 4,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 628,
+        "tinta": 386
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 600.0,
+      "altura": 52,
+      "cuadro": 117,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 131.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.24331035469394977,
+      "muestras": 898,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 604,
+        "tinta": 294
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 605.0,
+      "altura": 52,
+      "cuadro": 118,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 136.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.23345374920129794,
+      "muestras": 827,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 608,
+        "tinta": 219
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 610.0,
+      "altura": 52,
+      "cuadro": 119,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 139.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.24224788631812336,
+      "muestras": 770,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 616,
+        "tinta": 154
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 615.0,
+      "altura": 52,
+      "cuadro": 120,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 18,
+      "por_la_mano": 18,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 142.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21805793205884594,
+      "muestras": 711,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 96
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 620.0,
+      "altura": 52,
+      "cuadro": 121,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 143.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18325959220765256,
+      "muestras": 712,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 643,
+        "tinta": 69
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 625.0,
+      "altura": 52,
+      "cuadro": 122,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 144.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15600883351525405,
+      "muestras": 683,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 625,
+        "tinta": 58
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 630.0,
+      "altura": 52,
+      "cuadro": 123,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 143.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.16838699834646986,
+      "muestras": 801,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 614,
+        "tinta": 187
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 635.0,
+      "altura": 52,
+      "cuadro": 124,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 142.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1547026301598973,
+      "muestras": 798,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 609,
+        "tinta": 189
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 640.0,
+      "altura": 52,
+      "cuadro": 125,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 139.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1864107949685344,
+      "muestras": 899,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 284
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 645.0,
+      "altura": 52,
+      "cuadro": 126,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 22,
+      "por_la_mano": 22,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 136.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.24491198998014002,
+      "muestras": 946,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 617,
+        "tinta": 329
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 650.0,
+      "altura": 52,
+      "cuadro": 127,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 131.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21441530752727717,
+      "muestras": 1063,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 5,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 5,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 448
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 655.0,
+      "altura": 52,
+      "cuadro": 128,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 126.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15487981090731118,
+      "muestras": 1262,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 27,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 638,
+        "tinta": 624
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 660.0,
+      "altura": 52,
+      "cuadro": 129,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 120.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19683193820700443,
+      "muestras": 1312,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 606,
+        "tinta": 706
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 665.0,
+      "altura": 52,
+      "cuadro": 130,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20074584929275868,
+      "muestras": 1400,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 24,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 618,
+        "tinta": 782
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 670.0,
+      "altura": 52,
+      "cuadro": 131,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20975006187267706,
+      "muestras": 1495,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 643,
+        "tinta": 852
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 675.0,
+      "altura": 52,
+      "cuadro": 132,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 145.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1962477129179118,
+      "muestras": 1510,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 612,
+        "tinta": 898
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 680.0,
+      "altura": 52,
+      "cuadro": 133,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 153.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1578323703348965,
+      "muestras": 1552,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 588,
+        "tinta": 964
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 685.0,
+      "altura": 52,
+      "cuadro": 134,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 161.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.189150850541535,
+      "muestras": 1605,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 629,
+        "tinta": 976
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 690.0,
+      "altura": 52,
+      "cuadro": 135,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17898307138297634,
+      "muestras": 1627,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 1012
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 695.0,
+      "altura": 52,
+      "cuadro": 136,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 173.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18127382995325053,
+      "muestras": 1605,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 588,
+        "tinta": 1017
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 700.0,
+      "altura": 52,
+      "cuadro": 137,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.9,
+      "cortos_intentados": 2,
+      "cortos_rescatados": 2,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19862208988075566,
+      "muestras": 1637,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 596,
+        "tinta": 1041
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 705.0,
+      "altura": 52,
+      "cuadro": 138,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 180.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1794531432425316,
+      "muestras": 1716,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 637,
+        "tinta": 1079
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 710.0,
+      "altura": 52,
+      "cuadro": 139,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 182.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.13392789934424285,
+      "muestras": 1338,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 570,
+        "tinta": 768
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 715.0,
+      "altura": 52,
+      "cuadro": 140,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 183.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21207720435219443,
+      "muestras": 434,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 387,
+        "tinta": 47
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 720.0,
+      "altura": 52,
+      "cuadro": 141,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 182.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 1,
+      "arcos_rescatados": 1,
+      "forma_media_pct": 0.2008971941724096,
+      "muestras": 527,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 409,
+        "tinta": 118
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 725.0,
+      "altura": 52,
+      "cuadro": 142,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 19,
+      "por_la_mano": 19,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 180.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19530066079454475,
+      "muestras": 712,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 13,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 442,
+        "tinta": 270
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 730.0,
+      "altura": 52,
+      "cuadro": 143,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 177.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1833656544064162,
+      "muestras": 896,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 477,
+        "tinta": 419
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 735.0,
+      "altura": 52,
+      "cuadro": 144,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 172.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15842759439636153,
+      "muestras": 1043,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 502,
+        "tinta": 541
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 740.0,
+      "altura": 52,
+      "cuadro": 145,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 167.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17125461890440533,
+      "muestras": 1108,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 520,
+        "tinta": 588
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 745.0,
+      "altura": 52,
+      "cuadro": 146,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 161.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.1709682506060546,
+      "muestras": 1151,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 532,
+        "tinta": 619
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 750.0,
+      "altura": 52,
+      "cuadro": 147,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 153.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19313197032093077,
+      "muestras": 1214,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 590,
+        "tinta": 624
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 755.0,
+      "altura": 52,
+      "cuadro": 148,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 145.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18779008464757813,
+      "muestras": 1190,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 584,
+        "tinta": 606
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 760.0,
+      "altura": 52,
+      "cuadro": 149,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19984888311532567,
+      "muestras": 1162,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 583,
+        "tinta": 579
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 765.0,
+      "altura": 52,
+      "cuadro": 150,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17705233775516008,
+      "muestras": 1132,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 595,
+        "tinta": 537
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 770.0,
+      "altura": 52,
+      "cuadro": 151,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 129.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18402808584738142,
+      "muestras": 1057,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 596,
+        "tinta": 461
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 775.0,
+      "altura": 52,
+      "cuadro": 152,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 134.6,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18009728947929415,
+      "muestras": 907,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 17,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 585,
+        "tinta": 322
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 780.0,
+      "altura": 52,
+      "cuadro": 153,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 21,
+      "por_la_mano": 21,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 139.4,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.23686224395383454,
+      "muestras": 667,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 577,
+        "tinta": 90
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 785.0,
+      "altura": 52,
+      "cuadro": 154,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 21,
+      "por_la_mano": 21,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 143.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19562546354509877,
+      "muestras": 669,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 19,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 618,
+        "tinta": 51
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 790.0,
+      "altura": 52,
+      "cuadro": 155,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 20,
+      "por_la_mano": 20,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 146.1,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19864480735295445,
+      "muestras": 644,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 18,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 595,
+        "tinta": 49
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 795.0,
+      "altura": 52,
+      "cuadro": 156,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 16,
+      "por_la_mano": 16,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 148.1,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20577660067367431,
+      "muestras": 641,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 590,
+        "tinta": 51
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 800.0,
+      "altura": 52,
+      "cuadro": 157,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 17,
+      "por_la_mano": 17,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 149.9,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.21054678566989463,
+      "muestras": 612,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 15,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 581,
+        "tinta": 31
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 805.0,
+      "altura": 52,
+      "cuadro": 158,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 22,
+      "por_la_mano": 22,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 150.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.18592805195013498,
+      "muestras": 638,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 633,
+        "tinta": 5
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 810.0,
+      "altura": 52,
+      "cuadro": 159,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 23,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 150.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.14828521303729253,
+      "muestras": 627,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 615,
+        "tinta": 12
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 815.0,
+      "altura": 52,
+      "cuadro": 160,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 15,
+      "por_la_mano": 15,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 149.7,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.22726628800844453,
+      "muestras": 603,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 14,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 591,
+        "tinta": 12
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 820.0,
+      "altura": 52,
+      "cuadro": 161,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 147.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17448014036911128,
+      "muestras": 641,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 621,
+        "tinta": 20
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 825.0,
+      "altura": 52,
+      "cuadro": 162,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 144.8,
+      "cortos_intentados": 1,
+      "cortos_rescatados": 1,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17129042706403483,
+      "muestras": 641,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 1,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 26,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 1,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 625,
+        "tinta": 16
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 830.0,
+      "altura": 52,
+      "cuadro": 163,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 22,
+      "por_la_mano": 22,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 140.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19075892651404813,
+      "muestras": 622,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 2,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 20,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 2,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 573,
+        "tinta": 49
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 835.0,
+      "altura": 52,
+      "cuadro": 164,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 136.0,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.20015397383465244,
+      "muestras": 672,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 3,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 3,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 576,
+        "tinta": 96
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 840.0,
+      "altura": 52,
+      "cuadro": 165,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 130.2,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17177058255077654,
+      "muestras": 879,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 23,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 590,
+        "tinta": 289
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 845.0,
+      "altura": 52,
+      "cuadro": 166,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 124.8,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.19237798605744752,
+      "muestras": 925,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 22,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 552,
+        "tinta": 373
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 850.0,
+      "altura": 52,
+      "cuadro": 167,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 135.5,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.17521979621947376,
+      "muestras": 992,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 21,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 551,
+        "tinta": 441
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 855.0,
+      "altura": 52,
+      "cuadro": 168,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 145.3,
+      "cortos_intentados": 0,
+      "cortos_rescatados": 0,
+      "arcos_intentados": 0,
+      "arcos_rescatados": 0,
+      "forma_media_pct": 0.15031428566586183,
+      "muestras": 1064,
+      "desacuerdos": 0,
+      "cerdas_pintadas": 6,
+      "origen_tinta": {
+        "cuerpo": {
+          "mano": 25,
+          "motor": 0
+        },
+        "cerdas": {
+          "mano": 6,
+          "motor": 0
+        },
+        "piso": {
+          "mano": 0,
+          "motor": 0
+        }
+      },
+      "muestras_por_dominio": {
+        "guias": 580,
+        "tinta": 484
+      },
+      "desacuerdos_por_dominio": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "giro": 860.0,
+      "altura": 52,
+      "cuadro": 169,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

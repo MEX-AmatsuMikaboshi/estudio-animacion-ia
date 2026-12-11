@@ -1,0 +1,2464 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/examen_intento2.py",
+ "_fecha": "2026-11-28 17:14",
+ "semilla": 1515,
+ "semilla_mano": 5000,
+ "mano": "v13 c2 (mano_v13_c2.pt)",
+ "planeador": "v2",
+ "planeador_v2": {
+  "sigma_tam": 0.1,
+  "sigma_centro": 0.048,
+  "cruz_corrida": 0.04,
+  "cruz_giro_grados": 2.0,
+  "prob_repaso": 0.15
+ },
+ "pausas_planeador": {
+  "p5": 139.0,
+  "p25": 312.0,
+  "p50": 886.0225,
+  "p75": 2711.104000000001,
+  "p95": 10992.549999999967
+ },
+ "modelo_duracion": {
+  "construccion": {
+   "b": 0.2790280511079715,
+   "c": -0.9455330725168458,
+   "s": 0.6028561238528389,
+   "n": 4841
+  },
+  "contorno": {
+   "b": 0.3563560062087748,
+   "c": -0.6441565289333011,
+   "s": 0.6253826346253469,
+   "n": 7634
+  },
+  "oculta": {
+   "b": 0.3237759573519757,
+   "c": -0.6509099526806872,
+   "s": 0.590462461320046,
+   "n": 534
+  }
+ },
+ "pruebas": {
+  "1_forma": {
+   "media": 0.008322912440193765,
+   "peor": 0.025461430875184946,
+   "peor_dibujo": 14,
+   "umbral_media": 0.02,
+   "umbral_peor": 0.05,
+   "estado": "APROBADA"
+  },
+  "2a_aristas": {
+   "angulo_medio": 0.291506183418303,
+   "n_aristas": 477,
+   "peor_caja": 2.43323664147828,
+   "umbral": 2.0,
+   "estado": "APROBADA"
+  },
+  "2b_fugas": {
+   "n_familias": 72,
+   "frac_ok": 1.0,
+   "peor": 1.2245026143547113,
+   "mediana": 0.05900363715944869,
+   "umbral": 5.0,
+   "umbral_frac": 0.9,
+   "estado": "APROBADA"
+  },
+  "2c_elipses": {
+   "n": 24,
+   "frac_ok": 1.0,
+   "peor": 0.38311951706520375,
+   "media": 0.1176403761241099,
+   "umbral": 5.0,
+   "umbral_frac": 0.9,
+   "estado": "APROBADA"
+  },
+  "3_naturalidad": {
+   "total": 86.8,
+   "elipses": 86.3,
+   "cajas": 85.8,
+   "control_humano": 85.9,
+   "umbral": 80.0,
+   "estado": "APROBADA"
+  },
+  "4_juez": {
+   "estado": "aparte: juez_cpu.py --planeador v2 (juez_cpu_intento2*.json)"
+  },
+  "5_hoja_a_ciegas": {
+   "estado": "hoja hecha; revisión externa pendiente"
+  }
+ },
+ "naturalidad": {
+  "todo": {
+   "total": 86.8,
+   "por_rasgo": {
+    "extremos_vs_centro": 85.1,
+    "cv_vel": 95.4,
+    "pos_pico": 86.9,
+    "ley_potencia_pendiente": 85.5,
+    "resid_isocronia": 83.3,
+    "picos_por_unidad": 78.5,
+    "temblor_rms": 84.4,
+    "vel_inicio_rel": 95.4,
+    "vel_final_rel": 86.9,
+    "gancho_inicio_grados": 81.6,
+    "gancho_final_grados": 84.6,
+    "pausa_ms": 93.8
+   },
+   "medianas": {
+    "extremos_vs_centro": [
+     0.4977,
+     0.6852
+    ],
+    "cv_vel": [
+     0.6721,
+     0.6867
+    ],
+    "pos_pico": [
+     0.7045,
+     0.75
+    ],
+    "ley_potencia_pendiente": [
+     -0.3654,
+     -0.4021
+    ],
+    "resid_isocronia": [
+     0.0606,
+     -0.1458
+    ],
+    "picos_por_unidad": [
+     5.3108,
+     2.6063
+    ],
+    "temblor_rms": [
+     0.0036,
+     0.0045
+    ],
+    "vel_inicio_rel": [
+     0.1116,
+     0.1306
+    ],
+    "vel_final_rel": [
+     0.9153,
+     1.1611
+    ],
+    "gancho_inicio_grados": [
+     9.9221,
+     23.0175
+    ],
+    "gancho_final_grados": [
+     3.7066,
+     7.3352
+    ],
+    "pausa_ms": [
+     906.2219,
+     886.0225
+    ]
+   }
+  },
+  "elipses": {
+   "total": 86.3,
+   "por_rasgo": {
+    "extremos_vs_centro": 88.2,
+    "cv_vel": 95.1,
+    "pos_pico": 88.9,
+    "ley_potencia_pendiente": 79.9,
+    "resid_isocronia": 80.7,
+    "picos_por_unidad": 67.1,
+    "temblor_rms": 84.5,
+    "vel_inicio_rel": 97.0,
+    "vel_final_rel": 87.9,
+    "gancho_inicio_grados": 86.8,
+    "gancho_final_grados": 89.2,
+    "pausa_ms": 90.4
+   },
+   "medianas": {
+    "extremos_vs_centro": [
+     0.5571,
+     0.6852
+    ],
+    "cv_vel": [
+     0.6987,
+     0.6867
+    ],
+    "pos_pico": [
+     0.7226,
+     0.75
+    ],
+    "ley_potencia_pendiente": [
+     -0.3871,
+     -0.4021
+    ],
+    "resid_isocronia": [
+     0.0652,
+     -0.1458
+    ],
+    "picos_por_unidad": [
+     5.6093,
+     2.6063
+    ],
+    "temblor_rms": [
+     0.0032,
+     0.0045
+    ],
+    "vel_inicio_rel": [
+     0.1295,
+     0.1306
+    ],
+    "vel_final_rel": [
+     0.9667,
+     1.1611
+    ],
+    "gancho_inicio_grados": [
+     13.8657,
+     23.0175
+    ],
+    "gancho_final_grados": [
+     5.1806,
+     7.3352
+    ],
+    "pausa_ms": [
+     997.7805,
+     886.0225
+    ]
+   }
+  },
+  "cajas": {
+   "total": 85.8,
+   "por_rasgo": {
+    "extremos_vs_centro": 83.0,
+    "cv_vel": 93.7,
+    "pos_pico": 86.0,
+    "ley_potencia_pendiente": 83.2,
+    "resid_isocronia": 84.2,
+    "picos_por_unidad": 82.6,
+    "temblor_rms": 81.7,
+    "vel_inicio_rel": 94.4,
+    "vel_final_rel": 85.9,
+    "gancho_inicio_grados": 78.3,
+    "gancho_final_grados": 81.5,
+    "pausa_ms": 94.8
+   },
+   "medianas": {
+    "extremos_vs_centro": [
+     0.4693,
+     0.6852
+    ],
+    "cv_vel": [
+     0.6563,
+     0.6867
+    ],
+    "pos_pico": [
+     0.6977,
+     0.75
+    ],
+    "ley_potencia_pendiente": [
+     -0.3619,
+     -0.4021
+    ],
+    "resid_isocronia": [
+     0.0545,
+     -0.1458
+    ],
+    "picos_por_unidad": [
+     5.0195,
+     2.6063
+    ],
+    "temblor_rms": [
+     0.0037,
+     0.0045
+    ],
+    "vel_inicio_rel": [
+     0.1063,
+     0.1306
+    ],
+    "vel_final_rel": [
+     0.895,
+     1.1611
+    ],
+    "gancho_inicio_grados": [
+     8.7742,
+     23.0175
+    ],
+    "gancho_final_grados": [
+     3.2147,
+     7.3352
+    ],
+    "pausa_ms": [
+     879.6004,
+     886.0225
+    ]
+   }
+  },
+  "control": {
+   "total": 85.9,
+   "por_rasgo": {
+    "extremos_vs_centro": 92.7,
+    "cv_vel": 94.1,
+    "pos_pico": 91.4,
+    "ley_potencia_pendiente": 84.3,
+    "resid_isocronia": 70.2,
+    "picos_por_unidad": 83.9,
+    "temblor_rms": 83.6,
+    "vel_inicio_rel": 81.4,
+    "vel_final_rel": 91.1,
+    "gancho_inicio_grados": 92.3,
+    "gancho_final_grados": 91.1,
+    "pausa_ms": 74.6
+   },
+   "medianas": {
+    "extremos_vs_centro": [
+     0.6647,
+     0.6852
+    ],
+    "cv_vel": [
+     0.7144,
+     0.6867
+    ],
+    "pos_pico": [
+     0.7241,
+     0.75
+    ],
+    "ley_potencia_pendiente": [
+     -0.3562,
+     -0.4021
+    ],
+    "resid_isocronia": [
+     0.2742,
+     -0.1458
+    ],
+    "picos_por_unidad": [
+     3.9987,
+     2.6063
+    ],
+    "temblor_rms": [
+     0.0028,
+     0.0045
+    ],
+    "vel_inicio_rel": [
+     0.1171,
+     0.1306
+    ],
+    "vel_final_rel": [
+     1.0314,
+     1.1611
+    ],
+    "gancho_inicio_grados": [
+     25.4672,
+     23.0175
+    ],
+    "gancho_final_grados": [
+     10.4494,
+     7.3352
+    ],
+    "pausa_ms": [
+     350.0,
+     886.0225
+    ]
+   }
+  }
+ },
+ "dibujos": [
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.5497316962674321
+    },
+    "centro": [
+     -0.05831910532469897,
+     0.1162686053394747,
+     0.0
+    ],
+    "radio": 0.3284546143421874,
+    "normal": [
+     -0.7821878079962005,
+     -0.3937293208220256,
+     -0.48286587676820264
+    ],
+    "abertura_vista_grados": 31.435999586479568
+   },
+   "dist_media_px": 2.053631567169884,
+   "dist_media_frac": 0.009007155996359144,
+   "dist_p95_frac": 0.04486601705693823,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 25,
+    "por_la_mano": 25,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 31.36040115719308,
+    "abertura_exacta": 31.237549934246235,
+    "diferencia": 0.1228512229468457
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.5635823517824216
+    },
+    "centro": [
+     -0.26850524178857943,
+     0.06396406364162832,
+     0.0
+    ],
+    "radio": 0.496095519891926,
+    "normal": [
+     0.7100335190283188,
+     0.18560650692554942,
+     0.6792662412067584
+    ],
+    "abertura_vista_grados": 41.17232461328257
+   },
+   "dist_media_px": 2.541933575782514,
+   "dist_media_frac": 0.011148831472730323,
+   "dist_p95_frac": 0.04740021967669852,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 17,
+    "por_la_mano": 17,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 41.282985754176295,
+    "abertura_exacta": 40.89986623711109,
+    "diferencia": 0.38311951706520375
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.9642294524264332
+    },
+    "centro": [
+     0.24388080568855042,
+     -0.40901458621817643,
+     0.0
+    ],
+    "radio": 0.6272260724019041,
+    "normal": [
+     -0.023950498787060216,
+     -0.7898028439594101,
+     0.6128930096529727
+    ],
+    "abertura_vista_grados": 52.95585263233663
+   },
+   "dist_media_px": 2.5934282239606934,
+   "dist_media_frac": 0.011374685192810059,
+   "dist_p95_frac": 0.07435928673952605,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 26,
+    "por_la_mano": 26,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 55.679094118304974,
+    "abertura_exacta": 55.82044892331026,
+    "diferencia": 0.1413548050052853
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.1325518171308051
+    },
+    "centro": [
+     0.15644398243744706,
+     0.32966036616360406,
+     0.0
+    ],
+    "radio": 0.5676823777711861,
+    "normal": [
+     -0.1728669118622146,
+     0.2667562842857729,
+     -0.9481340177302305
+    ],
+    "abertura_vista_grados": 67.59171911391282
+   },
+   "dist_media_px": 3.33478075509133,
+   "dist_media_frac": 0.01462623138197952,
+   "dist_p95_frac": 0.040937176147152345,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 16,
+    "por_la_mano": 16,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 67.63148015829977,
+    "abertura_exacta": 67.75337353485855,
+    "diferencia": 0.12189337655878774
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.4299093245599348
+    },
+    "centro": [
+     0.5383602524242993,
+     0.30237706417814425,
+     0.0
+    ],
+    "radio": 0.6844631242296507,
+    "normal": [
+     -0.475990750145725,
+     0.2568129160278181,
+     -0.8411182627532225
+    ],
+    "abertura_vista_grados": 49.04519050598898
+   },
+   "dist_media_px": 2.7069161248015106,
+   "dist_media_frac": 0.011872439143866275,
+   "dist_p95_frac": 0.04783170987138269,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 22,
+    "por_la_mano": 22,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 47.297159079771575,
+    "abertura_exacta": 47.54350084490134,
+    "diferencia": 0.24634176512976325
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.2540673583257167
+    },
+    "centro": [
+     0.1959722006279372,
+     0.40432260984380786,
+     0.0
+    ],
+    "radio": 0.6351658792675497,
+    "normal": [
+     0.629743749603038,
+     -0.21303159626012558,
+     0.7470209828584262
+    ],
+    "abertura_vista_grados": 47.453716539584235
+   },
+   "dist_media_px": 4.632027080738288,
+   "dist_media_frac": 0.020315908248852137,
+   "dist_p95_frac": 0.0865830583714322,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 35,
+    "por_la_mano": 35,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 47.18012698049084,
+    "abertura_exacta": 47.117422773022064,
+    "diferencia": 0.06270420746877647
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.1479134803300137
+    },
+    "centro": [
+     0.4528411887686875,
+     -0.39559292592355577,
+     0.0
+    ],
+    "radio": 0.3583628458325851,
+    "normal": [
+     -0.17829559532878284,
+     0.5793547197353156,
+     -0.7953356457538973
+    ],
+    "abertura_vista_grados": 45.511715208855335
+   },
+   "dist_media_px": 2.618198089857444,
+   "dist_media_frac": 0.011483324955515106,
+   "dist_p95_frac": 0.03412306112483513,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 13,
+    "por_la_mano": 13,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 45.79595803765216,
+    "abertura_exacta": 45.69454133472517,
+    "diferencia": 0.1014167029269899
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.30192684790242996
+    },
+    "centro": [
+     -0.27097612404965493,
+     -0.19420540944585835,
+     0.0
+    ],
+    "radio": 0.517978861614,
+    "normal": [
+     -0.16523215918754725,
+     -0.8583928749586269,
+     0.4856542039254722
+    ],
+    "abertura_vista_grados": 35.17766514822236
+   },
+   "dist_media_px": 1.8490906112436936,
+   "dist_media_frac": 0.008110046540542518,
+   "dist_p95_frac": 0.05138250395347976,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 22,
+    "por_la_mano": 22,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 35.63497975908498,
+    "abertura_exacta": 35.547113496526784,
+    "diferencia": 0.08786626255819385
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.9586721997037756
+    },
+    "centro": [
+     -0.10643593622053987,
+     0.14235937279634459,
+     0.0
+    ],
+    "radio": 0.35157865573788505,
+    "normal": [
+     -0.5171581340863209,
+     -0.7110453196197193,
+     -0.47640530831976075
+    ],
+    "abertura_vista_grados": 37.39374394003367
+   },
+   "dist_media_px": 3.193596115003595,
+   "dist_media_frac": 0.014007000504401733,
+   "dist_p95_frac": 0.06318761958789298,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 26,
+    "por_la_mano": 26,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 37.30201813479228,
+    "abertura_exacta": 37.362661943137226,
+    "diferencia": 0.06064380834494898
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.37700937623223374
+    },
+    "centro": [
+     0.35359685361434334,
+     0.3118250147160122,
+     0.0
+    ],
+    "radio": 0.42269956427859406,
+    "normal": [
+     0.1346221849797701,
+     -0.6704559148253575,
+     -0.7296339723361062
+    ],
+    "abertura_vista_grados": 45.19755842182589
+   },
+   "dist_media_px": 2.965090874605335,
+   "dist_media_frac": 0.013004784537742696,
+   "dist_p95_frac": 0.05711959704240491,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 20,
+    "por_la_mano": 20,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 45.140114269266675,
+    "abertura_exacta": 45.199334288862765,
+    "diferencia": 0.05922001959608991
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.2740394358460834
+    },
+    "centro": [
+     0.21148295377312953,
+     0.4962766716673671,
+     0.0
+    ],
+    "radio": 0.30224922519298664,
+    "normal": [
+     0.2636573251111346,
+     0.964390776359813,
+     -0.020862535496880143
+    ],
+    "abertura_vista_grados": 18.20835091798437
+   },
+   "dist_media_px": 2.1939751082040484,
+   "dist_media_frac": 0.009622697843000213,
+   "dist_p95_frac": 0.05471908664583133,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 20,
+    "por_la_mano": 20,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 19.3135778965295,
+    "abertura_exacta": 19.348898572990134,
+    "diferencia": 0.03532067646063197
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.7845562112326258
+    },
+    "centro": [
+     -0.24807413734604755,
+     0.5913625287304408,
+     0.0
+    ],
+    "radio": 0.5146761023018652,
+    "normal": [
+     0.7351576915938823,
+     -0.517586286444231,
+     0.43777574690156684
+    ],
+    "abertura_vista_grados": 14.436492199420961
+   },
+   "dist_media_px": 2.76552226622005,
+   "dist_media_frac": 0.012129483623772148,
+   "dist_p95_frac": 0.048908258251838574,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 17,
+    "por_la_mano": 17,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     1,
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 14.628194619478034,
+    "abertura_exacta": 14.567337912904843,
+    "diferencia": 0.06085670657319042
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.0632744468643422
+    },
+    "centro": [
+     0.3259116525198952,
+     -0.5920555401644786,
+     0.0
+    ],
+    "radio": 0.3847731481963612,
+    "normal": [
+     0.36120875372163364,
+     -0.9302549617281016,
+     -0.06445108544557226
+    ],
+    "abertura_vista_grados": 14.658183936551591
+   },
+   "dist_media_px": 1.3392165674450056,
+   "dist_media_frac": 0.0058737568747587975,
+   "dist_p95_frac": 0.027406514216797972,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 21,
+    "por_la_mano": 20,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 1,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 15.311896004813839,
+    "abertura_exacta": 15.477239103426607,
+    "diferencia": 0.16534309861276775
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.3094168939614068
+    },
+    "centro": [
+     0.45115050385297895,
+     0.4914272657448143,
+     0.0
+    ],
+    "radio": 0.3086743738182318,
+    "normal": [
+     0.22431288838438806,
+     0.619307333845385,
+     -0.7524241851176595
+    ],
+    "abertura_vista_grados": 28.50860553728549
+   },
+   "dist_media_px": 1.968358144834377,
+   "dist_media_frac": 0.008633149758045513,
+   "dist_p95_frac": 0.04336087335217332,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 20,
+    "por_la_mano": 20,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 30.618663273371787,
+    "abertura_exacta": 30.60545496681307,
+    "diferencia": 0.013208306558716743
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.00292174934293965
+    },
+    "centro": [
+     -0.47380587744203906,
+     0.5910808787384546,
+     0.0
+    ],
+    "radio": 0.6047369725510181,
+    "normal": [
+     0.4983799442053585,
+     -0.704842748565554,
+     -0.5047911756443638
+    ],
+    "abertura_vista_grados": 38.94233122699686
+   },
+   "dist_media_px": 5.805206239542166,
+   "dist_media_frac": 0.025461430875184946,
+   "dist_p95_frac": 0.08106399208721203,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 19,
+    "por_la_mano": 19,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 39.839159057139575,
+    "abertura_exacta": 39.73105761192426,
+    "diferencia": 0.10810144521531839
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.9923744421996026
+    },
+    "centro": [
+     0.5587269091091697,
+     -0.5193639963420339,
+     0.0
+    ],
+    "radio": 0.4465645029905567,
+    "normal": [
+     -0.6044144638786787,
+     -0.5690825745555274,
+     -0.5575196670894239
+    ],
+    "abertura_vista_grados": 25.54082483646937
+   },
+   "dist_media_px": 1.4608957311767217,
+   "dist_media_frac": 0.006407437417441762,
+   "dist_p95_frac": 0.02743830583005867,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 18,
+    "por_la_mano": 18,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 24.815445802407286,
+    "abertura_exacta": 24.983705132552505,
+    "diferencia": 0.16825933014521866
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.3928874765205643
+    },
+    "centro": [
+     -0.28006280681112183,
+     0.501526295807648,
+     0.0
+    ],
+    "radio": 0.6656369171582059,
+    "normal": [
+     0.6200859044990186,
+     -0.34792855027365277,
+     -0.7031637042297535
+    ],
+    "abertura_vista_grados": 51.85384284256904
+   },
+   "dist_media_px": 2.9528520940801153,
+   "dist_media_frac": 0.012951105675789979,
+   "dist_p95_frac": 0.04962280967682997,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 45,
+    "por_la_mano": 45,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 51.84499540095904,
+    "abertura_exacta": 51.79044050929576,
+    "diferencia": 0.05455489166327965
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.5796810054715283
+    },
+    "centro": [
+     0.5782431528911366,
+     -0.2703051853942167,
+     0.0
+    ],
+    "radio": 0.325440329880363,
+    "normal": [
+     -0.7621269610629676,
+     0.508925266215803,
+     -0.4001969123170489
+    ],
+    "abertura_vista_grados": 26.934165551852775
+   },
+   "dist_media_px": 2.1907685244670256,
+   "dist_media_frac": 0.009608633879241341,
+   "dist_p95_frac": 0.0448472330030349,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 23,
+    "por_la_mano": 23,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 26.86734544396516,
+    "abertura_exacta": 26.823697378518077,
+    "diferencia": 0.04364806544708344
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.3868873074864587
+    },
+    "centro": [
+     0.4201878596849612,
+     0.1655238370657438,
+     0.0
+    ],
+    "radio": 0.5512981433004948,
+    "normal": [
+     0.5640585073401371,
+     -0.2715399424857215,
+     -0.7798102717533718
+    ],
+    "abertura_vista_grados": 40.158779629651725
+   },
+   "dist_media_px": 1.8951027985773639,
+   "dist_media_frac": 0.008311854379725281,
+   "dist_p95_frac": 0.029933112352209013,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 14,
+    "por_la_mano": 14,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 40.642561512699174,
+    "abertura_exacta": 40.71701823254751,
+    "diferencia": 0.07445671984833524
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.1611370209935852
+    },
+    "centro": [
+     0.2016656133526714,
+     0.07609192390422226,
+     0.0
+    ],
+    "radio": 0.6239403560049814,
+    "normal": [
+     -0.4436871903406035,
+     0.1226954255050678,
+     -0.8877429299565226
+    ],
+    "abertura_vista_grados": 65.55403034301213
+   },
+   "dist_media_px": 1.2783440080638429,
+   "dist_media_frac": 0.005606771965192293,
+   "dist_p95_frac": 0.03834204112994284,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 24,
+    "por_la_mano": 24,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 63.13203515554754,
+    "abertura_exacta": 62.84467411407192,
+    "diferencia": 0.28736104147562
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.10906167890857166
+    },
+    "centro": [
+     -0.3989349343809029,
+     0.15787877782936577,
+     0.0
+    ],
+    "radio": 0.313744162644966,
+    "normal": [
+     -0.23826999466689974,
+     0.9383550004659332,
+     0.25043422837546436
+    ],
+    "abertura_vista_grados": 18.546830930315874
+   },
+   "dist_media_px": 2.155605928829811,
+   "dist_media_frac": 0.009454411968551802,
+   "dist_p95_frac": 0.049554957545555,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 16,
+    "por_la_mano": 16,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 18.652783939936274,
+    "abertura_exacta": 18.587781425022865,
+    "diferencia": 0.06500251491340947
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.6403009609209827
+    },
+    "centro": [
+     0.5157305997322977,
+     -0.07483528508240633,
+     0.0
+    ],
+    "radio": 0.5478654755647813,
+    "normal": [
+     -0.4986802315796816,
+     -0.6991058854136638,
+     -0.5124148588903452
+    ],
+    "abertura_vista_grados": 27.18161248373559
+   },
+   "dist_media_px": 2.612811798196092,
+   "dist_media_frac": 0.011459700869281105,
+   "dist_p95_frac": 0.04727098052751948,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 32,
+    "por_la_mano": 30,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     1,
+     0
+    ],
+    "de_un_toque": 2,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 27.037815267551196,
+    "abertura_exacta": 26.99910000913168,
+    "diferencia": 0.03871525841951495
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.32536154370165793
+    },
+    "centro": [
+     -0.3406947592702579,
+     0.23959351714201982,
+     0.0
+    ],
+    "radio": 0.6697779541048192,
+    "normal": [
+     0.2791535802841855,
+     0.7236992292175166,
+     -0.6311360425807523
+    ],
+    "abertura_vista_grados": 34.29831004737793
+   },
+   "dist_media_px": 1.1826800759714264,
+   "dist_media_frac": 0.005187193315664151,
+   "dist_p95_frac": 0.03311387585688284,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 24,
+    "por_la_mano": 24,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 34.34447575254632,
+    "abertura_exacta": 34.46835024231572,
+    "diferencia": 0.12387448976939908
+   }
+  },
+  {
+   "escena": {
+    "tipo": "elipse",
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.1327313255279594
+    },
+    "centro": [
+     0.09940123289942704,
+     0.5443279812118397,
+     0.0
+    ],
+    "radio": 0.644545899421328,
+    "normal": [
+     -0.6404891313580741,
+     -0.15769549077306827,
+     0.751602158593242
+    ],
+    "abertura_vista_grados": 48.77169027635769
+   },
+   "dist_media_px": 1.7373525378895514,
+   "dist_media_frac": 0.007619967271445401,
+   "dist_p95_frac": 0.039813910636273354,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 30,
+    "por_la_mano": 30,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "elipse": {
+    "abertura_dibujada": 48.733005394982634,
+    "abertura_exacta": 48.53575060070737,
+    "diferencia": 0.19725479427526693
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.11929813751904916
+    },
+    "centro": [
+     -1.2344942740135896,
+     0.5886486768582191,
+     0.0
+    ],
+    "tam": [
+     1.0100373937420535,
+     1.3543612931138698,
+     1.0058076155607607
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.762536898304035,
+   "dist_media_frac": 0.007730424992561558,
+   "dist_p95_frac": 0.0549961609067325,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 50,
+    "por_la_mano": 50,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.22165841719828472,
+    "n_aristas": 21,
+    "familias": [
+     0.009708901638274184,
+     0.00022197615733192768,
+     0.2991105268412681
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.4463822414660448
+    },
+    "centro": [
+     -0.5079060676884868,
+     0.3156169605219059,
+     0.0
+    ],
+    "tam": [
+     0.847496009156931,
+     0.8975903298173017,
+     1.3077803204035212
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.2357576685709424,
+   "dist_media_frac": 0.005419989774433958,
+   "dist_p95_frac": 0.029852423605194592,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 69,
+    "por_la_mano": 69,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.26233642074701496,
+    "n_aristas": 21,
+    "familias": [
+     0.06767402960234795,
+     0.019933320770428795,
+     0.18042480014133977
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.024310321163333
+    },
+    "centro": [
+     1.1131806945017821,
+     -0.10178439715116949,
+     0.0
+    ],
+    "tam": [
+     1.3750729556393344,
+     1.1860209028521873,
+     0.9423212832674018
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.4005293766473257,
+   "dist_media_frac": 0.006142672704593534,
+   "dist_p95_frac": 0.04378412327235693,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 57,
+    "por_la_mano": 57,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.21216306962875442,
+    "n_aristas": 21,
+    "familias": [
+     0.0408313944249081,
+     0.0006666580865461758,
+     0.23887806507300524
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.5160244066973214
+    },
+    "centro": [
+     -1.2790074018395026,
+     -0.43179826459237547,
+     0.0
+    ],
+    "tam": [
+     0.8773024419112281,
+     1.2954552976993778,
+     0.6496582935630583
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.8650919523629874,
+   "dist_media_frac": 0.008180227861241172,
+   "dist_p95_frac": 0.052490078407161404,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 61,
+    "por_la_mano": 61,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.2861391345734978,
+    "n_aristas": 21,
+    "familias": [
+     0.12418959239392384,
+     0.24513310365959035,
+     0.013143736164828824
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.11370576858207809
+    },
+    "centro": [
+     -0.7022692712049281,
+     -0.6254900899226561,
+     0.0
+    ],
+    "tam": [
+     1.1453767856173274,
+     1.2412900177155057,
+     1.1654175929948143
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.324380444231981,
+   "dist_media_frac": 0.005808686158912198,
+   "dist_p95_frac": 0.04168800031388872,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 73,
+    "por_la_mano": 73,
+    "fuera_de_guia_por_vuelta": [
+     7,
+     3,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.1510644668472034,
+    "n_aristas": 21,
+    "familias": [
+     0.01664655570470097,
+     0.2685328511575946,
+     0.07351979378914243
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.433277849646955
+    },
+    "centro": [
+     -0.9724191442935928,
+     0.34690981111485475,
+     0.0
+    ],
+    "tam": [
+     0.6201418819564736,
+     0.6935560313578628,
+     0.8229472122861434
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.6576788827617983,
+   "dist_media_frac": 0.007270521415621923,
+   "dist_p95_frac": 0.03728158299935161,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 59,
+    "por_la_mano": 59,
+    "fuera_de_guia_por_vuelta": [
+     4,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.26314990524035226,
+    "n_aristas": 21,
+    "familias": [
+     0.20072763425692697,
+     0.09653917767948442,
+     0.1485112303272557
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     0.8313002165227232,
+     0.4552825328279575,
+     0.0
+    ],
+    "tam": [
+     1.38105227408781,
+     1.0543555706452603,
+     1.2435474154247932
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.3056448712255606,
+   "dist_media_frac": 0.005726512593094564,
+   "dist_p95_frac": 0.03655574515319459,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 51,
+    "por_la_mano": 51,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 2.43323664147828,
+    "n_aristas": 19,
+    "familias": [
+     0.006867229827971997,
+     0.5693197269344685,
+     0.06685139832367323
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     1.1471822194267771,
+     -0.39399498514289616,
+     0.0
+    ],
+    "tam": [
+     0.6600231001356581,
+     0.9319914545815583,
+     1.2093273194321434
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.416394784623117,
+   "dist_media_frac": 0.006212257827294373,
+   "dist_p95_frac": 0.04124823012819513,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 54,
+    "por_la_mano": 54,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.18310017192199354,
+    "n_aristas": 19,
+    "familias": [
+     0.006455024687175148,
+     0.07783490907678656,
+     0.038570441780920096
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.19654044824150657
+    },
+    "centro": [
+     0.5596293231588334,
+     0.10366926778004171,
+     0.0
+    ],
+    "tam": [
+     1.3510023161348932,
+     1.3335035567003861,
+     0.8913675671255443
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.3554238755277808,
+   "dist_media_frac": 0.005944841559332371,
+   "dist_p95_frac": 0.03891990418473286,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 49,
+    "por_la_mano": 49,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.20730580338548815,
+    "n_aristas": 16,
+    "familias": [
+     0.04994396879001376,
+     0.04167725186288377,
+     1.2245026143547113
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     1.1165191521566726,
+     0.6848750501709964,
+     0.0
+    ],
+    "tam": [
+     0.7059479653371403,
+     0.9172564387258866,
+     1.0907745381997072
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 0.976317001676712,
+   "dist_media_frac": 0.004282092112617158,
+   "dist_p95_frac": 0.021856903325848536,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 67,
+    "por_la_mano": 67,
+    "fuera_de_guia_por_vuelta": [
+     4,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.16298520704850844,
+    "n_aristas": 21,
+    "familias": [
+     0.062491049952912686,
+     0.01554085990984122,
+     0.13989303499126748
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.0426049573924398
+    },
+    "centro": [
+     0.957348931185072,
+     -0.41192545993606144,
+     0.0
+    ],
+    "tam": [
+     0.8948308175847491,
+     1.3337868295597728,
+     0.7083991139018635
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 2.0359136520592576,
+   "dist_media_frac": 0.008929445842365167,
+   "dist_p95_frac": 0.08065796505447871,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 57,
+    "por_la_mano": 57,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.25558899989530465,
+    "n_aristas": 19,
+    "familias": [
+     0.0784228409922587,
+     0.03602703937541652,
+     0.1567537484568559
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 1,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.1639145549342942
+    },
+    "centro": [
+     -0.8863491381505517,
+     0.567814372843723,
+     0.0
+    ],
+    "tam": [
+     1.0530822892958631,
+     1.0680774731124425,
+     1.2816945218082565
+    ],
+    "giro": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.5363183751331915,
+   "dist_media_frac": 0.006738238487426279,
+   "dist_p95_frac": 0.033783299536777334,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 75,
+    "por_la_mano": 75,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.22919774844196691,
+    "n_aristas": 21,
+    "familias": [
+     0.023002030957647947,
+     0.06002040864969971,
+     0.16493049256135334
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.0824892806976196
+    },
+    "centro": [
+     -0.038021843087298446,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     0.8687143131662608,
+     0.9854907316161619,
+     1.2092085189680786
+    ],
+    "giro": [
+     -38.28701662102169,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.2025666083745368,
+   "dist_media_frac": 0.0052744149490111265,
+   "dist_p95_frac": 0.02383137352347457,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 68,
+    "por_la_mano": 68,
+    "fuera_de_guia_por_vuelta": [
+     2,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.4659960938673768,
+    "n_aristas": 21,
+    "familias": [
+     0.1240122590659663,
+     0.22916314280749983,
+     0.43833613777218017
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.4312478560917414
+    },
+    "centro": [
+     -0.07701911801079744,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     0.8986411917799727,
+     1.2261520085403679,
+     1.1572332070450424
+    ],
+    "giro": [
+     -31.93223939878418,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.1164068143694903,
+   "dist_media_frac": 0.004896521115655658,
+   "dist_p95_frac": 0.027005522432308585,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 59,
+    "por_la_mano": 59,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.11124240312456138,
+    "n_aristas": 21,
+    "familias": [
+     0.049704686535447164,
+     0.05321331127035701,
+     0.06333960944923156
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     -0.07485861272156669,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     1.2310485981164265,
+     1.0435405463292806,
+     0.8893418757081394
+    ],
+    "giro": [
+     21.204851908134742,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 0.7970167400330724,
+   "dist_media_frac": 0.0034956874562854057,
+   "dist_p95_frac": 0.019314309336348284,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 56,
+    "por_la_mano": 56,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.2699968063770335,
+    "n_aristas": 19,
+    "familias": [
+     0.37032730604897374,
+     0.27939392559172754,
+     0.03785898539787489
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.7915837906156251
+    },
+    "centro": [
+     0.12128700415655486,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     0.7875091759118803,
+     0.6104177087553706,
+     1.3906328534397001
+    ],
+    "giro": [
+     16.46886317082924,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.0832277976035034,
+   "dist_media_frac": 0.004750999112296067,
+   "dist_p95_frac": 0.03533991348141105,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 59,
+    "por_la_mano": 59,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.09534596009756131,
+    "n_aristas": 21,
+    "familias": [
+     0.010954933545780048,
+     0.035961333701481774,
+     0.03632836796893457
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     0.2330786377799709,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     0.9451298658813843,
+     0.97641010626784,
+     1.3068728680850497
+    ],
+    "giro": [
+     -34.350027603594015,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.1640736699632461,
+   "dist_media_frac": 0.005105586271768624,
+   "dist_p95_frac": 0.035165652604336316,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 48,
+    "por_la_mano": 48,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.13532825864921283,
+    "n_aristas": 19,
+    "familias": [
+     0.02971117036264616,
+     0.0990798659538627,
+     0.008656595173562072
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 1.5887772006383372
+    },
+    "centro": [
+     0.08410177612220104,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     1.3745138865101396,
+     0.8370079762850177,
+     1.188938544273172
+    ],
+    "giro": [
+     66.30883350662342,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.084301345434269,
+   "dist_media_frac": 0.00475570765541346,
+   "dist_p95_frac": 0.02059753779330573,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 51,
+    "por_la_mano": 51,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.21557797922088953,
+    "n_aristas": 21,
+    "familias": [
+     0.0718071693672977,
+     0.22304496917835517,
+     0.15113453471761318
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     0.21271290679520333,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     1.331898453400949,
+     1.2239992100898842,
+     0.8542972959760904
+    ],
+    "giro": [
+     -47.697949478200016,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 0.7767122895758874,
+   "dist_media_frac": 0.0034066328490170504,
+   "dist_p95_frac": 0.014933889707602309,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 57,
+    "por_la_mano": 57,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.16717770953321034,
+    "n_aristas": 19,
+    "familias": [
+     0.0266363535446232,
+     0.19264601237392753,
+     0.02315201669065404
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.12033348830894502
+    },
+    "centro": [
+     0.23019513428772248,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     1.0410565800539877,
+     1.0384869798436198,
+     0.8723273888263666
+    ],
+    "giro": [
+     -14.544281576484467,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.389107970216362,
+   "dist_media_frac": 0.00609257881673843,
+   "dist_p95_frac": 0.0413794345134029,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 49,
+    "por_la_mano": 49,
+    "fuera_de_guia_por_vuelta": [
+     3,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.1477051881694178,
+    "n_aristas": 19,
+    "familias": [
+     0.03143461113930144,
+     0.03613660798045926,
+     0.0011615575635359231
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": 0.0
+    },
+    "centro": [
+     -0.20684046038581355,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     0.9639244702791347,
+     0.8704594426514793,
+     1.312190891172037
+    ],
+    "giro": [
+     -78.26909941885573,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 0.9297284475028023,
+   "dist_media_frac": 0.0040777563486965014,
+   "dist_p95_frac": 0.02272153807360845,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 53,
+    "por_la_mano": 53,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.12050062200107266,
+    "n_aristas": 19,
+    "familias": [
+     0.05239755536671279,
+     0.0034194006174255104,
+     0.014440306668152155
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.07400713329414574
+    },
+    "centro": [
+     0.23399311409806461,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     1.3494125053575254,
+     1.3186817548627825,
+     0.8531555814294375
+    ],
+    "giro": [
+     10.463905691192442,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.8469536678106535,
+   "dist_media_frac": 0.008100673981625674,
+   "dist_p95_frac": 0.07528980709395064,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 53,
+    "por_la_mano": 52,
+    "fuera_de_guia_por_vuelta": [
+     1,
+     0
+    ],
+    "de_un_toque": 1,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.14802412772824694,
+    "n_aristas": 17,
+    "familias": [
+     0.003183625408551219,
+     0.03879640750968312,
+     0.18599285850146086
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -0.07713860276245127
+    },
+    "centro": [
+     -0.28400071422931655,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     1.0516032041681687,
+     0.6636786359207116,
+     0.7850699290942603
+    ],
+    "giro": [
+     -63.73734458545871,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 0.5845453746059287,
+   "dist_media_frac": 0.002563795502657582,
+   "dist_p95_frac": 0.010880975374784791,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 47,
+    "por_la_mano": 47,
+    "fuera_de_guia_por_vuelta": [
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.18700636547217658,
+    "n_aristas": 19,
+    "familias": [
+     0.00019715136922845013,
+     0.05798686566919766,
+     0.1617889022072162
+    ]
+   }
+  },
+  {
+   "escena": {
+    "tipo": "caja",
+    "puntos": 2,
+    "camara": {
+     "distancia": 5.0,
+     "altura": -1.636606855356269
+    },
+    "centro": [
+     0.22301849536183477,
+     0.0,
+     0.0
+    ],
+    "tam": [
+     0.8074119001055761,
+     0.9275995226796067,
+     0.7314329500442867
+    ],
+    "giro": [
+     38.206540015903755,
+     0.0,
+     0.0
+    ]
+   },
+   "dist_media_px": 1.2119403951142278,
+   "dist_media_frac": 0.0053155280487466134,
+   "dist_p95_frac": 0.03325705118714806,
+   "sin_asignar": 0,
+   "mano": {
+    "trazos": 57,
+    "por_la_mano": 57,
+    "fuera_de_guia_por_vuelta": [
+     3,
+     0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 104.9
+   },
+   "perspectiva": {
+    "angulo_arista_medio": 0.1384751919890837,
+    "n_aristas": 21,
+    "familias": [
+     0.012972023274836505,
+     0.060260184293554925,
+     0.06981457225542148
+    ]
+   }
+  }
+ ],
+ "segundos": 72
+}

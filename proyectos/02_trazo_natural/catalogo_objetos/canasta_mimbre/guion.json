@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "canasta_mimbre",
+  "nombre": "Canasta de mimbre",
+  "constructor": "materiales",
+  "unidad": "mm",
+  "mm_por_unidad": 140,
+  "semilla": 6902,
+  "parametros": {"ancho": 364, "fondo": 276, "alto": 190},
+  "camara": {"giro_inicial": 25, "alturas_hoja": [-1, 18, 42], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "id": "silla_oficina",
+  "nombre": "Silla de oficina con cuatro ruedas",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "semilla": 3103,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "asiento",
+        "figura": "caja",
+        "tam": [
+          460,
+          65,
+          490
+        ],
+        "en": [
+          0,
+          451,
+          -10
+        ]
+      },
+      {
+        "nombre": "respaldo",
+        "figura": "caja",
+        "tam": [
+          416,
+          520,
+          42
+        ],
+        "en": [
+          0,
+          566,
+          217
+        ]
+      },
+      {
+        "nombre": "soporte_lumbar",
+        "figura": "caja",
+        "tam": [
+          113,
+          180,
+          62
+        ],
+        "en": [
+          0,
+          482,
+          210
+        ]
+      },
+      {
+        "nombre": "columna",
+        "figura": "cilindro",
+        "tam": [
+          86,
+          375,
+          86
+        ],
+        "en": [
+          0,
+          89,
+          -10
+        ]
+      },
+      {
+        "nombre": "brazo_1",
+        "figura": "caja",
+        "tam": [
+          327,
+          40,
+          54
+        ],
+        "en": [
+          118.7939,
+          52,
+          108.7939
+        ],
+        "giro": -45
+      },
+      {
+        "nombre": "rueda_1",
+        "figura": "cilindro",
+        "tam": [
+          66,
+          30,
+          66
+        ],
+        "en": [
+          219.2031,
+          18,
+          209.2031
+        ]
+      },
+      {
+        "nombre": "brazo_2",
+        "figura": "caja",
+        "tam": [
+          327,
+          40,
+          54
+        ],
+        "en": [
+          -118.7939,
+          52,
+          108.7939
+        ],
+        "giro": -135
+      },
+      {
+        "nombre": "rueda_2",
+        "figura": "cilindro",
+        "tam": [
+          66,
+          30,
+          66
+        ],
+        "en": [
+          -219.2031,
+          18,
+          209.2031
+        ]
+      },
+      {
+        "nombre": "brazo_3",
+        "figura": "caja",
+        "tam": [
+          327,
+          40,
+          54
+        ],
+        "en": [
+          -118.7939,
+          52,
+          -128.7939
+        ],
+        "giro": -225
+      },
+      {
+        "nombre": "rueda_3",
+        "figura": "cilindro",
+        "tam": [
+          66,
+          30,
+          66
+        ],
+        "en": [
+          -219.2031,
+          18,
+          -229.2031
+        ]
+      },
+      {
+        "nombre": "brazo_4",
+        "figura": "caja",
+        "tam": [
+          327,
+          40,
+          54
+        ],
+        "en": [
+          118.7939,
+          52,
+          -128.7939
+        ],
+        "giro": -315
+      },
+      {
+        "nombre": "rueda_4",
+        "figura": "cilindro",
+        "tam": [
+          66,
+          30,
+          66
+        ],
+        "en": [
+          219.2031,
+          18,
+          -229.2031
+        ]
+      }
+    ],
+    "ruedas": [
+      "rueda_1",
+      "rueda_2",
+      "rueda_3",
+      "rueda_4"
+    ]
+  },
+  "camara": {
+    "giro_inicial": 17,
+    "alturas_hoja": [
+      -20,
+      6,
+      58
+    ],
+    "dibujos_por_segundo": 12
+  },
+  "mm_por_unidad": 290
+}

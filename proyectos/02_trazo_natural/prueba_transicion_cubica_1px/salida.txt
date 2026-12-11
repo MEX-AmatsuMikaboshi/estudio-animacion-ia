@@ -1,0 +1,24 @@
+Validación en CPU. Juez fijo (época 13). 814 trazos en 600 dibujos.
+piso_con_pausa: <1 px 0.00 %, 1 a <5 px 0.79 %, distancia 1.46 pp, frenado 0.101, variación de velocidad 0.042, forma 0.764 %, juez 68.20 %, AUC 0.768
+mezcla_25_pct: <1 px 4.65 %, 1 a <5 px 14.38 %, distancia 16.78 pp, frenado 0.123, variación de velocidad 0.042, forma 0.744 %, juez 54.34 %, AUC 0.549
+tope_5_fijo: <1 px 5.92 %, 1 a <5 px 2.67 %, distancia 6.35 pp, frenado 0.098, variación de velocidad 0.061, forma 0.743 %, juez 54.59 %, AUC 0.557
+tope_5_fijo_peso_subpixel_2: <1 px 0.95 %, 1 a <5 px 8.77 %, distancia 7.48 pp, frenado 0.111, variación de velocidad 0.063, forma 0.742 %, juez 55.11 %, AUC 0.560
+tope_10_fijo: <1 px 4.25 %, 1 a <5 px 1.45 %, distancia 5.00 pp, frenado 0.085, variación de velocidad 0.085, forma 0.743 %, juez 55.24 %, AUC 0.578
+intervalo_64_16: <1 px 0.28 %, 1 a <5 px 6.42 %, distancia 4.45 pp, frenado 0.108, variación de velocidad 0.060, forma 0.742 %, juez 54.72 %, AUC 0.563
+cubica_0.1: <1 px 0.28 %, 1 a <5 px 6.49 %, distancia 4.52 pp, frenado 0.099, variación de velocidad 0.062, forma 0.742 %, juez 54.85 %, AUC 0.564
+cubica_0.25: <1 px 0.29 %, 1 a <5 px 6.53 %, distancia 4.57 pp, frenado 0.106, variación de velocidad 0.062, forma 0.742 %, juez 54.85 %, AUC 0.565
+cubica_0.5: <1 px 0.31 %, 1 a <5 px 6.64 %, distancia 4.70 pp, frenado 0.108, variación de velocidad 0.062, forma 0.741 %, juez 54.98 %, AUC 0.564
+Variante visualizada: cubica_0.1. Examen formal NO EJECUTADO.
+Control 64/16 reproducido en 814 puntuaciones por trazo.
+personas: 32 pasos en [1; 1,1) px, hexágonos de 1 a <5 px 4.24 %.
+intervalo_64_16: 430 pasos en [1; 1,1) px, hexágonos de 1 a <5 px 9.80 %.
+cubica_0.1: 60 pasos en [1; 1,1) px, hexágonos de 1 a <5 px 9.99 %.
+cubica_0.25: 23 pasos en [1; 1,1) px, hexágonos de 1 a <5 px 10.06 %.
+cubica_0.5: 13 pasos en [1; 1,1) px, hexágonos de 1 a <5 px 10.25 %.
+intervalo_64_16: distancia total 6.1112 pp, pico fuera de [1; 1,1) 1.0989 pp.
+cubica_0.1: distancia total 6.0830 pp, pico fuera de [1; 1,1) 1.5940 pp.
+acerca_franja_1=True, acerca_distribucion=True, evita_pico_equivalente_en_otra_franja=True, acerca_frenado=True
+cubica_0.25: distancia total 6.1044 pp, pico fuera de [1; 1,1) 1.0834 pp.
+acerca_franja_1=True, acerca_distribucion=True, evita_pico_equivalente_en_otra_franja=True, acerca_frenado=True
+cubica_0.5: distancia total 6.3038 pp, pico fuera de [1; 1,1) 1.4745 pp.
+acerca_franja_1=True, acerca_distribucion=False, evita_pico_equivalente_en_otra_franja=True, acerca_frenado=False

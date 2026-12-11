@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "columpio",
+  "nombre": "Columpio de parque con asiento flexible",
+  "constructor": "mobiliario_calle",
+  "unidad": "mm",
+  "mm_por_unidad": 420,
+  "semilla": 5441,
+  "parametros": {
+    "alto_viga": 2438.4,
+    "distancia_patas_x": 2600,
+    "distancia_patas_z": 1650,
+    "diametro_viga": 88.9,
+    "diametro_pata": 73.025,
+    "largo_asiento": 545,
+    "fondo_asiento": 159,
+    "grosor_asiento": 12,
+    "altura_union_asiento": 575,
+    "flecha_asiento": 32
+  },
+  "camara": {
+    "giro_inicial": 28,
+    "alturas_hoja": [-19, 17, 38],
+    "dibujos_por_segundo": 12,
+    "paso_vuelta": 10,
+    "vuelta_alta_unica": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "semilla": 1818,
+  "archivos_anteriores_comparados": 92,
+  "hoja_px": [
+    1916,
+    1690
+  ],
+  "objetos": {
+    "casita": {
+      "vistas": 24,
+      "forma_promedio_pct": 0.5212996610056043,
+      "forma_peor_pct": 0.7017700420345044,
+      "cobertura_peor_p95_pct": 1.1224513426053422,
+      "tapado": {
+        "puntos": 13960,
+        "tapados": 2820,
+        "desacuerdos": 0,
+        "roces_si_no": 0,
+        "puntos_contorno": 12200,
+        "firmes_tapados": 0,
+        "acuerdo_pct": 100.0
+      },
+      "trazos_ocultos": 225,
+      "max_presion_oculta_relativa": 0.5173425046431512,
+      "pruebas": {
+        "forma": true,
+        "tapado": true,
+        "tinta": true
+      },
+      "giro": {
+        "cuadros": 90,
+        "distintos": 88,
+        "duracion_ms": 7500,
+        "forma_peor_pct": 0.7273313491672242,
+        "trazos": 8883,
+        "red": 8700,
+        "tira_px": [
+          1100,
+          480
+        ]
+      }
+    },
+    "torre": {
+      "vistas": 24,
+      "forma_promedio_pct": 0.3797000481175217,
+      "forma_peor_pct": 0.49274310277709,
+      "cobertura_peor_p95_pct": 0.6534249301369927,
+      "tapado": {
+        "puntos": 10482,
+        "tapados": 2041,
+        "desacuerdos": 0,
+        "roces_si_no": 0,
+        "puntos_contorno": 8565,
+        "firmes_tapados": 0,
+        "acuerdo_pct": 100.0
+      },
+      "trazos_ocultos": 80,
+      "max_presion_oculta_relativa": 0.5115552889655711,
+      "pruebas": {
+        "forma": true,
+        "tapado": true,
+        "tinta": true
+      },
+      "giro": {
+        "cuadros": 90,
+        "distintos": 88,
+        "duracion_ms": 7500,
+        "forma_peor_pct": 0.509643165112169,
+        "trazos": 5800,
+        "red": 5723,
+        "tira_px": [
+          1100,
+          480
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+ "pedido": "dibuja un rectángulo en 2D, arriba de ese rectángulo un triángulo y arriba, en la punta del triángulo, un círculo",
+ "modelo": "qwen3:14b-24k",
+ "guion": {
+  "modo": "2d",
+  "piezas": [
+   {
+    "nombre": "rectangulo",
+    "figura": "rectangulo",
+    "ancho": 1.5,
+    "alto": 1.0
+   },
+   {
+    "nombre": "triangulo",
+    "figura": "triangulo",
+    "alto": 0.8,
+    "sobre": "rectangulo"
+   },
+   {
+    "nombre": "circulo",
+    "figura": "circulo",
+    "diametro": 0.3,
+    "en_la_punta_de": "triangulo"
+   }
+  ]
+ },
+ "historial": [
+  {
+   "intento": 1,
+   "respuesta": "{\"modo\": \"2d\", \"piezas\": [{\"nombre\": \"rectangulo\", \"figura\": \"rectangulo\", \"ancho\": 1.5, \"alto\": 1.0}, {\"nombre\": \"triangulo\", \"figura\": \"triangulo\", \"alto\": 0.8, \"sobre\": \"rectangulo\"}, {\"nombre\": \"circulo\", \"figura\": \"circulo\", \"diametro\": 0.3, \"en_la_punta_de\": \"triangulo\"}]}",
+   "avisos": []
+  }
+ ]
+}

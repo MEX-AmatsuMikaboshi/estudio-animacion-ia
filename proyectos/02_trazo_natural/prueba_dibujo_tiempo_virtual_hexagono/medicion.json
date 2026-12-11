@@ -1,0 +1,773 @@
+{
+  "particion": "validacion",
+  "dispositivo": "cpu",
+  "pares": 32,
+  "puntos_guardados_verificados": 2193,
+  "error_maximo_ms": 3.512923285597935e-11,
+  "error_maximo_px": 6.355287432313019e-14,
+  "velocidad_centro_relativa_mediana": 0.6974479280128609,
+  "proyecciones_en_extremos": [],
+  "sin_ventana_completa": [
+    [
+      "m3393",
+      0
+    ]
+  ],
+  "casos_sinteticos": "APROBADA",
+  "interpolacion": "APROBADA",
+  "zonas_giro": {
+    "antes": {
+      "pasos": 563,
+      "en_movimiento": 563,
+      "cortos": 219,
+      "cortos_pct": 38.898756660746,
+      "franjas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        68,
+        42,
+        25,
+        22,
+        21,
+        21,
+        4,
+        1,
+        4,
+        2,
+        3,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "franjas_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        12.078152753108348,
+        7.460035523978686,
+        4.440497335701599,
+        3.907637655417407,
+        3.730017761989343,
+        3.730017761989343,
+        0.7104795737122558,
+        0.17761989342806395,
+        0.7104795737122558,
+        0.3552397868561279,
+        0.5328596802841918,
+        0.17761989342806395,
+        0.0,
+        0.0,
+        0.17761989342806395,
+        0.17761989342806395,
+        0.0,
+        0.17761989342806395,
+        0.0,
+        0.0,
+        0.0,
+        0.3552397868561279,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "subpixel": 11,
+      "bandas_en_los_umbrales": [
+        0,
+        68,
+        151,
+        0,
+        97
+      ]
+    },
+    "despues": {
+      "pasos": 530,
+      "en_movimiento": 530,
+      "cortos": 186,
+      "cortos_pct": 35.094339622641506,
+      "franjas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        56,
+        31,
+        25,
+        20,
+        19,
+        18,
+        4,
+        0,
+        4,
+        1,
+        3,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "franjas_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.566037735849056,
+        5.849056603773585,
+        4.716981132075472,
+        3.7735849056603774,
+        3.5849056603773586,
+        3.3962264150943398,
+        0.7547169811320755,
+        0.0,
+        0.7547169811320755,
+        0.18867924528301888,
+        0.5660377358490566,
+        0.0,
+        0.0,
+        0.0,
+        0.18867924528301888,
+        0.18867924528301888,
+        0.0,
+        0.18867924528301888,
+        0.0,
+        0.0,
+        0.0,
+        0.37735849056603776,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "subpixel": 11,
+      "bandas_en_los_umbrales": [
+        0,
+        56,
+        130,
+        0,
+        85
+      ]
+    }
+  },
+  "juez_del_recorrido": {
+    "total_pct": 54.72374219166143,
+    "hexagonos_pct": 51.73951828724353,
+    "puntuaciones_reproducidas": 814
+  },
+  "ejemplo_tira": {
+    "dibujo": "m3379",
+    "trazo": 0,
+    "puntos_guardados": 116,
+    "huella_puntos_y_tiempos": "f6362b716c2ba51823eed8576923010b4f10ccda49ed3f54ed4ef2c4932a67f4",
+    "error_punta_px": 0.0,
+    "error_maximo_ms": 8.952838470577262e-13,
+    "duracion_franjas_ms": {
+      "entrada": 11.163161850233564,
+      "centro": 74.18297843296205,
+      "salida": 35.52560513551532
+    },
+    "velocidad_centro_relativa": 0.3146865222454014,
+    "diferencia_puntas_px": 3.256959693077045,
+    "proyeccion": "interior"
+  },
+  "resultados_por_par": [
+    {
+      "dibujo": "m3361",
+      "trazo": 0,
+      "puntos_guardados": 59,
+      "huella_puntos_y_tiempos": "22ef796fd3453e1261c332c7bad12e29a9992de9d239340ff68bbda1a52737c7",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 1.5063505998114124e-12,
+      "duracion_franjas_ms": {
+        "entrada": 21.476544535775247,
+        "centro": 98.35074256502048,
+        "salida": 87.81361894158681
+      },
+      "velocidad_centro_relativa": 0.5556143280011813,
+      "diferencia_puntas_px": 2.1310629674983375,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3363",
+      "trazo": 0,
+      "puntos_guardados": 104,
+      "huella_puntos_y_tiempos": "f03bc3d5b338302b8253d0d32e505802d17ad2542f790d171b40aa2fcd238a35",
+      "error_punta_px": 3.552713678800501e-15,
+      "error_maximo_ms": 5.133671265866724e-13,
+      "duracion_franjas_ms": {
+        "entrada": 215.56559311867932,
+        "centro": 29.973572698626413,
+        "salida": 9.220521443796315
+      },
+      "velocidad_centro_relativa": 3.749738424955541,
+      "diferencia_puntas_px": 2.455124886887755,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3365",
+      "trazo": 0,
+      "puntos_guardados": 34,
+      "huella_puntos_y_tiempos": "aa7b8794c0719a87369307ad2b69c1fa78d6e63256b326237b43e3daea2a6ce8",
+      "error_punta_px": 3.552713678800501e-15,
+      "error_maximo_ms": 1.5702994460298214e-12,
+      "duracion_franjas_ms": {
+        "entrada": 6.590238538978838,
+        "centro": 41.23168492434843,
+        "salida": 27.66276773706136
+      },
+      "velocidad_centro_relativa": 0.41537238096002316,
+      "diferencia_puntas_px": 1.231987582482771,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3369",
+      "trazo": 0,
+      "puntos_guardados": 105,
+      "huella_puntos_y_tiempos": "cb039334bd65ed636d97a90eb33a2d4993dec6a1275ef3738b202b3638bba2c2",
+      "error_punta_px": 7.105427357601002e-15,
+      "error_maximo_ms": 4.547473508864641e-13,
+      "duracion_franjas_ms": {
+        "entrada": 16.978391006710808,
+        "centro": 67.17580637026799,
+        "salida": 193.5839961337963
+      },
+      "velocidad_centro_relativa": 1.5672486756608701,
+      "diferencia_puntas_px": 1.2013206053422165,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3371",
+      "trazo": 0,
+      "puntos_guardados": 20,
+      "huella_puntos_y_tiempos": "8a4caaecc5eacbd6f9478614ea931743c56dcdc8a99a3ad44a03e405845490be",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 8.526512829121202e-14,
+      "duracion_franjas_ms": {
+        "entrada": 17.783018951785095,
+        "centro": 58.765156648870004,
+        "salida": 76.60395781959193
+      },
+      "velocidad_centro_relativa": 0.8030862347168778,
+      "diferencia_puntas_px": 1.9367343871519629,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3375",
+      "trazo": 0,
+      "puntos_guardados": 78,
+      "huella_puntos_y_tiempos": "9561ad0c4614487fa48c0dcbceacc6d54057abb9fe8767599fb06a475a291cdf",
+      "error_punta_px": 1.4210854715202004e-14,
+      "error_maximo_ms": 1.1795009413617663e-12,
+      "duracion_franjas_ms": {
+        "entrada": 65.80165224079792,
+        "centro": 112.18217220901897,
+        "salida": 25.112480583211436
+      },
+      "velocidad_centro_relativa": 0.40520757903767995,
+      "diferencia_puntas_px": 1.4481323953024312,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3379",
+      "trazo": 0,
+      "puntos_guardados": 116,
+      "huella_puntos_y_tiempos": "f6362b716c2ba51823eed8576923010b4f10ccda49ed3f54ed4ef2c4932a67f4",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 8.952838470577262e-13,
+      "duracion_franjas_ms": {
+        "entrada": 11.163161850233564,
+        "centro": 74.18297843296205,
+        "salida": 35.52560513551532
+      },
+      "velocidad_centro_relativa": 0.3146865222454014,
+      "diferencia_puntas_px": 3.256959693077045,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3381",
+      "trazo": 0,
+      "puntos_guardados": 67,
+      "huella_puntos_y_tiempos": "e7fda794383a517a59ae3ed99df1241c36b72065bb23f9eb531fd9ab06db6fd6",
+      "error_punta_px": 1.4210854715202004e-14,
+      "error_maximo_ms": 5.400124791776761e-13,
+      "duracion_franjas_ms": {
+        "entrada": 6.928930465789335,
+        "centro": 84.67090202569193,
+        "salida": 7.586500445091133
+      },
+      "velocidad_centro_relativa": 0.08571676079744615,
+      "diferencia_puntas_px": 1.1611495990012848,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3385",
+      "trazo": 0,
+      "puntos_guardados": 57,
+      "huella_puntos_y_tiempos": "cf8c4283bd6743ece5731585d0cedb3e446fac4030f91b3f25bf109a68ec729b",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 2.3447910280083306e-13,
+      "duracion_franjas_ms": {
+        "entrada": 6.559277850266227,
+        "centro": 47.909446511131875,
+        "salida": 129.4087097858702
+      },
+      "velocidad_centro_relativa": 1.4190102113217269,
+      "diferencia_puntas_px": 1.9798950400486843,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3387",
+      "trazo": 0,
+      "puntos_guardados": 70,
+      "huella_puntos_y_tiempos": "ad1cb3a34a94dbb8cd8962add3203ed5fe331804974e7487f7d84910b124e2cd",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 1.7763568394002505e-13,
+      "duracion_franjas_ms": {
+        "entrada": 11.390796893384959,
+        "centro": 20.262557391174596,
+        "salida": 48.71302230449237
+      },
+      "velocidad_centro_relativa": 1.4831252057071456,
+      "diferencia_puntas_px": 2.691390497441245,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3389",
+      "trazo": 0,
+      "puntos_guardados": 15,
+      "huella_puntos_y_tiempos": "ae69ed863900928d8452a2ebc3c1bc2cc751ea51cad245e106616ef0f4d73115",
+      "error_punta_px": 1.4210854715202004e-14,
+      "error_maximo_ms": 2.7853275241795927e-12,
+      "duracion_franjas_ms": {
+        "entrada": 8.753618711833667,
+        "centro": 25.71800997743327,
+        "salida": 129.99103928458442
+      },
+      "velocidad_centro_relativa": 2.697422120104979,
+      "diferencia_puntas_px": 2.3942236135770743,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3389",
+      "trazo": 3,
+      "puntos_guardados": 21,
+      "huella_puntos_y_tiempos": "4348c1c0959e859c337aa186bf1f0d57f19b95520a981fd4dbe47bbb9bd203e3",
+      "error_punta_px": 1.4210854715202004e-14,
+      "error_maximo_ms": 3.268496584496461e-13,
+      "duracion_franjas_ms": {
+        "entrada": 8.800906640243738,
+        "centro": 102.17593311558494,
+        "salida": 16.691380309446686
+      },
+      "velocidad_centro_relativa": 0.12474702296504926,
+      "diferencia_puntas_px": 0.43241116461216295,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3395",
+      "trazo": 1,
+      "puntos_guardados": 26,
+      "huella_puntos_y_tiempos": "8b9d0d1a17fa55344c098a61694197836b8084d694fa26d84a001f84375d6d72",
+      "error_punta_px": 6.355287432313019e-14,
+      "error_maximo_ms": 3.836930773104541e-13,
+      "duracion_franjas_ms": {
+        "entrada": 4.894581437926263,
+        "centro": 62.28620544619366,
+        "salida": 95.48324768186399
+      },
+      "velocidad_centro_relativa": 0.8057789714490015,
+      "diferencia_puntas_px": 2.4220185283162086,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3399",
+      "trazo": 0,
+      "puntos_guardados": 66,
+      "huella_puntos_y_tiempos": "6cfbbe2bf1f7680fd597fd2114aa366db4920007458e100738496c419a731001",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 9.237055564881302e-14,
+      "duracion_franjas_ms": {
+        "entrada": 13.594454873845507,
+        "centro": 40.1378239648966,
+        "salida": 13.08045319305802
+      },
+      "velocidad_centro_relativa": 0.3322914078530097,
+      "diferencia_puntas_px": 0.5133154223054341,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3407",
+      "trazo": 0,
+      "puntos_guardados": 61,
+      "huella_puntos_y_tiempos": "a01f5042cea7b47f1d46a1adf06a5c6e843c6f2a268305132d84b0d3f22b7a83",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 7.531752999057062e-13,
+      "duracion_franjas_ms": {
+        "entrada": 14.987669278820078,
+        "centro": 60.01204410512531,
+        "salida": 112.96728128345183
+      },
+      "velocidad_centro_relativa": 1.0660772555766347,
+      "diferencia_puntas_px": 1.9664647365375814,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3409",
+      "trazo": 0,
+      "puntos_guardados": 93,
+      "huella_puntos_y_tiempos": "47a51daf5864a70a0c4171f7de309764fc3e76cc68d384892ff45aa3bdbfac08",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 5.400124791776761e-13,
+      "duracion_franjas_ms": {
+        "entrada": 17.780775831047322,
+        "centro": 44.34461419165925,
+        "salida": 211.22191658148677
+      },
+      "velocidad_centro_relativa": 2.5820801081138627,
+      "diferencia_puntas_px": 2.226805012381295,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3411",
+      "trazo": 0,
+      "puntos_guardados": 128,
+      "huella_puntos_y_tiempos": "0cabf8db9439bbd6b2387b04ac240a0cdd58d618dd3dd86e5a1cbcfa16f6b9e1",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 6.252776074688882e-13,
+      "duracion_franjas_ms": {
+        "entrada": 170.09379692526295,
+        "centro": 126.77120505684388,
+        "salida": 14.797963181706564
+      },
+      "velocidad_centro_relativa": 0.7292340560463416,
+      "diferencia_puntas_px": 0.4056415584425576,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3415",
+      "trazo": 0,
+      "puntos_guardados": 44,
+      "huella_puntos_y_tiempos": "41e116eede567bf917bb373d3d27461308fa90a1922579f0f2fc2ca53b9f373d",
+      "error_punta_px": 1.3322676295501878e-15,
+      "error_maximo_ms": 2.5579538487363607e-13,
+      "duracion_franjas_ms": {
+        "entrada": 16.29211078214894,
+        "centro": 125.44285390857249,
+        "salida": 15.054785384872048
+      },
+      "velocidad_centro_relativa": 0.12494492587783355,
+      "diferencia_puntas_px": 0.5982253573856373,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3417",
+      "trazo": 0,
+      "puntos_guardados": 68,
+      "huella_puntos_y_tiempos": "09b998d3f4a1af798dfdd28d041a65c561ce4ac459882b7258e92cae772975b3",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 1.1084466677857563e-12,
+      "duracion_franjas_ms": {
+        "entrada": 207.78902153408535,
+        "centro": 50.81020561659852,
+        "salida": 5.068040845656469
+      },
+      "velocidad_centro_relativa": 2.094629019865709,
+      "diferencia_puntas_px": 2.2195138781408565,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3421",
+      "trazo": 0,
+      "puntos_guardados": 78,
+      "huella_puntos_y_tiempos": "009a1d6429f1d3168510666c51d6fcc13a1c7b195ba14bfa03388a10a2edf825",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 2.2026824808563106e-13,
+      "duracion_franjas_ms": {
+        "entrada": 169.59535244650078,
+        "centro": 30.935956654236634,
+        "salida": 14.206532987970604
+      },
+      "velocidad_centro_relativa": 2.970683717474436,
+      "diferencia_puntas_px": 2.2678121028607463,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3423",
+      "trazo": 0,
+      "puntos_guardados": 38,
+      "huella_puntos_y_tiempos": "d2fb1345c75dd2f40b85bde394b7ec778155776009b21b9b7ddc9b8d8e6ebf8d",
+      "error_punta_px": 8.881784197001252e-16,
+      "error_maximo_ms": 2.7000623958883807e-13,
+      "duracion_franjas_ms": {
+        "entrada": 9.72704977184003,
+        "centro": 30.319386159526857,
+        "salida": 63.99399198395338
+      },
+      "velocidad_centro_relativa": 1.215741000954088,
+      "diferencia_puntas_px": 2.5717562078679816,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3429",
+      "trazo": 1,
+      "puntos_guardados": 57,
+      "huella_puntos_y_tiempos": "2a2156a6da4d88a3a5fda5a575e791ca27bed625801080171b565569d15cef58",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 5.542233338928781e-13,
+      "duracion_franjas_ms": {
+        "entrada": 12.97305015802931,
+        "centro": 52.47429754033146,
+        "salida": 247.21632773544843
+      },
+      "velocidad_centro_relativa": 2.479207822586835,
+      "diferencia_puntas_px": 0.01435565666148548,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3441",
+      "trazo": 0,
+      "puntos_guardados": 103,
+      "huella_puntos_y_tiempos": "8d4c3605296618bfa550b9f76620429d98c1acd11e287828ac62e349e9e19350",
+      "error_punta_px": 4.440892098500626e-15,
+      "error_maximo_ms": 1.1759482276829658e-12,
+      "duracion_franjas_ms": {
+        "entrada": 14.121401899288685,
+        "centro": 27.66739853699255,
+        "salida": 37.469678264264076
+      },
+      "velocidad_centro_relativa": 0.9323442551812954,
+      "diferencia_puntas_px": 1.6863679202201907,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3443",
+      "trazo": 0,
+      "puntos_guardados": 87,
+      "huella_puntos_y_tiempos": "0a4e3ba8d3d1f20e6c4dfbc89fc88f769ad8fd775fd1d4b8184953872bedca89",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 9.592326932761353e-13,
+      "duracion_franjas_ms": {
+        "entrada": 27.691423240229597,
+        "centro": 119.10045740932037,
+        "salida": 52.20416175515879
+      },
+      "velocidad_centro_relativa": 0.33541258670739604,
+      "diferencia_puntas_px": 2.5317899487889517,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3447",
+      "trazo": 0,
+      "puntos_guardados": 71,
+      "huella_puntos_y_tiempos": "9b257d038f1902dee6a7c9d2f4ccea4ded597aa448b5c912ace4a98c72c25d75",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 8.952838470577262e-13,
+      "duracion_franjas_ms": {
+        "entrada": 15.088857253343349,
+        "centro": 32.28940309085033,
+        "salida": 61.45859073522524
+      },
+      "velocidad_centro_relativa": 1.185333896900984,
+      "diferencia_puntas_px": 0.5850417697572822,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3449",
+      "trazo": 0,
+      "puntos_guardados": 31,
+      "huella_puntos_y_tiempos": "0e2171257f63a398387dc35d859473bbefb198cd9f07e2aa02294555af2e7a5a",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 1.3500311979441904e-13,
+      "duracion_franjas_ms": {
+        "entrada": 22.869948911284496,
+        "centro": 30.169564789221567,
+        "salida": 11.174233228338721
+      },
+      "velocidad_centro_relativa": 0.5642140080155532,
+      "diferencia_puntas_px": 2.012579584438716,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3451",
+      "trazo": 0,
+      "puntos_guardados": 82,
+      "huella_puntos_y_tiempos": "0785baa73b4d5d18081eac317f2d7a5f3543b7183c038b817b1408ca85fba872",
+      "error_punta_px": 1.4210854715202004e-14,
+      "error_maximo_ms": 9.059419880941277e-14,
+      "duracion_franjas_ms": {
+        "entrada": 9.45652054635525,
+        "centro": 28.639364353611654,
+        "salida": 9.942865016360997
+      },
+      "velocidad_centro_relativa": 0.33868394080244013,
+      "diferencia_puntas_px": 2.1411220334888506,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3453",
+      "trazo": 0,
+      "puntos_guardados": 51,
+      "huella_puntos_y_tiempos": "7061f39c0f9ca6e761b490afdbafd810e017e9a40cca228807c128a094523c8c",
+      "error_punta_px": 3.552713678800501e-15,
+      "error_maximo_ms": 2.7000623958883807e-13,
+      "duracion_franjas_ms": {
+        "entrada": 14.60183697791689,
+        "centro": 41.754482847166,
+        "salida": 40.986891440588465
+      },
+      "velocidad_centro_relativa": 0.6656617999793802,
+      "diferencia_puntas_px": 2.0776503241501683,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3471",
+      "trazo": 0,
+      "puntos_guardados": 86,
+      "huella_puntos_y_tiempos": "78506d878648c6ecf5e182260067edab69bd6a16615ef1e37b65bedbcaf68706",
+      "error_punta_px": 1.464821375527116e-14,
+      "error_maximo_ms": 6.934897101018578e-12,
+      "duracion_franjas_ms": {
+        "entrada": 16.058148709324996,
+        "centro": 65.24233989736445,
+        "salida": 43.6588610533654
+      },
+      "velocidad_centro_relativa": 0.45765533437821065,
+      "diferencia_puntas_px": 2.9213975440986495,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3473",
+      "trazo": 0,
+      "puntos_guardados": 113,
+      "huella_puntos_y_tiempos": "29c3b0ff1a95c35b0b98f2f2b69c6995a8a7d853a5350561ea0ec6171e99c954",
+      "error_punta_px": 2.842170943040401e-14,
+      "error_maximo_ms": 4.206412995699793e-12,
+      "duracion_franjas_ms": {
+        "entrada": 346.1110648332615,
+        "centro": 422.2051025332821,
+        "salida": 159.96892254369595
+      },
+      "velocidad_centro_relativa": 0.5993295490040454,
+      "diferencia_puntas_px": 1.9960844641273592,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3477",
+      "trazo": 0,
+      "puntos_guardados": 66,
+      "huella_puntos_y_tiempos": "a17c87c6f3e66340d146acc30a14642f695c7838c37ce12b726eaa5368c646f9",
+      "error_punta_px": 3.552713678800501e-15,
+      "error_maximo_ms": 4.405364961712621e-13,
+      "duracion_franjas_ms": {
+        "entrada": 10.220453717354445,
+        "centro": 26.989971654119557,
+        "salida": 7.294551842904582
+      },
+      "velocidad_centro_relativa": 0.3244724704552563,
+      "diferencia_puntas_px": 2.8198651225538973,
+      "proyeccion": "interior"
+    },
+    {
+      "dibujo": "m3479",
+      "trazo": 0,
+      "puntos_guardados": 98,
+      "huella_puntos_y_tiempos": "d3c1ac70587cb449fb5f7c8bd2d6cdfd38e7d1213483a464764ef108b5842b86",
+      "error_punta_px": 0.0,
+      "error_maximo_ms": 3.512923285597935e-11,
+      "duracion_franjas_ms": {
+        "entrada": 37.47820738314181,
+        "centro": 637.3104075053789,
+        "salida": 28.22011208238291
+      },
+      "velocidad_centro_relativa": 0.051543422711930395,
+      "diferencia_puntas_px": 2.1858633916064747,
+      "proyeccion": "interior"
+    }
+  ],
+  "examen_formal": "NO EJECUTADO",
+  "revision_externa": "NO EJECUTADA"
+}

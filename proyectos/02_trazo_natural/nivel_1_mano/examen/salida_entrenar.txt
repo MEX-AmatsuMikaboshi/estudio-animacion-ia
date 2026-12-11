@@ -1,0 +1,20 @@
+﻿[vigilante] aviso: procesos ya muertos que el controlador a�n no suelta (no cuentan): 4728, C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe, [N/A]
+[vigilante] GPU: libre (1041 MiB ocupados por el escritorio, 44 �C)
+Entreno 5200; validaci�n 960; 16 �pocas. Dispositivo Quadro GP100.
+�poca 1: validaci�n 0.8875, p�rdida 0.5215
+�poca 2: validaci�n 0.9000, p�rdida 0.2913
+�poca 3: validaci�n 0.8771, p�rdida 0.2408
+�poca 4: validaci�n 0.9260, p�rdida 0.1988
+�poca 5: validaci�n 0.9250, p�rdida 0.1903
+�poca 6: validaci�n 0.9208, p�rdida 0.1567
+�poca 7: validaci�n 0.9396, p�rdida 0.1441
+�poca 8: validaci�n 0.9458, p�rdida 0.1433
+�poca 9: validaci�n 0.9365, p�rdida 0.1134
+�poca 10: validaci�n 0.9406, p�rdida 0.1056
+�poca 11: validaci�n 0.9479, p�rdida 0.0974
+�poca 12: validaci�n 0.9469, p�rdida 0.0823
+�poca 13: validaci�n 0.9437, p�rdida 0.0657
+�poca 14: validaci�n 0.9458, p�rdida 0.0675
+�poca 15: validaci�n 0.9531, p�rdida 0.0636
+�poca 16: validaci�n 0.9354, p�rdida 0.0454
+[vigilante] fin. c�digo=3221226505  temperatura m�xima=58 �C  consumo m�ximo=126 W  duraci�n=162 s  CSV=proyectos/02_trazo_natural/nivel_1_mano/examen/gpu_juez.csv

@@ -1,0 +1,150 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "546",
+    "pares_identicos": 273,
+    "croma_min": 128,
+    "croma_max": 128,
+    "duracion_s": 22.75
+  },
+  "planos": [
+    {
+      "id": "01_calle",
+      "inicio_dibujo": 0,
+      "dibujos": 39,
+      "tira_dibujos": [
+        0,
+        5,
+        11,
+        16,
+        22,
+        27,
+        33,
+        38
+      ]
+    },
+    {
+      "id": "02_alero",
+      "inicio_dibujo": 39,
+      "dibujos": 48,
+      "tira_dibujos": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ],
+      "comparaciones": 611262,
+      "desacuerdos": 0,
+      "dibujos_escurrimiento": 48,
+      "viento_hacia_derecha": true,
+      "pendiente_mediana_px": 3.266810487518171
+    },
+    {
+      "id": "03_recamara",
+      "inicio_dibujo": 87,
+      "dibujos": 30,
+      "tira_dibujos": [
+        0,
+        4,
+        8,
+        12,
+        17,
+        21,
+        25,
+        29
+      ],
+      "visibles": {
+        "cortina": 30,
+        "vela_cera": 30,
+        "lluvia_en_ventana": 30,
+        "efecto_llama": 30
+      },
+      "desacuerdos": 0,
+      "comparaciones": 8152200
+    },
+    {
+      "id": "04_mecha",
+      "inicio_dibujo": 117,
+      "dibujos": 48,
+      "tira_dibujos": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ]
+    },
+    {
+      "id": "05_vaso",
+      "inicio_dibujo": 165,
+      "dibujos": 54,
+      "tira_dibujos": [
+        0,
+        8,
+        15,
+        23,
+        30,
+        38,
+        45,
+        53
+      ],
+      "visibles": {
+        "taza_1_cuerpo": 54,
+        "vaso_vidrio": 54,
+        "efecto_agua": 48,
+        "efecto_vapor": 54
+      },
+      "desacuerdos": 0,
+      "comparaciones": 20171142
+    },
+    {
+      "id": "06_taza",
+      "inicio_dibujo": 219,
+      "dibujos": 54,
+      "tira_dibujos": [
+        0,
+        8,
+        15,
+        23,
+        30,
+        38,
+        45,
+        53
+      ],
+      "visibles": {
+        "taza_1_cuerpo": 54,
+        "vaso_vidrio": 54,
+        "efecto_agua": 54,
+        "efecto_vapor": 54
+      },
+      "desacuerdos": 0,
+      "comparaciones": 19988009
+    }
+  ],
+  "taza_apoyo_mm": 1.1368683772161603e-13,
+  "taza_margen_al_canto_mm": 83.65784532564061,
+  "grifo": {
+    "instantes": 1081,
+    "subida_mm": 92.0,
+    "margen_al_borde_mm": 24.0,
+    "altura_boca_vaso_mm": 888.875,
+    "altura_salida_grifo_mm": 1099.0,
+    "apoyo_vaso_mm": 0.0,
+    "max_longitud_chorro_mm": 325.55102119170306,
+    "columnas": [
+      "s",
+      "apertura_normalizada",
+      "nivel_y_mm",
+      "longitud_chorro_mm"
+    ]
+  }
+}

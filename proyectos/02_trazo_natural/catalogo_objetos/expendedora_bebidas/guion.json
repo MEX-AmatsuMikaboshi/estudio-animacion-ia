@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "expendedora_bebidas",
+  "nombre": "Máquina expendedora de bebidas",
+  "constructor": "muebles_estacion",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 7201,
+  "parametros": {"ancho": 870, "alto": 1830, "fondo": 669},
+  "camara": {"giro_inicial": 30, "alturas_hoja": [3, 20, 38], "dibujos_por_segundo": 12, "vuelta_alta_unica": true}
+}

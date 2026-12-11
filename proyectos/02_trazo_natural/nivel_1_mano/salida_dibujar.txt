@@ -1,0 +1,11 @@
+﻿[vigilante] aviso: procesos ya muertos que el controlador aún no suelta (no cuentan): 4728, C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe, [N/A]
+[vigilante] GPU: libre (1041 MiB ocupados por el escritorio, 66 °C)
+  dibujé 400 trazos de prueba (38 s)
+  humanos_de_prueba (control)      naturalidad 94.9  juez 0.99  error 0.0036
+  mano_v1                          naturalidad 83.6  juez 0.9225  error 0.0193
+  mano_v1_con_pixeles              naturalidad 83.4  juez 0.945  error 0.0194
+  reglas_minimum_jerk              naturalidad 54.2  juez 0.005  error 0.007
+  reglas_minimum_jerk_seno         naturalidad 59.3  juez 0.0025  error 0.0079
+  guías nuevas: {"error_guia_por_tipo": {"linea": 0.0061, "curva_C": 0.0096, "curva_S": 0.0118, "zigzag": 0.0301, "espiral": 0.0284}, "n": 50, "error_guia_medio": 0.0172, "naturalidad_total": 77.2, "juez_v1_fraccion_humana": 0.96, "juez_v1_p_media": 0.9577}
+listo (55 s)
+[vigilante] fin. código=0  temperatura máxima=64 °C  consumo máximo=48 W  duración=61 s  CSV=proyectos/02_trazo_natural/nivel_1_mano/gpu_dibujar.csv

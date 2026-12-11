@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "id": "silla",
+  "nombre": "Silla de cuatro patas",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "mm_por_unidad": 360,
+  "semilla": 2531,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "asiento",
+        "figura": "caja",
+        "tam": [
+          648.0,
+          68.4,
+          619.2
+        ],
+        "en": [
+          0,
+          370.8,
+          0
+        ]
+      },
+      {
+        "nombre": "respaldo",
+        "figura": "caja",
+        "tam": [
+          561.6,
+          205.2,
+          54.0
+        ],
+        "en": [
+          0,
+          662.4,
+          234.0
+        ]
+      },
+      {
+        "nombre": "poste_i",
+        "figura": "caja",
+        "tam": [
+          61.2,
+          223.2,
+          54.0
+        ],
+        "en": [
+          -237.6,
+          439.2,
+          234.0
+        ]
+      },
+      {
+        "nombre": "poste_d",
+        "figura": "caja",
+        "tam": [
+          61.2,
+          223.2,
+          54.0
+        ],
+        "en": [
+          237.6,
+          439.2,
+          234.0
+        ]
+      },
+      {
+        "nombre": "pata_frente_i",
+        "figura": "caja",
+        "tam": [
+          79.2,
+          370.8,
+          79.2
+        ],
+        "en": [
+          -237.6,
+          0,
+          -237.6
+        ]
+      },
+      {
+        "nombre": "pata_frente_d",
+        "figura": "caja",
+        "tam": [
+          79.2,
+          370.8,
+          79.2
+        ],
+        "en": [
+          237.6,
+          0,
+          -237.6
+        ]
+      },
+      {
+        "nombre": "pata_atras_i",
+        "figura": "caja",
+        "tam": [
+          79.2,
+          370.8,
+          79.2
+        ],
+        "en": [
+          -237.6,
+          0,
+          237.6
+        ]
+      },
+      {
+        "nombre": "pata_atras_d",
+        "figura": "caja",
+        "tam": [
+          79.2,
+          370.8,
+          79.2
+        ],
+        "en": [
+          237.6,
+          0,
+          237.6
+        ]
+      }
+    ]
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      -20,
+      -5,
+      55
+    ],
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

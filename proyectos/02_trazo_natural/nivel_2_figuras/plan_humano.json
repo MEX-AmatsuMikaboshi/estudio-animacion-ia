@@ -1,0 +1,491 @@
+{
+  "fuente": "Google Creative Lab, The Quick, Draw! Dataset (raw), CC BY 4.0",
+  "script": "python -I herramientas/trazo_figuras.py medir",
+  "particion": "semilla 7001, primer 60 % = entreno",
+  "convencion": "ángulos con y hacia arriba; dth > 0 = contra el reloj en la pantalla",
+  "categorias": {
+    "circle": {
+      "dibujos_mirados": 10530,
+      "planes_aceptados": 10072,
+      "rechazados": {
+        "un trazo pasa por el centro": 340,
+        "no da la vuelta esperada": 90,
+        "trazo diminuto": 27,
+        "más de 8 trazos": 1
+      },
+      "n_trazos": {
+        "1": 0.9681,
+        "2": 0.0252,
+        "3": 0.0054,
+        "4": 0.001,
+        "5": 0.0001,
+        "6": 0.0001,
+        "7": 0.0001
+      },
+      "primer_trazo_contra_reloj": 0.8443,
+      "todos_los_trazos_contra_reloj": 0.834,
+      "primer_trazo_empieza_en": {
+        "arriba": 0.4558,
+        "arriba-derecha": 0.3037,
+        "arriba-izquierda": 0.0948,
+        "abajo": 0.0528,
+        "abajo-izquierda": 0.0278,
+        "derecha": 0.0259,
+        "izquierda": 0.0238,
+        "abajo-derecha": 0.0153
+      },
+      "vueltas_totales": {
+        "p5": 0.9826,
+        "p25": 1.005,
+        "p50": 1.022,
+        "p75": 1.0514,
+        "p95": 1.1296
+      },
+      "se_pasa_de_la_vuelta": 0.8261,
+      "hueco_cierre_frac": {
+        "p5": 0.0146,
+        "p25": 0.0455,
+        "p50": 0.0915,
+        "p75": 0.1689,
+        "p95": 0.3718
+      },
+      "pausa_entre_trazos_ms": {
+        "p5": 6.3,
+        "p25": 88.5,
+        "p50": 663.0,
+        "p75": 1162.0,
+        "p95": 1925.5
+      },
+      "duracion_trazo_ms": {
+        "p5": 429.9,
+        "p25": 759.0,
+        "p50": 1211.0,
+        "p75": 1843.0,
+        "p95": 3534.1
+      },
+      "ancho_entre_alto": {
+        "p5": 0.7729,
+        "p25": 0.9195,
+        "p50": 1.0272,
+        "p75": 1.1503,
+        "p95": 1.3949
+      },
+      "fraccion_de_vuelta_por_trazo": {
+        "p5": 0.87,
+        "p25": 1.0024,
+        "p50": 1.0195,
+        "p75": 1.0479,
+        "p95": 1.1212
+      }
+    },
+    "square": {
+      "dibujos_mirados": 8968,
+      "planes_aceptados": 8541,
+      "rechazados": {
+        "un trazo pasa por el centro": 297,
+        "no da la vuelta esperada": 102,
+        "trazo diminuto": 26,
+        "más de 8 trazos": 2
+      },
+      "n_trazos": {
+        "1": 0.8394,
+        "2": 0.0893,
+        "3": 0.0354,
+        "4": 0.0307,
+        "5": 0.0046,
+        "6": 0.0006,
+        "7": 0.0001
+      },
+      "primer_trazo_contra_reloj": 0.7902,
+      "todos_los_trazos_contra_reloj": 0.7116,
+      "primer_trazo_empieza_en": {
+        "arriba-izquierda": 0.8342,
+        "arriba-derecha": 0.0718,
+        "abajo-izquierda": 0.0529,
+        "izquierda": 0.0253,
+        "arriba": 0.0087,
+        "abajo-derecha": 0.0057,
+        "abajo": 0.0007,
+        "derecha": 0.0007
+      },
+      "vueltas_totales": {
+        "p5": 0.9655,
+        "p25": 0.9917,
+        "p50": 1.0015,
+        "p75": 1.0143,
+        "p95": 1.0514
+      },
+      "se_pasa_de_la_vuelta": 0.543,
+      "hueco_cierre_frac": {
+        "p5": 0.0136,
+        "p25": 0.0363,
+        "p50": 0.0701,
+        "p75": 0.1438,
+        "p95": 0.9977
+      },
+      "pausa_entre_trazos_ms": {
+        "p5": 135.0,
+        "p25": 296.0,
+        "p50": 451.0,
+        "p75": 738.25,
+        "p95": 1445.15
+      },
+      "duracion_trazo_ms": {
+        "p5": 243.0,
+        "p25": 902.0,
+        "p50": 1611.0,
+        "p75": 2500.0,
+        "p95": 3950.0
+      },
+      "ancho_entre_alto": {
+        "p5": 0.8027,
+        "p25": 0.9663,
+        "p50": 1.0904,
+        "p75": 1.2443,
+        "p95": 1.5389
+      },
+      "fraccion_de_vuelta_por_trazo": {
+        "p5": 0.1815,
+        "p25": 0.4975,
+        "p50": 0.9931,
+        "p75": 1.0066,
+        "p95": 1.0349
+      },
+      "fase_esquinas_grados": {
+        "nota": "ángulo de las esquinas módulo 90; ver docstring",
+        "p5": -44.4169,
+        "p25": -41.7913,
+        "p50": -33.1378,
+        "p75": 41.3307,
+        "p95": 44.3799
+      }
+    },
+    "triangle": {
+      "dibujos_mirados": 11080,
+      "planes_aceptados": 9879,
+      "rechazados": {
+        "no da la vuelta esperada": 211,
+        "un trazo pasa por el centro": 950,
+        "trazo diminuto": 39,
+        "más de 8 trazos": 1
+      },
+      "n_trazos": {
+        "1": 0.819,
+        "2": 0.1188,
+        "3": 0.0529,
+        "4": 0.0072,
+        "5": 0.0013,
+        "6": 0.0005,
+        "7": 0.0002
+      },
+      "primer_trazo_contra_reloj": 0.6025,
+      "todos_los_trazos_contra_reloj": 0.5556,
+      "primer_trazo_empieza_en": {
+        "arriba": 0.4628,
+        "abajo-izquierda": 0.4043,
+        "izquierda": 0.0668,
+        "arriba-izquierda": 0.0285,
+        "abajo-derecha": 0.0263,
+        "arriba-derecha": 0.0056,
+        "derecha": 0.0043,
+        "abajo": 0.0014
+      },
+      "vueltas_totales": {
+        "p5": 0.9641,
+        "p25": 0.9907,
+        "p50": 0.9999,
+        "p75": 1.0107,
+        "p95": 1.0428
+      },
+      "se_pasa_de_la_vuelta": 0.4969,
+      "hueco_cierre_frac": {
+        "p5": 0.0124,
+        "p25": 0.0338,
+        "p50": 0.0668,
+        "p75": 0.1455,
+        "p95": 0.9912
+      },
+      "pausa_entre_trazos_ms": {
+        "p5": 163.0,
+        "p25": 344.0,
+        "p50": 540.0,
+        "p75": 864.0,
+        "p95": 1537.85
+      },
+      "duracion_trazo_ms": {
+        "p5": 266.0,
+        "p25": 756.0,
+        "p50": 1284.0,
+        "p75": 2005.0,
+        "p95": 3406.0
+      },
+      "ancho_entre_alto": {
+        "p5": 0.6541,
+        "p25": 0.8713,
+        "p50": 1.0453,
+        "p75": 1.2574,
+        "p95": 1.653
+      },
+      "fraccion_de_vuelta_por_trazo": {
+        "p5": 0.2193,
+        "p25": 0.6018,
+        "p50": 0.9919,
+        "p75": 1.0043,
+        "p95": 1.0277
+      },
+      "fase_esquinas_grados": {
+        "nota": "ángulo de las esquinas módulo 120; ver docstring",
+        "p5": -45.3421,
+        "p25": -35.9238,
+        "p50": -30.6145,
+        "p75": -26.4745,
+        "p95": -19.3083
+      }
+    },
+    "hexagon": {
+      "dibujos_mirados": 9278,
+      "planes_aceptados": 8077,
+      "rechazados": {
+        "no da la vuelta esperada": 927,
+        "un trazo pasa por el centro": 222,
+        "trazo diminuto": 34,
+        "más de 8 trazos": 18
+      },
+      "n_trazos": {
+        "1": 0.7421,
+        "2": 0.0879,
+        "3": 0.0303,
+        "4": 0.0302,
+        "5": 0.0379,
+        "6": 0.0534,
+        "7": 0.0116,
+        "8": 0.0066
+      },
+      "primer_trazo_contra_reloj": 0.3621,
+      "todos_los_trazos_contra_reloj": 0.4326,
+      "primer_trazo_empieza_en": {
+        "arriba-izquierda": 0.5433,
+        "arriba": 0.2016,
+        "izquierda": 0.1213,
+        "arriba-derecha": 0.0714,
+        "abajo-izquierda": 0.0442,
+        "abajo": 0.0102,
+        "abajo-derecha": 0.0054,
+        "derecha": 0.0026
+      },
+      "vueltas_totales": {
+        "p5": 0.776,
+        "p25": 0.865,
+        "p50": 0.9821,
+        "p75": 1.0059,
+        "p95": 1.0456
+      },
+      "se_pasa_de_la_vuelta": 0.3204,
+      "hueco_cierre_frac": {
+        "p5": 0.0191,
+        "p25": 0.0611,
+        "p50": 0.236,
+        "p75": 0.6476,
+        "p95": 0.9505
+      },
+      "pausa_entre_trazos_ms": {
+        "p5": 171.0,
+        "p25": 303.0,
+        "p50": 419.5,
+        "p75": 614.0,
+        "p95": 1164.75
+      },
+      "duracion_trazo_ms": {
+        "p5": 192.0,
+        "p25": 378.0,
+        "p50": 1379.0,
+        "p75": 3717.0,
+        "p95": 5501.8
+      },
+      "ancho_entre_alto": {
+        "p5": 0.7528,
+        "p25": 0.9613,
+        "p50": 1.1138,
+        "p75": 1.2883,
+        "p95": 1.6135
+      },
+      "fraccion_de_vuelta_por_trazo": {
+        "p5": 0.094,
+        "p25": 0.1591,
+        "p50": 0.3796,
+        "p75": 0.9663,
+        "p95": 1.023
+      },
+      "fase_esquinas_grados": {
+        "nota": "ángulo de las esquinas módulo 60; ver docstring",
+        "p5": -26.3927,
+        "p25": -8.4729,
+        "p50": 0.7573,
+        "p75": 9.7588,
+        "p95": 26.4442
+      }
+    },
+    "star": {
+      "dibujos_mirados": 7369,
+      "planes_aceptados": 6267,
+      "rechazados": {
+        "un trazo pasa por el centro": 854,
+        "más de 8 trazos": 34,
+        "no da la vuelta esperada": 194,
+        "trazo diminuto": 20
+      },
+      "n_trazos": {
+        "1": 0.832,
+        "2": 0.1044,
+        "3": 0.0276,
+        "4": 0.0161,
+        "5": 0.0121,
+        "6": 0.0038,
+        "7": 0.0018,
+        "8": 0.0022
+      },
+      "primer_trazo_contra_reloj": 0.2561,
+      "todos_los_trazos_contra_reloj": 0.2968,
+      "primer_trazo_empieza_en": {
+        "abajo-izquierda": 0.3502,
+        "arriba-izquierda": 0.2413,
+        "arriba": 0.1615,
+        "izquierda": 0.1182,
+        "abajo": 0.0589,
+        "arriba-derecha": 0.0337,
+        "abajo-derecha": 0.0282,
+        "derecha": 0.008
+      },
+      "vueltas_totales": {
+        "p5": 0.9594,
+        "p25": 1.0158,
+        "p50": 1.9824,
+        "p75": 2.0062,
+        "p95": 2.0401
+      },
+      "se_pasa_de_la_vuelta": 0.5744,
+      "hueco_cierre_frac": {
+        "p5": 0.0143,
+        "p25": 0.0402,
+        "p50": 0.0768,
+        "p75": 0.1651,
+        "p95": 0.6268
+      },
+      "pausa_entre_trazos_ms": {
+        "p5": 87.5,
+        "p25": 262.5,
+        "p50": 420.0,
+        "p75": 696.0,
+        "p95": 1450.0
+      },
+      "duracion_trazo_ms": {
+        "p5": 281.0,
+        "p25": 1082.0,
+        "p50": 2029.5,
+        "p75": 3648.0,
+        "p95": 6290.75
+      },
+      "ancho_entre_alto": {
+        "p5": 0.7372,
+        "p25": 0.9254,
+        "p50": 1.0655,
+        "p75": 1.2405,
+        "p95": 1.5749
+      },
+      "fraccion_de_vuelta_por_trazo": {
+        "p5": 0.0813,
+        "p25": 0.7309,
+        "p50": 1.0279,
+        "p75": 1.9971,
+        "p95": 2.028
+      },
+      "tipo": {
+        "pentagrama": 0.5886,
+        "contorno": 0.4114
+      }
+    },
+    "octagon": {
+      "dibujos_mirados": 7798,
+      "planes_aceptados": 6924,
+      "rechazados": {
+        "un trazo pasa por el centro": 264,
+        "no da la vuelta esperada": 452,
+        "más de 8 trazos": 140,
+        "trazo diminuto": 18
+      },
+      "n_trazos": {
+        "1": 0.6619,
+        "2": 0.1077,
+        "3": 0.0299,
+        "4": 0.0227,
+        "5": 0.0199,
+        "6": 0.0374,
+        "7": 0.0423,
+        "8": 0.0781
+      },
+      "primer_trazo_contra_reloj": 0.3348,
+      "todos_los_trazos_contra_reloj": 0.4343,
+      "primer_trazo_empieza_en": {
+        "arriba-izquierda": 0.523,
+        "arriba": 0.2163,
+        "izquierda": 0.114,
+        "arriba-derecha": 0.0677,
+        "abajo-izquierda": 0.0508,
+        "abajo": 0.0173,
+        "abajo-derecha": 0.0085,
+        "derecha": 0.0023
+      },
+      "vueltas_totales": {
+        "p5": 0.797,
+        "p25": 0.9371,
+        "p50": 0.9984,
+        "p75": 1.0176,
+        "p95": 1.0727
+      },
+      "se_pasa_de_la_vuelta": 0.4739,
+      "hueco_cierre_frac": {
+        "p5": 0.0164,
+        "p25": 0.0499,
+        "p50": 0.1331,
+        "p75": 0.5543,
+        "p95": 0.9686
+      },
+      "pausa_entre_trazos_ms": {
+        "p5": 190.0,
+        "p25": 330.0,
+        "p50": 461.0,
+        "p75": 661.0,
+        "p95": 1275.0
+      },
+      "duracion_trazo_ms": {
+        "p5": 181.3,
+        "p25": 324.0,
+        "p50": 643.0,
+        "p75": 4600.0,
+        "p95": 7198.4
+      },
+      "ancho_entre_alto": {
+        "p5": 0.795,
+        "p25": 0.9414,
+        "p50": 1.0473,
+        "p75": 1.1709,
+        "p95": 1.4197
+      },
+      "fraccion_de_vuelta_por_trazo": {
+        "p5": 0.0705,
+        "p25": 0.1141,
+        "p50": 0.1712,
+        "p75": 0.92,
+        "p95": 1.0283
+      },
+      "fase_esquinas_grados": {
+        "nota": "ángulo de las esquinas módulo 45; ver docstring",
+        "p5": -21.4468,
+        "p25": -16.6307,
+        "p50": -0.881,
+        "p75": 15.815,
+        "p95": 21.4936
+      }
+    }
+  }
+}

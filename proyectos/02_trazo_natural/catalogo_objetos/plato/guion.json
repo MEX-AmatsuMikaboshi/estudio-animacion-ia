@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "id": "plato",
+  "nombre": "Plato llano",
+  "constructor": "perfil_revolucion",
+  "unidad": "mm",
+  "mm_por_unidad": 80,
+  "semilla": 3101,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "plato",
+        "figura": "revolución",
+        "perfil": [
+          [
+            0,
+            0
+          ],
+          [
+            64,
+            0
+          ],
+          [
+            68,
+            1
+          ],
+          [
+            72,
+            3
+          ],
+          [
+            94,
+            4
+          ],
+          [
+            108,
+            7
+          ],
+          [
+            126,
+            12
+          ],
+          [
+            135,
+            17
+          ],
+          [
+            135,
+            21
+          ],
+          [
+            130,
+            22
+          ],
+          [
+            114,
+            18
+          ],
+          [
+            101,
+            13
+          ],
+          [
+            91,
+            11
+          ],
+          [
+            78,
+            9
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "anillos": {
+          "base": 1,
+          "labio": 9,
+          "fondo_interior": 13
+        }
+      }
+    ]
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [
+      -20,
+      0,
+      55
+    ],
+    "altura_final": 89,
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

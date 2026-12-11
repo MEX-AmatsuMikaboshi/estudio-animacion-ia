@@ -1,0 +1,126 @@
+{
+ "guion": {
+  "modo": "3d",
+  "camara": {
+   "vuelta": 90.0,
+   "altura": -10.0,
+   "distancia": 3.6
+  },
+  "semilla": 0,
+  "piezas": [
+   {
+    "nombre": "base",
+    "figura": "caja",
+    "ancho": 1.2,
+    "alto": 0.6,
+    "fondo": 1.2,
+    "giro": 0.0,
+    "relacion": null,
+    "respecto_a": null,
+    "base": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nombre": "media",
+    "figura": "caja",
+    "ancho": 0.9,
+    "alto": 0.6,
+    "fondo": 0.9,
+    "giro": 0.0,
+    "relacion": "sobre",
+    "respecto_a": "base",
+    "base": [
+     0.0,
+     0.6,
+     0.0
+    ]
+   },
+   {
+    "nombre": "cima",
+    "figura": "caja",
+    "ancho": 0.6,
+    "alto": 0.6,
+    "fondo": 0.6,
+    "giro": 0.0,
+    "relacion": "sobre",
+    "respecto_a": "media",
+    "base": [
+     0.0,
+     1.2,
+     0.0
+    ]
+   },
+   {
+    "nombre": "cono",
+    "figura": "cono",
+    "ancho": 0.6,
+    "alto": 0.4,
+    "fondo": 0.6,
+    "giro": 0.0,
+    "relacion": "en_la_punta_de",
+    "respecto_a": "cima",
+    "base": [
+     0.0,
+     1.8,
+     0.0
+    ]
+   },
+   {
+    "nombre": "cilindro",
+    "figura": "cilindro",
+    "ancho": 0.4,
+    "alto": 0.3,
+    "fondo": 0.4,
+    "giro": 0.0,
+    "relacion": "a_la_derecha_de",
+    "respecto_a": "cima",
+    "base": [
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   {
+    "nombre": "pelota",
+    "figura": "pelota",
+    "ancho": 0.25,
+    "alto": 0.25,
+    "fondo": 0.25,
+    "giro": 0.0,
+    "relacion": "sobre",
+    "respecto_a": "cilindro",
+    "base": [
+     0.0,
+     0.3,
+     1.0
+    ]
+   }
+  ]
+ },
+ "avisos": [],
+ "medidas": {
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "trazos": 125,
+  "por_la_mano": 118,
+  "fuera_de_guia_por_vuelta": [
+   19,
+   11,
+   7,
+   7
+  ],
+  "de_un_toque": 7,
+  "escala_mano_px": 189.4,
+  "forma_media_pct": 0.49,
+  "forma_p95_pct": 1.773,
+  "segundos": 1.7,
+  "tiempo_de_dibujo_s": 293.0
+ },
+ "camara": {
+  "vuelta": 90.0,
+  "altura": -10.0,
+  "distancia": 3.6
+ }
+}

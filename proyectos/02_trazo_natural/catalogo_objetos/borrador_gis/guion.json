@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "borrador_gis",
+  "nombre": "Borrador de gis",
+  "constructor": "muebles_salon",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 7104,
+  "parametros": {
+    "ancho": 120,
+    "fondo": 50,
+    "alto": 35
+  },
+  "camara": {
+    "giro_inicial": 31,
+    "alturas_hoja": [
+      2,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

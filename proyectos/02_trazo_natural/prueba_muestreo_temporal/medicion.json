@@ -1,0 +1,180 @@
+{
+  "particion": "validacion",
+  "epoca_juez_fijo": 13,
+  "dibujos_puntuados": 600,
+  "juez": {
+    "todas": {
+      "piso_con_pausa": {
+        "exactitud_balanceada_pct": 68.195244782335,
+        "personas_identificadas_pct": 58.41121495327103,
+        "mano_identificada_pct": 77.97927461139896,
+        "probabilidad_mediana_de_persona_para_mano": 0.26689228415489197,
+        "trazos_persona": 428,
+        "trazos_mano": 386
+      },
+      "parejo_en_tiempo": {
+        "exactitud_balanceada_pct": 40.863638564718414,
+        "personas_identificadas_pct": 58.41121495327103,
+        "mano_identificada_pct": 23.316062176165804,
+        "probabilidad_mediana_de_persona_para_mano": 0.8692925572395325,
+        "trazos_persona": 428,
+        "trazos_mano": 386
+      }
+    },
+    "circle": {
+      "piso_con_pausa": {
+        "exactitud_balanceada_pct": 61.76105315449578,
+        "personas_identificadas_pct": 53.03030303030303,
+        "mano_identificada_pct": 70.49180327868852,
+        "probabilidad_mediana_de_persona_para_mano": 0.31872180104255676,
+        "trazos_persona": 66,
+        "trazos_mano": 61
+      },
+      "parejo_en_tiempo": {
+        "exactitud_balanceada_pct": 34.71187282662692,
+        "personas_identificadas_pct": 53.03030303030303,
+        "mano_identificada_pct": 16.39344262295082,
+        "probabilidad_mediana_de_persona_para_mano": 0.8564721941947937,
+        "trazos_persona": 66,
+        "trazos_mano": 61
+      }
+    },
+    "square": {
+      "piso_con_pausa": {
+        "exactitud_balanceada_pct": 70.94514767932489,
+        "personas_identificadas_pct": 64.55696202531645,
+        "mano_identificada_pct": 77.33333333333333,
+        "probabilidad_mediana_de_persona_para_mano": 0.2611752152442932,
+        "trazos_persona": 79,
+        "trazos_mano": 75
+      },
+      "parejo_en_tiempo": {
+        "exactitud_balanceada_pct": 40.278481012658226,
+        "personas_identificadas_pct": 64.55696202531645,
+        "mano_identificada_pct": 16.0,
+        "probabilidad_mediana_de_persona_para_mano": 0.9605700969696045,
+        "trazos_persona": 79,
+        "trazos_mano": 75
+      }
+    },
+    "triangle": {
+      "piso_con_pausa": {
+        "exactitud_balanceada_pct": 74.59708965733063,
+        "personas_identificadas_pct": 68.67469879518072,
+        "mano_identificada_pct": 80.51948051948052,
+        "probabilidad_mediana_de_persona_para_mano": 0.23910421133041382,
+        "trazos_persona": 83,
+        "trazos_mano": 77
+      },
+      "parejo_en_tiempo": {
+        "exactitud_balanceada_pct": 43.42825848849945,
+        "personas_identificadas_pct": 68.67469879518072,
+        "mano_identificada_pct": 18.181818181818183,
+        "probabilidad_mediana_de_persona_para_mano": 0.9335198998451233,
+        "trazos_persona": 83,
+        "trazos_mano": 77
+      }
+    },
+    "hexagon": {
+      "piso_con_pausa": {
+        "exactitud_balanceada_pct": 65.42372881355932,
+        "personas_identificadas_pct": 50.847457627118644,
+        "mano_identificada_pct": 80.0,
+        "probabilidad_mediana_de_persona_para_mano": 0.2689391076564789,
+        "trazos_persona": 118,
+        "trazos_mano": 95
+      },
+      "parejo_en_tiempo": {
+        "exactitud_balanceada_pct": 42.26583407671721,
+        "personas_identificadas_pct": 50.847457627118644,
+        "mano_identificada_pct": 33.68421052631579,
+        "probabilidad_mediana_de_persona_para_mano": 0.6854983568191528,
+        "trazos_persona": 118,
+        "trazos_mano": 95
+      }
+    },
+    "star": {
+      "piso_con_pausa": {
+        "exactitud_balanceada_pct": 68.4021263289556,
+        "personas_identificadas_pct": 57.3170731707317,
+        "mano_identificada_pct": 79.48717948717949,
+        "probabilidad_mediana_de_persona_para_mano": 0.1895446479320526,
+        "trazos_persona": 82,
+        "trazos_mano": 78
+      },
+      "parejo_en_tiempo": {
+        "exactitud_balanceada_pct": 42.761100687929954,
+        "personas_identificadas_pct": 57.3170731707317,
+        "mano_identificada_pct": 28.205128205128204,
+        "probabilidad_mediana_de_persona_para_mano": 0.8827097415924072,
+        "trazos_persona": 82,
+        "trazos_mano": 78
+      }
+    },
+    "cambio_balanceado": {
+      "puntos_porcentuales": -27.33160621761658,
+      "intervalo_del_95_pct_por_dibujos_de_mano": [
+        -30.287601867236333,
+        -24.129244402985076
+      ],
+      "trazos_de_mano_antes_correctos_ahora_no": 224,
+      "trazos_de_mano_antes_incorrectos_ahora_si": 13
+    }
+  },
+  "medidas_independientes": {
+    "piso_con_pausa": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 0.7888835495755246,
+      "pasos_mediana_px": 10.049875740119843,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.7638617424781928,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04180661182678869,
+        "temblor_rms": 0.15715854872481383,
+        "vel_inicio_rel": 0.10322680253203653,
+        "vel_final_rel": 0.068099428747877,
+        "gancho_inicio_grados": 0.17017755133549473,
+        "gancho_final_grados": 0.10753126447429362,
+        "picos_por_unidad": 0.11156508909317886,
+        "ley_potencia_pendiente": 0.10091861819122783
+      }
+    },
+    "parejo_en_tiempo": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 22.36905333974051,
+      "pasos_mediana_px": 8.690026190034429,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.7568517940219931,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04386776346422483,
+        "temblor_rms": 0.1263086534170872,
+        "vel_inicio_rel": 0.10377026401111622,
+        "vel_final_rel": 0.07334877257989803,
+        "gancho_inicio_grados": 0.16755287941948427,
+        "gancho_final_grados": 0.09784776902887127,
+        "picos_por_unidad": 0.10733741913517181,
+        "ley_potencia_pendiente": 0.2371803165566912
+      }
+    }
+  },
+  "ejemplos_de_la_lamina": [
+    {
+      "categoria": "circle",
+      "clave": "m643",
+      "puntos": 70,
+      "pausa_ms": 35.0
+    },
+    {
+      "categoria": "star",
+      "clave": "m4283",
+      "puntos": 103,
+      "pausa_ms": 12.0
+    }
+  ]
+}

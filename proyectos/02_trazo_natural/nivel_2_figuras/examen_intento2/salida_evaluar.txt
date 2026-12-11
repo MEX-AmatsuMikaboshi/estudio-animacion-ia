@@ -1,0 +1,75 @@
+{
+ "mano": "v5",
+ "paso_mano": 55487,
+ "lam": 1.0,
+ "epoca_juez": 16,
+ "n_trazos_examen": 1319,
+ "n_trazos_personas": 675,
+ "exactitud_juez_balanceada": 0.7216229583620888,
+ "acierta_personas": 0.7274074074074074,
+ "acierta_mano": 0.7158385093167702,
+ "intervalo_95_juez": [
+  0.6961731093383525,
+  0.7455168478966145
+ ],
+ "por_figura": {
+  "circle": {
+   "exactitud_balanceada": 0.7146657953696789,
+   "trazos": 207
+  },
+  "square": {
+   "exactitud_balanceada": 0.7150596877869606,
+   "trazos": 256
+  },
+  "triangle": {
+   "exactitud_balanceada": 0.7229438473475487,
+   "trazos": 264
+  },
+  "hexagon": {
+   "exactitud_balanceada": 0.6962848858281987,
+   "trazos": 333
+  },
+  "star": {
+   "exactitud_balanceada": 0.7645813454198473,
+   "trazos": 259
+  }
+ },
+ "naturalidad_persona": 96.2,
+ "naturalidad_por_rasgo_persona": {
+  "extremos_vs_centro": 96.5,
+  "cv_vel": 96.6,
+  "pos_pico": 97.7,
+  "ley_potencia_pendiente": 95.4,
+  "resid_isocronia": 97.0,
+  "picos_por_unidad": 97.2,
+  "temblor_rms": 96.7,
+  "vel_inicio_rel": 95.3,
+  "vel_final_rel": 97.2,
+  "gancho_inicio_grados": 96.0,
+  "gancho_final_grados": 96.7,
+  "pausa_ms": 91.6
+ },
+ "naturalidad_mano": 91.0,
+ "naturalidad_por_rasgo_mano": {
+  "extremos_vs_centro": 94.0,
+  "cv_vel": 91.3,
+  "pos_pico": 87.1,
+  "ley_potencia_pendiente": 91.2,
+  "resid_isocronia": 96.9,
+  "picos_por_unidad": 91.9,
+  "temblor_rms": 93.3,
+  "vel_inicio_rel": 92.9,
+  "vel_final_rel": 94.2,
+  "gancho_inicio_grados": 81.7,
+  "gancho_final_grados": 87.4,
+  "pausa_ms": 90.5
+ },
+ "forma_error_medio_pct": 0.72,
+ "forma_error_mediano_pct": 0.31,
+ "forma_trazos_error_mas_10pct": 6,
+ "aprueba": {
+  "juez": false,
+  "naturalidad": true,
+  "forma": true
+ }
+}

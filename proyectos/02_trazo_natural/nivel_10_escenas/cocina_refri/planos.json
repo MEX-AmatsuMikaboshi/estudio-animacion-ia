@@ -1,0 +1,24 @@
+{
+  "titulo": "La taza en el refrigerador",
+  "unidad": "mm",
+  "apertura_grados": 76,
+  "dibujos_por_segundo": 12,
+  "muestras_guion_grafico": [0, 11, 12, 19, 26, 27],
+  "planos": [
+    {
+      "inicio": 0, "fin": 12, "nombre": "General",
+      "accion": "La cocina en reposo. El tirador se mueve apenas antes de abrir.",
+      "ojo": [1250, 1830, -3650], "mira": [110, 715, 180], "campo": 56
+    },
+    {
+      "inicio": 12, "fin": 27, "nombre": "Medio",
+      "accion": "La puerta acelera y frena. La luz deja ver el interior.",
+      "ojo": [1860, 1460, -930], "mira": [1190, 917, 745], "campo": 39
+    },
+    {
+      "inicio": 27, "fin": 42, "nombre": "Detalle",
+      "accion": "La puerta termina de asentarse. La taza queda a la vista sobre el entrepaño.",
+      "ojo": [1615, 1125, 70], "mira": [1200, 873, 956], "campo": 28
+    }
+  ]
+}

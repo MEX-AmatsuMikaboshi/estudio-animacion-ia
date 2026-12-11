@@ -1,0 +1,125 @@
+{
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "gpu": false,
+  "control_trazos": {
+    "estructura_compartida": {
+      "guias": 36,
+      "guias_con_gesto_en_tinta": 36,
+      "trazos": 174,
+      "por_la_mano": 168,
+      "porcentaje": 96.55172413793103
+    },
+    "antes": {
+      "total": {
+        "guias": 444,
+        "guias_con_gesto_en_tinta": 77,
+        "trazos": 596,
+        "por_la_mano": 214,
+        "porcentaje": 35.90604026845637
+      },
+      "follaje": {
+        "guias": 408,
+        "guias_con_gesto_en_tinta": 41,
+        "trazos": 422,
+        "por_la_mano": 46,
+        "porcentaje": 10.90047393364929
+      }
+    },
+    "despues": {
+      "total": {
+        "guias": 323,
+        "guias_con_gesto_en_tinta": 322,
+        "trazos": 553,
+        "por_la_mano": 546,
+        "porcentaje": 98.73417721518987
+      },
+      "follaje": {
+        "guias": 287,
+        "guias_con_gesto_en_tinta": 286,
+        "trazos": 379,
+        "por_la_mano": 378,
+        "porcentaje": 99.73614775725594
+      }
+    }
+  },
+  "movimiento": {
+    "instantes": 193,
+    "ramillas_compartidas": 24,
+    "deriva_apoyos_px": 0.0,
+    "desplazamiento_maximo_punta_ramilla_px": 67.83063720143576,
+    "antes": {
+      "margen_follaje_sobre_suelo_px": 54.756658119146664
+    },
+    "despues": {
+      "margen_follaje_sobre_suelo_px": 55.75401623266794
+    }
+  },
+  "tiempos_dibujo_s": [
+    0.0,
+    0.08333333333333333,
+    0.16666666666666666,
+    0.25,
+    0.3333333333333333,
+    0.4166666666666667,
+    0.5,
+    0.5833333333333334,
+    0.6666666666666666,
+    0.75,
+    0.8333333333333334,
+    0.9166666666666666,
+    1.0,
+    1.0833333333333333,
+    1.1666666666666667,
+    1.25,
+    1.3333333333333333,
+    1.4166666666666667,
+    1.5,
+    1.5833333333333333,
+    1.6666666666666667,
+    1.75,
+    1.8333333333333333,
+    1.9166666666666667,
+    2.0,
+    2.0833333333333335,
+    2.1666666666666665,
+    2.25,
+    2.3333333333333335,
+    2.4166666666666665,
+    2.5,
+    2.5833333333333335,
+    2.6666666666666665,
+    2.75,
+    2.8333333333333335,
+    2.9166666666666665,
+    3.0,
+    3.0833333333333335,
+    3.1666666666666665,
+    3.25,
+    3.3333333333333335,
+    3.4166666666666665,
+    3.5,
+    3.5833333333333335,
+    3.6666666666666665,
+    3.75,
+    3.8333333333333335,
+    3.9166666666666665,
+    4.0
+  ],
+  "indice_lamina": 19,
+  "retorno_identico": true,
+  "recorte": [
+    0,
+    216,
+    640,
+    870
+  ],
+  "video": {
+    "width": 1280,
+    "height": 792,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "98",
+    "pares_identicos": 49,
+    "croma_min": 128,
+    "croma_max": 128
+  }
+}

@@ -1,0 +1,195 @@
+{
+ "_como": "python -I herramientas/trazo_mano.py dibujar",
+ "_fecha": "2026-11-28 03:12",
+ "_mano_paso": 34540,
+ "_mano_epocas": 93,
+ "_temperatura": 1.0,
+ "_nota": "naturalidad contra 300 dibujos humanos por categoría de line/squiggle/zigzag/circle (trazo_naturalidad.py); juez v1 = juez/juez.pt (NO reentrenado contra la mano: eso es T06)",
+ "humanos_de_prueba (control)": {
+  "naturalidad_total": 94.9,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 96.2,
+   "cv_vel": 93.6,
+   "pos_pico": 95.3,
+   "ley_potencia_pendiente": 90.5,
+   "resid_isocronia": 95.3,
+   "picos_por_unidad": 95.2,
+   "temblor_rms": 95.9,
+   "vel_inicio_rel": 95.8,
+   "vel_final_rel": 94.6,
+   "gancho_inicio_grados": 95.9,
+   "gancho_final_grados": 95.5,
+   "pausa_ms": null
+  },
+  "juez_v1_fraccion_humana": 0.99,
+  "juez_v1_p_media": 0.9911,
+  "n": 400,
+  "error_guia_medio": 0.0036,
+  "error_guia_por_categoria": {
+   "line": 0.0026,
+   "squiggle": 0.0051,
+   "zigzag": 0.0033,
+   "circle": 0.0035
+  }
+ },
+ "mano_v1": {
+  "naturalidad_total": 83.6,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 76.6,
+   "cv_vel": 88.8,
+   "pos_pico": 91.3,
+   "ley_potencia_pendiente": 72.3,
+   "resid_isocronia": 84.8,
+   "picos_por_unidad": 84.3,
+   "temblor_rms": 80.6,
+   "vel_inicio_rel": 75.6,
+   "vel_final_rel": 78.6,
+   "gancho_inicio_grados": 93.6,
+   "gancho_final_grados": 93.3,
+   "pausa_ms": null
+  },
+  "juez_v1_fraccion_humana": 0.9225,
+  "juez_v1_p_media": 0.9215,
+  "n": 400,
+  "error_guia_medio": 0.0193,
+  "error_guia_por_categoria": {
+   "line": 0.0062,
+   "squiggle": 0.0151,
+   "zigzag": 0.0398,
+   "circle": 0.0161
+  }
+ },
+ "mano_v1_con_pixeles": {
+  "naturalidad_total": 83.4,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 76.6,
+   "cv_vel": 89.1,
+   "pos_pico": 91.3,
+   "ley_potencia_pendiente": 70.6,
+   "resid_isocronia": 85.0,
+   "picos_por_unidad": 83.4,
+   "temblor_rms": 80.6,
+   "vel_inicio_rel": 75.1,
+   "vel_final_rel": 78.5,
+   "gancho_inicio_grados": 96.8,
+   "gancho_final_grados": 90.8,
+   "pausa_ms": null
+  },
+  "juez_v1_fraccion_humana": 0.945,
+  "juez_v1_p_media": 0.9422,
+  "n": 400,
+  "error_guia_medio": 0.0194,
+  "error_guia_por_categoria": {
+   "line": 0.0064,
+   "squiggle": 0.0152,
+   "zigzag": 0.0398,
+   "circle": 0.0162
+  }
+ },
+ "reglas_minimum_jerk": {
+  "naturalidad_total": 54.2,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 21.7,
+   "cv_vel": 58.1,
+   "pos_pico": 58.1,
+   "ley_potencia_pendiente": 26.5,
+   "resid_isocronia": 62.1,
+   "picos_por_unidad": 53.1,
+   "temblor_rms": 81.0,
+   "vel_inicio_rel": 27.5,
+   "vel_final_rel": 41.7,
+   "gancho_inicio_grados": 82.5,
+   "gancho_final_grados": 84.3,
+   "pausa_ms": null
+  },
+  "juez_v1_fraccion_humana": 0.005,
+  "juez_v1_p_media": 0.0038,
+  "n": 400,
+  "error_guia_medio": 0.007,
+  "error_guia_por_categoria": {
+   "line": 0.0009,
+   "squiggle": 0.0113,
+   "zigzag": 0.0064,
+   "circle": 0.0092
+  }
+ },
+ "reglas_minimum_jerk_seno": {
+  "naturalidad_total": 59.3,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 20.0,
+   "cv_vel": 58.9,
+   "pos_pico": 59.7,
+   "ley_potencia_pendiente": 66.0,
+   "resid_isocronia": 62.6,
+   "picos_por_unidad": 54.9,
+   "temblor_rms": 79.6,
+   "vel_inicio_rel": 27.9,
+   "vel_final_rel": 42.3,
+   "gancho_inicio_grados": 91.0,
+   "gancho_final_grados": 89.5,
+   "pausa_ms": null
+  },
+  "juez_v1_fraccion_humana": 0.0025,
+  "juez_v1_p_media": 0.0025,
+  "n": 400,
+  "error_guia_medio": 0.0079,
+  "error_guia_por_categoria": {
+   "line": 0.003,
+   "squiggle": 0.0089,
+   "zigzag": 0.0086,
+   "circle": 0.011
+  }
+ },
+ "guias_nuevas": {
+  "error_guia_por_tipo": {
+   "linea": 0.0061,
+   "curva_C": 0.0096,
+   "curva_S": 0.0118,
+   "zigzag": 0.0301,
+   "espiral": 0.0284
+  },
+  "n": 50,
+  "error_guia_medio": 0.0172,
+  "naturalidad_total": 77.2,
+  "juez_v1_fraccion_humana": 0.96,
+  "juez_v1_p_media": 0.9577
+ },
+ "repeticiones_diferencia_media_entre_si": 0.0226,
+ "repeticiones_duracion_ms": [
+  [
+   90,
+   240,
+   316,
+   584,
+   249
+  ],
+  [
+   130,
+   1234,
+   689,
+   834,
+   343
+  ],
+  [
+   704,
+   589,
+   971,
+   429,
+   585
+  ],
+  [
+   1545,
+   1222,
+   903,
+   1257,
+   960
+  ],
+  [
+   991,
+   879,
+   2007,
+   2055,
+   623
+  ]
+ ]
+}

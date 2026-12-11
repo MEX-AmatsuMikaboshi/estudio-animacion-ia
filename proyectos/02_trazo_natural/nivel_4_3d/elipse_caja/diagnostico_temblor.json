@@ -1,0 +1,27 @@
+{
+ "diseñador": {
+  "n": 59,
+  "temblor_mediana": 0.005714736598910839,
+  "temblor_p75": 0.011580818650439442,
+  "duracion_mediana_ms": 262.5,
+  "paso_mediano": 0.006171095966461312,
+  "puntos_mediana": 34.0
+ },
+ "mano_v13_su_tiempo": {
+  "n": 33,
+  "temblor_mediana": 0.027284875664502342,
+  "temblor_p75": 0.036359289198593964,
+  "duracion_mediana_ms": 193.0,
+  "paso_mediano": 0.013043540664092721,
+  "puntos_mediana": 16.0
+ },
+ "mano_v13_tiempo_real": {
+  "n": 58,
+  "temblor_mediana": 0.007041105695526261,
+  "temblor_p75": 0.01620747632302101,
+  "duracion_mediana_ms": 262.5,
+  "paso_mediano": 0.013043540664092721,
+  "puntos_mediana": 16.0
+ },
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/diagnostico_temblor.py"
+}

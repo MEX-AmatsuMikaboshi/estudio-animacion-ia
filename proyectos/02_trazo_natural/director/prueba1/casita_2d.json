@@ -1,0 +1,6 @@
+{"modo": "2d",
+ "piezas": [
+   {"nombre": "base", "figura": "rectangulo", "ancho": 1.4, "alto": 1.0},
+   {"nombre": "techo", "figura": "triangulo", "alto": 0.9, "sobre": "base"},
+   {"nombre": "bola", "figura": "circulo", "diametro": 0.42, "en_la_punta_de": "techo"}],
+ "semilla": 1}

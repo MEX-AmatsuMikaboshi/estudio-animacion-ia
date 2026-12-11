@@ -1,0 +1,22 @@
+{
+  "modelo": "gemma4:12b",
+  "archivo": "caja_sin_rotulo.png",
+  "opciones": {
+    "temperature": 0.35,
+    "num_predict": 22,
+    "num_ctx": 2048,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "num_thread": 4,
+    "seed": 46013
+  },
+  "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre metal, vidrio, tapizado, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+  "lectura_anterior": "dudoso",
+  "lectura": "vidrio",
+  "literal": "vidrio",
+  "acierto": false,
+  "done_reason": "stop",
+  "total_duration": 51775962600,
+  "load_duration": 41813039600,
+  "eval_count": 3
+}

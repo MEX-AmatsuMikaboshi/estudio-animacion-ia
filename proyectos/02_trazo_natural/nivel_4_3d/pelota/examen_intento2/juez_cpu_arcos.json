@@ -1,0 +1,61 @@
+{
+ "_como": "python -I ../../nivel_2_figuras/cpu.py examen_intento2/correr.py juez",
+ "_fecha": "2026-11-28 19:38",
+ "normalizacion": "cada trazo, lado mayor = 1; tiempo en ms",
+ "opciones": {
+  "grabar": false,
+  "sin_repetidos": false,
+  "sufijo": "_arcos",
+  "cache": "C:\\Users\\USUARIO\\Documents\\Estudio_Animacion_IA\\proyectos\\02_trazo_natural\\nivel_4_3d\\pelota\\examen_intento2\\trazos_mano_juez.npz",
+  "epocas": 4,
+  "planeador": "v2",
+  "mano": "v14",
+  "pt": "mano_v15_c3.pt",
+  "prob_repaso": 0.85
+ },
+ "entreno": {
+  "humanos": 13756,
+  "mano": 3857
+ },
+ "prueba": {
+  "humanos": 25112,
+  "mano": 1518
+ },
+ "historia": [
+  {
+   "epoca": 1,
+   "perdida": 0.24871741583751095,
+   "exactitud_vigilar": 0.7018739352640545,
+   "minutos": 2.04
+  },
+  {
+   "epoca": 2,
+   "perdida": 0.17438036780203542,
+   "exactitud_vigilar": 0.871663827370812,
+   "minutos": 3.91
+  },
+  {
+   "epoca": 3,
+   "perdida": 0.1215465213097031,
+   "exactitud_vigilar": 0.9136854060193073,
+   "minutos": 5.77
+  },
+  {
+   "epoca": 4,
+   "perdida": 0.09348405645446732,
+   "exactitud_vigilar": 0.9153889835320841,
+   "minutos": 7.64
+  }
+ ],
+ "acierto_humanos": 0.7833705001592864,
+ "acierto_mano": 0.9057971014492754,
+ "exactitud_equilibrada": 0.844583800804281,
+ "prob_humano_media": {
+  "humanos": 0.7770434021949768,
+  "mano": 0.12951411306858063
+ },
+ "umbral": 0.6,
+ "estado": "FALLIDA",
+ "segundos": 848,
+ "variante": "cruz por arcos, mano v15 c3"
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "rueda",
+  "nombre": "Rueda con neumático y rin de cinco ranuras",
+  "constructor": "ensamble_catalogo",
+  "unidad": "mm",
+  "mm_por_unidad": 160,
+  "semilla": 3108,
+  "parametros": {
+    "ancho_neumatico": 205,
+    "diametro_rin": 406.4,
+    "perfil_pct": 55,
+    "pares_huellas": 12
+  },
+  "camara": {
+    "giro_inicial": 32,
+    "alturas_hoja": [-24, 8, 56],
+    "dibujos_por_segundo": 12
+  }
+}

@@ -1,0 +1,5 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 02:16:20,0,44.0,25.51,1028.0,0.0,28.0,405.0,inicio: python -I proyectos/02_trazo_natural/nivel_0_datos/prueba_gpu.py --segundos 60
+2026-11-28 02:16:50,30,63.0,193.76,1452.0,88.0,41.0,1556.0,
+2026-11-28 02:17:21,61,75.0,199.51,1452.0,90.0,52.0,1544.0,
+2026-11-28 02:17:31,71,71.0,37.92,1028.0,0.0,56.0,1139.0,terminó solo (código 0)

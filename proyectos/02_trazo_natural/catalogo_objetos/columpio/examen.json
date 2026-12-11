@@ -1,0 +1,1222 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "columpio",
+    "nombre": "Columpio de parque con asiento flexible",
+    "constructor": "mobiliario_calle",
+    "unidad": "mm",
+    "mm_por_unidad": 420,
+    "semilla": 5441,
+    "parametros": {
+      "alto_viga": 2438.4,
+      "distancia_patas_x": 2600,
+      "distancia_patas_z": 1650,
+      "diametro_viga": 88.9,
+      "diametro_pata": 73.025,
+      "largo_asiento": 545,
+      "fondo_asiento": 159,
+      "grosor_asiento": 12,
+      "altura_union_asiento": 575,
+      "flecha_asiento": 32
+    },
+    "camara": {
+      "giro_inicial": 28,
+      "alturas_hoja": [
+        -19,
+        17,
+        38
+      ],
+      "dibujos_por_segundo": 12,
+      "paso_vuelta": 10,
+      "vuelta_alta_unica": true
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 17,
+    "vistas_distintas": 32,
+    "muestras": 629643,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.203,
+    "retorno": {
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 2453,
+    "de_la_mano": 2453,
+    "video": {
+      "cuadros": 29,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "apoyo_mm": 0.0,
+    "alto_total_mm": 2482.85,
+    "ancho_total_mm": 2748.0,
+    "altura_min_asiento_reposo_mm": 531.0,
+    "largo_cadenas_mm": [
+      1797.2991495922433,
+      1797.2991495922433
+    ]
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Columpio de parque con asiento flexible",
+      "n_dibujos": 32,
+      "n_trazos": 1960,
+      "n_rasgos_medidos": 12,
+      "total": 84.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 85.2,
+          "ks": 0.148,
+          "n": 1801,
+          "mediana": 0.5105,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.897
+        },
+        "cv_vel": {
+          "nota": 93.2,
+          "ks": 0.068,
+          "n": 1676,
+          "mediana": 0.7543,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.888
+        },
+        "pos_pico": {
+          "nota": 79.2,
+          "ks": 0.208,
+          "n": 1676,
+          "mediana": 0.6667,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.885
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.5,
+          "ks": 0.185,
+          "n": 915,
+          "mediana": -0.3476,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.839
+        },
+        "resid_isocronia": {
+          "nota": 82.5,
+          "ks": 0.175,
+          "n": 1676,
+          "mediana": -0.0013,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.881
+        },
+        "picos_por_unidad": {
+          "nota": 68.1,
+          "ks": 0.319,
+          "n": 918,
+          "mediana": 5.484,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.995
+        },
+        "temblor_rms": {
+          "nota": 83.1,
+          "ks": 0.169,
+          "n": 408,
+          "mediana": 0.0035,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.975
+        },
+        "vel_inicio_rel": {
+          "nota": 89.6,
+          "ks": 0.104,
+          "n": 1801,
+          "mediana": 0.1758,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.886
+        },
+        "vel_final_rel": {
+          "nota": 79.6,
+          "ks": 0.204,
+          "n": 1801,
+          "mediana": 0.7923,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.881
+        },
+        "gancho_inicio_grados": {
+          "nota": 87.9,
+          "ks": 0.121,
+          "n": 1801,
+          "mediana": 17.754,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.879
+        },
+        "gancho_final_grados": {
+          "nota": 91.9,
+          "ks": 0.081,
+          "n": 1801,
+          "mediana": 9.572,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.843
+        },
+        "pausa_ms": {
+          "nota": 89.8,
+          "ks": 0.102,
+          "n": 1928,
+          "mediana": 1142.7924,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.995
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 1960,
+          "tasa": 0.8096938775510204
+        }
+      },
+      "exactitud_equilibrada": 0.8346124179607735
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 2,
+        "columpio_pata_0_1": 2,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 2,
+        "columpio_pata_1_1": 2,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 1,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 75,
+      "muestras": 12011,
+      "forma_media_pct": 0.167,
+      "por_la_mano": 75,
+      "giro": 28,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 8,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 1,
+        "columpio_cadena_0": 27,
+        "columpio_cadena_1": 27
+      },
+      "trazos": 62,
+      "muestras": 32317,
+      "forma_media_pct": 0.2,
+      "por_la_mano": 62,
+      "giro": 73,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 3,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 2,
+        "columpio_cadena_0": 27,
+        "columpio_cadena_1": 26
+      },
+      "trazos": 64,
+      "muestras": 27167,
+      "forma_media_pct": 0.162,
+      "por_la_mano": 64,
+      "giro": 118,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 2,
+        "columpio_pata_0_1": 2,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 2,
+        "columpio_pata_1_1": 2,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 1,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 76,
+      "muestras": 12378,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 76,
+      "giro": 163,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 2,
+        "columpio_pata_0_1": 2,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 2,
+        "columpio_pata_1_1": 2,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 1,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 74,
+      "muestras": 11907,
+      "forma_media_pct": 0.167,
+      "por_la_mano": 74,
+      "giro": 208,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 8,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 1,
+        "columpio_cadena_0": 27,
+        "columpio_cadena_1": 27
+      },
+      "trazos": 65,
+      "muestras": 32692,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 65,
+      "giro": 253,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 3,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 2,
+        "columpio_cadena_0": 26,
+        "columpio_cadena_1": 27
+      },
+      "trazos": 72,
+      "muestras": 27186,
+      "forma_media_pct": 0.172,
+      "por_la_mano": 72,
+      "giro": 298,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 2,
+        "columpio_pata_0_1": 2,
+        "columpio_anclaje_0": 2,
+        "columpio_pata_1_0": 2,
+        "columpio_pata_1_1": 2,
+        "columpio_anclaje_1": 2,
+        "columpio_asiento": 1,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 76,
+      "muestras": 12288,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 76,
+      "giro": 343,
+      "altura": -19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 2,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 2,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 74,
+      "muestras": 11585,
+      "forma_media_pct": 0.203,
+      "por_la_mano": 74,
+      "giro": 28,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 7,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 5,
+        "columpio_cadena_0": 29,
+        "columpio_cadena_1": 27
+      },
+      "trazos": 62,
+      "muestras": 32141,
+      "forma_media_pct": 0.199,
+      "por_la_mano": 62,
+      "giro": 73,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 4,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 66,
+      "muestras": 25256,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 66,
+      "giro": 118,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 2,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 2,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 72,
+      "muestras": 12113,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 72,
+      "giro": 163,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 2,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 2,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 71,
+      "muestras": 11547,
+      "forma_media_pct": 0.187,
+      "por_la_mano": 71,
+      "giro": 208,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 7,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 5,
+        "columpio_cadena_0": 27,
+        "columpio_cadena_1": 29
+      },
+      "trazos": 61,
+      "muestras": 32038,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 61,
+      "giro": 253,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 4,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 4,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 65,
+      "muestras": 25159,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 65,
+      "giro": 298,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 2,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 2,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 72,
+      "muestras": 12156,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 72,
+      "giro": 343,
+      "altura": 17
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 13745,
+      "forma_media_pct": 0.182,
+      "por_la_mano": 58,
+      "giro": 28,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 7,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 29
+      },
+      "trazos": 47,
+      "muestras": 26492,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 47,
+      "giro": 73,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 3,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 50,
+      "muestras": 22861,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 50,
+      "giro": 118,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 14425,
+      "forma_media_pct": 0.184,
+      "por_la_mano": 58,
+      "giro": 163,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 42,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 13797,
+      "forma_media_pct": 0.193,
+      "por_la_mano": 58,
+      "giro": 208,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 7,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 29,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 52,
+      "muestras": 26553,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 52,
+      "giro": 253,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 3,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 54,
+      "muestras": 22897,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 54,
+      "giro": 298,
+      "altura": 38
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 14392,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 58,
+      "giro": 343,
+      "altura": 38
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 13745,
+      "forma_media_pct": 0.182,
+      "por_la_mano": 58,
+      "giro": 28.0,
+      "altura": 38,
+      "cuadro": 0,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 3,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 52,
+      "muestras": 18874,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 52,
+      "giro": 50.5,
+      "altura": 38,
+      "cuadro": 1,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 7,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 29
+      },
+      "trazos": 47,
+      "muestras": 26492,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 47,
+      "giro": 73.0,
+      "altura": 38,
+      "cuadro": 2,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 1,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 22,
+        "columpio_cadena_1": 23
+      },
+      "trazos": 43,
+      "muestras": 25326,
+      "forma_media_pct": 0.162,
+      "por_la_mano": 43,
+      "giro": 95.5,
+      "altura": 38,
+      "cuadro": 3,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 3,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 50,
+      "muestras": 22861,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 50,
+      "giro": 118.0,
+      "altura": 38,
+      "cuadro": 4,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 55,
+      "muestras": 14018,
+      "forma_media_pct": 0.177,
+      "por_la_mano": 55,
+      "giro": 140.5,
+      "altura": 38,
+      "cuadro": 5,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 14425,
+      "forma_media_pct": 0.184,
+      "por_la_mano": 58,
+      "giro": 163.0,
+      "altura": 38,
+      "cuadro": 6,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 14160,
+      "forma_media_pct": 0.177,
+      "por_la_mano": 58,
+      "giro": 185.5,
+      "altura": 38,
+      "cuadro": 7,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 42,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 13797,
+      "forma_media_pct": 0.193,
+      "por_la_mano": 58,
+      "giro": 208.0,
+      "altura": 38,
+      "cuadro": 8,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 3,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 52,
+      "muestras": 18970,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 52,
+      "giro": 230.5,
+      "altura": 38,
+      "cuadro": 9,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 7,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 4,
+        "columpio_cadena_0": 29,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 52,
+      "muestras": 26553,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 52,
+      "giro": 253.0,
+      "altura": 38,
+      "cuadro": 10,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 1,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 23,
+        "columpio_cadena_1": 22
+      },
+      "trazos": 44,
+      "muestras": 25029,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 44,
+      "giro": 275.5,
+      "altura": 38,
+      "cuadro": 11,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 3,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 54,
+      "muestras": 22897,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 54,
+      "giro": 298.0,
+      "altura": 38,
+      "cuadro": 12,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 55,
+      "muestras": 13987,
+      "forma_media_pct": 0.202,
+      "por_la_mano": 55,
+      "giro": 320.5,
+      "altura": 38,
+      "cuadro": 13,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 14392,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 58,
+      "giro": 343.0,
+      "altura": 38,
+      "cuadro": 14,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 59,
+      "muestras": 14176,
+      "forma_media_pct": 0.184,
+      "por_la_mano": 59,
+      "giro": 365.5,
+      "altura": 38,
+      "cuadro": 15,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "columpio_viga": 2,
+        "columpio_pata_0_0": 1,
+        "columpio_pata_0_1": 1,
+        "columpio_anclaje_0": 1,
+        "columpio_pata_1_0": 1,
+        "columpio_pata_1_1": 1,
+        "columpio_anclaje_1": 1,
+        "columpio_asiento": 3,
+        "columpio_cadena_0": 28,
+        "columpio_cadena_1": 28
+      },
+      "trazos": 58,
+      "muestras": 13745,
+      "forma_media_pct": 0.182,
+      "por_la_mano": 58,
+      "giro": 388,
+      "altura": 38,
+      "cuadro": 16,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

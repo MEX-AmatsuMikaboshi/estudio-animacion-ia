@@ -1,0 +1,29 @@
+CPU, validación. 814 puntuaciones de control reproducidas. Juez fijo: época 13.
+Personas: 4.2434 % de pasos de 1 a <5 px en hexágonos, 4 pasos positivos <1 px.
+  giros: 29/222 de 1 a <5 px, 0 de <1 px.
+  lados: 138/4839 de 1 a <5 px, 0 de <1 px.
+  extremos: 61/283 de 1 a <5 px, 4 de <1 px.
+  pausas: 0/29 de 1 a <5 px, 0 de <1 px.
+Control 64/16: 9.7963 % de pasos de 1 a <5 px en hexágonos, 18 pasos positivos <1 px.
+  giros: 234/563 de 1 a <5 px, 11 de <1 px.
+  lados: 151/3725 de 1 a <5 px, 0 de <1 px.
+  extremos: 67/290 de 1 a <5 px, 7 de <1 px.
+  pausas: 0/36 de 1 a <5 px, 0 de <1 px.
+  Hexágonos: frenado KS 0.157223, forma 0.658645 %, juez 51.7395 %. Juez total 54.7237 %.
+Peso 32: 9.7096 % de pasos de 1 a <5 px en hexágonos, 20 pasos positivos <1 px.
+  giros: 211/563 de 1 a <5 px, 13 de <1 px.
+  lados: 170/3725 de 1 a <5 px, 0 de <1 px.
+  extremos: 67/290 de 1 a <5 px, 7 de <1 px.
+  pausas: 0/36 de 1 a <5 px, 0 de <1 px.
+  Hexágonos: frenado KS 0.157223, forma 0.658673 %, juez 51.7395 %. Juez total 54.7237 %.
+  Intervalo del 95 % del cambio en giros: [-5.62502835753176, -2.33098998459168]. Proponer examen: False.
+  menos_pasos_cortos_en_giros=True, menos_exceso_en_hexagono=True, sin_mas_subpixel=False, sin_mas_exceso_fuera_de_giros=False, frenado=True, forma=True, juez_fijo=True
+Peso 64: 5.6350 % de pasos de 1 a <5 px en hexágonos, 184 pasos positivos <1 px.
+  giros: 12/563 de 1 a <5 px, 175 de <1 px.
+  lados: 179/3725 de 1 a <5 px, 2 de <1 px.
+  extremos: 69/290 de 1 a <5 px, 7 de <1 px.
+  pausas: 0/36 de 1 a <5 px, 0 de <1 px.
+  Hexágonos: frenado KS 0.157223, forma 0.657554 %, juez 51.7395 %. Juez total 54.7237 %.
+  Intervalo del 95 % del cambio en giros: [-48.141600394642424, -29.917849824355972]. Proponer examen: False.
+  menos_pasos_cortos_en_giros=True, menos_exceso_en_hexagono=True, sin_mas_subpixel=False, sin_mas_exceso_fuera_de_giros=False, frenado=True, forma=True, juez_fijo=True
+Examen formal y revisión externa NO EJECUTADOS.

@@ -1,0 +1,74 @@
+{
+ "guion": {
+  "modo": "2d",
+  "camara": {
+   "vuelta": 30.0,
+   "altura": 20.0,
+   "distancia": 3.6
+  },
+  "semilla": 0,
+  "piezas": [
+   {
+    "nombre": "rectangulo",
+    "figura": "rectangulo",
+    "ancho": 1.5,
+    "alto": 1.0,
+    "fondo": 0.0,
+    "giro": 0.0,
+    "relacion": null,
+    "respecto_a": null,
+    "base": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nombre": "triangulo",
+    "figura": "triangulo",
+    "ancho": 1.5,
+    "alto": 0.8,
+    "fondo": 0.0,
+    "giro": 0.0,
+    "relacion": "sobre",
+    "respecto_a": "rectangulo",
+    "base": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "nombre": "circulo",
+    "figura": "circulo",
+    "ancho": 0.3,
+    "alto": 0.3,
+    "fondo": 0.3,
+    "giro": 0.0,
+    "relacion": "en_la_punta_de",
+    "respecto_a": "triangulo",
+    "base": [
+     0.0,
+     1.8,
+     0.0
+    ]
+   }
+  ]
+ },
+ "avisos": [],
+ "medidas": {
+  "mano": "v12 (Quick, Draw!)",
+  "trazos": 3,
+  "por_la_mano": 3,
+  "fuera_de_guia_por_vuelta": [
+   0
+  ],
+  "de_un_toque": 0,
+  "escala_mano_px": 265.0,
+  "forma_media_pct": 0.125,
+  "forma_p95_pct": 0.338,
+  "segundos": 0.7,
+  "tiempo_de_dibujo_s": 9.8
+ },
+ "camara": null
+}

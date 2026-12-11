@@ -1,0 +1,20 @@
+[vigilante] modo suave: 5 min, pausa 72 �C / sigue 65 �C, alto 78 �C, 120 W, arranca bajo 55 �C
+[vigilante] GPU: libre (1285 MiB ocupados por el escritorio, 54 �C)
+datos: 88004 trazos para entrenar, 4404 para vigilar (2 s)
+par�metros de la mano v4: 878025 | tarjeta: Quadro GP100
+contin�o desde el paso 48702 (�poca 109)
+�poca 110: nll -1.535 (prueba -1.838)  levantar 0.0177 (0.0093)  tiempo 2.532 (2.453)  0.5 min
+�poca 111: nll -1.536 (prueba -1.838)  levantar 0.0177 (0.0092)  tiempo 2.530 (2.454)  1.0 min
+�poca 112: nll -1.538 (prueba -1.842)  levantar 0.0177 (0.0093)  tiempo 2.530 (2.452)  1.6 min
+punto de control guardado: paso 51263, cada 120 s
+�poca 113: nll -1.539 (prueba -1.845)  levantar 0.0176 (0.0092)  tiempo 2.529 (2.452)  2.2 min
+�poca 114: nll -1.541 (prueba -1.844)  levantar 0.0176 (0.0093)  tiempo 2.529 (2.452)  2.7 min
+�poca 115: nll -1.542 (prueba -1.848)  levantar 0.0176 (0.0092)  tiempo 2.528 (2.449)  3.2 min
+�poca 116: nll -1.544 (prueba -1.837)  levantar 0.0174 (0.0092)  tiempo 2.527 (2.450)  3.6 min
+punto de control guardado: paso 54117, cada 120 s
+�poca 117: nll -1.543 (prueba -1.844)  levantar 0.0174 (0.0092)  tiempo 2.526 (2.449)  4.1 min
+�poca 118: nll -1.545 (prueba -1.844)  levantar 0.0174 (0.0092)  tiempo 2.526 (2.448)  4.5 min
+[vigilante] DETENIENDO el entrenamiento: tiempo m�ximo
+punto de control guardado: paso 55487, me pidieron parar
+[vigilante] el entrenamiento par� con la se�al suave
+[vigilante] fin. c�digo=5  temperatura m�xima=70 �C  consumo m�ximo=183 W  duraci�n=302 s  CSV=proyectos/02_trazo_natural/nivel_2_figuras/gpu_entreno_v5_c2.csv

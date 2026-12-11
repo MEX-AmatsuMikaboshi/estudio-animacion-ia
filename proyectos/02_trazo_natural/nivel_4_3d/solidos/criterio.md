@@ -1,0 +1,23 @@
+<!-- Codex, 2026-12-01 01:31, reloj de la PC. -->
+
+# T17 · Criterio del examen de cilindro, cono y pirámide
+
+Fijado antes de dibujar. Los umbrales son los de [T15](../elipse_caja/criterio.md). El muestreo y la adaptación a estos sólidos son [DECISIÓN DE DISEÑO]. La escena 3D y la visibilidad salen de `herramientas/trazo_espacio3d.py` [CÁLCULO]. Se usa la mano v15 c3 de T15 y su planeador v2, con probabilidad de repaso 0,85 [MEDIDO en `../elipse_caja/medir_repasos.py` para el planeador].
+
+- Examen con semilla de escenas 1717 y semillas de mano desde 17000. Son 12 dibujos por sólido, cuatro por altura de cámara (arriba, media y abajo). Se sortean alturas, giros, tamaños, proporciones y ligeras inclinaciones. Las vistas de altura media miran desde arriba a poca altura para evitar elipses de canto. Desarrollo con semilla 17 y mano desde 16000. Entrenamiento del juez con 108 dibujos nuevos, semilla 2717 y mano desde 27000. Animaciones con semillas desde 37000.
+- El contorno y los bordes visibles van firmes. Las aristas y los arcos tapados por el mismo sólido van por debajo del contorno, en un gris más claro y con menor grosor que la construcción. Una tapa expuesta puede mostrar su borde completo. Se dibuja cada tramo oculto una sola vez, sin un andamio o elipse completa superpuestos. En el examen se registra el número de líneas ocultas, su posición en el orden de dibujo y el grosor relativo.
+
+## Las cinco pruebas
+
+1. **Forma.** Distancia media de cada punto dibujado a su guía proyectada, dividida entre el lado mayor del sólido en el papel. Se compara cada contorno o tramo oculto con su segmento o arco y cada recta de construcción con su recta infinita. Pasa si el promedio del examen es ≤ 2 %, cada dibujo es ≤ 5 % y se dibujan todas las líneas programadas.
+2. **Perspectiva.** Ajuste por mínimos cuadrados como en T15. Se guardan las mediciones por dibujo y por tipo de sólido.
+   - Aristas, bordes laterales y ejes de los sólidos. Se mide el ángulo entre la recta dibujada y su dirección calculada. Pasa si la media es ≤ 2°.
+   - Familias de fugas. Se prueban las dos direcciones de la base de la pirámide, los lados y el eje del cilindro y la concurrencia en la punta de los lados y el eje del cono y de la pirámide. El punto se estima con las rectas ajustadas y se compara su dirección desde el centro del sólido con la del punto exacto. Si la familia es paralela en el papel, se compara su dirección media. Pasa si al menos el 90 % de las familias tiene error ≤ 5°.
+   - Elipses de las tapas del cilindro y de la base del cono. Se ajusta una elipse a cada borde completo, reuniendo el tramo firme y el tenue cuando la tapa queda tapada. Se compara la abertura (arcoseno del eje menor dividido entre el mayor) con la de la proyección exacta. Pasa si al menos el 90 % de las elipses tiene error ≤ 5°. Se aplican los mismos umbrales por sólido cuando corresponde. Una recta, elipse o familia sin ajuste cuenta como fallo.
+3. **Naturalidad.** Se calcula con las mismas 12 medidas de `trazo_naturalidad.py` y la separación por personas de T15. Se normaliza por dibujo completo, con pausas, y se informa también la nota del control humano. Pasa con ≥ 80. Referencia y etiquetas en [la nota local de OpenSketch](../../datos/opensketch/LEEME.md).
+4. **Juez reentrenado.** Misma red, normalización por trazo y exactitud equilibrada que en T15 y T16. Se entrena en CPU durante cuatro épocas con la referencia humana y dibujos nuevos de la mano. Se prueba con los diseñadores del control y los 36 dibujos del examen. Pasa si su exactitud equilibrada es ≤ 60 %. Una sola ronda, por indicación del director.
+5. **Hoja a ciegas y revisión externa.** Doce recortes de la mano (cuatro por sólido) y doce recortes del control de OpenSketch. Misma regla de recorte y tinta para los dos grupos. Se guarda la clave aparte y se anota una lectura local antes de abrirla. Si las pruebas automáticas pasan, se deja la solicitud de revisión para Astra con la hoja a ciegas, la rotulada y una tira. Los recortes de OpenSketch se usan para la comparación dentro del estudio. Licencia [SIN VERIFICAR].
+
+## Entrega
+
+Hoja con los tres sólidos desde distintas alturas y ángulos. Un GIF por figura con un giro completo sobre un eje inclinado y una tira de nueve cuadros. La cámara y la escala de cada GIF son fijas. Se vuelve a proyectar el sólido y se dibuja con la mano en cada cuadro. Se guardan los resultados con los estados APROBADA, FALLIDA, NO EJECUTADA o BLOQUEADA. El nivel solo pasa si se cumplen las cinco pruebas. Si pasan forma, perspectiva y naturalidad y falla el juez, se registra el resultado y se deja T18 como siguiente tarea.

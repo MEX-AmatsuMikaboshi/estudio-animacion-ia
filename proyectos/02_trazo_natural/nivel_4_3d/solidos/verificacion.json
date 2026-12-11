@@ -1,0 +1,72 @@
+{
+  "_como": "python -I -B verificar.py",
+  "vistas": 36,
+  "recortes": 24,
+  "lectura_local": {
+    "aciertos": 20,
+    "errores": [
+      1,
+      5,
+      7,
+      8
+    ]
+  },
+  "hojas": {
+    "hoja_vistas.png": [
+      900,
+      981
+    ],
+    "hoja_examen.png": [
+      1320,
+      1482
+    ],
+    "hoja_a_ciegas.png": [
+      1380,
+      1028
+    ],
+    "hoja_rotulada.png": [
+      1380,
+      1028
+    ]
+  },
+  "giros": {
+    "cilindro": {
+      "cuadros": 48,
+      "cuadros_distintos": 48,
+      "duracion_ms": 4320,
+      "trazos_red": 2244,
+      "trazos_total": 2244,
+      "tira": [
+        660,
+        741
+      ]
+    },
+    "cono": {
+      "cuadros": 48,
+      "cuadros_distintos": 48,
+      "duracion_ms": 4320,
+      "trazos_red": 1637,
+      "trazos_total": 1637,
+      "tira": [
+        660,
+        741
+      ]
+    },
+    "piramide": {
+      "cuadros": 48,
+      "cuadros_distintos": 48,
+      "duracion_ms": 4320,
+      "trazos_red": 3343,
+      "trazos_total": 3359,
+      "tira": [
+        660,
+        741
+      ]
+    }
+  },
+  "juez": {
+    "epocas": 4,
+    "exactitud_equilibrada": 0.8420586881880288,
+    "estado": "FALLIDA"
+  }
+}

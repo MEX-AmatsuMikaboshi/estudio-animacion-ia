@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "lavadora_frontal",
+  "nombre": "Lavadora de carga frontal",
+  "constructor": "lavanderia",
+  "unidad": "mm",
+  "mm_por_unidad": 290,
+  "semilla": 31062,
+  "parametros": {"ancho": 600, "fondo": 565, "alto": 850, "diametro_puerta": 488, "saliente_puerta": 55},
+  "camara": {"giro_inicial": 204, "alturas_hoja": [0, 18, 42], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

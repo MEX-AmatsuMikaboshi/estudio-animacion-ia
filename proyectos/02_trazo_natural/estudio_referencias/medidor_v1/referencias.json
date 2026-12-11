@@ -1,0 +1,197 @@
+[
+  {
+    "id": "G0256",
+    "objeto": "silla",
+    "archivo": "ghibli/majo/majo006.jpg",
+    "obra": "Kiki's Delivery Service · Studio Ghibli",
+    "imagen": "majo006",
+    "fuente": "https://www.ghibli.jp/works/majo/",
+    "url": "https://www.ghibli.jp/gallery/majo006.jpg",
+    "tipo": "linea",
+    "rectangulo": [247, 308, 570, 834],
+    "poligonos": [
+      [[261,324],[439,318],[446,330],[450,408],[260,411]],
+      [[274,401],[295,404],[306,586],[282,590]],
+      [[411,401],[442,399],[455,591],[423,596]],
+      [[290,413],[302,405],[427,522],[425,537],[415,534]],
+      [[292,527],[412,406],[423,412],[305,538]],
+      [[294,527],[429,530],[430,552],[293,550]],
+      [[276,582],[413,578],[447,585],[473,597],[475,623],[462,644],[291,640],[275,622]],
+      [[281,603],[315,611],[281,814],[263,812]],
+      [[430,606],[474,612],[463,823],[437,824]],
+      [[381,635],[404,637],[394,778],[375,778]],
+      [[532,648],[558,640],[561,790],[537,790]],
+      [[281,756],[340,730],[383,710],[389,725],[326,748],[281,779]],
+      [[326,724],[447,731],[454,750],[327,743]],
+      [[455,743],[548,715],[549,737],[456,779]]
+    ],
+    "tapado": [[[299,567],[480,553],[552,553],[572,619],[568,652],[525,648],[478,675],[476,603],[441,586]]],
+    "detalles": [
+      {"nombre": "cruceta y travesaño del respaldo", "poligono": [[306,420],[405,420],[414,531],[411,549],[310,549]]},
+      {"nombre": "travesaños entre patas", "poligono": [[302,739],[360,708],[383,712],[413,726],[438,728],[440,750],[459,752],[518,722],[521,743],[463,776],[447,765],[399,747],[320,747]]}
+    ],
+    "arcos": [{"nombre": "esquina superior derecha de la tabla del respaldo", "puntos": [[432,320],[436,320],[440,322],[442,324],[443,327],[444,331]]}],
+    "anclas": [
+      {"pieza": "respaldo", "vertices": [7], "imagen": [266,325]},
+      {"pieza": "respaldo", "vertices": [3], "imagen": [440,322]},
+      {"pieza": "pata_atras_d", "vertices": [0,1,4,5], "imagen": [274,805]},
+      {"pieza": "pata_atras_i", "vertices": [0,1,4,5], "imagen": [453,812]},
+      {"pieza": "pata_frente_i", "vertices": [0,1,4,5], "imagen": [549,781]}
+    ],
+    "observacion": "Respaldo de cruceta y amarres entre patas. La tela oculta parte del asiento y una pata. Se mide solo la madera visible."
+  },
+  {
+    "id": "G0254",
+    "objeto": "silla",
+    "archivo": "ghibli/majo/majo004.jpg",
+    "obra": "Kiki's Delivery Service · Studio Ghibli",
+    "imagen": "majo004",
+    "fuente": "https://www.ghibli.jp/works/majo/",
+    "url": "https://www.ghibli.jp/gallery/majo004.jpg",
+    "tipo": "pintado",
+    "rectangulo": [1296, 462, 1463, 808],
+    "poligonos": [
+      [[1319,514],[1332,485],[1360,482],[1378,473],[1402,473],[1421,484],[1448,487],[1455,501],[1449,620],[1436,630],[1439,510],[1418,501],[1361,498],[1343,501],[1334,526],[1328,625],[1316,626]],
+      [[1338,536],[1340,518],[1353,509],[1372,505],[1414,507],[1434,515],[1441,534],[1433,547],[1421,545],[1418,530],[1407,528],[1414,578],[1409,613],[1398,621],[1365,619],[1359,601],[1361,560],[1371,531],[1359,532],[1360,543],[1348,549]],
+      [[1317,610],[1447,609],[1447,677],[1316,679]],
+      [[1316,660],[1333,664],[1337,793],[1321,794]],
+      [[1430,659],[1449,659],[1446,794],[1431,793]],
+      [[1305,661],[1317,664],[1314,771],[1304,768]],
+      [[1326,738],[1438,739],[1438,753],[1326,753]]
+    ],
+    "detalles": [
+      {"nombre": "calado ornamental del respaldo", "poligono": [[1336,516],[1351,502],[1425,506],[1442,519],[1436,568],[1413,612],[1405,618],[1355,618],[1336,569]]},
+      {"nombre": "travesaño inferior", "poligono": [[1336,734],[1429,734],[1429,760],[1336,760]]}
+    ],
+    "anclas": [
+      {"pieza": "respaldo", "vertices": [7], "imagen": [1334,490]},
+      {"pieza": "respaldo", "vertices": [3], "imagen": [1444,491]},
+      {"pieza": "pata_atras_d", "vertices": [0,1,4,5], "imagen": [1328,783]},
+      {"pieza": "pata_atras_i", "vertices": [0,1,4,5], "imagen": [1440,783]}
+    ],
+    "observacion": "Silla blanca de fondo vista casi de espaldas. El óvalo y el arabesco son parte del diseño. Se miden fronteras de pintura."
+  },
+  {
+    "id": "G0319",
+    "objeto": "silla",
+    "archivo": "ghibli/karigurashi/karigurashi019.jpg",
+    "obra": "Arrietty · Studio Ghibli",
+    "imagen": "karigurashi019",
+    "fuente": "https://www.ghibli.jp/works/karigurashi/",
+    "url": "https://www.ghibli.jp/gallery/karigurashi019.jpg",
+    "tipo": "linea",
+    "rectangulo": [372, 568, 608, 994],
+    "poligonos": [
+      [[385,602],[400,597],[445,582],[455,578],[466,589],[482,650],[488,688],[474,694],[454,621],[406,635],[442,826],[427,827]],
+      [[421,627],[438,622],[461,703],[447,708]],
+      [[426,822],[489,823],[556,823],[587,824],[588,868],[430,856],[421,845]],
+      [[433,850],[460,850],[455,983],[431,982]],
+      [[487,855],[512,856],[508,950],[486,949]]
+    ],
+    "tapado": [[[506,572],[607,572],[607,991],[589,991],[585,818],[540,813],[511,801],[501,781],[494,751],[496,706]]],
+    "detalles": [
+      {"nombre": "listón central del respaldo", "poligono": [[418,637],[444,631],[463,695],[446,707]]}
+    ],
+    "arcos": [{"nombre": "giro superior del canto interior del respaldo", "puntos": [[447,586],[452,585],[457,587],[460,590],[462,595],[463,598]]}],
+    "anclas": [
+      {"pieza": "respaldo", "vertices": [7], "imagen": [388,605]},
+      {"pieza": "respaldo", "vertices": [3], "imagen": [454,585]},
+      {"pieza": "pata_atras_d", "vertices": [0,1,4,5], "imagen": [446,976]}
+    ],
+    "observacion": "Silla izquierda, con línea. Su ocupante y la mesa ocultan el lado derecho. El ajuste solo describe la parte visible."
+  },
+  {
+    "id": "G1129",
+    "objeto": "mesa",
+    "archivo": "ghibli/porco/porco001.jpg",
+    "obra": "Porco Rosso · Studio Ghibli",
+    "imagen": "porco001",
+    "fuente": "https://www.ghibli.jp/works/porco/",
+    "url": "https://www.ghibli.jp/gallery/porco001.jpg",
+    "tipo": "linea",
+    "rectangulo": [578,541,902,898],
+    "poligonos": [
+      [[590,561],[756,556],[830,553],[866,555],[876,560],[883,575],[590,583]],
+      [[629,581],[657,579],[663,887],[634,889]],
+      [[657,594],[847,592],[857,628],[663,635]],
+      [[707,630],[737,630],[749,860],[727,863]],
+      [[834,575],[864,574],[865,738],[839,738]],
+      [[862,575],[889,574],[891,740],[871,737]]
+    ],
+    "tapado": [[[760,741],[768,728],[788,715],[802,736],[894,740],[901,883],[753,891]]],
+    "detalles": [
+      {"nombre": "faldón de la mesa", "poligono": [[661,599],[835,593],[839,630],[661,637]]}
+    ],
+    "observacion": "Mesa de playa, casi de frente. Un cubo oculta parte de dos patas. Muestra piloto de una sola mesa."
+  },
+  {
+    "id": "G0267",
+    "objeto": "taza",
+    "archivo": "ghibli/majo/majo017.jpg",
+    "obra": "Kiki's Delivery Service · Studio Ghibli",
+    "imagen": "majo017",
+    "fuente": "https://www.ghibli.jp/works/majo/",
+    "url": "https://www.ghibli.jp/gallery/majo017.jpg",
+    "tipo": "linea",
+    "rectangulo": [653,798,868,1000],
+    "poligonos": [
+      [[721,821],[726,813],[808,806],[845,809],[855,821],[859,974],[850,984],[823,988],[753,986],[720,980],[717,960]],
+      [[721,821],[695,818],[682,821],[672,833],[666,857],[672,891],[686,921],[704,936],[721,944],[723,923],[702,907],[690,878],[693,854],[704,842],[721,839]]
+    ],
+    "anclas": [
+      {"punto": "boca", "imagen": [789,811]},
+      {"punto": "fondo", "imagen": [789,980]},
+      {"punto": "extremo_asa", "imagen": [671,866]}
+    ],
+    "inclinacion_boca_deg": [-5,7],
+    "observacion": "Taza izquierda de frente y con asa lateral. La abertura interior apenas se ve a esta altura."
+  },
+  {
+    "id": "G0339A",
+    "objeto": "taza",
+    "archivo": "ghibli/karigurashi/karigurashi039.jpg",
+    "obra": "Arrietty · Studio Ghibli",
+    "imagen": "karigurashi039",
+    "fuente": "https://www.ghibli.jp/works/karigurashi/",
+    "url": "https://www.ghibli.jp/gallery/karigurashi039.jpg",
+    "tipo": "linea",
+    "rectangulo": [647,669,750,777],
+    "poligonos": [
+      [[665,687],[670,682],[688,676],[708,676],[721,678],[730,684],[734,706],[739,719],[735,735],[734,753],[724,763],[704,767],[681,764],[664,757],[657,749],[660,709]]
+    ],
+    "detalles": [
+      {"nombre": "decoración curva de la taza", "poligono": [[718,704],[735,704],[738,735],[718,745]]}
+    ],
+    "anclas": [
+      {"punto": "boca", "imagen": [699,690]},
+      {"punto": "fondo", "imagen": [700,759]},
+      {"punto": "extremo_asa", "imagen": [663,728]}
+    ],
+    "inclinacion_boca_deg": [11,30],
+    "observacion": "Taza de la izquierda al fondo. El borde de arriba se ve en elipse. Comparte fotograma con G0339B."
+  },
+  {
+    "id": "G0339B",
+    "objeto": "taza",
+    "archivo": "ghibli/karigurashi/karigurashi039.jpg",
+    "obra": "Arrietty · Studio Ghibli",
+    "imagen": "karigurashi039",
+    "fuente": "https://www.ghibli.jp/works/karigurashi/",
+    "url": "https://www.ghibli.jp/gallery/karigurashi039.jpg",
+    "tipo": "linea",
+    "rectangulo": [678,761,781,879],
+    "poligonos": [
+      [[692,784],[706,774],[725,770],[744,772],[756,777],[763,784],[765,799],[768,817],[766,846],[760,859],[739,865],[716,867],[695,862],[690,855],[690,815]]
+    ],
+    "detalles": [
+      {"nombre": "decoración fina del cuerpo de la taza", "poligono": [[693,800],[720,801],[717,854],[692,852]]}
+    ],
+    "anclas": [
+      {"punto": "boca", "imagen": [728,786]},
+      {"punto": "fondo", "imagen": [728,857]},
+      {"punto": "extremo_asa", "imagen": [763,828]}
+    ],
+    "inclinacion_boca_deg": [11,31],
+    "observacion": "Taza delantera. El asa aparece pegada al lado derecho y casi no se ve hueco. Comparte fotograma con G0339A."
+  }
+]

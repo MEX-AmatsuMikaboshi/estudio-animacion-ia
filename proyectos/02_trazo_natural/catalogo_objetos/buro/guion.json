@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "buro", "nombre": "Buró con cajón corredizo y repisa",
+  "constructor": "muebles_recamara", "unidad": "mm", "mm_por_unidad": 350, "semilla": 4312,
+  "parametros": {"ancho": 400.05, "fondo": 479.425, "alto": 530.225, "apertura_cajon_mm": 142},
+  "camara": {"giro_inicial": 27, "alturas_hoja": [-24, 17, 53], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

@@ -1,0 +1,80 @@
+{
+  "tomas": {
+    "fija": {
+      "periodos": {
+        "asa": {
+          "oculta_en_guias": [],
+          "oculta_en_tinta": [],
+          "vistas_con_tinta": 41
+        },
+        "interior": {
+          "oculta_en_guias": [],
+          "oculta_en_tinta": [],
+          "vistas_con_tinta": 41
+        }
+      },
+      "comparaciones": 2748485,
+      "empates": 141869,
+      "desacuerdos": 0,
+      "forma_media_max_pct": 0.2763140523572378,
+      "trazos_taza": 2046,
+      "trazos_de_la_mano": 2046,
+      "pares_identicos": 41
+    },
+    "orbita": {
+      "periodos": {
+        "asa": {
+          "oculta_en_guias": [
+            [
+              0,
+              10
+            ],
+            [
+              42,
+              42
+            ]
+          ],
+          "oculta_en_tinta": [
+            [
+              0,
+              10
+            ],
+            [
+              42,
+              42
+            ]
+          ],
+          "vistas_con_tinta": 34
+        },
+        "interior": {
+          "oculta_en_guias": [
+            [
+              34,
+              50
+            ]
+          ],
+          "oculta_en_tinta": [
+            [
+              34,
+              50
+            ]
+          ],
+          "vistas_con_tinta": 32
+        }
+      },
+      "comparaciones": 3597413,
+      "empates": 158279,
+      "desacuerdos": 0,
+      "forma_media_max_pct": 0.3014607343204939,
+      "trazos_taza": 1789,
+      "trazos_de_la_mano": 1789,
+      "pares_identicos": 41
+    }
+  },
+  "total": {
+    "comparaciones": 6345898,
+    "empates": 300148,
+    "desacuerdos": 0
+  },
+  "poses_identicas": true
+}

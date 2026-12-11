@@ -1,0 +1,60 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/juez_cpu.py",
+ "_fecha": "2026-11-28 19:11",
+ "normalizacion": "cada trazo, lado mayor = 1; tiempo en ms",
+ "opciones": {
+  "grabar": false,
+  "sin_repetidos": false,
+  "sufijo": "_pelota",
+  "cache": "C:\\Users\\USUARIO\\Documents\\Estudio_Animacion_IA\\proyectos\\02_trazo_natural\\nivel_4_3d\\pelota\\trazos_mano_juez_pelota.npz",
+  "epocas": 4,
+  "planeador": "v2",
+  "mano": "v14",
+  "pt": "mano_v15_c3.pt",
+  "prob_repaso": 0.85
+ },
+ "entreno": {
+  "humanos": 13756,
+  "mano": 3857
+ },
+ "prueba": {
+  "humanos": 25112,
+  "mano": 1518
+ },
+ "historia": [
+  {
+   "epoca": 1,
+   "perdida": 0.22540685952070258,
+   "exactitud_vigilar": 0.8216922203293583,
+   "minutos": 1.67
+  },
+  {
+   "epoca": 2,
+   "perdida": 0.15776808164833533,
+   "exactitud_vigilar": 0.8881317433276548,
+   "minutos": 3.34
+  },
+  {
+   "epoca": 3,
+   "perdida": 0.10728465317140123,
+   "exactitud_vigilar": 0.8591709256104486,
+   "minutos": 5.01
+  },
+  {
+   "epoca": 4,
+   "perdida": 0.08826594484684568,
+   "exactitud_vigilar": 0.9290176036342986,
+   "minutos": 6.75
+  }
+ ],
+ "acierto_humanos": 0.7705479452054794,
+ "acierto_mano": 0.9110671936758893,
+ "exactitud_equilibrada": 0.8408075694406844,
+ "prob_humano_media": {
+  "humanos": 0.7598928809165955,
+  "mano": 0.12414716929197311
+ },
+ "umbral": 0.6,
+ "estado": "FALLIDA",
+ "segundos": 765
+}

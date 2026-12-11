@@ -1,0 +1,9 @@
+{
+  "version": 1, "id": "refrigerador", "nombre": "Refrigerador con congelador superior",
+  "constructor": "ensamble_catalogo", "unidad": "mm", "mm_por_unidad": 375, "semilla": 3733,
+  "parametros": {
+    "ancho": 755.65, "alto": 1660.525, "fondo_caja": 733.425, "grosor_puerta": 60,
+    "apertura_enfriador_grados": 0, "apertura_congelador_grados": 0
+  },
+  "camara": {"giro_inicial": 28, "alturas_hoja": [-17, 12, 52], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

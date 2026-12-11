@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "ropero", "nombre": "Ropero con dos puertas abatibles",
+  "constructor": "muebles_recamara", "unidad": "mm", "mm_por_unidad": 350, "semilla": 4314,
+  "parametros": {"ancho": 781.05, "fondo": 498.475, "alto": 1898.65, "aperturas_grados": [28, 57]},
+  "camara": {"giro_inicial": 23, "alturas_hoja": [-22, 12, 47], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

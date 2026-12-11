@@ -1,0 +1,15 @@
+{
+  "nombre": "Mesa con libro y taza",
+  "modo": "3d",
+  "semilla": 2448,
+  "camara": {"vuelta": 24, "altura": 24, "distancia": 4.4},
+  "piezas": [
+    {"nombre": "tablero", "figura": "caja", "tam": [3.5, 0.18, 2.7], "en": [0, 1.48, 0]},
+    {"nombre": "pata_1", "figura": "caja", "tam": [0.21, 1.48, 0.21], "en": [-1.42, 0, -1.04]},
+    {"nombre": "pata_2", "figura": "caja", "tam": [0.21, 1.48, 0.21], "en": [1.42, 0, -1.04]},
+    {"nombre": "pata_3", "figura": "caja", "tam": [0.21, 1.48, 0.21], "en": [-1.42, 0, 1.04]},
+    {"nombre": "pata_4", "figura": "caja", "tam": [0.21, 1.48, 0.21], "en": [1.42, 0, 1.04]}
+  ],
+  "libro_x_z": [-0.26, 0.18],
+  "taza_corrimiento_z": -0.22
+}

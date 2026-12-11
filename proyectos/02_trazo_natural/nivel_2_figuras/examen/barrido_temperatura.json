@@ -1,0 +1,32 @@
+{
+ "personas_validacion": {
+  "giro_mediano_rad": 0.084,
+  "quieto_al_final": 0.312,
+  "duracion_mediana_ms": 1542.5,
+  "naturalidad": 93.8
+ },
+ "temperatura_1.0": {
+  "giro_mediano_rad": 0.124,
+  "quieto_al_final": 0.171,
+  "duracion_mediana_ms": 1074.0,
+  "naturalidad": 90.3,
+  "forma_error_medio_pct": 0.53,
+  "trazos_error_mas_10pct": 0
+ },
+ "temperatura_0.8": {
+  "giro_mediano_rad": 0.109,
+  "quieto_al_final": 0.178,
+  "duracion_mediana_ms": 1207.0,
+  "naturalidad": 90.8,
+  "forma_error_medio_pct": 0.5,
+  "trazos_error_mas_10pct": 0
+ },
+ "temperatura_0.6": {
+  "giro_mediano_rad": 0.1,
+  "quieto_al_final": 0.185,
+  "duracion_mediana_ms": 1366.0,
+  "naturalidad": 89.2,
+  "forma_error_medio_pct": 0.42,
+  "trazos_error_mas_10pct": 0
+ }
+}

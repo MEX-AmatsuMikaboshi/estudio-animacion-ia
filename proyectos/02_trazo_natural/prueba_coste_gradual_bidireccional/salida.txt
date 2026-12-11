@@ -1,0 +1,19 @@
+Validación en CPU. Juez fijo (época 13). 814 trazos en 600 dibujos.
+piso_con_pausa: <1 px 0.00 %, 1 a <5 px 0.79 %, distancia 1.46 pp, frenado 0.101, variación de velocidad 0.042, forma 0.764 %, juez 68.20 %, AUC 0.768
+mezcla_25_pct: <1 px 4.65 %, 1 a <5 px 14.38 %, distancia 16.78 pp, frenado 0.123, variación de velocidad 0.042, forma 0.744 %, juez 54.34 %, AUC 0.549
+tope_5_fijo: <1 px 5.92 %, 1 a <5 px 2.67 %, distancia 6.35 pp, frenado 0.098, variación de velocidad 0.061, forma 0.743 %, juez 54.59 %, AUC 0.557
+tope_5_fijo_peso_subpixel_2: <1 px 0.95 %, 1 a <5 px 8.77 %, distancia 7.48 pp, frenado 0.111, variación de velocidad 0.063, forma 0.742 %, juez 55.11 %, AUC 0.560
+tope_10_fijo: <1 px 4.25 %, 1 a <5 px 1.45 %, distancia 5.00 pp, frenado 0.085, variación de velocidad 0.085, forma 0.743 %, juez 55.24 %, AUC 0.578
+gradual_0.25: <1 px 2.88 %, 1 a <5 px 16.88 %, distancia 17.51 pp, frenado 0.120, variación de velocidad 0.044, forma 0.744 %, juez 54.98 %, AUC 0.556
+gradual_1: <1 px 1.40 %, 1 a <5 px 19.75 %, distancia 18.90 pp, frenado 0.111, variación de velocidad 0.047, forma 0.741 %, juez 55.11 %, AUC 0.559
+gradual_4: <1 px 0.57 %, 1 a <5 px 21.08 %, distancia 19.40 pp, frenado 0.100, variación de velocidad 0.054, forma 0.739 %, juez 54.85 %, AUC 0.563
+gradual_16: <1 px 0.45 %, 1 a <5 px 19.36 %, distancia 17.55 pp, frenado 0.080, variación de velocidad 0.060, forma 0.738 %, juez 54.98 %, AUC 0.565
+gradual_64: <1 px 0.43 %, 1 a <5 px 15.97 %, distancia 14.15 pp, frenado 0.072, variación de velocidad 0.064, forma 0.739 %, juez 55.11 %, AUC 0.568
+gradual_256: <1 px 0.42 %, 1 a <5 px 13.60 %, distancia 11.77 pp, frenado 0.074, variación de velocidad 0.070, forma 0.739 %, juez 55.24 %, AUC 0.569
+gradual_subpixel_0.25: <1 px 1.95 %, 1 a <5 px 17.91 %, distancia 17.60 pp, frenado 0.123, variación de velocidad 0.044, forma 0.744 %, juez 54.85 %, AUC 0.552
+gradual_subpixel_1: <1 px 0.92 %, 1 a <5 px 20.27 %, distancia 18.94 pp, frenado 0.111, variación de velocidad 0.047, forma 0.741 %, juez 54.85 %, AUC 0.558
+gradual_subpixel_4: <1 px 0.52 %, 1 a <5 px 21.13 %, distancia 19.40 pp, frenado 0.100, variación de velocidad 0.054, forma 0.739 %, juez 54.85 %, AUC 0.562
+gradual_subpixel_16: <1 px 0.45 %, 1 a <5 px 19.36 %, distancia 17.55 pp, frenado 0.080, variación de velocidad 0.060, forma 0.738 %, juez 54.98 %, AUC 0.565
+gradual_subpixel_64: <1 px 0.45 %, 1 a <5 px 15.95 %, distancia 14.15 pp, frenado 0.072, variación de velocidad 0.064, forma 0.739 %, juez 55.11 %, AUC 0.568
+gradual_subpixel_256: <1 px 0.44 %, 1 a <5 px 13.58 %, distancia 11.77 pp, frenado 0.077, variación de velocidad 0.070, forma 0.739 %, juez 55.24 %, AUC 0.569
+Variante visualizada: gradual_256. Examen formal NO EJECUTADO.

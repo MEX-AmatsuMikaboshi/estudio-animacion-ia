@@ -1,0 +1,58 @@
+{
+  "plano": {
+    "ojo_inicio": [
+      1100,
+      1300,
+      2220
+    ],
+    "ojo_fin": [
+      1100,
+      1300,
+      2220
+    ],
+    "mira": [
+      5,
+      675,
+      -270
+    ],
+    "campo_horizontal_grados": 68,
+    "cuadro": [
+      1920,
+      1080
+    ],
+    "semilla": 31063
+  },
+  "apoyo_en_piso_mm": {
+    "lavadora_frontal": 0.0,
+    "cesta_ropa": 0.0
+  },
+  "separacion_lateral_mm": 145.00000000000003,
+  "margen_minimo_en_cuadro_px": {
+    "lavadora_frontal": 191.7503134206827,
+    "cesta_ropa": 70.66609139181219
+  },
+  "holgura_a_pared_mm": {
+    "lavadora_frontal": 122.5,
+    "cesta_ropa": 515.0
+  },
+  "comparaciones": 54618,
+  "desacuerdos": 0,
+  "guias": {
+    "lavadora_carcasa": 22,
+    "lavadora_puerta": 10,
+    "lavadora_dial": 2,
+    "lavadora_pata_3": 1,
+    "cesta_plastico": 116,
+    "repisa_madera": 5,
+    "soporte_repisa_131": 1,
+    "soporte_repisa_665": 1,
+    "alféizar": 4,
+    "toalla_doblada_0": 8,
+    "toalla_doblada_1": 9,
+    "toalla_doblada_2": 3,
+    "cuarto_muro": 28,
+    "cuarto_piso": 15,
+    "cuarto_ventana": 16,
+    "cuarto_contacto": 12
+  }
+}

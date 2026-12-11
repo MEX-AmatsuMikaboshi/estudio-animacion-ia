@@ -1,0 +1,8 @@
+CPU, validación. 95 trazos de la mano en 60 hexágonos.
+Mínimo 16 → 32 divisiones: 227 → 223.
+Pasos limitados: 140 → 133; alcanzables: 94 → 101.
+Trazos con un mínimo menor: 4. Ejemplo: 1.5207 → 5.5293 px. Pasos cortos del trazo: 11 → 10.
+Puntuaciones de 16 divisiones reproducidas: 814.
+Pruebas de 32 frente a 16: {'menos_pasos_cortos_en_giros': True, 'menos_exceso_en_hexagono': True, 'sin_mas_subpixel': True, 'sin_mas_exceso_fuera_de_giros': True, 'frenado': True, 'forma': True, 'juez_fijo': True, 'giros_mas_cerca_de_personas': True}.
+Malla propuesta para el examen: 32.
+Examen formal NO EJECUTADO. Revisión externa NO EJECUTADA.

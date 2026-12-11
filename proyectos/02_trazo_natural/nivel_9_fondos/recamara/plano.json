@@ -1,0 +1,25 @@
+{
+  "unidad": "mm",
+  "proposito": "Mostrar el volumen de la cama y el apoyo de los muebles en una recámara",
+  "cuadro": [1920, 1080],
+  "ojo_inicio": [1760, 1940, -3280],
+  "ojo_fin": [1340, 2040, -3400],
+  "mira": [20, 825, 585],
+  "campo_horizontal_grados": 59,
+  "dibujos": 32,
+  "dibujos_por_segundo": 12,
+  "semilla": 4350,
+  "pared_z": 1815,
+  "pared_x": -1950,
+  "alto_cuarto": 2540,
+  "muebles": {
+    "cama": [-660, 720],
+    "buro": [458, 1490],
+    "lampara_buro": [424, 1570],
+    "ropero": [1240, 1510],
+    "celular": [509, 1353],
+    "silla": [1605, 610]
+  },
+  "buro_apertura_mm": 78,
+  "ropero_aperturas_grados": [0, 14]
+}

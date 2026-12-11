@@ -1,0 +1,16 @@
+{
+  "nombre": "Silla",
+  "modo": "3d",
+  "semilla": 2531,
+  "camara": {"vuelta": 25, "altura": -5},
+  "piezas": [
+    {"nombre": "asiento", "figura": "caja", "tam": [1.80, 0.19, 1.72], "en": [0, 1.03, 0]},
+    {"nombre": "respaldo", "figura": "caja", "tam": [1.56, 0.57, 0.15], "en": [0, 1.84, 0.65]},
+    {"nombre": "poste_i", "figura": "caja", "tam": [0.17, 0.62, 0.15], "en": [-0.66, 1.22, 0.65]},
+    {"nombre": "poste_d", "figura": "caja", "tam": [0.17, 0.62, 0.15], "en": [0.66, 1.22, 0.65]},
+    {"nombre": "pata_frente_i", "figura": "caja", "tam": [0.22, 1.03, 0.22], "en": [-0.66, 0, -0.66]},
+    {"nombre": "pata_frente_d", "figura": "caja", "tam": [0.22, 1.03, 0.22], "en": [0.66, 0, -0.66]},
+    {"nombre": "pata_atras_i", "figura": "caja", "tam": [0.22, 1.03, 0.22], "en": [-0.66, 0, 0.66]},
+    {"nombre": "pata_atras_d", "figura": "caja", "tam": [0.22, 1.03, 0.22], "en": [0.66, 0, 0.66]}
+  ]
+}

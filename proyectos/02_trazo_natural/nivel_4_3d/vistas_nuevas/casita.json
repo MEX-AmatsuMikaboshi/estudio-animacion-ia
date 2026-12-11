@@ -1,0 +1,30 @@
+{
+  "modo": "3d",
+  "piezas": [
+    {
+      "nombre": "muros",
+      "figura": "caja",
+      "tam": [
+        1.5485,
+        0.8355,
+        0.8129
+      ]
+    },
+    {
+      "nombre": "techo",
+      "figura": "piramide",
+      "sobre": "muros",
+      "tam": [
+        1.6952,
+        0.6576,
+        1.0089
+      ]
+    }
+  ],
+  "semilla": 1818,
+  "camara": {
+    "vuelta": 36.8845,
+    "altura": -3.4968,
+    "distancia": 4.2716
+  }
+}

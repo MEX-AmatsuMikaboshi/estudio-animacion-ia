@@ -1,0 +1,8 @@
+# T11 · Retirar un punto interior en los giros del hexágono
+
+[DECISIÓN DE DISEÑO] Esta comparación usa los mismos 600 dibujos de validación y el juez fijo en CPU. Parte de la malla de 32 divisiones con dos vecinos por lado. Una eliminación solo es posible si los dos pasos que se juntan son consecutivos y pertenecen al mismo tramo marcado como giro, alguno mide de 1 a menos de 5 px con la tolerancia previa y el nuevo paso mide al menos 5 px. Se retira como máximo un punto por trazo. Si hay varias opciones, se elige la que elimina más pasos cortos y, en empate, la de menor distancia del punto retirado al segmento que lo reemplaza. El índice menor resuelve el último empate.
+
+- Reproducir los 219 pasos cortos del giro y las 814 puntuaciones previas. Comprobar que se conservan los extremos, todas las pausas y las posiciones y tiempos de cada punto restante. Los pasos de fuera del giro se conservan. El paso unido hereda la etiqueta de giro.
+- Contar los candidatos, los dibujos y trazos afectados, las franjas junto a 1 y 5 px y la distancia de los puntos retirados a sus segmentos. Medir el frenado, el error de forma y el juez global y en hexágonos. Para el intervalo del 95 %, volver a calcular ambas tasas con sus propios denominadores en cada remuestreo por dibujo.
+- Aplicar frente a dos vecinos y al control 64/16 las [ocho condiciones previas](../prueba_pisos_giros_hexagono/criterio.md). Mantener el examen formal y la revisión externa como NO EJECUTADOS.
+- Abrir una lámina con el mayor recorte de una esquina y una hoja a ciegas de 24 hexágonos. Usar una semilla fija y guardar la clave aparte.

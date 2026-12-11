@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "alcantarilla",
+  "nombre": "Tapa circular de alcantarilla con marco y relieve",
+  "constructor": "ensamble_catalogo",
+  "unidad": "mm",
+  "mm_por_unidad": 178,
+  "semilla": 3109,
+  "parametros": {
+    "abertura": 600,
+    "diametro_marco": 705,
+    "diametro_tapa": 660,
+    "altura_marco": 60,
+    "alto_relieve": 6
+  },
+  "camara": {
+    "giro_inicial": 19,
+    "alturas_hoja": [-22, 14, 64],
+    "dibujos_por_segundo": 12
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "cesta_ropa",
+  "nombre": "Cesta ventilada para ropa",
+  "constructor": "lavanderia",
+  "unidad": "mm",
+  "mm_por_unidad": 170,
+  "semilla": 31061,
+  "parametros": {"ancho": 590, "fondo": 380, "alto": 270, "espesor": 5},
+  "camara": {"giro_inicial": 30, "alturas_hoja": [2, 22, 50], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

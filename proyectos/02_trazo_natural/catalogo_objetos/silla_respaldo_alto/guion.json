@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "silla_respaldo_alto",
+  "nombre": "Silla de comedor rústica de respaldo alto e inclinado",
+  "constructor": "referencias_estudiadas",
+  "unidad": "mm",
+  "mm_por_unidad": 380,
+  "semilla": 9101,
+  "parametros": {
+    "ancho_asiento": 438,
+    "fondo_asiento": 440,
+    "alto_asiento": 450,
+    "grueso_asiento": 34,
+    "alto_total": 1081,
+    "vuelo_asiento": 12,
+    "pata_delantera": 40,
+    "pata_trasera": [
+      42,
+      50
+    ],
+    "adelgaza_patas": 0.85,
+    "adelgaza_postes": 0.8,
+    "abre_atras_pata_trasera": 43,
+    "inclinacion_respaldo_grados": 10,
+    "alto_faldon": 55,
+    "grueso_faldon": 20,
+    "alto_tabla": 119,
+    "grueso_tabla": 22,
+    "centro_riel": 696,
+    "alto_riel": 60,
+    "grueso_riel": 22,
+    "ancho_tablilla": 48,
+    "grueso_tablilla": 18
+  },
+  "camara": {
+    "giro_inicial": 31,
+    "alturas_hoja": [
+      2,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

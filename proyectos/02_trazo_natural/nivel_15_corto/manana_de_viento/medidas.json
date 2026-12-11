@@ -1,0 +1,119 @@
+{
+  "duracion_s": 22.5,
+  "planos": 6,
+  "viento_hacia_derecha_proyeccion_px": [
+    13.448247935039745,
+    56.61537902718334,
+    39.13590313188243,
+    28.020511566218488,
+    64.70817836491358,
+    13.448247935039745
+  ],
+  "altura_base_flor_mm": 0.0,
+  "muestras_apoyo_hoja": 1073,
+  "altura_min_hoja_mm": 0.0,
+  "error_contacto_final_balon_mm": -1.2789769243681803e-13,
+  "comparaciones": 42525930,
+  "desacuerdos": 0,
+  "tomas": [
+    {
+      "plano": "01_parque",
+      "dibujos": 15,
+      "comparaciones": 11083909,
+      "desacuerdos": 0,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "84",
+        "pares_identicos": 42,
+        "croma_min": 128,
+        "croma_max": 128
+      }
+    },
+    {
+      "plano": "02_hoja",
+      "dibujos": 18,
+      "comparaciones": 8526496,
+      "desacuerdos": 0,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "72",
+        "pares_identicos": 36,
+        "croma_min": 128,
+        "croma_max": 128
+      }
+    },
+    {
+      "plano": "03_columpio",
+      "dibujos": 24,
+      "comparaciones": 5577843,
+      "desacuerdos": 0,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "96",
+        "pares_identicos": 48,
+        "croma_min": 128,
+        "croma_max": 128
+      }
+    },
+    {
+      "plano": "04_banca",
+      "dibujos": 18,
+      "comparaciones": 7559862,
+      "desacuerdos": 0,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "84",
+        "pares_identicos": 42,
+        "croma_min": 128,
+        "croma_max": 128
+      }
+    },
+    {
+      "plano": "05_margarita",
+      "dibujos": 24,
+      "comparaciones": 9036766,
+      "desacuerdos": 0,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "108",
+        "pares_identicos": 54,
+        "croma_min": 128,
+        "croma_max": 128
+      }
+    },
+    {
+      "plano": "06_calma",
+      "dibujos": 1,
+      "comparaciones": 741054,
+      "desacuerdos": 0,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "96",
+        "pares_identicos": 48,
+        "croma_min": 128,
+        "croma_max": 128
+      }
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "540",
+    "pares_identicos": 270,
+    "croma_min": 128,
+    "croma_max": 128
+  }
+}

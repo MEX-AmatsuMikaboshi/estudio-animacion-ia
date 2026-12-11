@@ -1,0 +1,1656 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "120",
+    "pares_identicos": 60,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "impacto_s": 0.75,
+  "dibujos_por_segundo": 12,
+  "nombres": [
+    "Lata de metal",
+    "Toalla de algodón",
+    "Tabla encerada",
+    "Vidrio"
+  ],
+  "trazos_estaticos": [
+    79,
+    406,
+    141,
+    93
+  ],
+  "instantes_lamina_s": [
+    1.0,
+    2.0,
+    2.25,
+    2.0833333333333335
+  ],
+  "instantes_tira_s": [
+    0.5833333333333334,
+    1.0,
+    1.5833333333333333,
+    2.4166666666666665,
+    3.5833333333333335
+  ],
+  "resumen": {
+    "metal": {
+      "max_satelites": 8,
+      "altura_max_satelite_px": 137.0275462962963
+    },
+    "toalla": {
+      "trama_final": 235,
+      "oscurecimiento_final_px": 2838.25,
+      "primer_dibujo_sin_gota": 13
+    },
+    "madera": {
+      "fases_s": {
+        "aire": 0.0,
+        "retenida": 0.75,
+        "escurre por la tabla": 1.8333333333333333,
+        "cae del borde": 2.9166666666666665,
+        "fuera del cuadro": 3.75
+      },
+      "desplazamiento_visible_en_tabla_px": 264.1402376314032
+    },
+    "vidrio": {
+      "largo_final_px": 188.91126859405048
+    }
+  },
+  "dibujos": [
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 0.0
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 28.5
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 0,
+        "gota_visible": false,
+        "oscurecimiento_px": 135.5
+      },
+      {
+        "fase": "aire",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": null
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 12.0
+      },
+      {
+        "trama": 6,
+        "gota_visible": true,
+        "oscurecimiento_px": 193.5
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": [
+          414.0,
+          129.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            340.3958333333333,
+            192.5797260802469
+          ]
+        ],
+        "radio_huella_px": 28.847006997274008
+      },
+      {
+        "trama": 17,
+        "gota_visible": true,
+        "oscurecimiento_px": 241.0
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 0.0,
+        "cabeza": [
+          414.0,
+          129.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            314.3541666666667,
+            163.00796682098766
+          ],
+          [
+            342.0738888888889,
+            153.09896797839508
+          ],
+          [
+            356.55805555555554,
+            177.37488040123458
+          ],
+          [
+            381.6138888888889,
+            179.6842592592593
+          ],
+          [
+            405.55555555555554,
+            162.3256790123457
+          ],
+          [
+            430.2158333333333,
+            161.1286651234568
+          ],
+          [
+            435.43277777777774,
+            178.85212962962964
+          ],
+          [
+            466.3122222222222,
+            189.8320987654321
+          ]
+        ],
+        "radio_huella_px": 41.85858636257234
+      },
+      {
+        "trama": 31,
+        "gota_visible": true,
+        "oscurecimiento_px": 413.5
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 0.6750638244928432,
+        "cabeza": [
+          414.34201759255814,
+          129.5820095581531
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            288.3125,
+            145.49253472222222
+          ],
+          [
+            321.935,
+            110.64140625
+          ],
+          [
+            343.7108333333333,
+            160.06392361111114
+          ],
+          [
+            375.5375,
+            116.51875000000003
+          ],
+          [
+            409.8958333333333,
+            131.9504861111111
+          ],
+          [
+            443.7575,
+            122.22048611111109
+          ],
+          [
+            454.00916666666666,
+            147.89437500000003
+          ],
+          [
+            492.52750000000003,
+            175.571875
+          ]
+        ],
+        "radio_huella_px": 51.90792020607653
+      },
+      {
+        "trama": 46,
+        "gota_visible": true,
+        "oscurecimiento_px": 569.25
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 4.804022690100018,
+        "cabeza": [
+          416.4037287740183,
+          133.15929136045506
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            262.27083333333337,
+            140.03342978395062
+          ],
+          [
+            301.79611111111114,
+            89.64410686728395
+          ],
+          [
+            330.86361111111114,
+            156.7383063271605
+          ],
+          [
+            369.4611111111111,
+            77.94814814814819
+          ],
+          [
+            414.2361111111111,
+            117.73077160493828
+          ],
+          [
+            457.2991666666667,
+            107.4249614197531
+          ],
+          [
+            472.5855555555555,
+            129.23407407407407
+          ],
+          [
+            518.7427777777777,
+            172.64459876543208
+          ]
+        ],
+        "radio_huella_px": 59.669400028236694
+      },
+      {
+        "trama": 62,
+        "gota_visible": false,
+        "oscurecimiento_px": 756.0
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 9.413138762632542,
+        "cabeza": [
+          418.5335209569653,
+          137.2459139787567
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            236.22916666666666,
+            146.63065200617285
+          ],
+          [
+            281.65722222222223,
+            90.10706983024691
+          ],
+          [
+            318.01638888888886,
+            167.39802854938273
+          ],
+          [
+            363.3847222222222,
+            63.97245370370371
+          ],
+          [
+            418.5763888888889,
+            119.66653549382717
+          ],
+          [
+            470.84083333333336,
+            116.74209104938275
+          ],
+          [
+            491.16194444444443,
+            122.87122685185184
+          ],
+          [
+            544.9580555555556,
+            181.05027006172838
+          ]
+        ],
+        "radio_huella_px": 65.66388383859777
+      },
+      {
+        "trama": 78,
+        "gota_visible": false,
+        "oscurecimiento_px": 958.75
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 14.187061214049566,
+        "cabeza": [
+          420.3554756472006,
+          141.65573876130836
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            210.1875,
+            165.28420138888887
+          ],
+          [
+            261.5183333333333,
+            112.03029513888887
+          ],
+          [
+            305.1691666666667,
+            192.04309027777776
+          ],
+          [
+            357.30833333333334,
+            74.59166666666665
+          ],
+          [
+            422.9166666666667,
+            137.7577777777778
+          ],
+          [
+            484.3825,
+            150.17187500000003
+          ],
+          [
+            509.73833333333334,
+            128.8058333333333
+          ],
+          [
+            571.1733333333334,
+            200.7888888888889
+          ]
+        ],
+        "radio_huella_px": 70.29364993682101
+      },
+      {
+        "trama": 86,
+        "gota_visible": false,
+        "oscurecimiento_px": 1063.5
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 19.011907480990573,
+        "cabeza": [
+          421.5861586542925,
+          146.31621562008303
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [
+          [
+            241.37944444444443,
+            155.41378279320986
+          ],
+          [
+            351.2319444444444,
+            109.80578703703702
+          ],
+          [
+            427.25694444444446,
+            172.0044984567901
+          ],
+          [
+            497.9241666666667,
+            207.7143132716049
+          ],
+          [
+            528.3147222222221,
+            147.03789351851853
+          ]
+        ],
+        "radio_huella_px": 73.86939303703738
+      },
+      {
+        "trama": 102,
+        "gota_visible": false,
+        "oscurecimiento_px": 1264.0
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 23.91130820179321,
+        "cabeza": [
+          422.0762922577551,
+          151.18593241833725
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 76.63107439360782
+      },
+      {
+        "trama": 116,
+        "gota_visible": false,
+        "oscurecimiento_px": 1435.5
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 28.970269033851398,
+        "cabeza": [
+          421.8651429503581,
+          156.237438783954
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 78.76402514020009
+      },
+      {
+        "trama": 129,
+        "gota_visible": false,
+        "oscurecimiento_px": 1583.5
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 34.22816229446923,
+        "cabeza": [
+          421.1878635820943,
+          161.45093328544496
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 80.41138350635075
+      },
+      {
+        "trama": 139,
+        "gota_visible": false,
+        "oscurecimiento_px": 1694.0
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 39.64403974676474,
+        "cabeza": [
+          420.41539022056514,
+          166.81132289657918
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 81.68370054923709
+      },
+      {
+        "trama": 152,
+        "gota_visible": false,
+        "oscurecimiento_px": 1850.0
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 45.16200372586013,
+        "cabeza": [
+          419.9340568817722,
+          172.30664648580054
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 82.66635902287672
+      },
+      {
+        "trama": 163,
+        "gota_visible": false,
+        "oscurecimiento_px": 1968.75
+      },
+      {
+        "fase": "retenida",
+        "centro": [
+          429.5668,
+          230.9916
+        ]
+      },
+      {
+        "largo_rastro_px": 50.78555672587028,
+        "cabeza": [
+          420.0011467975877,
+          177.9271453867244
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 83.42530325082261
+      },
+      {
+        "trama": 174,
+        "gota_visible": false,
+        "oscurecimiento_px": 2075.25
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          434.2230843269571,
+          232.30031689293966
+        ]
+      },
+      {
+        "largo_rastro_px": 56.55925895093294,
+        "cabeza": [
+          420.6326097791935,
+          183.6646762893602
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 84.01146452310977
+      },
+      {
+        "trama": 179,
+        "gota_visible": false,
+        "oscurecimiento_px": 2145.0
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          443.2984749497942,
+          233.97089135861864
+        ]
+      },
+      {
+        "largo_rastro_px": 62.48291078841187,
+        "cabeza": [
+          421.5783336272737,
+          189.51232031254895
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 184,
+        "gota_visible": false,
+        "oscurecimiento_px": 2200.5
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          455.5581073953792,
+          235.843532050948
+        ]
+      },
+      {
+        "largo_rastro_px": 68.49374908859463,
+        "cabeza": [
+          422.41312651566693,
+          195.46411164362956
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 190,
+        "gota_visible": false,
+        "oscurecimiento_px": 2274.75
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          470.49971608811626,
+          237.83239291970733
+        ]
+      },
+      {
+        "largo_rastro_px": 74.55551582103135,
+        "cabeza": [
+          422.72393011483535,
+          201.51484270790354
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 193,
+        "gota_visible": false,
+        "oscurecimiento_px": 2313.75
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          487.8127227026462,
+          239.87719987005306
+        ]
+      },
+      {
+        "largo_rastro_px": 80.71663508369514,
+        "cabeza": [
+          422.3238532196432,
+          207.65992031810828
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 199,
+        "gota_visible": false,
+        "oscurecimiento_px": 2388.75
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          507.2780025465643,
+          241.9355327202909
+        ]
+      },
+      {
+        "largo_rastro_px": 87.02113032627999,
+        "cabeza": [
+          421.3958365469203,
+          213.89525693256414
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 204,
+        "gota_visible": false,
+        "oscurecimiento_px": 2435.5
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          528.7308824086126,
+          243.98047833039496
+        ]
+      },
+      {
+        "largo_rastro_px": 93.40946978729616,
+        "cabeza": [
+          420.482799030377,
+          220.21718678198488
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 210,
+        "gota_visible": false,
+        "oscurecimiento_px": 2499.25
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          552.043784008598,
+          245.99952784494877
+        ]
+      },
+      {
+        "largo_rastro_px": 99.82454636422626,
+        "cabeza": [
+          420.29995814627483,
+          226.6224000420297
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 214,
+        "gota_visible": false,
+        "oscurecimiento_px": 2556.0
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          577.1168190353385,
+          247.99360278132724
+        ]
+      },
+      {
+        "largo_rastro_px": 106.42032567982884,
+        "cabeza": [
+          421.4287309928045,
+          233.10789037774117
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 214,
+        "gota_visible": false,
+        "oscurecimiento_px": 2556.0
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          603.8720835989039,
+          249.97582505635944
+        ]
+      },
+      {
+        "largo_rastro_px": 113.48574252667242,
+        "cabeza": [
+          424.0221066617146,
+          239.67091258002677
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 218,
+        "gota_visible": false,
+        "oscurecimiento_px": 2598.5
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          632.2497996567624,
+          251.96990425931756
+        ]
+      },
+      {
+        "largo_rastro_px": 121.06085931769073,
+        "cabeza": [
+          427.6686264183614,
+          246.30894794330334
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 223,
+        "gota_visible": false,
+        "oscurecimiento_px": 2672.25
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          662.2053944557128,
+          254.00813452728784
+        ]
+      },
+      {
+        "largo_rastro_px": 128.79146914132696,
+        "cabeza": [
+          431.50592425466493,
+          253.01967566735237
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 223,
+        "gota_visible": false,
+        "oscurecimiento_px": 2672.25
+      },
+      {
+        "fase": "escurre por la tabla",
+        "centro": [
+          693.7070376314032,
+          256.12905950522253
+        ]
+      },
+      {
+        "largo_rastro_px": 136.23565482154032,
+        "cabeza": [
+          434.56084443453966,
+          259.80094900825503
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 225,
+        "gota_visible": false,
+        "oscurecimiento_px": 2697.5
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          717.52,
+          259.6572444444444
+        ]
+      },
+      {
+        "largo_rastro_px": 143.28604406054203,
+        "cabeza": [
+          436.17244641047967,
+          266.65077521706223
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 227,
+        "gota_visible": false,
+        "oscurecimiento_px": 2731.25
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          722.27,
+          264.6053
+        ]
+      },
+      {
+        "largo_rastro_px": 150.21290512243962,
+        "cabeza": [
+          436.29180201941216,
+          273.56729853151967
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 230,
+        "gota_visible": false,
+        "oscurecimiento_px": 2763.75
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          727.02,
+          272.2339111111111
+        ]
+      },
+      {
+        "largo_rastro_px": 157.24073326740532,
+        "cabeza": [
+          435.49308516182737,
+          280.5487856524335
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 231,
+        "gota_visible": false,
+        "oscurecimiento_px": 2779.25
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          731.77,
+          282.54307777777774
+        ]
+      },
+      {
+        "largo_rastro_px": 164.33411610583275,
+        "cabeza": [
+          434.6681366348841,
+          287.59361325993245
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 232,
+        "gota_visible": false,
+        "oscurecimiento_px": 2807.75
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          736.52,
+          295.53279999999995
+        ]
+      },
+      {
+        "largo_rastro_px": 171.4458044338124,
+        "cabeza": [
+          434.54826412928406,
+          294.70025721805195
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 232,
+        "gota_visible": false,
+        "oscurecimiento_px": 2798.0
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          741.27,
+          311.20307777777776
+        ]
+      },
+      {
+        "largo_rastro_px": 178.65535106326539,
+        "cabeza": [
+          435.30850106402977,
+          301.8672831870716
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 232,
+        "gota_visible": false,
+        "oscurecimiento_px": 2798.75
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          746.02,
+          329.553911111111
+        ]
+      },
+      {
+        "largo_rastro_px": 185.97614417946826,
+        "cabeza": [
+          436.4867791886448,
+          309.0933384177555
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 232,
+        "gota_visible": false,
+        "oscurecimiento_px": 2798.75
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          750.77,
+          350.58529999999996
+        ]
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 232,
+        "gota_visible": false,
+        "oscurecimiento_px": 2798.75
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          755.52,
+          374.29724444444446
+        ]
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 232,
+        "gota_visible": false,
+        "oscurecimiento_px": 2798.75
+      },
+      {
+        "fase": "cae del borde",
+        "centro": [
+          760.27,
+          400.68974444444433
+        ]
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 233,
+        "gota_visible": false,
+        "oscurecimiento_px": 2810.75
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2823.75
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 234,
+        "gota_visible": false,
+        "oscurecimiento_px": 2822.5
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 235,
+        "gota_visible": false,
+        "oscurecimiento_px": 2838.25
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 235,
+        "gota_visible": false,
+        "oscurecimiento_px": 2838.25
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 235,
+        "gota_visible": false,
+        "oscurecimiento_px": 2838.25
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ],
+    [
+      {
+        "satelites": [],
+        "radio_huella_px": 0.0
+      },
+      {
+        "trama": 235,
+        "gota_visible": false,
+        "oscurecimiento_px": 2838.25
+      },
+      {
+        "fase": "fuera del cuadro",
+        "centro": null
+      },
+      {
+        "largo_rastro_px": 188.91126859405048,
+        "cabeza": [
+          436.8962895044419,
+          312.0
+        ]
+      }
+    ]
+  ]
+}

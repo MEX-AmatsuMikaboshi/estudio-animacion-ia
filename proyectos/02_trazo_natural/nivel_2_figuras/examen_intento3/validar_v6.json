@@ -1,0 +1,29 @@
+{
+ "personas_validacion": {
+  "giro_mediano_rad": 0.084,
+  "quieto_al_final": 0.312,
+  "duracion_mediana_ms": 1542.5,
+  "naturalidad": 93.8,
+  "juez_las_llama_persona": 0.838
+ },
+ "v5": {
+  "giro_mediano_rad": 0.121,
+  "quieto_al_final": 0.167,
+  "duracion_mediana_ms": 1387.0,
+  "naturalidad": 88.2,
+  "forma_error_medio_pct": 1.24,
+  "trazos_error_mas_10pct": 8,
+  "juez_t07_la_llama_mano": 0.632,
+  "paso": 55487
+ },
+ "v6": {
+  "giro_mediano_rad": 0.119,
+  "quieto_al_final": 0.142,
+  "duracion_mediana_ms": 1243.0,
+  "naturalidad": 85.1,
+  "forma_error_medio_pct": 0.79,
+  "trazos_error_mas_10pct": 2,
+  "juez_t07_la_llama_mano": 0.636,
+  "paso": 63615
+ }
+}

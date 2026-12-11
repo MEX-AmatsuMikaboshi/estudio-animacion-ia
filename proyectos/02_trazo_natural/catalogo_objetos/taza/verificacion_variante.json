@@ -1,0 +1,137 @@
+{
+  "estado": "APROBADA",
+  "alto_mm": [
+    72.0,
+    78.0
+  ],
+  "ancho_incluido_asa_mm": [
+    120.96000000000001,
+    124.96000000000001
+  ],
+  "pixeles_distintos": 22287,
+  "original": {
+    "muestras": 4839,
+    "desacuerdos": 0,
+    "fondo_centro_visible": true,
+    "asa_visible": true,
+    "guias": {
+      "base": {
+        "muestras": 936,
+        "visibles": 383,
+        "fragmentos": 1
+      },
+      "borde_exterior": {
+        "muestras": 1125,
+        "visibles": 1125,
+        "fragmentos": 1
+      },
+      "borde_interior": {
+        "muestras": 980,
+        "visibles": 980,
+        "fragmentos": 1
+      },
+      "fondo": {
+        "muestras": 862,
+        "visibles": 356,
+        "fragmentos": 1
+      },
+      "lado_1": {
+        "muestras": 130,
+        "visibles": 83,
+        "fragmentos": 2
+      },
+      "lado_2": {
+        "muestras": 131,
+        "visibles": 131,
+        "fragmentos": 1
+      },
+      "asa_1_1": {
+        "muestras": 377,
+        "visibles": 361,
+        "fragmentos": 1
+      },
+      "asa_2_1": {
+        "muestras": 297,
+        "visibles": 252,
+        "fragmentos": 2
+      }
+    },
+    "trazos": 60,
+    "por_la_mano": 60,
+    "fuera_de_guia_por_vuelta": [
+      2,
+      0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 158.3,
+    "cortos_intentados": 0,
+    "cortos_rescatados": 0,
+    "arcos_intentados": 0,
+    "arcos_rescatados": 0,
+    "forma_media_pct": 0.204,
+    "forma_p95_pct": 0.542,
+    "pixeles_recortados_3x": 413
+  },
+  "variante": {
+    "muestras": 4679,
+    "desacuerdos": 0,
+    "fondo_centro_visible": true,
+    "asa_visible": true,
+    "guias": {
+      "base": {
+        "muestras": 902,
+        "visibles": 368,
+        "fragmentos": 1
+      },
+      "borde_exterior": {
+        "muestras": 1080,
+        "visibles": 1080,
+        "fragmentos": 1
+      },
+      "borde_interior": {
+        "muestras": 932,
+        "visibles": 932,
+        "fragmentos": 1
+      },
+      "fondo": {
+        "muestras": 799,
+        "visibles": 307,
+        "fragmentos": 1
+      },
+      "lado_1": {
+        "muestras": 135,
+        "visibles": 92,
+        "fragmentos": 2
+      },
+      "lado_2": {
+        "muestras": 137,
+        "visibles": 137,
+        "fragmentos": 1
+      },
+      "asa_1_1": {
+        "muestras": 383,
+        "visibles": 369,
+        "fragmentos": 1
+      },
+      "asa_2_1": {
+        "muestras": 310,
+        "visibles": 267,
+        "fragmentos": 2
+      }
+    },
+    "trazos": 56,
+    "por_la_mano": 56,
+    "fuera_de_guia_por_vuelta": [
+      0
+    ],
+    "de_un_toque": 0,
+    "escala_mano_px": 155.6,
+    "cortos_intentados": 0,
+    "cortos_rescatados": 0,
+    "arcos_intentados": 0,
+    "arcos_rescatados": 0,
+    "forma_media_pct": 0.207,
+    "forma_p95_pct": 0.593,
+    "pixeles_recortados_3x": 314
+  }
+}

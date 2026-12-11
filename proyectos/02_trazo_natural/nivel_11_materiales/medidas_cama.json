@@ -1,0 +1,101 @@
+{
+  "tela": {
+    "pasos": 216,
+    "dt_s": 0.011111111111111112,
+    "nodos": 1122,
+    "flexion": 0.12,
+    "margen_nodos_mm": 4.8,
+    "cambio_maximo_ultimo_paso_mm": 0.07611399912075031,
+    "correccion_maxima_de_pose_mm": 87.88956797422036,
+    "suavizado_del_desplazamiento_en_celdas": 1.2,
+    "fraccion_de_guia_horizontal": 0.35,
+    "cruces_propios": {
+      "pares_candidatos": 14151,
+      "pares_con_cruce": 0,
+      "indices": []
+    },
+    "estiramiento_p95_pct": 12.797879115094027,
+    "estiramiento_maximo_pct": 22.000000000000064,
+    "triangulos": 2112,
+    "contactos": {
+      "cama_colchon_blando": {
+        "triangulos_interiores": 0,
+        "candidatos": 318,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 1.199999999999818
+      },
+      "cama_base": {
+        "triangulos_interiores": 0,
+        "candidatos": 170,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 1.199999999999818
+      },
+      "cama_cabecera": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 414.08877965331783
+      },
+      "cama_pata_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 83.8539845629258
+      },
+      "cama_pata_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 85.19958131928888
+      },
+      "cama_pata_3": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 554.9167412073081
+      },
+      "cama_pata_4": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 386.05557333198215
+      },
+      "cama_almohada_blanda_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 2,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 40.118838899726995
+      },
+      "cama_almohada_blanda_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 22,
+        "muestras": 95040,
+        "holgura_muestreada_mm": 1.1999999999999886
+      }
+    },
+    "caida_bajo_superficie_mm": 358.01746503384044,
+    "caida_pie_mm": 358.01746503384044,
+    "caida_laterales_mm": [
+      355.35334257649595,
+      358.01746503384044
+    ]
+  },
+  "almohadas": [
+    {
+      "alto_mm": 91.98000000000005,
+      "holgura_cabecera_mm": 1.1368683772161603e-13,
+      "holgura_colchon_mm": 0.0,
+      "volumen_envolvente_l": 18.340407884033684
+    },
+    {
+      "alto_mm": 100.79999999999994,
+      "holgura_cabecera_mm": 1.1368683772161603e-13,
+      "holgura_colchon_mm": 0.0,
+      "volumen_envolvente_l": 20.08471349268401
+    }
+  ],
+  "colchon": {
+    "abombamiento_lateral_mm": 9.999999999999886,
+    "apoyo_mm": 0.0
+  }
+}

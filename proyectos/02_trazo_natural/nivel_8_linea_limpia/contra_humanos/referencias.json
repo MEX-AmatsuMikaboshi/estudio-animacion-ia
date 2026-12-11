@@ -1,0 +1,2366 @@
+{
+  "medidas": {
+    "Professional1/house": {
+      "variacion": [
+        0.21243901667816442,
+        0.14464296303155835,
+        0.10658692216113667,
+        0.10606729619326205,
+        0.19946950568985874,
+        0.29648172840377274,
+        0.18616239387244599,
+        0.28181011483402235,
+        0.11903785432202467,
+        0.17701377104757407,
+        0.2879115337529035,
+        0.43793967758669167,
+        0.18545812525384978,
+        0.14698655537965313,
+        0.2892215415382272,
+        0.32151099619756063,
+        0.1334841751838718,
+        0.17413048145492177,
+        0.5496148426562436,
+        0.42033818236851916,
+        0.7585381626652145,
+        0.33782211234342163,
+        0.08600088352621907
+      ],
+      "entrada": [
+        0.8483417760381382,
+        0.9451617843076773,
+        0.8710289725354279,
+        0.8741440082897386,
+        1.032988839959406,
+        0.9933686210807209,
+        0.9023189163509522,
+        0.7785141478469971,
+        1.0364412584134879,
+        0.931008949895797,
+        0.7413127509476843,
+        0.42138324098422136,
+        0.7240374132239068,
+        1.0416146623070386,
+        0.7780488045640495,
+        0.7440611264776318,
+        0.5419181214379392,
+        0.8943430533017357,
+        0.9451867567685928
+      ],
+      "salida": [
+        1.1506083583532487,
+        0.9583064693811422,
+        0.9937666242256873,
+        1.0502352349733322,
+        0.936231784384806,
+        0.9124840815324631,
+        1.099627827604227,
+        1.3780120679247023,
+        1.0940511953202396,
+        0.2040440499417932,
+        0.6566966388360859,
+        0.9960134251394168,
+        0.15219936452405367,
+        0.9899713210524064,
+        1.0091999659068123,
+        1.0696917853560188,
+        0.6960925432443164,
+        0.9800458170391947
+      ],
+      "uniones": 4,
+      "huecos": 3,
+      "ambos_cortos": 1,
+      "solapes": 3,
+      "distancia_extremos": [
+        0.009515379799127706,
+        0.009317927692881117,
+        0.0072410498239775635,
+        0.010436748384256974
+      ],
+      "densidad": [
+        [
+          0.706625380219494,
+          0.547367772294788,
+          0.7933908475278298
+        ],
+        [
+          0.7588840600717441,
+          1.1398064826493233,
+          1.4986532407899797
+        ],
+        [
+          0.7090684926940494,
+          0.5865857510898873,
+          0.6082244629483538
+        ]
+      ],
+      "longitud_relativa": 7.34860649028545,
+      "profundidad": null,
+      "autor": "Professional1",
+      "objeto": "house",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional1/house/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional1/house/view1_presentation_opaque.png"
+    },
+    "Professional1/mouse": {
+      "variacion": [
+        0.056074920321410524,
+        0.09738722711777599,
+        0.060817368935303394,
+        0.06675354641566167,
+        0.01596921352388041,
+        0.21771112038673437,
+        0.42207001655876586,
+        0.13278298741039843,
+        0.38096584247227555,
+        0.44115278704647415
+      ],
+      "entrada": [
+        0.8643631162175773,
+        0.9055071984025561,
+        0.9203046425944699,
+        0.9404673268849558,
+        0.9691209354479482,
+        1.0274315736212967,
+        1.101422327407259,
+        1.0398958229918078
+      ],
+      "salida": [
+        1.1138225073847492,
+        0.9925960121247326,
+        0.9974625154667442,
+        0.9463286760874698,
+        0.869108859718593
+      ],
+      "uniones": 0,
+      "huecos": 0,
+      "ambos_cortos": 0,
+      "solapes": 0,
+      "distancia_extremos": [],
+      "densidad": [
+        [
+          0.535682579614828,
+          0.9456384515284482,
+          0.5734523346209247
+        ],
+        [
+          0.5834104851061843,
+          0.49452808033126583,
+          0.1976073470190999
+        ],
+        [
+          0.983179872734906,
+          0.4011399459668153,
+          0.42448859024865365
+        ]
+      ],
+      "longitud_relativa": 5.1391276871711264,
+      "profundidad": null,
+      "autor": "Professional1",
+      "objeto": "mouse",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional1/mouse/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional1/mouse/view1_presentation_opaque.png"
+    },
+    "Professional1/shampoo_bottle": {
+      "variacion": [
+        0.07582944221446648,
+        0.22122267571170923,
+        0.18553032865801763,
+        0.13149352336835982,
+        0.02431772203679027,
+        0.09339359177556479,
+        0.26187929841288915,
+        0.21912773419333478,
+        0.03507960855533934,
+        0.18799850014014133,
+        0.1873050359504492,
+        0.21546592223525815,
+        0.3903424622439199,
+        0.2622743438868156,
+        0.4742133471572587,
+        0.32240004411864887,
+        0.06839281653252521
+      ],
+      "entrada": [
+        0.7431942862364205,
+        0.7022012371520042,
+        0.7812075710666385,
+        0.7974189486209124,
+        1.3765245393579326,
+        0.7898301132417292,
+        0.7419023593123649,
+        0.7747256759891281,
+        0.7429372195371517,
+        0.6251826416760745
+      ],
+      "salida": [
+        0.9561715263005145,
+        0.610969727570265,
+        0.8300856293134007,
+        1.0681513172708208,
+        1.0075654006086452,
+        0.4274138856926192,
+        0.2817790824335601,
+        0.2046693087635065
+      ],
+      "uniones": 2,
+      "huecos": 2,
+      "ambos_cortos": 0,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.009874397649675614,
+        0.014266299974627073
+      ],
+      "densidad": [
+        [
+          1.2007175204494611,
+          0.764581218804951,
+          0.9746550427024574
+        ],
+        [
+          1.22276644920011,
+          0.0,
+          0.7310680096560327
+        ],
+        [
+          0.8435348004714434,
+          0.2367258103225415,
+          0.593183077129907
+        ]
+      ],
+      "longitud_relativa": 6.567231928736905,
+      "profundidad": null,
+      "autor": "Professional1",
+      "objeto": "shampoo_bottle",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional1/shampoo_bottle/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional1/shampoo_bottle/view1_presentation_opaque.png"
+    },
+    "Professional1/tubes": {
+      "variacion": [
+        0.17986414187782876,
+        0.13129252607161596,
+        0.06795592223695934,
+        0.053736356366607826,
+        0.048820994960500436,
+        0.260254856191218,
+        0.23566067326475637,
+        0.16688265217382892,
+        0.11868126505040923,
+        0.2798561916745016,
+        0.4062457457599037,
+        0.19356600649027833,
+        0.07459181827308607,
+        0.31371227283805103
+      ],
+      "entrada": [
+        1.1145459958684962,
+        0.9129115003853973,
+        0.7320899587004015,
+        0.899446704895469
+      ],
+      "salida": [
+        1.0051194735577125,
+        0.9991845403628055,
+        1.0099806644497422,
+        1.240286621599444,
+        0.9945267635593025,
+        1.0155431512071313,
+        0.7897491638288743,
+        0.9252321564273919,
+        0.372659782983228,
+        0.39559657867192216
+      ],
+      "uniones": 0,
+      "huecos": 0,
+      "ambos_cortos": 0,
+      "solapes": 0,
+      "distancia_extremos": [],
+      "densidad": [
+        [
+          0.9273752656402362,
+          1.0916775968827077,
+          1.1809161957098393
+        ],
+        [
+          1.7108372968439203,
+          1.4406908334962591,
+          0.7112134781874471
+        ],
+        [
+          1.1745186275915054,
+          0.8053466434854595,
+          0.1795515565068874
+        ]
+      ],
+      "longitud_relativa": 9.22212749434426,
+      "profundidad": {
+        "cerca": {
+          "largo": 1755.5927818909202,
+          "detalle": 323.96487754093766,
+          "fraccion": 0.1845330425612712
+        },
+        "lejos": {
+          "largo": 991.9263937969312,
+          "detalle": 185.71177803742165,
+          "fraccion": 0.1872233456018319
+        },
+        "lejos_sobre_cerca": 1.0145789773106213
+      },
+      "autor": "Professional1",
+      "objeto": "tubes",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          206,
+          403
+        ],
+        [
+          452,
+          324
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 612.2747560898542,
+          "conservado": 86.89716600191315,
+          "omitido": 0.8580748836407024
+        },
+        "lejos": {
+          "disponible": 3204.7947292865765,
+          "conservado": 541.7871544788081,
+          "omitido": 0.8309448185471099
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional1/tubes/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional1/tubes/view1_presentation_opaque.png"
+    },
+    "Professional1/waffle_iron": {
+      "variacion": [
+        0.16671145280767974,
+        0.058528416171414896,
+        0.08864342197486322,
+        0.2189200397490867,
+        0.12289785469947768,
+        0.09046574301261047,
+        0.19649687805568314,
+        0.21226869495040568,
+        0.1061226499393465,
+        0.31418055122414973,
+        0.3321052870277528,
+        0.49542994644495864,
+        0.3757044170291144,
+        0.38727201878105877,
+        0.14749529038847226,
+        0.4241987916299537,
+        0.26929981483051624,
+        0.07109125667423599,
+        0.24179461901988644,
+        0.3502353655297067,
+        0.379206779285279,
+        0.27462274806626935,
+        0.381120455277881,
+        0.13218662526150432,
+        1.145470446015809,
+        0.2056946223875507,
+        0.48770091204680643,
+        0.4365384116182237
+      ],
+      "entrada": [
+        0.9383026196592047,
+        0.8735921948682374,
+        0.9245108233693355,
+        1.1886580011716124,
+        0.6499683204566802,
+        1.0912163753953938,
+        0.8883586391631999,
+        0.790635322003071,
+        0.5699140637323038,
+        0.8188951985093142,
+        0.17858578284382626
+      ],
+      "salida": [
+        1.0755630930746194,
+        0.9854394531345535,
+        1.0006946778230394,
+        1.0405080440841168,
+        0.504644578062366,
+        1.0994892662847797,
+        0.24701055463995236,
+        0.09803765198741685,
+        0.17339315479480732,
+        0.8489297093881588,
+        0.9181044242073872,
+        0.3372761396967459,
+        0.8423288124205293,
+        1.0060753608654873,
+        2.413476719812716
+      ],
+      "uniones": 4,
+      "huecos": 3,
+      "ambos_cortos": 1,
+      "solapes": 3,
+      "distancia_extremos": [
+        0.002527288718474961,
+        0.007795067944522847,
+        0.01105859170190198,
+        0.015502655619599504
+      ],
+      "densidad": [
+        [
+          0.2980507718303755,
+          2.0269435911984646,
+          1.3710751671337875
+        ],
+        [
+          1.8547716225119837,
+          1.1251187240747302,
+          1.4037894712167602
+        ],
+        [
+          1.0653094495923423,
+          1.6131067915537523,
+          0.7349652176982224
+        ]
+      ],
+      "longitud_relativa": 11.493130806810418,
+      "profundidad": null,
+      "autor": "Professional1",
+      "objeto": "waffle_iron",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional1/waffle_iron/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional1/waffle_iron/view1_presentation_opaque.png"
+    },
+    "Professional2/house": {
+      "variacion": [
+        0.19217075366193054,
+        0.33107989975955565,
+        0.020973754516315994
+      ],
+      "entrada": [],
+      "salida": [
+        0.904288166268337
+      ],
+      "uniones": 7,
+      "huecos": 7,
+      "ambos_cortos": 2,
+      "solapes": 4,
+      "distancia_extremos": [
+        0.0037616598969434124,
+        0.004384497931113965,
+        0.004076726164024968,
+        0.005172858951259351,
+        0.007393604305377435,
+        0.007077973226142783,
+        0.008280136669293241
+      ],
+      "densidad": [
+        [
+          1.6460168618240154,
+          1.5060702461723479,
+          0.0
+        ],
+        [
+          1.7759459069528838,
+          0.7720206872902046,
+          1.7969136316646395
+        ],
+        [
+          1.3233705965976932,
+          0.8169649549458105,
+          0.820769163521752
+        ]
+      ],
+      "longitud_relativa": 10.458072048969349,
+      "profundidad": null,
+      "autor": "Professional2",
+      "objeto": "house",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional2/house/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional2/house/view1_presentation_opaque.png"
+    },
+    "Professional2/mouse": {
+      "variacion": [
+        0.16995791311373337,
+        0.07455378690454623,
+        0.1575903379358912,
+        0.07557849325542357,
+        0.12525223732848315
+      ],
+      "entrada": [
+        0.5036489466555439
+      ],
+      "salida": [
+        0.3843708304047455,
+        1.037797704987054
+      ],
+      "uniones": 2,
+      "huecos": 1,
+      "ambos_cortos": 0,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.001088146580590087,
+        0.007420538822503476
+      ],
+      "densidad": [
+        [
+          0.40548178937160567,
+          2.1766426873098035,
+          2.2698477452466843
+        ],
+        [
+          0.5677623132714479,
+          0.4926028925617887,
+          1.8811344564080343
+        ],
+        [
+          0.5402291016621495,
+          0.7033827681289334,
+          1.9083412125774604
+        ]
+      ],
+      "longitud_relativa": 10.945424966537908,
+      "profundidad": null,
+      "autor": "Professional2",
+      "objeto": "mouse",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional2/mouse/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional2/mouse/view1_presentation_opaque.png"
+    },
+    "Professional2/shampoo_bottle": {
+      "variacion": [
+        0.0422768508648002,
+        0.11885428988484914,
+        0.06962560212350422,
+        0.08928158981679715
+      ],
+      "entrada": [
+        0.7549044646146544
+      ],
+      "salida": [
+        0.9282535518558315
+      ],
+      "uniones": 2,
+      "huecos": 1,
+      "ambos_cortos": 0,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.005840156692152086,
+        0.01379649344066192
+      ],
+      "densidad": [
+        [
+          1.4691029941591218,
+          0.6326153863970585,
+          1.3065182346480424
+        ],
+        [
+          1.1013937548635908,
+          0.18265900576005478,
+          1.1632566555563384
+        ],
+        [
+          0.8083203509669257,
+          0.758965537920767,
+          1.2113212931719883
+        ]
+      ],
+      "longitud_relativa": 8.634153213443888,
+      "profundidad": null,
+      "autor": "Professional2",
+      "objeto": "shampoo_bottle",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional2/shampoo_bottle/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional2/shampoo_bottle/view1_presentation_opaque.png"
+    },
+    "Professional2/tubes": {
+      "variacion": [
+        0.18967970867873746,
+        0.07916795108325586,
+        0.07353556481443356,
+        0.3428026157283356,
+        0.09978075014099702,
+        0.24236750239949326,
+        0.05434911688724519,
+        0.23142253217703906,
+        0.06499686280847423,
+        0.3296026185561698,
+        0.33540847956204217
+      ],
+      "entrada": [
+        0.7571743561068254,
+        1.121840161131443,
+        0.798960844162159
+      ],
+      "salida": [
+        0.9773429047358214,
+        0.4383169984217527,
+        0.7148604966473864
+      ],
+      "uniones": 0,
+      "huecos": 0,
+      "ambos_cortos": 0,
+      "solapes": 0,
+      "distancia_extremos": [],
+      "densidad": [
+        [
+          1.3240451133302427,
+          1.0659030043903708,
+          1.2722713042722211
+        ],
+        [
+          1.1123699703585834,
+          1.754181942073814,
+          1.6430063685282743
+        ],
+        [
+          0.45186219452649456,
+          0.2802881112646492,
+          1.8305640377255978
+        ]
+      ],
+      "longitud_relativa": 10.734492046470248,
+      "profundidad": {
+        "cerca": {
+          "largo": 1914.64398138391,
+          "detalle": 0.0,
+          "fraccion": 0.0
+        },
+        "lejos": {
+          "largo": 2274.063643947843,
+          "detalle": 703.3315632689287,
+          "fraccion": 0.3092840277978869
+        },
+        "lejos_sobre_cerca": null
+      },
+      "autor": "Professional2",
+      "objeto": "tubes",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          558,
+          536
+        ],
+        [
+          217,
+          383
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 119.0522164069627,
+          "conservado": 0.0,
+          "omitido": 1.0
+        },
+        "lejos": {
+          "disponible": 1447.4842680221118,
+          "conservado": 602.8088074509045,
+          "omitido": 0.5835472476156156
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional2/tubes/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional2/tubes/view1_presentation_opaque.png"
+    },
+    "Professional2/waffle_iron": {
+      "variacion": [
+        0.053874677039996814,
+        0.06691206220122367,
+        0.05632983571085372,
+        0.17860571801478445,
+        0.14353621142639608,
+        0.03484731747860385,
+        0.33745055981066757,
+        0.36888973161350264,
+        0.4485958668180245,
+        0.14312319483738165,
+        0.3370039720504243
+      ],
+      "entrada": [
+        0.6164458514528414,
+        0.8498785872822476
+      ],
+      "salida": [
+        1.0366735025012468,
+        1.040139146658346
+      ],
+      "uniones": 5,
+      "huecos": 4,
+      "ambos_cortos": 2,
+      "solapes": 3,
+      "distancia_extremos": [
+        0.0032710947656806708,
+        0.010455257441113943,
+        0.0083443004346186,
+        0.014126114368714849,
+        0.018532600950250284
+      ],
+      "densidad": [
+        [
+          0.976823511137284,
+          1.1429690243673056,
+          0.7363987857676224
+        ],
+        [
+          1.3891404583340248,
+          0.2215321165661256,
+          1.7254429678858343
+        ],
+        [
+          0.4692769887320257,
+          1.8494570587563584,
+          0.6145241680466026
+        ]
+      ],
+      "longitud_relativa": 9.125565079593182,
+      "profundidad": null,
+      "autor": "Professional2",
+      "objeto": "waffle_iron",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional2/waffle_iron/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional2/waffle_iron/view1_presentation_opaque.png"
+    },
+    "Professional3/house": {
+      "variacion": [
+        0.30933812332016436,
+        0.5538706074478456,
+        0.13988455603150798,
+        0.31147310373321213,
+        0.09603325960554725,
+        0.24978934130215455,
+        0.4422472716283081,
+        0.12175262302282894,
+        0.6054209215818168,
+        0.5425625970658698,
+        0.21252548522583992,
+        0.3077387897118117,
+        0.5729045829645865,
+        0.8156742108698734,
+        0.45787399898090037
+      ],
+      "entrada": [
+        0.8912929157201908,
+        1.009399125050489,
+        0.9570799972706509,
+        1.0224427828861156
+      ],
+      "salida": [
+        0.17936845180911457,
+        0.19809504741756032,
+        0.015538818784374974,
+        0.1625147262081787,
+        0.12051673381475121
+      ],
+      "uniones": 2,
+      "huecos": 2,
+      "ambos_cortos": 0,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.009895601558625018,
+        0.01729415114129529
+      ],
+      "densidad": [
+        [
+          0.8316825347918393,
+          0.44543667383574764,
+          0.47129542539005354
+        ],
+        [
+          1.0007576531049356,
+          1.3817448710700067,
+          1.0000884272911623
+        ],
+        [
+          0.5535668568194966,
+          0.7875934537265845,
+          0.31067819800169094
+        ]
+      ],
+      "longitud_relativa": 6.782844094031518,
+      "profundidad": null,
+      "autor": "Professional3",
+      "objeto": "house",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional3/house/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional3/house/view1_presentation_opaque.png"
+    },
+    "Professional3/mouse": {
+      "variacion": [
+        0.6927426235047794,
+        0.3752959306818579,
+        0.4093960271097169
+      ],
+      "entrada": [],
+      "salida": [
+        0.4267713699862856,
+        0.10712468130878082
+      ],
+      "uniones": 0,
+      "huecos": 0,
+      "ambos_cortos": 0,
+      "solapes": 0,
+      "distancia_extremos": [],
+      "densidad": [
+        [
+          0.6779307957136935,
+          2.9946064438082582,
+          1.0239420410412265
+        ],
+        [
+          0.5493578284019659,
+          1.4106841136147763,
+          0.8732965386833363
+        ],
+        [
+          0.5211000949984881,
+          0.7907133174073482,
+          1.3642374300681956
+        ]
+      ],
+      "longitud_relativa": 10.205868603737288,
+      "profundidad": null,
+      "autor": "Professional3",
+      "objeto": "mouse",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional3/mouse/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional3/mouse/view1_presentation_opaque.png"
+    },
+    "Professional3/shampoo_bottle": {
+      "variacion": [
+        0.28418919158783373,
+        0.2127321049478419,
+        1.11720795280842,
+        1.5194681859735188,
+        0.46584464660872194,
+        0.31473348432440834,
+        0.3581913646933788,
+        1.6300109409766417,
+        0.9490844894424224,
+        0.7134872378200534
+      ],
+      "entrada": [
+        0.9532508451333334,
+        0.7638183666966384,
+        0.9716925623500513,
+        1.4967011150212233
+      ],
+      "salida": [
+        0.3041227918599078,
+        0.5115838562232212,
+        0.3005885285627687,
+        0.35723297164073314,
+        0.08205157984107865,
+        0.41346393729564,
+        0.07601539345010425,
+        0.08278235682288353
+      ],
+      "uniones": 6,
+      "huecos": 4,
+      "ambos_cortos": 0,
+      "solapes": 6,
+      "distancia_extremos": [
+        0.0014874497730339193,
+        0.0030067385798093842,
+        0.00528923292856883,
+        0.008027725410658158,
+        0.014032757403096353,
+        0.016012338311824092
+      ],
+      "densidad": [
+        [
+          2.3665694752059308,
+          2.1325205381075545,
+          2.384090332262931
+        ],
+        [
+          2.0801013123881,
+          0.12498208758261871,
+          1.972375282503572
+        ],
+        [
+          1.6382989040045945,
+          1.0414947893023716,
+          1.1572130337679107
+        ]
+      ],
+      "longitud_relativa": 14.897645755125584,
+      "profundidad": null,
+      "autor": "Professional3",
+      "objeto": "shampoo_bottle",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional3/shampoo_bottle/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional3/shampoo_bottle/view1_presentation_opaque.png"
+    },
+    "Professional3/tubes": {
+      "variacion": [
+        1.0507214693206206,
+        1.426789327606053,
+        1.4783821608395173,
+        0.9057972238204464
+      ],
+      "entrada": [
+        0.7763778427303596,
+        0.7899310596137638
+      ],
+      "salida": [
+        0.44318981801134477,
+        0.08881698201432853,
+        0.044539810045390184
+      ],
+      "uniones": 0,
+      "huecos": 0,
+      "ambos_cortos": 0,
+      "solapes": 0,
+      "distancia_extremos": [],
+      "densidad": [
+        [
+          1.9336872316219065,
+          3.3362071809168112,
+          2.7542822885066154
+        ],
+        [
+          2.1682126022872357,
+          3.455398513105757,
+          2.13623888162827
+        ],
+        [
+          2.3604110072052498,
+          1.4397368216578017,
+          0.9631361407279676
+        ]
+      ],
+      "longitud_relativa": 20.547310667657616,
+      "profundidad": {
+        "cerca": {
+          "largo": 2863.962031460015,
+          "detalle": 225.52214046229435,
+          "fraccion": 0.07874480806134351
+        },
+        "lejos": {
+          "largo": 6294.866452923126,
+          "detalle": 2851.609742704441,
+          "fraccion": 0.4530055981378681
+        },
+        "lejos_sobre_cerca": 5.752831320446793
+      },
+      "autor": "Professional3",
+      "objeto": "tubes",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          303,
+          603
+        ],
+        [
+          668,
+          426
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 1645.981382373373,
+          "conservado": 310.62087436059096,
+          "omitido": 0.8112853051152373
+        },
+        "lejos": {
+          "disponible": 11005.69763077814,
+          "conservado": 3513.495188509634,
+          "omitido": 0.6807567038109499
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional3/tubes/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional3/tubes/view1_presentation_opaque.png"
+    },
+    "Professional3/waffle_iron": {
+      "variacion": [
+        0.28269346686299407,
+        0.49675080668927285,
+        0.12256563029992983,
+        0.029660438812712228,
+        0.44313161043562127,
+        0.30017824883491684,
+        0.3502142047280178,
+        0.30613516431082416,
+        1.4870620491869315,
+        0.43338927622215634,
+        0.45958680738003943,
+        0.4760703701262144,
+        0.41183810956585315,
+        0.448991307306303,
+        0.2859470024047399,
+        0.30514218616788,
+        0.4812547685657314,
+        1.6732846110528334,
+        1.4994321016041563
+      ],
+      "entrada": [
+        1.6069284469294711,
+        1.379883810214564,
+        1.0533315570332602,
+        1.1074612731816358,
+        1.1894445386916346
+      ],
+      "salida": [
+        0.23434264594249435,
+        0.09756690897021206,
+        0.3385977646276199,
+        0.23043202803554505,
+        0.22791611331284214,
+        0.5193360972425176,
+        0.2592968291185912,
+        0.2840719579190087,
+        0.5200453590322898,
+        0.14636449904258608,
+        0.17257632855177216,
+        0.1742253445957613
+      ],
+      "uniones": 12,
+      "huecos": 7,
+      "ambos_cortos": 0,
+      "solapes": 10,
+      "distancia_extremos": [
+        0.002965592638868658,
+        0.0042313032358658855,
+        0.00526957841957719,
+        0.005635442603447081,
+        0.007442571996878928,
+        0.00624179551145585,
+        0.00896902421854533,
+        0.009651815607298822,
+        0.010554908051732741,
+        0.01017907509148929,
+        0.010798239854720013,
+        0.012314604619502133
+      ],
+      "densidad": [
+        [
+          1.8477539102089982,
+          2.053537699303115,
+          1.288820283417329
+        ],
+        [
+          1.8098128815397772,
+          0.3445532419725801,
+          1.616591060861696
+        ],
+        [
+          1.09219094911927,
+          3.1516258323634783,
+          1.4284575756813889
+        ]
+      ],
+      "longitud_relativa": 14.633343434467633,
+      "profundidad": null,
+      "autor": "Professional3",
+      "objeto": "waffle_iron",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional3/waffle_iron/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional3/waffle_iron/view1_presentation_opaque.png"
+    },
+    "Professional4/house": {
+      "variacion": [
+        0.5801397536009432,
+        0.29818778343823665,
+        0.23191834187206717,
+        0.0802694789597217,
+        0.15821528940830049,
+        0.06792651956623254,
+        0.002999673802616681,
+        0.053035116701941894,
+        0.5110959460242183,
+        0.3454270444462663,
+        0.6229318891732666
+      ],
+      "entrada": [
+        1.4671925892162427,
+        1.2159657706903,
+        1.0155363946464848,
+        1.4868605477114547,
+        2.063075917003241,
+        1.1794420426888441,
+        0.24827839432514856
+      ],
+      "salida": [
+        1.3580662986691463,
+        0.9293433918957337,
+        1.0017407315752827,
+        0.9142059914746421,
+        0.9946854335255997,
+        1.0005891005200012,
+        0.9670153952985637,
+        0.7165493094183639,
+        1.103941527824719,
+        0.30094112339955226
+      ],
+      "uniones": 8,
+      "huecos": 6,
+      "ambos_cortos": 2,
+      "solapes": 5,
+      "distancia_extremos": [
+        0.001274231395349177,
+        0.002659322494259609,
+        0.0017306421479862388,
+        0.005045778116090791,
+        0.007460938581053624,
+        0.007500260941246689,
+        0.012322197751998705,
+        0.00961996393499974
+      ],
+      "densidad": [
+        [
+          2.6660279475708815,
+          2.2506570932489014,
+          2.855304613595611
+        ],
+        [
+          1.3389732703216755,
+          3.855981742553414,
+          3.091916656319184
+        ],
+        [
+          1.0321919586421127,
+          2.4977854159159896,
+          0.8767988415833101
+        ]
+      ],
+      "longitud_relativa": 20.46563753975108,
+      "profundidad": null,
+      "autor": "Professional4",
+      "objeto": "house",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional4/house/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional4/house/view1_presentation_opaque.png"
+    },
+    "Professional4/mouse": {
+      "variacion": [
+        0.20786895197784758,
+        0.5638038387205591,
+        0.853847993245156,
+        0.8989856609800632,
+        1.0017477871383358,
+        1.4336869143646032,
+        1.0281311088807976
+      ],
+      "entrada": [
+        0.6502572247441893,
+        0.2442693113133498,
+        1.1025147561450506
+      ],
+      "salida": [
+        1.3770017829192553,
+        0.39320325019740926,
+        2.1838646243294444
+      ],
+      "uniones": 5,
+      "huecos": 5,
+      "ambos_cortos": 2,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.005223020295654891,
+        0.005087390131119771,
+        0.004274620554897766,
+        0.005442319061618077,
+        0.014935840041876005
+      ],
+      "densidad": [
+        [
+          4.936246208209597,
+          12.129884684125793,
+          2.7587230202851147
+        ],
+        [
+          12.574756361824516,
+          12.319671728978847,
+          4.563169488712929
+        ],
+        [
+          9.476944407605354,
+          1.4942401530396887,
+          1.3486092589192291
+        ]
+      ],
+      "longitud_relativa": 61.602245311701076,
+      "profundidad": null,
+      "autor": "Professional4",
+      "objeto": "mouse",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional4/mouse/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional4/mouse/view1_presentation_opaque.png"
+    },
+    "Professional4/shampoo_bottle": {
+      "variacion": [
+        0.03979159072640595,
+        0.03791201500927454,
+        0.5883519198227459,
+        0.6649802531377789,
+        0.6882488846487732,
+        1.7379689248983128,
+        0.8406337888622394,
+        1.0450370643987634,
+        1.227771805062001,
+        1.4642394692287253
+      ],
+      "entrada": [
+        1.131473994919087,
+        0.8162188511654106,
+        0.6413360507638685,
+        0.5083353448383128
+      ],
+      "salida": [
+        0.27327760029253645,
+        0.8075624856691774,
+        0.8948912319537653,
+        1.290416475961031,
+        0.2580088147939904,
+        0.20759109081593885,
+        0.42505290711725674
+      ],
+      "uniones": 6,
+      "huecos": 5,
+      "ambos_cortos": 4,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.00831364284387526,
+        0.009154372992167042,
+        0.009844297341919554,
+        0.011539682442856473,
+        0.009952579263080618,
+        0.009842236262875004
+      ],
+      "densidad": [
+        [
+          1.6128162007554045,
+          2.9129361319963727,
+          2.7874917045294785
+        ],
+        [
+          1.9814631475469966,
+          0.802912055145887,
+          1.4631983667375377
+        ],
+        [
+          5.4543983797212405,
+          6.305703298013948,
+          1.1616282752046037
+        ]
+      ],
+      "longitud_relativa": 24.48254755965147,
+      "profundidad": null,
+      "autor": "Professional4",
+      "objeto": "shampoo_bottle",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional4/shampoo_bottle/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional4/shampoo_bottle/view1_presentation_opaque.png"
+    },
+    "Professional4/tubes": {
+      "variacion": [
+        0.4108355123126563,
+        0.27515790536742063,
+        0.11315658378623479,
+        0.3071539862475742,
+        0.7714922791912772,
+        0.5277978673970244,
+        0.7412348803113222,
+        0.5394511513436723,
+        0.9718371139410525,
+        0.6759970664924329,
+        0.696489613729626,
+        0.6283335160934163
+      ],
+      "entrada": [
+        0.8415159236878281,
+        1.0788662427002376,
+        1.0668521983323527,
+        1.023287236101728,
+        0.6851404395625886,
+        1.0019261107318853,
+        0.7213336230662475,
+        1.0254800439818088,
+        1.0721550921651088
+      ],
+      "salida": [
+        1.029694820682341,
+        0.9685526224541099,
+        1.0124747340026559,
+        0.6905410405547447,
+        1.346971776916928,
+        0.6018556420906018,
+        0.6552398484518719,
+        0.4611139243524719
+      ],
+      "uniones": 3,
+      "huecos": 2,
+      "ambos_cortos": 1,
+      "solapes": 1,
+      "distancia_extremos": [
+        0.0015376048337756927,
+        0.005158528250542193,
+        0.009539004871106586
+      ],
+      "densidad": [
+        [
+          1.1347881432172247,
+          2.766984908444091,
+          2.450693398346644
+        ],
+        [
+          2.540974642746146,
+          1.7247856545505942,
+          2.8437018037840733
+        ],
+        [
+          4.229246761720017,
+          2.394426188527926,
+          0.416154090910409
+        ]
+      ],
+      "longitud_relativa": 20.501755592247125,
+      "profundidad": {
+        "cerca": {
+          "largo": 4273.382562571281,
+          "detalle": 840.2175660732669,
+          "fraccion": 0.19661651016980577
+        },
+        "lejos": {
+          "largo": 4637.633989370602,
+          "detalle": 1526.063482551392,
+          "fraccion": 0.3290607853162001
+        },
+        "lejos_sobre_cerca": 1.6736172615006248
+      },
+      "autor": "Professional4",
+      "objeto": "tubes",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          346,
+          851
+        ],
+        [
+          762,
+          726
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 0.0,
+          "conservado": 0.0,
+          "omitido": null
+        },
+        "lejos": {
+          "disponible": 628.1098879570703,
+          "conservado": 528.751777854603,
+          "omitido": 0.1581858716245177
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional4/tubes/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional4/tubes/view1_presentation_opaque.png"
+    },
+    "Professional4/waffle_iron": {
+      "variacion": [
+        0.4236568813510353,
+        0.3773288334825303,
+        0.6137614868666841,
+        0.7541544859735494,
+        0.04452586011418589,
+        1.0055135896163123
+      ],
+      "entrada": [
+        1.1472262277375924,
+        0.9983538683019179,
+        0.9760972410326234
+      ],
+      "salida": [
+        1.3581676761562302,
+        1.6130659987461817
+      ],
+      "uniones": 2,
+      "huecos": 2,
+      "ambos_cortos": 0,
+      "solapes": 0,
+      "distancia_extremos": [
+        0.0027021191013835147,
+        0.004137750955865646
+      ],
+      "densidad": [
+        [
+          4.452695398961915,
+          3.5424340798461453,
+          1.6938911444681763
+        ],
+        [
+          5.87642112868737,
+          3.4640944510876985,
+          14.014900048366696
+        ],
+        [
+          2.2694475819134343,
+          3.5154468072325775,
+          1.5890203999783832
+        ]
+      ],
+      "longitud_relativa": 40.41835104054239,
+      "profundidad": {
+        "cerca": {
+          "largo": 6194.222361529547,
+          "detalle": 0.0,
+          "fraccion": 0.0
+        },
+        "lejos": {
+          "largo": 10547.310157586897,
+          "detalle": 0.0,
+          "fraccion": 0.0
+        },
+        "lejos_sobre_cerca": null
+      },
+      "autor": "Professional4",
+      "objeto": "waffle_iron",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          636,
+          1186
+        ],
+        [
+          1014,
+          781
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 371.43159297275525,
+          "conservado": 0.0,
+          "omitido": 1.0
+        },
+        "lejos": {
+          "disponible": 338.49084353818984,
+          "conservado": 0.0,
+          "omitido": 1.0
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional4/waffle_iron/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional4/waffle_iron/view1_presentation_opaque.png"
+    },
+    "Professional5/house": {
+      "variacion": [
+        0.27364252538192646,
+        0.17873791396432448,
+        0.3077407070332854,
+        0.18716084470687835
+      ],
+      "entrada": [
+        0.864804123146503
+      ],
+      "salida": [
+        1.0862578813301258
+      ],
+      "uniones": 19,
+      "huecos": 12,
+      "ambos_cortos": 4,
+      "solapes": 9,
+      "distancia_extremos": [
+        0.0010757684332471083,
+        0.0008133177865113962,
+        0.0011972087765519815,
+        0.00017051600882091286,
+        0.0015046534427939119,
+        0.0022165020214749477,
+        0.0029957388825547376,
+        0.0035846539128124915,
+        0.00437772081500858,
+        0.003597599401132819,
+        0.007549567412465444,
+        0.006953555716866038,
+        0.006291297515758205,
+        0.007162895490635532,
+        0.008124027187506946,
+        0.009027816476398547,
+        0.011085383050200218,
+        0.007128278529718023,
+        0.011980771102631849
+      ],
+      "densidad": [
+        [
+          1.0932317023891105,
+          1.5138663257300822,
+          1.271039851846503
+        ],
+        [
+          0.9895561887155847,
+          1.538551894001654,
+          3.6630925077670864
+        ],
+        [
+          1.1903366000275704,
+          1.8957887699431915,
+          1.9783428120632873
+        ]
+      ],
+      "longitud_relativa": 15.13380665248407,
+      "profundidad": null,
+      "autor": "Professional5",
+      "objeto": "house",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional5/house/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional5/house/view1_presentation_opaque.png"
+    },
+    "Professional5/mouse": {
+      "variacion": [
+        0.500120671853775
+      ],
+      "entrada": [],
+      "salida": [],
+      "uniones": 3,
+      "huecos": 3,
+      "ambos_cortos": 1,
+      "solapes": 2,
+      "distancia_extremos": [
+        0.0015970430295000337,
+        0.004571686542715477,
+        0.0052343803094936055
+      ],
+      "densidad": [
+        [
+          2.0083230637587604,
+          5.338859987607306,
+          0.5375222991172847
+        ],
+        [
+          2.270102500797707,
+          1.625106802493167,
+          0.37502774900463587
+        ],
+        [
+          1.9742028646503245,
+          0.6924619576015951,
+          0.5429046468293983
+        ]
+      ],
+      "longitud_relativa": 15.36451187186018,
+      "profundidad": null,
+      "autor": "Professional5",
+      "objeto": "mouse",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional5/mouse/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional5/mouse/view1_presentation_opaque.png"
+    },
+    "Professional5/shampoo_bottle": {
+      "variacion": [
+        0.029454461065298754,
+        0.10638376289775793,
+        0.11946317999825035,
+        0.29484966316139094,
+        0.05022069084833301,
+        0.05985707977389748
+      ],
+      "entrada": [
+        0.9040566725901794,
+        0.6453569839357708,
+        0.6545873978908248
+      ],
+      "salida": [
+        0.8274531046647388,
+        0.44696157017201354
+      ],
+      "uniones": 9,
+      "huecos": 3,
+      "ambos_cortos": 1,
+      "solapes": 6,
+      "distancia_extremos": [
+        0.000464839838677645,
+        0.001100398604591993,
+        0.0019177883919525573,
+        0.0027577555950540835,
+        0.002311874589296816,
+        0.0071024168815598645,
+        0.007988581720796905,
+        0.008836600859104125,
+        0.012159514455549423
+      ],
+      "densidad": [
+        [
+          1.1315822695671274,
+          0.9331761103621595,
+          0.6746202753611228
+        ],
+        [
+          0.6089942162757133,
+          0.36421805887363434,
+          1.4846811625981045
+        ],
+        [
+          1.2112442581510783,
+          2.4290117216645606,
+          0.6169772089574753
+        ]
+      ],
+      "longitud_relativa": 9.454505281810977,
+      "profundidad": null,
+      "autor": "Professional5",
+      "objeto": "shampoo_bottle",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional5/shampoo_bottle/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional5/shampoo_bottle/view1_presentation_opaque.png"
+    },
+    "Professional5/tubes": {
+      "variacion": [
+        0.09914431873419231,
+        0.2825462098824624,
+        0.07571780871893836,
+        0.13766398724463114,
+        0.04413628259121032,
+        0.2757876382008412,
+        0.4085562013947167,
+        0.5240246967193165
+      ],
+      "entrada": [
+        0.9061708468021216,
+        0.6689259498146267,
+        0.8764120992995414
+      ],
+      "salida": [
+        0.37857009124300034,
+        0.8659493709643766,
+        0.6202728057928535,
+        0.6112869604494406
+      ],
+      "uniones": 3,
+      "huecos": 3,
+      "ambos_cortos": 1,
+      "solapes": 1,
+      "distancia_extremos": [
+        0.00711137698318496,
+        0.007121925618722546,
+        0.006936608081550465
+      ],
+      "densidad": [
+        [
+          5.639333331603998,
+          3.551506071815889,
+          1.0644981422904916
+        ],
+        [
+          4.053223594797517,
+          3.9974108490675655,
+          2.7234973743753286
+        ],
+        [
+          0.7391196286131241,
+          2.3030053283442418,
+          4.938318589192424
+        ]
+      ],
+      "longitud_relativa": 29.009912910100578,
+      "profundidad": null,
+      "autor": "Professional5",
+      "objeto": "tubes",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional5/tubes/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional5/tubes/view1_presentation_opaque.png"
+    },
+    "Professional5/waffle_iron": {
+      "variacion": [
+        0.4037511522752951,
+        0.3454854564120532,
+        0.5165890429182043,
+        0.44446695607771225,
+        0.4075100067270622,
+        0.3125726219337216,
+        0.3288542750835418,
+        0.27961443966033434,
+        0.33159711534933095,
+        0.4691462516088324,
+        0.29161887410546955,
+        0.363916213738007,
+        0.44417947265167945,
+        0.34707828202737934,
+        0.6747245909201829,
+        0.5269248172857239,
+        0.4009209173096976
+      ],
+      "entrada": [
+        0.723977282843355,
+        0.7859398506044432,
+        1.2078437935534458,
+        0.5490336844368371
+      ],
+      "salida": [
+        0.934512753899209,
+        0.8424078013674979,
+        1.2328222771673618,
+        0.961344808291636,
+        0.9294008466954593
+      ],
+      "uniones": 16,
+      "huecos": 8,
+      "ambos_cortos": 2,
+      "solapes": 13,
+      "distancia_extremos": [
+        0.0010587562621204448,
+        0.0020515359257544854,
+        0.0020441582833171682,
+        0.0022424784740079206,
+        0.0031343417168293174,
+        0.004352296726365319,
+        0.005133425028939868,
+        0.006236084828822044,
+        0.007559801998580636,
+        0.006708241133972105,
+        0.009919520518127556,
+        0.009399998510430004,
+        0.010090694689545017,
+        0.010402544079410945,
+        0.010060283960454046,
+        0.011292297266784204
+      ],
+      "densidad": [
+        [
+          2.8783683876658985,
+          5.100787963335095,
+          0.8086214660048558
+        ],
+        [
+          1.7042354429424131,
+          0.6739297496429537,
+          4.103619640984494
+        ],
+        [
+          1.143350405671065,
+          2.761443966491903,
+          0.8446514200530247
+        ]
+      ],
+      "longitud_relativa": 20.0190084427917,
+      "profundidad": {
+        "cerca": {
+          "largo": 4322.31180409118,
+          "detalle": 457.11548410088034,
+          "fraccion": 0.10575717459073837
+        },
+        "lejos": {
+          "largo": 5159.767176527766,
+          "detalle": 170.6214285597622,
+          "fraccion": 0.03306766036574946
+        },
+        "lejos_sobre_cerca": 0.3126753385168947
+      },
+      "autor": "Professional5",
+      "objeto": "waffle_iron",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          405,
+          837
+        ],
+        [
+          782,
+          580
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 5408.236866706062,
+          "conservado": 111.9081123095722,
+          "omitido": 0.9793078381979725
+        },
+        "lejos": {
+          "disponible": 3503.3385491572653,
+          "conservado": 139.05394416160462,
+          "omitido": 0.9603081625682296
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional5/waffle_iron/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional5/waffle_iron/view1_presentation_opaque.png"
+    },
+    "Professional6/house": {
+      "variacion": [
+        0.11750533676861795,
+        0.16159882337684844,
+        0.4457470872036378,
+        0.15542077262767814,
+        0.19444628172756717,
+        0.17893783478055142
+      ],
+      "entrada": [
+        0.5891386122292706,
+        1.0141429308152679,
+        0.3751533759699267,
+        0.46690799142626577
+      ],
+      "salida": [
+        1.0169791133146433,
+        1.004104566751916,
+        0.9361355995331964,
+        1.031779804060046,
+        1.074335822973285,
+        0.6178725373149192
+      ],
+      "uniones": 14,
+      "huecos": 8,
+      "ambos_cortos": 4,
+      "solapes": 8,
+      "distancia_extremos": [
+        0.0013261919246205492,
+        0.0025887964391482533,
+        0.002163473278481245,
+        0.003296220868905314,
+        0.0032056439132367117,
+        0.005264608774992397,
+        0.005613488867237561,
+        0.008483626507216957,
+        0.007156174494129791,
+        0.004408915821287236,
+        0.005575507131034792,
+        0.008910650552960126,
+        0.0114539509574614,
+        0.015634238814864206
+      ],
+      "densidad": [
+        [
+          1.527914887047744,
+          1.4203563800514882,
+          1.8436170443472994
+        ],
+        [
+          3.1751812372613295,
+          1.4892131180295767,
+          1.6984105384779058
+        ],
+        [
+          1.425556623887907,
+          3.231680506341837,
+          2.3409520851972325
+        ]
+      ],
+      "longitud_relativa": 18.15288242064232,
+      "profundidad": null,
+      "autor": "Professional6",
+      "objeto": "house",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional6/house/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional6/house/view1_presentation_opaque.png"
+    },
+    "Professional6/mouse": {
+      "variacion": [
+        1.338143780577086,
+        0.1414734723379977,
+        0.1292636500599538,
+        0.13375185479230373,
+        0.16420093422009194
+      ],
+      "entrada": [],
+      "salida": [
+        0.4950341747807279,
+        0.24494780034308428,
+        1.3297566820710436
+      ],
+      "uniones": 1,
+      "huecos": 1,
+      "ambos_cortos": 0,
+      "solapes": 1,
+      "distancia_extremos": [
+        0.004910539240893435
+      ],
+      "densidad": [
+        [
+          3.1445763453775757,
+          4.700255710891791,
+          1.5313181482806464
+        ],
+        [
+          2.3167503060580725,
+          3.9340409643511567,
+          1.2153156855026588
+        ],
+        [
+          3.1901600416190434,
+          0.7630321929171995,
+          1.2565737844685165
+        ]
+      ],
+      "longitud_relativa": 22.052023179466662,
+      "profundidad": null,
+      "autor": "Professional6",
+      "objeto": "mouse",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional6/mouse/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional6/mouse/view1_presentation_opaque.png"
+    },
+    "Professional6/shampoo_bottle": {
+      "variacion": [
+        0.11394364744399327,
+        0.4042483388014879,
+        0.06039135428383528,
+        0.7662546614723419
+      ],
+      "entrada": [
+        0.70310113672182
+      ],
+      "salida": [
+        0.7808692703354138,
+        1.548686468503007,
+        1.0165193013783476,
+        0.9174480456829912
+      ],
+      "uniones": 10,
+      "huecos": 7,
+      "ambos_cortos": 4,
+      "solapes": 4,
+      "distancia_extremos": [
+        0.0015960946888949497,
+        0.0023427639749557787,
+        0.0038023122859727194,
+        0.00281455333929502,
+        0.00684878326437797,
+        0.011217430930409698,
+        0.01041366329088581,
+        0.009213554078138191,
+        0.012243932081637066,
+        0.013413774225437167
+      ],
+      "densidad": [
+        [
+          3.499162467179301,
+          1.8448953444524796,
+          4.150785122173432
+        ],
+        [
+          2.560317369006928,
+          0.33551839442429,
+          1.026801229927493
+        ],
+        [
+          2.854578116867226,
+          1.3096648089318943,
+          1.0435343929139438
+        ]
+      ],
+      "longitud_relativa": 18.625257245876988,
+      "profundidad": null,
+      "autor": "Professional6",
+      "objeto": "shampoo_bottle",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": null,
+      "concepto_a_presentacion": null,
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional6/shampoo_bottle/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional6/shampoo_bottle/view1_presentation_opaque.png"
+    },
+    "Professional6/tubes": {
+      "variacion": [
+        0.09194561588650295,
+        0.15132944472154386,
+        0.13566394681436178
+      ],
+      "entrada": [],
+      "salida": [
+        1.0117333397175716
+      ],
+      "uniones": 1,
+      "huecos": 1,
+      "ambos_cortos": 0,
+      "solapes": 1,
+      "distancia_extremos": [
+        0.0042360437764147815
+      ],
+      "densidad": [
+        [
+          0.8734342090362195,
+          1.6691727321560186,
+          2.835993225899697
+        ],
+        [
+          2.345492109576876,
+          2.656561478688843,
+          2.7653188151502164
+        ],
+        [
+          4.13280358587438,
+          1.3143096822502556,
+          0.652528944447232
+        ]
+      ],
+      "longitud_relativa": 19.245614783079738,
+      "profundidad": {
+        "cerca": {
+          "largo": 5280.86135273334,
+          "detalle": 0.0,
+          "fraccion": 0.0
+        },
+        "lejos": {
+          "largo": 6685.888569959897,
+          "detalle": 480.0418586879463,
+          "fraccion": 0.07179926103536985
+        },
+        "lejos_sobre_cerca": null
+      },
+      "autor": "Professional6",
+      "objeto": "tubes",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          194,
+          713
+        ],
+        [
+          597,
+          521
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 1523.6873209995108,
+          "conservado": 0.0,
+          "omitido": 1.0
+        },
+        "lejos": {
+          "disponible": 14205.119238197149,
+          "conservado": 1150.1394044571089,
+          "omitido": 0.91903345651866
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional6/tubes/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional6/tubes/view1_presentation_opaque.png"
+    },
+    "Professional6/waffle_iron": {
+      "variacion": [
+        0.06417883651236636,
+        0.1293535442879449,
+        0.10763159695703935,
+        0.21680870852113554,
+        0.15159958899128545,
+        0.20236163035438612,
+        0.11491392803229575,
+        0.2413002197458987,
+        0.13645043551639038,
+        0.10712488381339381
+      ],
+      "entrada": [
+        0.898541476957589,
+        0.8348434413096887
+      ],
+      "salida": [
+        0.5157754995077042,
+        1.1782436927091913,
+        1.0657402915566774
+      ],
+      "uniones": 26,
+      "huecos": 19,
+      "ambos_cortos": 7,
+      "solapes": 15,
+      "distancia_extremos": [
+        0.0015395903845326184,
+        0.0019515405174575535,
+        0.0008833700067710516,
+        0.0026367746756052694,
+        0.0028434009077165875,
+        0.0022135367963879503,
+        0.0016269349305443321,
+        0.0030964574647140146,
+        0.0032995838832780683,
+        0.004742969859822057,
+        0.0046095689660941,
+        0.004770430853384436,
+        0.00618558726759799,
+        0.004212438830946559,
+        0.005607493514369276,
+        0.007032679856920747,
+        0.0062618279581833185,
+        0.006677974338933276,
+        0.009111862345505227,
+        0.008971413830360223,
+        0.01050087996073871,
+        0.009248587721277486,
+        0.012563617383453294,
+        0.010792488689808057,
+        0.01168152525648418,
+        0.017900143101235538
+      ],
+      "densidad": [
+        [
+          7.123133258528638,
+          3.7834414814269812,
+          5.552137413547223
+        ],
+        [
+          2.8641007348869434,
+          0.009637260095809017,
+          2.5708697736292927
+        ],
+        [
+          2.2944901662743735,
+          4.3954153560459615,
+          2.817382990467874
+        ]
+      ],
+      "longitud_relativa": 31.410608434903093,
+      "profundidad": {
+        "cerca": {
+          "largo": 4879.679985620737,
+          "detalle": 0.0,
+          "fraccion": 0.0
+        },
+        "lejos": {
+          "largo": 14071.163877355442,
+          "detalle": 0.0,
+          "fraccion": 0.0
+        },
+        "lejos_sobre_cerca": null
+      },
+      "autor": "Professional6",
+      "objeto": "waffle_iron",
+      "origen": "https://repo-sam.inria.fr/d3/OpenSketch/Data/sketches/all_sketches_grouped_object.html",
+      "licencia": "CC0",
+      "eje_profundidad": [
+        [
+          420,
+          805
+        ],
+        [
+          580,
+          440
+        ]
+      ],
+      "concepto_a_presentacion": {
+        "cerca": {
+          "disponible": 1611.0098376335832,
+          "conservado": 0.0,
+          "omitido": 1.0
+        },
+        "lejos": {
+          "disponible": 4452.843891501324,
+          "conservado": 0.0,
+          "omitido": 1.0
+        }
+      },
+      "referencia": "datos/opensketch/sketches_json_first_viewpoint/Professional6/waffle_iron/view1_presentation.json",
+      "imagen": "datos/opensketch/sketches_json_first_viewpoint/Professional6/waffle_iron/view1_presentation_opaque.png"
+    }
+  },
+  "ajuste": {
+    "dibujos": 15,
+    "trazos_grosor": 177,
+    "trazos_puntas_entrada": 74,
+    "trazos_puntas_salida": 95,
+    "variacion": [
+      0.122898,
+      0.242368,
+      0.390342
+    ],
+    "entrada": [
+      0.766545,
+      0.889826,
+      1.005391
+    ],
+    "salida": [
+      0.253154,
+      0.71486,
+      0.998324
+    ],
+    "uniones": 46,
+    "huecos": 34,
+    "ambos_cortos": 6,
+    "solapes": 37,
+    "distancia_extremos": [
+      0.005274,
+      0.008154,
+      0.01053
+    ],
+    "densidad_mediana": [
+      [
+        0.9768,
+        1.143,
+        1.1809
+      ],
+      [
+        1.2228,
+        0.772,
+        1.4987
+      ],
+      [
+        0.8435,
+        0.7907,
+        0.8208
+      ]
+    ],
+    "longitud_relativa": [
+      7.99138,
+      10.205869,
+      11.219278
+    ]
+  },
+  "contraste": {
+    "dibujos": 15,
+    "trazos_grosor": 110,
+    "trazos_puntas_entrada": 44,
+    "trazos_puntas_salida": 59,
+    "variacion": [
+      0.135861,
+      0.307447,
+      0.557716
+    ],
+    "entrada": [
+      0.665341,
+      0.887477,
+      1.068178
+    ],
+    "salida": [
+      0.619073,
+      0.934513,
+      1.04876
+    ],
+    "uniones": 126,
+    "huecos": 85,
+    "ambos_cortos": 33,
+    "solapes": 70,
+    "distancia_extremos": [
+      0.002772,
+      0.005509,
+      0.009091
+    ],
+    "densidad_mediana": [
+      [
+        2.666,
+        2.9129,
+        1.8436
+      ],
+      [
+        2.3455,
+        1.6251,
+        2.7235
+      ],
+      [
+        2.2694,
+        2.3944,
+        1.1616
+      ]
+    ],
+    "longitud_relativa": [
+      18.38907,
+      20.465638,
+      26.74623
+    ]
+  },
+  "total": {
+    "dibujos": 30,
+    "trazos_grosor": 287,
+    "trazos_puntas_entrada": 118,
+    "trazos_puntas_salida": 154,
+    "variacion": [
+      0.130323,
+      0.275788,
+      0.442689
+    ],
+    "entrada": [
+      0.743001,
+      0.889826,
+      1.024932
+    ],
+    "salida": [
+      0.38002,
+      0.882,
+      1.009785
+    ],
+    "uniones": 172,
+    "huecos": 119,
+    "ambos_cortos": 39,
+    "solapes": 107,
+    "distancia_extremos": [
+      0.003255,
+      0.006485,
+      0.009628
+    ],
+    "densidad_mediana": [
+      [
+        1.4985,
+        2.0402,
+        1.2977
+      ],
+      [
+        1.7929,
+        1.2608,
+        1.6707
+      ],
+      [
+        1.1824,
+        1.377,
+        1.0033
+      ]
+    ],
+    "longitud_relativa": [
+      9.642346,
+      15.015726,
+      20.492726
+    ]
+  }
+}

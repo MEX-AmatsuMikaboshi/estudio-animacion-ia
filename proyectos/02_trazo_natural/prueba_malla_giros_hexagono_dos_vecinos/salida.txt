@@ -1,0 +1,8 @@
+CPU, validación. Puntos habilitados adicionales: 381 en 72 trazos.
+Mínimo con uno y dos vecinos: 223 → 219.
+Pasos limitados: 133 → 129.
+Trazos con menor mínimo: 4. Ejemplo: 1.2531 → 5.5706 px. Pasos cortos de ese trazo: 12 → 11.
+Puntuaciones de un vecino reproducidas: 814.
+Pruebas frente a un vecino: {'menos_pasos_cortos_en_giros': True, 'menos_exceso_en_hexagono': True, 'sin_mas_subpixel': True, 'sin_mas_exceso_fuera_de_giros': True, 'frenado': True, 'forma': True, 'juez_fijo': True, 'giros_mas_cerca_de_personas': True}.
+Variante propuesta para el examen: Dos vecinos por lado.
+Examen formal NO EJECUTADO. Revisión externa NO EJECUTADA.

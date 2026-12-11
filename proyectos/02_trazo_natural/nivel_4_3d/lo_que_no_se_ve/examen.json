@@ -1,0 +1,204 @@
+{
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "resolucion": 480,
+  "fps": 12,
+  "giros": {
+    "vuelta_360": {
+      "cuadros": 61,
+      "estados": {
+        "libre": 28,
+        "parcial": 0,
+        "tapada": 0,
+        "espaldas": 33,
+        "canto": 0
+      },
+      "diferencias_orientacion": 0,
+      "cortes_interiores": 0,
+      "diferencia_presencia": 0,
+      "paso_max_px": 0.9998835077251769,
+      "max_tenue": 72,
+      "firme_igual": true,
+      "puntos": 22633,
+      "en_franja": 0,
+      "desacuerdos": 0,
+      "desacuerdos_fuera_franja": 0,
+      "rayos_por_pasos": 0,
+      "desacuerdos_por_pasos": 0,
+      "firmes_fuera_franja": 0,
+      "firmes_en_franja": 0,
+      "tinta_normal_tenue": 0,
+      "retorno": {
+        "puntos": 80,
+        "error_px": 6.355287432313019e-14,
+        "error_pct": 2.3721542408700696e-14,
+        "lado_proyectado_px": 267.9120658689545,
+        "libre_antes_y_despues": true
+      },
+      "video": {
+        "cuadros_gif": 61,
+        "cuadros_mp4": 61,
+        "ancho": 480,
+        "alto": 480,
+        "duracion_gif_ms": 5080,
+        "fps": 12
+      },
+      "eventos": [
+        {
+          "cuadro": 1,
+          "evento": "Marca de frente"
+        },
+        {
+          "cuadro": 12,
+          "evento": "Se estrecha al girar"
+        },
+        {
+          "cuadro": 15,
+          "evento": "Se esconde"
+        },
+        {
+          "cuadro": 51,
+          "evento": "Vuelve a verse"
+        },
+        {
+          "cuadro": 61,
+          "evento": "Regresa a su sitio"
+        }
+      ]
+    },
+    "camara_subiendo": {
+      "cuadros": 61,
+      "estados": {
+        "libre": 26,
+        "parcial": 0,
+        "tapada": 0,
+        "espaldas": 35,
+        "canto": 0
+      },
+      "diferencias_orientacion": 0,
+      "cortes_interiores": 0,
+      "diferencia_presencia": 0,
+      "paso_max_px": 0.9999038488918348,
+      "max_tenue": 72,
+      "firme_igual": true,
+      "puntos": 23204,
+      "en_franja": 131,
+      "desacuerdos": 0,
+      "desacuerdos_fuera_franja": 0,
+      "rayos_por_pasos": 0,
+      "desacuerdos_por_pasos": 0,
+      "firmes_fuera_franja": 0,
+      "firmes_en_franja": 36,
+      "tinta_normal_tenue": 0,
+      "retorno": {
+        "puntos": 80,
+        "error_px": 6.355287432313019e-14,
+        "error_pct": 2.3721542408700696e-14,
+        "lado_proyectado_px": 267.9120658689545,
+        "libre_antes_y_despues": true
+      },
+      "video": {
+        "cuadros_gif": 61,
+        "cuadros_mp4": 61,
+        "ancho": 480,
+        "alto": 480,
+        "duracion_gif_ms": 5080,
+        "fps": 12
+      },
+      "eventos": [
+        {
+          "cuadro": 1,
+          "evento": "Marca de frente"
+        },
+        {
+          "cuadro": 11,
+          "evento": "Se estrecha al girar"
+        },
+        {
+          "cuadro": 14,
+          "evento": "Se esconde"
+        },
+        {
+          "cuadro": 52,
+          "evento": "Vuelve a verse"
+        },
+        {
+          "cuadro": 61,
+          "evento": "Regresa a su sitio"
+        }
+      ]
+    },
+    "dos_cubos": {
+      "cuadros": 77,
+      "estados": {
+        "libre": 27,
+        "parcial": 45,
+        "tapada": 5,
+        "espaldas": 0,
+        "canto": 0
+      },
+      "diferencias_orientacion": 0,
+      "cortes_interiores": 5,
+      "diferencia_presencia": 0,
+      "paso_max_px": 0.9985629150760633,
+      "max_tenue": 72,
+      "firme_igual": true,
+      "puntos": 26928,
+      "en_franja": 612,
+      "desacuerdos": 0,
+      "desacuerdos_fuera_franja": 0,
+      "rayos_por_pasos": 1127,
+      "desacuerdos_por_pasos": 0,
+      "firmes_fuera_franja": 0,
+      "firmes_en_franja": 106,
+      "tinta_normal_tenue": 0,
+      "retorno": {
+        "puntos": 80,
+        "error_px": 0.0,
+        "error_pct": 0.0,
+        "lado_proyectado_px": 179.23417474174073,
+        "libre_antes_y_despues": true
+      },
+      "video": {
+        "cuadros_gif": 77,
+        "cuadros_mp4": 77,
+        "ancho": 480,
+        "alto": 480,
+        "duracion_gif_ms": 6420,
+        "fps": 12
+      },
+      "eventos": [
+        {
+          "cuadro": 1,
+          "evento": "Marca libre"
+        },
+        {
+          "cuadro": 11,
+          "evento": "Empieza a taparse"
+        },
+        {
+          "cuadro": 18,
+          "evento": "Tapada por el cubo"
+        },
+        {
+          "cuadro": 34,
+          "evento": "Boca cortada por dentro"
+        },
+        {
+          "cuadro": 38,
+          "evento": "Los tres trazos vuelven"
+        }
+      ]
+    }
+  },
+  "control": {
+    "error_asimetria_px": 5.684341886080802e-14,
+    "canto": "canto",
+    "canto_ref": "canto",
+    "pixeles_firmes": 0,
+    "firmes_fuera_franja": 0,
+    "firmes_en_franja": 0,
+    "tinta_normal_tenue": 0,
+    "tinta_construccion_tenue": 0,
+    "misma_tinta_firme": true
+  }
+}

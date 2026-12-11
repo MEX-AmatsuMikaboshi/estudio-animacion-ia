@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "poste_luz",
+  "nombre": "Poste de luz para camino de parque",
+  "constructor": "mobiliario_calle",
+  "unidad": "mm",
+  "mm_por_unidad": 420,
+  "semilla": 5442,
+  "parametros": {
+    "alto_poste": 3048,
+    "diametro_inferior": 101.6,
+    "diametro_superior_poste": 76.2,
+    "diametro_cubierta_base": 307.975,
+    "alto_cubierta_base": 82.55,
+    "diametro_luminaria": 571,
+    "alto_luminaria": 458
+  },
+  "camara": {
+    "giro_inicial": 49,
+    "alturas_hoja": [-13, 11, 30],
+    "dibujos_por_segundo": 12,
+    "paso_vuelta": 10,
+    "vuelta_alta_unica": true
+  }
+}

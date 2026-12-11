@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "id": "taza_termica",
+  "nombre": "Vaso térmico con tapa y botón",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "semilla": 3106,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "cuerpo",
+        "figura": "cilindro",
+        "tam": [
+          56,
+          177,
+          56
+        ],
+        "en": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "nombre": "tapa",
+        "figura": "cilindro",
+        "tam": [
+          70,
+          27,
+          70
+        ],
+        "en": [
+          0,
+          177,
+          0
+        ]
+      },
+      {
+        "nombre": "boton",
+        "figura": "cilindro",
+        "tam": [
+          27,
+          7,
+          27
+        ],
+        "en": [
+          0,
+          203,
+          8
+        ]
+      }
+    ],
+    "diametro_superior": {
+      "cuerpo": 67,
+      "tapa": 65
+    },
+    "aros_omitidos": {
+      "cuerpo": [
+        "superior"
+      ]
+    }
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [
+      -21,
+      5,
+      61
+    ],
+    "dibujos_por_segundo": 12
+  },
+  "mm_por_unidad": 75
+}

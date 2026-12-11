@@ -1,0 +1,2665 @@
+{
+  "presion": 0.5152780118628726,
+  "aros_con_tono_suave": true,
+  "objetos": {
+    "carrito": {
+      "semilla": 2563,
+      "vistas": [
+        {
+          "giro": 25.0,
+          "altura": -20,
+          "firma_movimiento": "ebc508a37da9967dc401330b6e86912b60abeb291f4222cc09bf184fdabbd295",
+          "forma_pct": 0.19428846958438734,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3769,
+                "aislados": 3130,
+                "dobles_aislados": 142,
+                "cerca_por_region": {
+                  "esquinas": 337,
+                  "paralelas": 30,
+                  "union": 367
+                },
+                "dobles_por_region": {
+                  "esquinas": 46,
+                  "paralelas": 0,
+                  "union": 46
+                },
+                "dobles_previstos_en_union": 37,
+                "sin_tinta": 23,
+                "sin_tinta_en_union": 3,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1084,
+                    "oscuros": 375,
+                    "carga": 334.1490196078431
+                  },
+                  "paralelas": {
+                    "area": 64,
+                    "oscuros": 27,
+                    "carga": 25.905882352941177
+                  },
+                  "union": {
+                    "area": 1148,
+                    "oscuros": 402,
+                    "carga": 360.0549019607843
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8204,
+                "tinta": 6728
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3769,
+                "aislados": 3130,
+                "dobles_aislados": 140,
+                "cerca_por_region": {
+                  "esquinas": 337,
+                  "paralelas": 30,
+                  "union": 367
+                },
+                "dobles_por_region": {
+                  "esquinas": 53,
+                  "paralelas": 0,
+                  "union": 53
+                },
+                "dobles_previstos_en_union": 46,
+                "sin_tinta": 24,
+                "sin_tinta_en_union": 4,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1084,
+                    "oscuros": 332,
+                    "carga": 303.89803921568625
+                  },
+                  "paralelas": {
+                    "area": 64,
+                    "oscuros": 27,
+                    "carga": 24.984313725490196
+                  },
+                  "union": {
+                    "area": 1148,
+                    "oscuros": 359,
+                    "carga": 328.88235294117646
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8204,
+                "tinta": 6647
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 70.0,
+          "altura": -20,
+          "firma_movimiento": "a33f79c92c161bf0880a2ed489d10574e7f3104a7794e6e178ccac8f5a75294a",
+          "forma_pct": 0.1977696957862839,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 4326,
+                "aislados": 3465,
+                "dobles_aislados": 165,
+                "cerca_por_region": {
+                  "esquinas": 338,
+                  "paralelas": 332,
+                  "union": 670
+                },
+                "dobles_por_region": {
+                  "esquinas": 54,
+                  "paralelas": 22,
+                  "union": 76
+                },
+                "dobles_previstos_en_union": 55,
+                "sin_tinta": 12,
+                "sin_tinta_en_union": 4,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1255,
+                    "oscuros": 403,
+                    "carga": 360.5176470588235
+                  },
+                  "paralelas": {
+                    "area": 679,
+                    "oscuros": 323,
+                    "carga": 293.4470588235294
+                  },
+                  "union": {
+                    "area": 1934,
+                    "oscuros": 726,
+                    "carga": 653.964705882353
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10169,
+                "tinta": 9219
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 4326,
+                "aislados": 3465,
+                "dobles_aislados": 163,
+                "cerca_por_region": {
+                  "esquinas": 338,
+                  "paralelas": 332,
+                  "union": 670
+                },
+                "dobles_por_region": {
+                  "esquinas": 57,
+                  "paralelas": 24,
+                  "union": 81
+                },
+                "dobles_previstos_en_union": 62,
+                "sin_tinta": 12,
+                "sin_tinta_en_union": 4,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1255,
+                    "oscuros": 371,
+                    "carga": 328.2313725490196
+                  },
+                  "paralelas": {
+                    "area": 679,
+                    "oscuros": 303,
+                    "carga": 267.1843137254902
+                  },
+                  "union": {
+                    "area": 1934,
+                    "oscuros": 674,
+                    "carga": 595.4156862745098
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10169,
+                "tinta": 9147
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 115.0,
+          "altura": -20,
+          "firma_movimiento": "00f8b328c5322d6c6b55a97e3236990ed586e8dcf0d6d9e998004b985716a3ec",
+          "forma_pct": 0.20077114243687358,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 4281,
+                "aislados": 3452,
+                "dobles_aislados": 107,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 399,
+                  "union": 756
+                },
+                "dobles_por_region": {
+                  "esquinas": 67,
+                  "paralelas": 129,
+                  "union": 196
+                },
+                "dobles_previstos_en_union": 180,
+                "sin_tinta": 37,
+                "sin_tinta_en_union": 5,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1319,
+                    "oscuros": 449,
+                    "carga": 398.4235294117647
+                  },
+                  "paralelas": {
+                    "area": 938,
+                    "oscuros": 441,
+                    "carga": 404.16470588235296
+                  },
+                  "union": {
+                    "area": 2257,
+                    "oscuros": 890,
+                    "carga": 802.5882352941177
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10028,
+                "tinta": 9164
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 4281,
+                "aislados": 3452,
+                "dobles_aislados": 105,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 399,
+                  "union": 756
+                },
+                "dobles_por_region": {
+                  "esquinas": 81,
+                  "paralelas": 140,
+                  "union": 221
+                },
+                "dobles_previstos_en_union": 207,
+                "sin_tinta": 38,
+                "sin_tinta_en_union": 6,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1319,
+                    "oscuros": 407,
+                    "carga": 360.3686274509804
+                  },
+                  "paralelas": {
+                    "area": 938,
+                    "oscuros": 411,
+                    "carga": 375.91764705882355
+                  },
+                  "union": {
+                    "area": 2257,
+                    "oscuros": 818,
+                    "carga": 736.2862745098039
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10028,
+                "tinta": 9055
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 160.0,
+          "altura": -20,
+          "firma_movimiento": "3ef1361844c8506aec9bf15a589b1f726993e760d064c8da8e1dd8abc58fb8a0",
+          "forma_pct": 0.15345327137227482,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3688,
+                "aislados": 2807,
+                "dobles_aislados": 114,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 201,
+                  "union": 558
+                },
+                "dobles_por_region": {
+                  "esquinas": 66,
+                  "paralelas": 137,
+                  "union": 203
+                },
+                "dobles_previstos_en_union": 190,
+                "sin_tinta": 25,
+                "sin_tinta_en_union": 10,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1154,
+                    "oscuros": 439,
+                    "carga": 384.8588235294118
+                  },
+                  "paralelas": {
+                    "area": 538,
+                    "oscuros": 226,
+                    "carga": 198.23529411764707
+                  },
+                  "union": {
+                    "area": 1692,
+                    "oscuros": 665,
+                    "carga": 583.0941176470589
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8097,
+                "tinta": 6584
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3688,
+                "aislados": 2807,
+                "dobles_aislados": 113,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 201,
+                  "union": 558
+                },
+                "dobles_por_region": {
+                  "esquinas": 74,
+                  "paralelas": 147,
+                  "union": 221
+                },
+                "dobles_previstos_en_union": 209,
+                "sin_tinta": 29,
+                "sin_tinta_en_union": 12,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1154,
+                    "oscuros": 389,
+                    "carga": 350.721568627451
+                  },
+                  "paralelas": {
+                    "area": 538,
+                    "oscuros": 213,
+                    "carga": 183.90588235294118
+                  },
+                  "union": {
+                    "area": 1692,
+                    "oscuros": 602,
+                    "carga": 534.6274509803922
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8097,
+                "tinta": 6495
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 205.0,
+          "altura": -20,
+          "firma_movimiento": "295c9b482f130721fd4e0a91668255d746edb2dfaab8bea4084a3ff19496c9c2",
+          "forma_pct": 0.22540200975775224,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3769,
+                "aislados": 3130,
+                "dobles_aislados": 68,
+                "cerca_por_region": {
+                  "esquinas": 337,
+                  "paralelas": 30,
+                  "union": 367
+                },
+                "dobles_por_region": {
+                  "esquinas": 56,
+                  "paralelas": 0,
+                  "union": 56
+                },
+                "dobles_previstos_en_union": 41,
+                "sin_tinta": 43,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1084,
+                    "oscuros": 404,
+                    "carga": 361.89803921568625
+                  },
+                  "paralelas": {
+                    "area": 64,
+                    "oscuros": 32,
+                    "carga": 27.36470588235294
+                  },
+                  "union": {
+                    "area": 1148,
+                    "oscuros": 436,
+                    "carga": 389.2627450980392
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8204,
+                "tinta": 6431
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3769,
+                "aislados": 3130,
+                "dobles_aislados": 70,
+                "cerca_por_region": {
+                  "esquinas": 337,
+                  "paralelas": 30,
+                  "union": 367
+                },
+                "dobles_por_region": {
+                  "esquinas": 72,
+                  "paralelas": 0,
+                  "union": 72
+                },
+                "dobles_previstos_en_union": 55,
+                "sin_tinta": 43,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1084,
+                    "oscuros": 351,
+                    "carga": 322.4980392156863
+                  },
+                  "paralelas": {
+                    "area": 64,
+                    "oscuros": 31,
+                    "carga": 25.88235294117647
+                  },
+                  "union": {
+                    "area": 1148,
+                    "oscuros": 382,
+                    "carga": 348.38039215686274
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8204,
+                "tinta": 6348
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 250.0,
+          "altura": -20,
+          "firma_movimiento": "b3e986ffcdd845b4457753f093eac6c44f9d6a8ccdbff2a063587cab7877f8a6",
+          "forma_pct": 0.1931769959254522,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 4326,
+                "aislados": 3465,
+                "dobles_aislados": 123,
+                "cerca_por_region": {
+                  "esquinas": 338,
+                  "paralelas": 332,
+                  "union": 670
+                },
+                "dobles_por_region": {
+                  "esquinas": 42,
+                  "paralelas": 14,
+                  "union": 56
+                },
+                "dobles_previstos_en_union": 48,
+                "sin_tinta": 11,
+                "sin_tinta_en_union": 5,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1255,
+                    "oscuros": 392,
+                    "carga": 353.8627450980392
+                  },
+                  "paralelas": {
+                    "area": 679,
+                    "oscuros": 317,
+                    "carga": 282.5254901960784
+                  },
+                  "union": {
+                    "area": 1934,
+                    "oscuros": 709,
+                    "carga": 636.3882352941176
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10169,
+                "tinta": 9219
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 4326,
+                "aislados": 3465,
+                "dobles_aislados": 124,
+                "cerca_por_region": {
+                  "esquinas": 338,
+                  "paralelas": 332,
+                  "union": 670
+                },
+                "dobles_por_region": {
+                  "esquinas": 43,
+                  "paralelas": 16,
+                  "union": 59
+                },
+                "dobles_previstos_en_union": 50,
+                "sin_tinta": 13,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1255,
+                    "oscuros": 363,
+                    "carga": 324.98823529411766
+                  },
+                  "paralelas": {
+                    "area": 679,
+                    "oscuros": 291,
+                    "carga": 254.52549019607844
+                  },
+                  "union": {
+                    "area": 1934,
+                    "oscuros": 654,
+                    "carga": 579.5137254901961
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10169,
+                "tinta": 9140
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 295.0,
+          "altura": -20,
+          "firma_movimiento": "a2c33a4d0c0d72767d7f167e5e5aed1b2df2e14def0493433915fbdf0504b9f4",
+          "forma_pct": 0.19585004000980627,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 4281,
+                "aislados": 3452,
+                "dobles_aislados": 99,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 399,
+                  "union": 756
+                },
+                "dobles_por_region": {
+                  "esquinas": 93,
+                  "paralelas": 59,
+                  "union": 152
+                },
+                "dobles_previstos_en_union": 124,
+                "sin_tinta": 22,
+                "sin_tinta_en_union": 0,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1319,
+                    "oscuros": 429,
+                    "carga": 394.5450980392157
+                  },
+                  "paralelas": {
+                    "area": 938,
+                    "oscuros": 442,
+                    "carga": 403.38039215686274
+                  },
+                  "union": {
+                    "area": 2257,
+                    "oscuros": 871,
+                    "carga": 797.9254901960784
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10028,
+                "tinta": 9069
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 4281,
+                "aislados": 3452,
+                "dobles_aislados": 99,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 399,
+                  "union": 756
+                },
+                "dobles_por_region": {
+                  "esquinas": 103,
+                  "paralelas": 59,
+                  "union": 162
+                },
+                "dobles_previstos_en_union": 134,
+                "sin_tinta": 33,
+                "sin_tinta_en_union": 9,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1319,
+                    "oscuros": 387,
+                    "carga": 356.6078431372549
+                  },
+                  "paralelas": {
+                    "area": 938,
+                    "oscuros": 418,
+                    "carga": 381.42745098039217
+                  },
+                  "union": {
+                    "area": 2257,
+                    "oscuros": 805,
+                    "carga": 738.035294117647
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 10028,
+                "tinta": 8975
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 340.0,
+          "altura": -20,
+          "firma_movimiento": "d7973ea172e3b89b32fe6bcd30ad2979997ca970d74b94699421eda40576f68a",
+          "forma_pct": 0.1562607317763768,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3688,
+                "aislados": 2807,
+                "dobles_aislados": 114,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 201,
+                  "union": 558
+                },
+                "dobles_por_region": {
+                  "esquinas": 90,
+                  "paralelas": 129,
+                  "union": 219
+                },
+                "dobles_previstos_en_union": 205,
+                "sin_tinta": 30,
+                "sin_tinta_en_union": 8,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1154,
+                    "oscuros": 424,
+                    "carga": 392.3176470588235
+                  },
+                  "paralelas": {
+                    "area": 538,
+                    "oscuros": 278,
+                    "carga": 230.78823529411764
+                  },
+                  "union": {
+                    "area": 1692,
+                    "oscuros": 702,
+                    "carga": 623.1058823529412
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8097,
+                "tinta": 6755
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3688,
+                "aislados": 2807,
+                "dobles_aislados": 116,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 201,
+                  "union": 558
+                },
+                "dobles_por_region": {
+                  "esquinas": 97,
+                  "paralelas": 139,
+                  "union": 236
+                },
+                "dobles_previstos_en_union": 220,
+                "sin_tinta": 37,
+                "sin_tinta_en_union": 15,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1154,
+                    "oscuros": 382,
+                    "carga": 353.29411764705884
+                  },
+                  "paralelas": {
+                    "area": 538,
+                    "oscuros": 263,
+                    "carga": 219.12549019607843
+                  },
+                  "union": {
+                    "area": 1692,
+                    "oscuros": 645,
+                    "carga": 572.4196078431372
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8097,
+                "tinta": 6669
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 25.0,
+          "altura": 0,
+          "firma_movimiento": "3856f4174cab0f1506c06d23239ac953b6013521cecb9a9bfa07d94fd081c6e5",
+          "forma_pct": 0.2061803499338474,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3339,
+                "aislados": 2787,
+                "dobles_aislados": 92,
+                "cerca_por_region": {
+                  "esquinas": 349,
+                  "paralelas": 75,
+                  "union": 424
+                },
+                "dobles_por_region": {
+                  "esquinas": 38,
+                  "paralelas": 0,
+                  "union": 38
+                },
+                "dobles_previstos_en_union": 24,
+                "sin_tinta": 17,
+                "sin_tinta_en_union": 3,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1091,
+                    "oscuros": 371,
+                    "carga": 336.73333333333335
+                  },
+                  "paralelas": {
+                    "area": 150,
+                    "oscuros": 68,
+                    "carga": 61.08627450980392
+                  },
+                  "union": {
+                    "area": 1241,
+                    "oscuros": 439,
+                    "carga": 397.81960784313725
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6712,
+                "tinta": 3303
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3339,
+                "aislados": 2787,
+                "dobles_aislados": 93,
+                "cerca_por_region": {
+                  "esquinas": 349,
+                  "paralelas": 75,
+                  "union": 424
+                },
+                "dobles_por_region": {
+                  "esquinas": 43,
+                  "paralelas": 0,
+                  "union": 43
+                },
+                "dobles_previstos_en_union": 28,
+                "sin_tinta": 32,
+                "sin_tinta_en_union": 18,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1091,
+                    "oscuros": 325,
+                    "carga": 301.5843137254902
+                  },
+                  "paralelas": {
+                    "area": 150,
+                    "oscuros": 67,
+                    "carga": 59.384313725490195
+                  },
+                  "union": {
+                    "area": 1241,
+                    "oscuros": 392,
+                    "carga": 360.96862745098036
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6712,
+                "tinta": 3248
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 70.0,
+          "altura": 0,
+          "firma_movimiento": "2587165764d45c76c07e69910d106de585459456feb1610140d1a4dc28ca6174",
+          "forma_pct": 0.18977196196100626,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3546,
+                "aislados": 2868,
+                "dobles_aislados": 97,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 393,
+                  "union": 750
+                },
+                "dobles_por_region": {
+                  "esquinas": 64,
+                  "paralelas": 87,
+                  "union": 151
+                },
+                "dobles_previstos_en_union": 133,
+                "sin_tinta": 27,
+                "sin_tinta_en_union": 8,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1166,
+                    "oscuros": 408,
+                    "carga": 367.7176470588235
+                  },
+                  "paralelas": {
+                    "area": 879,
+                    "oscuros": 406,
+                    "carga": 367.02745098039213
+                  },
+                  "union": {
+                    "area": 2045,
+                    "oscuros": 814,
+                    "carga": 734.7450980392157
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 9273,
+                "tinta": 5356
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3546,
+                "aislados": 2868,
+                "dobles_aislados": 100,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 393,
+                  "union": 750
+                },
+                "dobles_por_region": {
+                  "esquinas": 77,
+                  "paralelas": 49,
+                  "union": 126
+                },
+                "dobles_previstos_en_union": 105,
+                "sin_tinta": 28,
+                "sin_tinta_en_union": 9,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1166,
+                    "oscuros": 369,
+                    "carga": 329.05882352941177
+                  },
+                  "paralelas": {
+                    "area": 879,
+                    "oscuros": 338,
+                    "carga": 314.12549019607843
+                  },
+                  "union": {
+                    "area": 2045,
+                    "oscuros": 707,
+                    "carga": 643.1843137254901
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 9273,
+                "tinta": 5261
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 115.0,
+          "altura": 0,
+          "firma_movimiento": "4224b60b74618b17ee6885fd8d48fdadf6ce8f4e323bd7635239e5609c751974",
+          "forma_pct": 0.17447773291603466,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3622,
+                "aislados": 3043,
+                "dobles_aislados": 59,
+                "cerca_por_region": {
+                  "esquinas": 356,
+                  "paralelas": 373,
+                  "union": 729
+                },
+                "dobles_por_region": {
+                  "esquinas": 39,
+                  "paralelas": 37,
+                  "union": 76
+                },
+                "dobles_previstos_en_union": 70,
+                "sin_tinta": 28,
+                "sin_tinta_en_union": 18,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1152,
+                    "oscuros": 374,
+                    "carga": 339.9450980392157
+                  },
+                  "paralelas": {
+                    "area": 798,
+                    "oscuros": 402,
+                    "carga": 355.7921568627451
+                  },
+                  "union": {
+                    "area": 1950,
+                    "oscuros": 776,
+                    "carga": 695.7372549019608
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8771,
+                "tinta": 4888
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3622,
+                "aislados": 3043,
+                "dobles_aislados": 59,
+                "cerca_por_region": {
+                  "esquinas": 356,
+                  "paralelas": 373,
+                  "union": 729
+                },
+                "dobles_por_region": {
+                  "esquinas": 38,
+                  "paralelas": 46,
+                  "union": 84
+                },
+                "dobles_previstos_en_union": 78,
+                "sin_tinta": 39,
+                "sin_tinta_en_union": 29,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1152,
+                    "oscuros": 330,
+                    "carga": 301.878431372549
+                  },
+                  "paralelas": {
+                    "area": 798,
+                    "oscuros": 337,
+                    "carga": 309.5372549019608
+                  },
+                  "union": {
+                    "area": 1950,
+                    "oscuros": 667,
+                    "carga": 611.4156862745098
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8771,
+                "tinta": 4823
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 160.0,
+          "altura": 0,
+          "firma_movimiento": "1af7a07e071d3e770c9997e5fe2b83b28b78dfbf47bcb06d1cd955af833c263c",
+          "forma_pct": 0.20001608290713935,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3213,
+                "aislados": 2569,
+                "dobles_aislados": 162,
+                "cerca_por_region": {
+                  "esquinas": 352,
+                  "paralelas": 144,
+                  "union": 496
+                },
+                "dobles_por_region": {
+                  "esquinas": 24,
+                  "paralelas": 113,
+                  "union": 137
+                },
+                "dobles_previstos_en_union": 130,
+                "sin_tinta": 19,
+                "sin_tinta_en_union": 0,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1120,
+                    "oscuros": 384,
+                    "carga": 350.54117647058825
+                  },
+                  "paralelas": {
+                    "area": 496,
+                    "oscuros": 157,
+                    "carga": 124.55294117647058
+                  },
+                  "union": {
+                    "area": 1616,
+                    "oscuros": 541,
+                    "carga": 475.09411764705885
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6871,
+                "tinta": 3727
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3213,
+                "aislados": 2569,
+                "dobles_aislados": 163,
+                "cerca_por_region": {
+                  "esquinas": 352,
+                  "paralelas": 144,
+                  "union": 496
+                },
+                "dobles_por_region": {
+                  "esquinas": 33,
+                  "paralelas": 113,
+                  "union": 146
+                },
+                "dobles_previstos_en_union": 138,
+                "sin_tinta": 25,
+                "sin_tinta_en_union": 6,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1120,
+                    "oscuros": 349,
+                    "carga": 314.30980392156863
+                  },
+                  "paralelas": {
+                    "area": 496,
+                    "oscuros": 154,
+                    "carga": 119.60392156862746
+                  },
+                  "union": {
+                    "area": 1616,
+                    "oscuros": 503,
+                    "carga": 433.9137254901961
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6871,
+                "tinta": 3692
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 205.0,
+          "altura": 0,
+          "firma_movimiento": "891d6ad7adaf178c4fa681628ea0e94a5dfde6b91cca988e4d10c6275aa1b2b2",
+          "forma_pct": 0.17835407991914934,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3339,
+                "aislados": 2787,
+                "dobles_aislados": 118,
+                "cerca_por_region": {
+                  "esquinas": 349,
+                  "paralelas": 75,
+                  "union": 424
+                },
+                "dobles_por_region": {
+                  "esquinas": 35,
+                  "paralelas": 0,
+                  "union": 35
+                },
+                "dobles_previstos_en_union": 22,
+                "sin_tinta": 22,
+                "sin_tinta_en_union": 0,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1091,
+                    "oscuros": 380,
+                    "carga": 351.21176470588233
+                  },
+                  "paralelas": {
+                    "area": 150,
+                    "oscuros": 74,
+                    "carga": 67.22745098039216
+                  },
+                  "union": {
+                    "area": 1241,
+                    "oscuros": 454,
+                    "carga": 418.4392156862745
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6712,
+                "tinta": 3242
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3339,
+                "aislados": 2787,
+                "dobles_aislados": 121,
+                "cerca_por_region": {
+                  "esquinas": 349,
+                  "paralelas": 75,
+                  "union": 424
+                },
+                "dobles_por_region": {
+                  "esquinas": 45,
+                  "paralelas": 0,
+                  "union": 45
+                },
+                "dobles_previstos_en_union": 29,
+                "sin_tinta": 28,
+                "sin_tinta_en_union": 6,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1091,
+                    "oscuros": 341,
+                    "carga": 311.74117647058824
+                  },
+                  "paralelas": {
+                    "area": 150,
+                    "oscuros": 71,
+                    "carga": 65.49803921568628
+                  },
+                  "union": {
+                    "area": 1241,
+                    "oscuros": 412,
+                    "carga": 377.2392156862745
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6712,
+                "tinta": 3185
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 250.0,
+          "altura": 0,
+          "firma_movimiento": "6772da8d78238082bc2edebad772d27018e264753f30dfe70ffdab259b77a15c",
+          "forma_pct": 0.19241374004605105,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3546,
+                "aislados": 2868,
+                "dobles_aislados": 56,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 393,
+                  "union": 750
+                },
+                "dobles_por_region": {
+                  "esquinas": 47,
+                  "paralelas": 63,
+                  "union": 110
+                },
+                "dobles_previstos_en_union": 99,
+                "sin_tinta": 3,
+                "sin_tinta_en_union": 2,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1166,
+                    "oscuros": 414,
+                    "carga": 371.9764705882353
+                  },
+                  "paralelas": {
+                    "area": 879,
+                    "oscuros": 421,
+                    "carga": 382.3058823529412
+                  },
+                  "union": {
+                    "area": 2045,
+                    "oscuros": 835,
+                    "carga": 754.2823529411764
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 9273,
+                "tinta": 5658
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3546,
+                "aislados": 2868,
+                "dobles_aislados": 58,
+                "cerca_por_region": {
+                  "esquinas": 357,
+                  "paralelas": 393,
+                  "union": 750
+                },
+                "dobles_por_region": {
+                  "esquinas": 54,
+                  "paralelas": 35,
+                  "union": 89
+                },
+                "dobles_previstos_en_union": 76,
+                "sin_tinta": 6,
+                "sin_tinta_en_union": 5,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1166,
+                    "oscuros": 367,
+                    "carga": 335.53333333333336
+                  },
+                  "paralelas": {
+                    "area": 879,
+                    "oscuros": 355,
+                    "carga": 326.73333333333335
+                  },
+                  "union": {
+                    "area": 2045,
+                    "oscuros": 722,
+                    "carga": 662.2666666666667
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 9273,
+                "tinta": 5576
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 295.0,
+          "altura": 0,
+          "firma_movimiento": "46dc1e9839d185c8e53a155f2461237dbe28644897622b37d6a509349e22cc8f",
+          "forma_pct": 0.1625934858545362,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3622,
+                "aislados": 3043,
+                "dobles_aislados": 52,
+                "cerca_por_region": {
+                  "esquinas": 356,
+                  "paralelas": 373,
+                  "union": 729
+                },
+                "dobles_por_region": {
+                  "esquinas": 31,
+                  "paralelas": 37,
+                  "union": 68
+                },
+                "dobles_previstos_en_union": 59,
+                "sin_tinta": 48,
+                "sin_tinta_en_union": 12,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1152,
+                    "oscuros": 338,
+                    "carga": 314.1058823529412
+                  },
+                  "paralelas": {
+                    "area": 798,
+                    "oscuros": 401,
+                    "carga": 361.59215686274507
+                  },
+                  "union": {
+                    "area": 1950,
+                    "oscuros": 739,
+                    "carga": 675.6980392156863
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8771,
+                "tinta": 4701
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3622,
+                "aislados": 3043,
+                "dobles_aislados": 56,
+                "cerca_por_region": {
+                  "esquinas": 356,
+                  "paralelas": 373,
+                  "union": 729
+                },
+                "dobles_por_region": {
+                  "esquinas": 37,
+                  "paralelas": 39,
+                  "union": 76
+                },
+                "dobles_previstos_en_union": 63,
+                "sin_tinta": 68,
+                "sin_tinta_en_union": 32,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1152,
+                    "oscuros": 299,
+                    "carga": 280.0352941176471
+                  },
+                  "paralelas": {
+                    "area": 798,
+                    "oscuros": 362,
+                    "carga": 322.10196078431375
+                  },
+                  "union": {
+                    "area": 1950,
+                    "oscuros": 661,
+                    "carga": 602.1372549019608
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8771,
+                "tinta": 4631
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 340.0,
+          "altura": 0,
+          "firma_movimiento": "3a9ff2d467c8d8c0f21f73fec690e54c82d9c2cabfe69deb4ac0d6193f94a7f4",
+          "forma_pct": 0.19256950973523923,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3213,
+                "aislados": 2569,
+                "dobles_aislados": 94,
+                "cerca_por_region": {
+                  "esquinas": 352,
+                  "paralelas": 144,
+                  "union": 496
+                },
+                "dobles_por_region": {
+                  "esquinas": 32,
+                  "paralelas": 117,
+                  "union": 149
+                },
+                "dobles_previstos_en_union": 139,
+                "sin_tinta": 11,
+                "sin_tinta_en_union": 3,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1120,
+                    "oscuros": 385,
+                    "carga": 351.0549019607843
+                  },
+                  "paralelas": {
+                    "area": 496,
+                    "oscuros": 174,
+                    "carga": 141.22745098039215
+                  },
+                  "union": {
+                    "area": 1616,
+                    "oscuros": 559,
+                    "carga": 492.2823529411765
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6871,
+                "tinta": 3612
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3213,
+                "aislados": 2569,
+                "dobles_aislados": 96,
+                "cerca_por_region": {
+                  "esquinas": 352,
+                  "paralelas": 144,
+                  "union": 496
+                },
+                "dobles_por_region": {
+                  "esquinas": 42,
+                  "paralelas": 117,
+                  "union": 159
+                },
+                "dobles_previstos_en_union": 147,
+                "sin_tinta": 13,
+                "sin_tinta_en_union": 5,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1120,
+                    "oscuros": 345,
+                    "carga": 315.99607843137255
+                  },
+                  "paralelas": {
+                    "area": 496,
+                    "oscuros": 164,
+                    "carga": 135.0705882352941
+                  },
+                  "union": {
+                    "area": 1616,
+                    "oscuros": 509,
+                    "carga": 451.06666666666666
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 6871,
+                "tinta": 3576
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 25.0,
+          "altura": 55,
+          "firma_movimiento": "50bad776a732178d10398a77e965515dac351c695138ab727a47ebf2ca869c59",
+          "forma_pct": 0.2227456845194483,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3849,
+                "aislados": 2903,
+                "dobles_aislados": 209,
+                "cerca_por_region": {
+                  "esquinas": 332,
+                  "paralelas": 629,
+                  "union": 936
+                },
+                "dobles_por_region": {
+                  "esquinas": 56,
+                  "paralelas": 544,
+                  "union": 598
+                },
+                "dobles_previstos_en_union": 589,
+                "sin_tinta": 9,
+                "sin_tinta_en_union": 4,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1093,
+                    "oscuros": 385,
+                    "carga": 348.52941176470586
+                  },
+                  "paralelas": {
+                    "area": 1084,
+                    "oscuros": 585,
+                    "carga": 504.3686274509804
+                  },
+                  "union": {
+                    "area": 2130,
+                    "oscuros": 949,
+                    "carga": 833.8392156862745
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8325,
+                "tinta": 6724
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3849,
+                "aislados": 2903,
+                "dobles_aislados": 212,
+                "cerca_por_region": {
+                  "esquinas": 332,
+                  "paralelas": 629,
+                  "union": 936
+                },
+                "dobles_por_region": {
+                  "esquinas": 68,
+                  "paralelas": 553,
+                  "union": 617
+                },
+                "dobles_previstos_en_union": 605,
+                "sin_tinta": 23,
+                "sin_tinta_en_union": 18,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1093,
+                    "oscuros": 340,
+                    "carga": 308.52156862745096
+                  },
+                  "paralelas": {
+                    "area": 1084,
+                    "oscuros": 501,
+                    "carga": 436.45098039215685
+                  },
+                  "union": {
+                    "area": 2130,
+                    "oscuros": 824,
+                    "carga": 729.5529411764705
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8325,
+                "tinta": 6575
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 70.0,
+          "altura": 55,
+          "firma_movimiento": "3be0411dd6d12b4bda87da124ecdfb6aa0c8fa9b74f5dc515512e2daa5df7301",
+          "forma_pct": 0.15279782553390617,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3926,
+                "aislados": 2927,
+                "dobles_aislados": 65,
+                "cerca_por_region": {
+                  "esquinas": 333,
+                  "paralelas": 669,
+                  "union": 919
+                },
+                "dobles_por_region": {
+                  "esquinas": 59,
+                  "paralelas": 11,
+                  "union": 64
+                },
+                "dobles_previstos_en_union": 57,
+                "sin_tinta": 8,
+                "sin_tinta_en_union": 4,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1144,
+                    "oscuros": 366,
+                    "carga": 323.0
+                  },
+                  "paralelas": {
+                    "area": 1359,
+                    "oscuros": 685,
+                    "carga": 610.086274509804
+                  },
+                  "union": {
+                    "area": 2340,
+                    "oscuros": 966,
+                    "carga": 857.9450980392157
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8845,
+                "tinta": 6197
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3926,
+                "aislados": 2927,
+                "dobles_aislados": 63,
+                "cerca_por_region": {
+                  "esquinas": 333,
+                  "paralelas": 669,
+                  "union": 919
+                },
+                "dobles_por_region": {
+                  "esquinas": 74,
+                  "paralelas": 28,
+                  "union": 86
+                },
+                "dobles_previstos_en_union": 81,
+                "sin_tinta": 15,
+                "sin_tinta_en_union": 11,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1144,
+                    "oscuros": 315,
+                    "carga": 281.90980392156865
+                  },
+                  "paralelas": {
+                    "area": 1359,
+                    "oscuros": 592,
+                    "carga": 532.2078431372549
+                  },
+                  "union": {
+                    "area": 2340,
+                    "oscuros": 839,
+                    "carga": 752.721568627451
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8845,
+                "tinta": 6138
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 115.0,
+          "altura": 55,
+          "firma_movimiento": "20dac49a7d3da383448a96aa5140fa7aaa3da3a4459f4153da6949cb8b437658",
+          "forma_pct": 0.19428062838674426,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3918,
+                "aislados": 2922,
+                "dobles_aislados": 82,
+                "cerca_por_region": {
+                  "esquinas": 335,
+                  "paralelas": 222,
+                  "union": 507
+                },
+                "dobles_por_region": {
+                  "esquinas": 85,
+                  "paralelas": 12,
+                  "union": 87
+                },
+                "dobles_previstos_en_union": 80,
+                "sin_tinta": 31,
+                "sin_tinta_en_union": 1,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1143,
+                    "oscuros": 373,
+                    "carga": 341.48627450980393
+                  },
+                  "paralelas": {
+                    "area": 522,
+                    "oscuros": 235,
+                    "carga": 210.65490196078431
+                  },
+                  "union": {
+                    "area": 1555,
+                    "oscuros": 565,
+                    "carga": 512.5176470588235
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8981,
+                "tinta": 6866
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3918,
+                "aislados": 2922,
+                "dobles_aislados": 81,
+                "cerca_por_region": {
+                  "esquinas": 335,
+                  "paralelas": 222,
+                  "union": 507
+                },
+                "dobles_por_region": {
+                  "esquinas": 90,
+                  "paralelas": 13,
+                  "union": 92
+                },
+                "dobles_previstos_en_union": 86,
+                "sin_tinta": 31,
+                "sin_tinta_en_union": 1,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1143,
+                    "oscuros": 333,
+                    "carga": 301.2352941176471
+                  },
+                  "paralelas": {
+                    "area": 522,
+                    "oscuros": 205,
+                    "carga": 182.72156862745098
+                  },
+                  "union": {
+                    "area": 1555,
+                    "oscuros": 505,
+                    "carga": 453.64313725490194
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8981,
+                "tinta": 6820
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 160.0,
+          "altura": 55,
+          "firma_movimiento": "4b8a28ffe6b6884318bc37769e01a14232f9a2eb29712992f330e0107fc977a6",
+          "forma_pct": 0.18006918015083798,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3837,
+                "aislados": 2889,
+                "dobles_aislados": 230,
+                "cerca_por_region": {
+                  "esquinas": 343,
+                  "paralelas": 743,
+                  "union": 1019
+                },
+                "dobles_por_region": {
+                  "esquinas": 56,
+                  "paralelas": 270,
+                  "union": 315
+                },
+                "dobles_previstos_en_union": 299,
+                "sin_tinta": 1,
+                "sin_tinta_en_union": 1,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1165,
+                    "oscuros": 395,
+                    "carga": 356.61176470588236
+                  },
+                  "paralelas": {
+                    "area": 1096,
+                    "oscuros": 836,
+                    "carga": 693.2666666666667
+                  },
+                  "union": {
+                    "area": 2132,
+                    "oscuros": 1161,
+                    "carga": 988.3372549019608
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8144,
+                "tinta": 6447
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3837,
+                "aislados": 2889,
+                "dobles_aislados": 230,
+                "cerca_por_region": {
+                  "esquinas": 343,
+                  "paralelas": 743,
+                  "union": 1019
+                },
+                "dobles_por_region": {
+                  "esquinas": 70,
+                  "paralelas": 584,
+                  "union": 639
+                },
+                "dobles_previstos_en_union": 622,
+                "sin_tinta": 1,
+                "sin_tinta_en_union": 1,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1165,
+                    "oscuros": 338,
+                    "carga": 307.54117647058825
+                  },
+                  "paralelas": {
+                    "area": 1096,
+                    "oscuros": 742,
+                    "carga": 627.8823529411765
+                  },
+                  "union": {
+                    "area": 2132,
+                    "oscuros": 1026,
+                    "carga": 885.5137254901961
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8144,
+                "tinta": 6292
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 205.0,
+          "altura": 55,
+          "firma_movimiento": "e449f431a74103dbbbaa50c9765d8acdfdda1a479f7b473ade41525e51beed07",
+          "forma_pct": 0.19801309346046647,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3849,
+                "aislados": 2903,
+                "dobles_aislados": 184,
+                "cerca_por_region": {
+                  "esquinas": 332,
+                  "paralelas": 629,
+                  "union": 936
+                },
+                "dobles_por_region": {
+                  "esquinas": 39,
+                  "paralelas": 511,
+                  "union": 550
+                },
+                "dobles_previstos_en_union": 540,
+                "sin_tinta": 11,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1093,
+                    "oscuros": 393,
+                    "carga": 357.2313725490196
+                  },
+                  "paralelas": {
+                    "area": 1084,
+                    "oscuros": 579,
+                    "carga": 503.3058823529412
+                  },
+                  "union": {
+                    "area": 2130,
+                    "oscuros": 951,
+                    "carga": 841.0078431372549
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8325,
+                "tinta": 6835
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3849,
+                "aislados": 2903,
+                "dobles_aislados": 186,
+                "cerca_por_region": {
+                  "esquinas": 332,
+                  "paralelas": 629,
+                  "union": 936
+                },
+                "dobles_por_region": {
+                  "esquinas": 54,
+                  "paralelas": 456,
+                  "union": 505
+                },
+                "dobles_previstos_en_union": 493,
+                "sin_tinta": 15,
+                "sin_tinta_en_union": 11,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1093,
+                    "oscuros": 353,
+                    "carga": 319.721568627451
+                  },
+                  "paralelas": {
+                    "area": 1084,
+                    "oscuros": 504,
+                    "carga": 438.81176470588235
+                  },
+                  "union": {
+                    "area": 2130,
+                    "oscuros": 840,
+                    "carga": 742.8705882352941
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8325,
+                "tinta": 6725
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 250.0,
+          "altura": 55,
+          "firma_movimiento": "e6ee56caa9b51b5d94f3c3828f8d5c024eb19800ff72c10d770472b691e210f5",
+          "forma_pct": 0.1446614063031787,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3926,
+                "aislados": 2927,
+                "dobles_aislados": 44,
+                "cerca_por_region": {
+                  "esquinas": 333,
+                  "paralelas": 669,
+                  "union": 919
+                },
+                "dobles_por_region": {
+                  "esquinas": 43,
+                  "paralelas": 9,
+                  "union": 43
+                },
+                "dobles_previstos_en_union": 41,
+                "sin_tinta": 19,
+                "sin_tinta_en_union": 2,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1144,
+                    "oscuros": 392,
+                    "carga": 349.1921568627451
+                  },
+                  "paralelas": {
+                    "area": 1359,
+                    "oscuros": 656,
+                    "carga": 595.0039215686274
+                  },
+                  "union": {
+                    "area": 2340,
+                    "oscuros": 956,
+                    "carga": 861.0980392156863
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8845,
+                "tinta": 6078
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3926,
+                "aislados": 2927,
+                "dobles_aislados": 43,
+                "cerca_por_region": {
+                  "esquinas": 333,
+                  "paralelas": 669,
+                  "union": 919
+                },
+                "dobles_por_region": {
+                  "esquinas": 58,
+                  "paralelas": 23,
+                  "union": 64
+                },
+                "dobles_previstos_en_union": 63,
+                "sin_tinta": 24,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1144,
+                    "oscuros": 333,
+                    "carga": 298.5882352941176
+                  },
+                  "paralelas": {
+                    "area": 1359,
+                    "oscuros": 577,
+                    "carga": 519.2078431372549
+                  },
+                  "union": {
+                    "area": 2340,
+                    "oscuros": 836,
+                    "carga": 752.721568627451
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8845,
+                "tinta": 5995
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 295.0,
+          "altura": 55,
+          "firma_movimiento": "ddd5a2dcac456adb0de61d78da374e5ff33465315f9c46cf6d409f80a43aad58",
+          "forma_pct": 0.19427550128127236,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3918,
+                "aislados": 2922,
+                "dobles_aislados": 73,
+                "cerca_por_region": {
+                  "esquinas": 335,
+                  "paralelas": 222,
+                  "union": 507
+                },
+                "dobles_por_region": {
+                  "esquinas": 55,
+                  "paralelas": 37,
+                  "union": 88
+                },
+                "dobles_previstos_en_union": 78,
+                "sin_tinta": 38,
+                "sin_tinta_en_union": 6,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1143,
+                    "oscuros": 396,
+                    "carga": 351.0078431372549
+                  },
+                  "paralelas": {
+                    "area": 522,
+                    "oscuros": 254,
+                    "carga": 228.57647058823528
+                  },
+                  "union": {
+                    "area": 1555,
+                    "oscuros": 604,
+                    "carga": 538.0470588235294
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8981,
+                "tinta": 6350
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3918,
+                "aislados": 2922,
+                "dobles_aislados": 72,
+                "cerca_por_region": {
+                  "esquinas": 335,
+                  "paralelas": 222,
+                  "union": 507
+                },
+                "dobles_por_region": {
+                  "esquinas": 63,
+                  "paralelas": 48,
+                  "union": 107
+                },
+                "dobles_previstos_en_union": 98,
+                "sin_tinta": 39,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1143,
+                    "oscuros": 358,
+                    "carga": 313.8862745098039
+                  },
+                  "paralelas": {
+                    "area": 522,
+                    "oscuros": 219,
+                    "carga": 193.75294117647059
+                  },
+                  "union": {
+                    "area": 1555,
+                    "oscuros": 538,
+                    "carga": 474.8862745098039
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8981,
+                "tinta": 6305
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        },
+        {
+          "giro": 340.0,
+          "altura": 55,
+          "firma_movimiento": "c4dbb5fef24b23d1c44f73ed0cac912ede129a7bc81ae28ad2b562dc14254a48",
+          "forma_pct": 0.19450368310523145,
+          "controles": {
+            "vigente": {
+              "medidas": {
+                "cortes": 3837,
+                "aislados": 2889,
+                "dobles_aislados": 243,
+                "cerca_por_region": {
+                  "esquinas": 343,
+                  "paralelas": 743,
+                  "union": 1019
+                },
+                "dobles_por_region": {
+                  "esquinas": 54,
+                  "paralelas": 421,
+                  "union": 470
+                },
+                "dobles_previstos_en_union": 436,
+                "sin_tinta": 8,
+                "sin_tinta_en_union": 3,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1165,
+                    "oscuros": 410,
+                    "carga": 364.6588235294118
+                  },
+                  "paralelas": {
+                    "area": 1096,
+                    "oscuros": 753,
+                    "carga": 645.4117647058823
+                  },
+                  "union": {
+                    "area": 2132,
+                    "oscuros": 1098,
+                    "carga": 951.4588235294118
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8144,
+                "tinta": 6736
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            },
+            "afinada": {
+              "medidas": {
+                "cortes": 3837,
+                "aislados": 2889,
+                "dobles_aislados": 242,
+                "cerca_por_region": {
+                  "esquinas": 343,
+                  "paralelas": 743,
+                  "union": 1019
+                },
+                "dobles_por_region": {
+                  "esquinas": 64,
+                  "paralelas": 538,
+                  "union": 591
+                },
+                "dobles_previstos_en_union": 555,
+                "sin_tinta": 12,
+                "sin_tinta_en_union": 7,
+                "regiones": {
+                  "esquinas": {
+                    "area": 1165,
+                    "oscuros": 353,
+                    "carga": 319.72549019607845
+                  },
+                  "paralelas": {
+                    "area": 1096,
+                    "oscuros": 691,
+                    "carga": 595.9882352941177
+                  },
+                  "union": {
+                    "area": 2132,
+                    "oscuros": 992,
+                    "carga": 867.4039215686274
+                  }
+                }
+              },
+              "muestras_visibilidad": {
+                "guias": 8144,
+                "tinta": 6630
+              },
+              "desacuerdos": {
+                "guias": 0,
+                "tinta": 0
+              }
+            }
+          }
+        }
+      ],
+      "totales": {
+        "vigente": {
+          "cortes": 90628,
+          "aislados": 71524,
+          "dobles_aislados": 2792,
+          "cerca_por_region": {
+            "esquinas": 8292,
+            "paralelas": 8420,
+            "union": 16262
+          },
+          "dobles_por_region": {
+            "esquinas": 1271,
+            "paralelas": 2759,
+            "union": 3983
+          },
+          "dobles_previstos_en_union": 3676,
+          "sin_tinta": 503,
+          "sin_tinta_en_union": 116,
+          "regiones": {
+            "esquinas": {
+              "area": 27772,
+              "oscuros": 9479,
+              "carga": 8555.576470588236
+            },
+            "paralelas": {
+              "area": 17206,
+              "oscuros": 8772,
+              "carga": 7717.298039215686
+            },
+            "union": {
+              "area": 44080,
+              "oscuros": 17808,
+              "carga": 15874.733333333334
+            }
+          },
+          "dobles_aislados_pct": 3.903584810692914,
+          "dobles_por_region_pct": {
+            "esquinas": 15.328027013989388,
+            "paralelas": 32.76722090261283,
+            "union": 24.49268232689706
+          },
+          "sin_tinta_pct": 0.5550161098115373,
+          "sin_tinta_en_union_pct": 0.7133193949083754,
+          "naturalidad": {
+            "nombre": "",
+            "n_dibujos": 24,
+            "n_trazos": 1305,
+            "n_rasgos_medidos": 12,
+            "total": 84.4,
+            "por_rasgo": {
+              "extremos_vs_centro": {
+                "nota": 84.4,
+                "ks": 0.156,
+                "n": 1229,
+                "mediana": 0.5143,
+                "mediana_humana": 0.7499,
+                "frac_en_rango_humano_p5_p95": 0.957
+              },
+              "cv_vel": {
+                "nota": 96.7,
+                "ks": 0.033,
+                "n": 1020,
+                "mediana": 0.7232,
+                "mediana_humana": 0.7234,
+                "frac_en_rango_humano_p5_p95": 0.879
+              },
+              "pos_pico": {
+                "nota": 79.7,
+                "ks": 0.203,
+                "n": 1020,
+                "mediana": 0.6466,
+                "mediana_humana": 0.7442,
+                "frac_en_rango_humano_p5_p95": 0.929
+              },
+              "ley_potencia_pendiente": {
+                "nota": 92.4,
+                "ks": 0.076,
+                "n": 519,
+                "mediana": -0.3628,
+                "mediana_humana": -0.3416,
+                "frac_en_rango_humano_p5_p95": 0.84
+              },
+              "resid_isocronia": {
+                "nota": 81.9,
+                "ks": 0.181,
+                "n": 1020,
+                "mediana": -0.3781,
+                "mediana_humana": -0.1617,
+                "frac_en_rango_humano_p5_p95": 0.962
+              },
+              "picos_por_unidad": {
+                "nota": 79.4,
+                "ks": 0.206,
+                "n": 521,
+                "mediana": 7.4617,
+                "mediana_humana": 6.691,
+                "frac_en_rango_humano_p5_p95": 1.0
+              },
+              "temblor_rms": {
+                "nota": 81.3,
+                "ks": 0.187,
+                "n": 229,
+                "mediana": 0.0028,
+                "mediana_humana": 0.002,
+                "frac_en_rango_humano_p5_p95": 0.956
+              },
+              "vel_inicio_rel": {
+                "nota": 81.8,
+                "ks": 0.182,
+                "n": 1229,
+                "mediana": 0.221,
+                "mediana_humana": 0.1497,
+                "frac_en_rango_humano_p5_p95": 0.907
+              },
+              "vel_final_rel": {
+                "nota": 80.3,
+                "ks": 0.197,
+                "n": 1229,
+                "mediana": 0.7019,
+                "mediana_humana": 1.1076,
+                "frac_en_rango_humano_p5_p95": 0.94
+              },
+              "gancho_inicio_grados": {
+                "nota": 85.2,
+                "ks": 0.148,
+                "n": 1229,
+                "mediana": 20.6633,
+                "mediana_humana": 35.9827,
+                "frac_en_rango_humano_p5_p95": 0.924
+              },
+              "gancho_final_grados": {
+                "nota": 95.4,
+                "ks": 0.046,
+                "n": 1229,
+                "mediana": 11.1257,
+                "mediana_humana": 11.2552,
+                "frac_en_rango_humano_p5_p95": 0.903
+              },
+              "pausa_ms": {
+                "nota": 74.5,
+                "ks": 0.255,
+                "n": 1281,
+                "mediana": 842.3722,
+                "mediana_humana": 476.544,
+                "frac_en_rango_humano_p5_p95": 1.0
+              }
+            }
+          }
+        },
+        "afinada": {
+          "cortes": 90628,
+          "aislados": 71524,
+          "dobles_aislados": 2805,
+          "cerca_por_region": {
+            "esquinas": 8292,
+            "paralelas": 8420,
+            "union": 16262
+          },
+          "dobles_por_region": {
+            "esquinas": 1490,
+            "paralelas": 3167,
+            "union": 4574
+          },
+          "dobles_previstos_en_union": 4250,
+          "sin_tinta": 628,
+          "sin_tinta_en_union": 237,
+          "regiones": {
+            "esquinas": {
+              "area": 27772,
+              "oscuros": 8430,
+              "carga": 7641.874509803922
+            },
+            "paralelas": {
+              "area": 17206,
+              "oscuros": 7836,
+              "carga": 6912.03137254902
+            },
+            "union": {
+              "area": 44080,
+              "oscuros": 15912,
+              "carga": 14235.066666666666
+            }
+          },
+          "dobles_aislados_pct": 3.9217605279346794,
+          "dobles_por_region_pct": {
+            "esquinas": 17.969126869271587,
+            "paralelas": 37.612826603325416,
+            "union": 28.126921657852662
+          },
+          "sin_tinta_pct": 0.6929425784525753,
+          "sin_tinta_en_union_pct": 1.457385315459353,
+          "naturalidad": {
+            "nombre": "",
+            "n_dibujos": 24,
+            "n_trazos": 1305,
+            "n_rasgos_medidos": 12,
+            "total": 84.4,
+            "por_rasgo": {
+              "extremos_vs_centro": {
+                "nota": 84.4,
+                "ks": 0.156,
+                "n": 1229,
+                "mediana": 0.5143,
+                "mediana_humana": 0.7499,
+                "frac_en_rango_humano_p5_p95": 0.957
+              },
+              "cv_vel": {
+                "nota": 96.7,
+                "ks": 0.033,
+                "n": 1020,
+                "mediana": 0.7232,
+                "mediana_humana": 0.7234,
+                "frac_en_rango_humano_p5_p95": 0.879
+              },
+              "pos_pico": {
+                "nota": 79.7,
+                "ks": 0.203,
+                "n": 1020,
+                "mediana": 0.6466,
+                "mediana_humana": 0.7442,
+                "frac_en_rango_humano_p5_p95": 0.929
+              },
+              "ley_potencia_pendiente": {
+                "nota": 92.4,
+                "ks": 0.076,
+                "n": 519,
+                "mediana": -0.3628,
+                "mediana_humana": -0.3416,
+                "frac_en_rango_humano_p5_p95": 0.84
+              },
+              "resid_isocronia": {
+                "nota": 81.9,
+                "ks": 0.181,
+                "n": 1020,
+                "mediana": -0.3781,
+                "mediana_humana": -0.1617,
+                "frac_en_rango_humano_p5_p95": 0.962
+              },
+              "picos_por_unidad": {
+                "nota": 79.4,
+                "ks": 0.206,
+                "n": 521,
+                "mediana": 7.4617,
+                "mediana_humana": 6.691,
+                "frac_en_rango_humano_p5_p95": 1.0
+              },
+              "temblor_rms": {
+                "nota": 81.3,
+                "ks": 0.187,
+                "n": 229,
+                "mediana": 0.0028,
+                "mediana_humana": 0.002,
+                "frac_en_rango_humano_p5_p95": 0.956
+              },
+              "vel_inicio_rel": {
+                "nota": 81.8,
+                "ks": 0.182,
+                "n": 1229,
+                "mediana": 0.221,
+                "mediana_humana": 0.1497,
+                "frac_en_rango_humano_p5_p95": 0.907
+              },
+              "vel_final_rel": {
+                "nota": 80.3,
+                "ks": 0.197,
+                "n": 1229,
+                "mediana": 0.7019,
+                "mediana_humana": 1.1076,
+                "frac_en_rango_humano_p5_p95": 0.94
+              },
+              "gancho_inicio_grados": {
+                "nota": 85.2,
+                "ks": 0.148,
+                "n": 1229,
+                "mediana": 20.6633,
+                "mediana_humana": 35.9827,
+                "frac_en_rango_humano_p5_p95": 0.924
+              },
+              "gancho_final_grados": {
+                "nota": 95.4,
+                "ks": 0.046,
+                "n": 1229,
+                "mediana": 11.1257,
+                "mediana_humana": 11.2552,
+                "frac_en_rango_humano_p5_p95": 0.903
+              },
+              "pausa_ms": {
+                "nota": 74.5,
+                "ks": 0.255,
+                "n": 1281,
+                "mediana": 842.3722,
+                "mediana_humana": 476.544,
+                "frac_en_rango_humano_p5_p95": 1.0
+              }
+            }
+          }
+        }
+      },
+      "reduccion_carga_pct": 10.328782425741544,
+      "delta_dobles_pp": 0.018175717241765366,
+      "delta_sin_tinta_pp": 0.13792646864103808,
+      "criterio_numerico": true
+    }
+  }
+}

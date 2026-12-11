@@ -1,0 +1,476 @@
+{
+  "geometria": {
+    "radios": {
+      "pie": {
+        "radio_mm": 2.1999999999999997,
+        "variacion_mm": 4.440892098500626e-16
+      },
+      "labio_exterior": {
+        "radio_mm": 2.3999999999999986,
+        "variacion_mm": 4.884981308350689e-15
+      },
+      "labio_interior": {
+        "radio_mm": 2.0,
+        "variacion_mm": 1.0436096431476471e-14
+      }
+    },
+    "cuerpo": {
+      "vertices": 2114,
+      "triangulos": 4224,
+      "aristas": 6336,
+      "aristas_sin_par": 0,
+      "aristas_con_sentido_incorrecto": 0,
+      "volumen": 132138.82699885833
+    },
+    "asa": {
+      "vertices": 1562,
+      "triangulos": 3120,
+      "aristas": 4680,
+      "aristas_sin_par": 0,
+      "aristas_con_sentido_incorrecto": 0,
+      "volumen": 5888.035562009842
+    }
+  },
+  "vistas": {
+    "Taza de té · vista a la altura de la boca": {
+      "antes": {
+        "comparaciones": 11452,
+        "desacuerdos": 0,
+        "guias": {
+          "taza_te_cuerpo": 7,
+          "taza_te_asa": 2
+        },
+        "trazos": [
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "borde_interior",
+            "grosor_min_px": 1.033703882737711,
+            "grosor_max_px": 1.1076291077296647
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "base",
+            "grosor_min_px": 2.0973190911265664,
+            "grosor_max_px": 2.188247348800469
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "borde_exterior",
+            "grosor_min_px": 2.0665668445419123,
+            "grosor_max_px": 2.210640538651138
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_1",
+            "grosor_min_px": 2.152197348418942,
+            "grosor_max_px": 2.2052473258053107
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_1",
+            "grosor_min_px": 2.0625373074153894,
+            "grosor_max_px": 2.2114559624029266
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_1",
+            "grosor_min_px": 2.0902726132223854,
+            "grosor_max_px": 2.192576458521833
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_2",
+            "grosor_min_px": 2.0576032744505226,
+            "grosor_max_px": 2.1852871377675913
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_1_1",
+            "grosor_min_px": 2.0615838298344333,
+            "grosor_max_px": 2.1973059513535267
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "grosor_min_px": 2.0591600047878966,
+            "grosor_max_px": 2.1995357381158422
+          }
+        ]
+      },
+      "después": {
+        "comparaciones": 13009,
+        "desacuerdos": 0,
+        "guias": {
+          "taza_te_cuerpo": 13,
+          "taza_te_asa": 2
+        },
+        "trazos": [
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_0",
+            "detalle": false,
+            "grosor_min_px": 3.6612431895406243,
+            "grosor_max_px": 4.07808780922539,
+            "pixeles_tinta": 1076,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_0",
+            "detalle": false,
+            "grosor_min_px": 1.2906717834793788,
+            "grosor_max_px": 4.425764625546488,
+            "pixeles_tinta": 13580,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 2.8083593201585426,
+            "grosor_max_px": 2.984145185289462,
+            "pixeles_tinta": 401,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 2.9705550627109587,
+            "grosor_max_px": 3.035837682882602,
+            "pixeles_tinta": 127,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 3.0653215151046016,
+            "grosor_max_px": 3.082680988069322,
+            "pixeles_tinta": 54,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 3.1058385437282663,
+            "grosor_max_px": 3.1179819096500188,
+            "pixeles_tinta": 50,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.4381238022481482,
+            "grosor_max_px": 1.4408924482501002,
+            "pixeles_tinta": 22,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.4177474532297405,
+            "grosor_max_px": 1.4403967240049904,
+            "pixeles_tinta": 68,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.439345532222869,
+            "grosor_max_px": 1.4555130152491398,
+            "pixeles_tinta": 58,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.4304336495161698,
+            "grosor_max_px": 1.590528424928034,
+            "pixeles_tinta": 389,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.5884694113563982,
+            "grosor_max_px": 2.7998175942065773,
+            "pixeles_tinta": 3679,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "labio_interior",
+            "detalle": true,
+            "grosor_min_px": 0.20058100692794872,
+            "grosor_max_px": 1.571457575615418,
+            "pixeles_tinta": 3756,
+            "puntas_relativas": [
+              0.37473517421442926,
+              0.16846261676189234
+            ]
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "labio_reflejo",
+            "detalle": true,
+            "grosor_min_px": 0.22175791802101325,
+            "grosor_max_px": 1.4953299026129143,
+            "pixeles_tinta": 3431,
+            "puntas_relativas": [
+              0.1996110642342521,
+              0.3843094158220416
+            ]
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_1_1",
+            "detalle": false,
+            "grosor_min_px": 2.3343058223963964,
+            "grosor_max_px": 3.805760738381726,
+            "pixeles_tinta": 4437,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "detalle": false,
+            "grosor_min_px": 2.449180772368942,
+            "grosor_max_px": 3.5421034606443973,
+            "pixeles_tinta": 2443,
+            "puntas_relativas": null
+          }
+        ]
+      }
+    },
+    "Taza de té · vista desde arriba": {
+      "antes": {
+        "comparaciones": 13463,
+        "desacuerdos": 0,
+        "guias": {
+          "taza_te_cuerpo": 6,
+          "taza_te_asa": 5
+        },
+        "trazos": [
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "borde_interior",
+            "grosor_min_px": 1.0339226333768972,
+            "grosor_max_px": 1.1047472103225746
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "base",
+            "grosor_min_px": 2.1549124851708865,
+            "grosor_max_px": 2.1975217190513727
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "borde_exterior",
+            "grosor_min_px": 2.0632990174262966,
+            "grosor_max_px": 2.2048284943632392
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_1",
+            "grosor_min_px": 2.0928797871518987,
+            "grosor_max_px": 2.197387473019975
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_1",
+            "grosor_min_px": 2.085183676301453,
+            "grosor_max_px": 2.194136219556703
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "lado_2",
+            "grosor_min_px": 2.084873060607327,
+            "grosor_max_px": 2.213774736877844
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_1_1",
+            "grosor_min_px": 2.07711676234405,
+            "grosor_max_px": 2.1995991061976237
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "grosor_min_px": 2.14568073134695,
+            "grosor_max_px": 2.202831432515123
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "grosor_min_px": 2.2053551046438593,
+            "grosor_max_px": 2.2058524779169875
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "grosor_min_px": 2.164009051487822,
+            "grosor_max_px": 2.1932526064579667
+          }
+        ]
+      },
+      "después": {
+        "comparaciones": 14412,
+        "desacuerdos": 0,
+        "guias": {
+          "taza_te_cuerpo": 11,
+          "taza_te_asa": 5
+        },
+        "trazos": [
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_0",
+            "detalle": false,
+            "grosor_min_px": 3.828869231151812,
+            "grosor_max_px": 4.209196170356341,
+            "pixeles_tinta": 650,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_0",
+            "detalle": false,
+            "grosor_min_px": 1.3051106470518299,
+            "grosor_max_px": 4.43265136558669,
+            "pixeles_tinta": 13592,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.5688578772259247,
+            "grosor_max_px": 1.6975306842190212,
+            "pixeles_tinta": 425,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.4982708818291846,
+            "grosor_max_px": 1.581664545437256,
+            "pixeles_tinta": 232,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.4921334537390487,
+            "grosor_max_px": 1.5159271188188583,
+            "pixeles_tinta": 87,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 3.0642759155881514,
+            "grosor_max_px": 3.087240579105414,
+            "pixeles_tinta": 111,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 2.934973637304119,
+            "grosor_max_px": 3.0404952948922968,
+            "pixeles_tinta": 316,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 2.723483409928337,
+            "grosor_max_px": 2.9418882828296633,
+            "pixeles_tinta": 651,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "contorno_1",
+            "detalle": false,
+            "grosor_min_px": 1.6959166634622291,
+            "grosor_max_px": 2.7209630130557114,
+            "pixeles_tinta": 2955,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "labio_interior",
+            "detalle": true,
+            "grosor_min_px": 0.20120548956613354,
+            "grosor_max_px": 1.5633135044919788,
+            "pixeles_tinta": 3892,
+            "puntas_relativas": [
+              0.3767459404635943,
+              0.1722672278403914
+            ]
+          },
+          {
+            "pieza": "taza_te_cuerpo",
+            "guia": "labio_reflejo",
+            "detalle": true,
+            "grosor_min_px": 0.230377694396726,
+            "grosor_max_px": 1.512461449852362,
+            "pixeles_tinta": 3324,
+            "puntas_relativas": [
+              0.20351041210840726,
+              0.38264817090234227
+            ]
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_1_1",
+            "detalle": false,
+            "grosor_min_px": 2.3852289197949164,
+            "grosor_max_px": 3.655447372655426,
+            "pixeles_tinta": 4041,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "detalle": false,
+            "grosor_min_px": 3.4922935124049785,
+            "grosor_max_px": 3.6658294477787954,
+            "pixeles_tinta": 997,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "detalle": false,
+            "grosor_min_px": 3.3831339617711755,
+            "grosor_max_px": 3.4663114066524363,
+            "pixeles_tinta": 57,
+            "puntas_relativas": null
+          },
+          {
+            "pieza": "taza_te_asa",
+            "guia": "asa_2_1",
+            "detalle": false,
+            "grosor_min_px": 2.2952209062580913,
+            "grosor_max_px": 3.0048845710360768,
+            "pixeles_tinta": 1217,
+            "puntas_relativas": null
+          }
+        ]
+      }
+    }
+  }
+}

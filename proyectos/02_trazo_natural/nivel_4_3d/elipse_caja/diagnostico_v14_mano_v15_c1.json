@@ -1,0 +1,117 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/diagnostico_v14.py --mano mano_v15_c1.pt --clase v14",
+ "_fecha": "2026-11-28 18:25",
+ "mano": "mano_v15_c1.pt",
+ "escala_rel": 0.46,
+ "largo_trazo_en_unidades_de_mano_p10_50_90": [
+  0.235,
+  0.428,
+  1.662
+ ],
+ "muestreo": {
+  "mano": {
+   "n": 889,
+   "puntos": [
+    9.0,
+    12.0,
+    16.0,
+    25.0,
+    42.0
+   ],
+   "ms_entre_puntos": [
+    1.1096,
+    2.9279,
+    7.9407,
+    19.5819,
+    40.2079
+   ],
+   "paso_rel_al_trazo": [
+    0.0033,
+    0.0092,
+    0.0269,
+    0.0648,
+    0.1303
+   ],
+   "dur_ms": [
+    129.5619,
+    187.0238,
+    273.8767,
+    425.0628,
+    648.4472
+   ],
+   "frac_dt_cero": 0.0
+  },
+  "disenadores_control": {
+   "n": 25112,
+   "puntos": [
+    10.0,
+    20.0,
+    42.0,
+    99.0,
+    204.0
+   ],
+   "ms_entre_puntos": [
+    0.0,
+    0.0,
+    4.592,
+    8.0,
+    18.0
+   ],
+   "paso_rel_al_trazo": [
+    0.0,
+    0.0,
+    0.0036,
+    0.0192,
+    0.0494
+   ],
+   "dur_ms": [
+    107.476,
+    189.0,
+    310.4435,
+    576.0,
+    1306.9
+   ],
+   "frac_dt_cero": 0.4448
+  }
+ },
+ "giro_entre_pasos": {
+  "mano": {
+   "percentiles_10_25_50_75_90": [
+    0.179,
+    1.484,
+    5.62,
+    20.538,
+    67.839
+   ],
+   "frac_menos_de_0_5_grados": 0.1414
+  },
+  "disenadores_control": {
+   "percentiles_10_25_50_75_90": [
+    0.0,
+    0.476,
+    2.391,
+    7.82,
+    25.866
+   ],
+   "frac_menos_de_0_5_grados": 0.2544
+  }
+ },
+ "forma_media_frac": 0.006301091292391686,
+ "forma_peor_frac": 0.01125462873164397,
+ "naturalidad": 79.2,
+ "por_rasgo": {
+  "extremos_vs_centro": 75.2,
+  "cv_vel": 93.1,
+  "pos_pico": 64.2,
+  "ley_potencia_pendiente": 81.1,
+  "resid_isocronia": 84.7,
+  "picos_por_unidad": 75.0,
+  "temblor_rms": 83.2,
+  "vel_inicio_rel": 80.0,
+  "vel_final_rel": 60.5,
+  "gancho_inicio_grados": 90.6,
+  "gancho_final_grados": 69.6,
+  "pausa_ms": 93.5
+ },
+ "segundos": 91
+}

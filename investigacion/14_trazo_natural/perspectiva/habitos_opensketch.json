@@ -1,0 +1,1685 @@
+{
+ "resumen": {
+  "fuente": "OpenSketch (Gryaditskaya et al. 2019), primera vista, conceptos y presentaciones; licencia [SIN VERIFICAR]",
+  "script": "investigacion/14_trazo_natural/perspectiva/medir_opensketch.py",
+  "conteo": {
+   "bocetos": 214,
+   "saltados": 2,
+   "trazos": 44145,
+   "repasados": 16685
+  },
+  "primer_trazo": {
+   "andamio_y_fuga": 88,
+   "contorno_final": 76,
+   "ejes_y_rejillas": 38,
+   "ocultas": 2,
+   "otras_construcciones": 1,
+   "secciones": 4,
+   "texto_marcas_fondo": 5
+  },
+  "momento_del_boceto": {
+   "ejes_y_rejillas": {
+    "n": 2590,
+    "p25": 0.122,
+    "mediana": 0.297,
+    "p75": 0.534
+   },
+   "andamio_y_fuga": {
+    "n": 5778,
+    "p25": 0.087,
+    "mediana": 0.233,
+    "p75": 0.479
+   },
+   "cuadro_de_elipse": {
+    "n": 217,
+    "p25": 0.21,
+    "mediana": 0.478,
+    "p75": 0.682
+   },
+   "proporciones": {
+    "n": 439,
+    "p25": 0.078,
+    "mediana": 0.153,
+    "p75": 0.333
+   },
+   "secciones": {
+    "n": 5242,
+    "p25": 0.32,
+    "mediana": 0.568,
+    "p75": 0.827
+   },
+   "otras_construcciones": {
+    "n": 3155,
+    "p25": 0.33,
+    "mediana": 0.524,
+    "p75": 0.727
+   },
+   "ocultas": {
+    "n": 1494,
+    "p25": 0.335,
+    "mediana": 0.582,
+    "p75": 0.84
+   },
+   "contorno_final": {
+    "n": 20500,
+    "p25": 0.301,
+    "mediana": 0.55,
+    "p75": 0.78
+   },
+   "sombreado": {
+    "n": 2995,
+    "p25": 0.535,
+    "mediana": 0.722,
+    "p75": 0.848
+   },
+   "texto_marcas_fondo": {
+    "n": 1735,
+    "p25": 0.163,
+    "mediana": 0.351,
+    "p75": 0.592
+   }
+  },
+  "por_grupo": {
+   "andamio_y_fuga": {
+    "largo_rel": {
+     "n": 5778,
+     "p25": 0.084,
+     "mediana": 0.258,
+     "p75": 0.475
+    },
+    "dur": {
+     "n": 5778,
+     "p25": 0.172,
+     "mediana": 0.272,
+     "p75": 0.436
+    },
+    "vel": {
+     "n": 5739,
+     "p25": 381.229,
+     "mediana": 819.373,
+     "p75": 1341.94
+    },
+    "cv": {
+     "n": 5422,
+     "p25": 0.708,
+     "mediana": 0.999,
+     "p75": 1.354
+    },
+    "p_media": {
+     "n": 5778,
+     "p25": 0.154,
+     "mediana": 0.243,
+     "p75": 0.343
+    },
+    "p_max": {
+     "n": 5778,
+     "p25": 0.224,
+     "mediana": 0.342,
+     "p75": 0.472
+    },
+    "recto": {
+     "n": 5712,
+     "p25": 0.651,
+     "mediana": 0.948,
+     "p75": 0.998
+    }
+   },
+   "contorno_final": {
+    "largo_rel": {
+     "n": 20500,
+     "p25": 0.043,
+     "mediana": 0.091,
+     "p75": 0.191
+    },
+    "dur": {
+     "n": 20500,
+     "p25": 0.172,
+     "mediana": 0.263,
+     "p75": 0.49
+    },
+    "vel": {
+     "n": 20405,
+     "p25": 141.099,
+     "mediana": 289.653,
+     "p75": 570.498
+    },
+    "cv": {
+     "n": 19565,
+     "p25": 0.786,
+     "mediana": 1.113,
+     "p75": 1.62
+    },
+    "p_media": {
+     "n": 20500,
+     "p25": 0.248,
+     "mediana": 0.374,
+     "p75": 0.52
+    },
+    "p_max": {
+     "n": 20500,
+     "p25": 0.348,
+     "mediana": 0.518,
+     "p75": 0.712
+    },
+    "recto": {
+     "n": 20292,
+     "p25": 0.72,
+     "mediana": 0.913,
+     "p75": 0.978
+    }
+   },
+   "ocultas": {
+    "largo_rel": {
+     "n": 1494,
+     "p25": 0.054,
+     "mediana": 0.113,
+     "p75": 0.242
+    },
+    "dur": {
+     "n": 1494,
+     "p25": 0.176,
+     "mediana": 0.279,
+     "p75": 0.493
+    },
+    "vel": {
+     "n": 1484,
+     "p25": 164.417,
+     "mediana": 339.32,
+     "p75": 639.63
+    },
+    "cv": {
+     "n": 1422,
+     "p25": 0.741,
+     "mediana": 1.045,
+     "p75": 1.401
+    },
+    "p_media": {
+     "n": 1494,
+     "p25": 0.21,
+     "mediana": 0.295,
+     "p75": 0.406
+    },
+    "p_max": {
+     "n": 1494,
+     "p25": 0.296,
+     "mediana": 0.412,
+     "p75": 0.544
+    },
+    "recto": {
+     "n": 1477,
+     "p25": 0.726,
+     "mediana": 0.917,
+     "p75": 0.98
+    }
+   },
+   "proporciones": {
+    "largo_rel": {
+     "n": 439,
+     "p25": 0.145,
+     "mediana": 0.394,
+     "p75": 0.612
+    },
+    "dur": {
+     "n": 439,
+     "p25": 0.229,
+     "mediana": 0.383,
+     "p75": 0.531
+    },
+    "vel": {
+     "n": 438,
+     "p25": 425.793,
+     "mediana": 830.745,
+     "p75": 1376.408
+    },
+    "cv": {
+     "n": 418,
+     "p25": 0.909,
+     "mediana": 1.219,
+     "p75": 1.493
+    },
+    "p_media": {
+     "n": 439,
+     "p25": 0.123,
+     "mediana": 0.179,
+     "p75": 0.249
+    },
+    "p_max": {
+     "n": 439,
+     "p25": 0.176,
+     "mediana": 0.254,
+     "p75": 0.339
+    },
+    "recto": {
+     "n": 434,
+     "p25": 0.902,
+     "mediana": 0.978,
+     "p75": 0.998
+    }
+   },
+   "ejes_y_rejillas": {
+    "largo_rel": {
+     "n": 2590,
+     "p25": 0.04,
+     "mediana": 0.212,
+     "p75": 0.405
+    },
+    "dur": {
+     "n": 2590,
+     "p25": 0.17,
+     "mediana": 0.277,
+     "p75": 0.414
+    },
+    "vel": {
+     "n": 2569,
+     "p25": 219.116,
+     "mediana": 639.607,
+     "p75": 1149.025
+    },
+    "cv": {
+     "n": 2384,
+     "p25": 0.817,
+     "mediana": 1.118,
+     "p75": 1.464
+    },
+    "p_media": {
+     "n": 2590,
+     "p25": 0.14,
+     "mediana": 0.221,
+     "p75": 0.315
+    },
+    "p_max": {
+     "n": 2590,
+     "p25": 0.203,
+     "mediana": 0.314,
+     "p75": 0.432
+    },
+    "recto": {
+     "n": 2543,
+     "p25": 0.82,
+     "mediana": 0.965,
+     "p75": 0.998
+    }
+   },
+   "secciones": {
+    "largo_rel": {
+     "n": 5242,
+     "p25": 0.04,
+     "mediana": 0.097,
+     "p75": 0.232
+    },
+    "dur": {
+     "n": 5242,
+     "p25": 0.17,
+     "mediana": 0.278,
+     "p75": 0.476
+    },
+    "vel": {
+     "n": 5210,
+     "p25": 134.299,
+     "mediana": 307.235,
+     "p75": 680.644
+    },
+    "cv": {
+     "n": 4951,
+     "p25": 0.788,
+     "mediana": 1.134,
+     "p75": 1.577
+    },
+    "p_media": {
+     "n": 5242,
+     "p25": 0.186,
+     "mediana": 0.289,
+     "p75": 0.399
+    },
+    "p_max": {
+     "n": 5242,
+     "p25": 0.27,
+     "mediana": 0.408,
+     "p75": 0.547
+    },
+    "recto": {
+     "n": 5147,
+     "p25": 0.706,
+     "mediana": 0.919,
+     "p75": 0.986
+    }
+   },
+   "texto_marcas_fondo": {
+    "largo_rel": {
+     "n": 1735,
+     "p25": 0.004,
+     "mediana": 0.011,
+     "p75": 0.023
+    },
+    "dur": {
+     "n": 1735,
+     "p25": 0.105,
+     "mediana": 0.237,
+     "p75": 0.409
+    },
+    "vel": {
+     "n": 1702,
+     "p25": 16.553,
+     "mediana": 39.903,
+     "p75": 95.959
+    },
+    "cv": {
+     "n": 1429,
+     "p25": 1.01,
+     "mediana": 1.347,
+     "p75": 1.768
+    },
+    "p_media": {
+     "n": 1735,
+     "p25": 0.091,
+     "mediana": 0.255,
+     "p75": 0.38
+    },
+    "p_max": {
+     "n": 1735,
+     "p25": 0.125,
+     "mediana": 0.37,
+     "p75": 0.546
+    },
+    "recto": {
+     "n": 1538,
+     "p25": 0.219,
+     "mediana": 0.447,
+     "p75": 0.855
+    }
+   },
+   "otras_construcciones": {
+    "largo_rel": {
+     "n": 3155,
+     "p25": 0.041,
+     "mediana": 0.137,
+     "p75": 0.297
+    },
+    "dur": {
+     "n": 3155,
+     "p25": 0.172,
+     "mediana": 0.289,
+     "p75": 0.462
+    },
+    "vel": {
+     "n": 3150,
+     "p25": 135.495,
+     "mediana": 409.805,
+     "p75": 783.034
+    },
+    "cv": {
+     "n": 2920,
+     "p25": 0.909,
+     "mediana": 1.172,
+     "p75": 1.464
+    },
+    "p_media": {
+     "n": 3155,
+     "p25": 0.121,
+     "mediana": 0.197,
+     "p75": 0.289
+    },
+    "p_max": {
+     "n": 3155,
+     "p25": 0.179,
+     "mediana": 0.29,
+     "p75": 0.416
+    },
+    "recto": {
+     "n": 3047,
+     "p25": 0.763,
+     "mediana": 0.945,
+     "p75": 0.995
+    }
+   },
+   "sombreado": {
+    "largo_rel": {
+     "n": 2995,
+     "p25": 0.057,
+     "mediana": 0.119,
+     "p75": 0.305
+    },
+    "dur": {
+     "n": 2995,
+     "p25": 0.14,
+     "mediana": 0.217,
+     "p75": 0.441
+    },
+    "vel": {
+     "n": 2993,
+     "p25": 277.558,
+     "mediana": 505.511,
+     "p75": 803.153
+    },
+    "cv": {
+     "n": 2787,
+     "p25": 0.895,
+     "mediana": 1.126,
+     "p75": 1.297
+    },
+    "p_media": {
+     "n": 2995,
+     "p25": 0.171,
+     "mediana": 0.244,
+     "p75": 0.336
+    },
+    "p_max": {
+     "n": 2995,
+     "p25": 0.252,
+     "mediana": 0.356,
+     "p75": 0.469
+    },
+    "recto": {
+     "n": 2942,
+     "p25": 0.314,
+     "mediana": 0.875,
+     "p75": 0.994
+    }
+   },
+   "cuadro_de_elipse": {
+    "largo_rel": {
+     "n": 217,
+     "p25": 0.124,
+     "mediana": 0.193,
+     "p75": 0.318
+    },
+    "dur": {
+     "n": 217,
+     "p25": 0.181,
+     "mediana": 0.278,
+     "p75": 0.397
+    },
+    "vel": {
+     "n": 217,
+     "p25": 483.662,
+     "mediana": 732.948,
+     "p75": 1040.211
+    },
+    "cv": {
+     "n": 212,
+     "p25": 0.693,
+     "mediana": 0.906,
+     "p75": 1.452
+    },
+    "p_media": {
+     "n": 217,
+     "p25": 0.15,
+     "mediana": 0.198,
+     "p75": 0.312
+    },
+    "p_max": {
+     "n": 217,
+     "p25": 0.216,
+     "mediana": 0.288,
+     "p75": 0.415
+    },
+    "recto": {
+     "n": 217,
+     "p25": 0.627,
+     "mediana": 0.908,
+     "p75": 0.996
+    }
+   }
+  },
+  "se_pasa_de_la_esquina": {
+   "construccion": {
+    "n": 39494,
+    "p25": -0.035,
+    "mediana": 0.055,
+    "p75": 0.149,
+    "frac_se_pasa": 0.674
+   },
+   "contorno_final": {
+    "n": 19774,
+    "p25": -0.08,
+    "mediana": 0.011,
+    "p75": 0.095,
+    "frac_se_pasa": 0.546
+   }
+  },
+  "elipses_vueltas": {
+   "todas": {
+    "n": 822,
+    "p25": 1.008,
+    "mediana": 1.542,
+    "p75": 2.724
+   },
+   "frac_mas_de_1_2_vueltas": 0.618,
+   "por_grupo": {
+    "andamio_y_fuga": {
+     "n": 217,
+     "p25": 1.029,
+     "mediana": 1.85,
+     "p75": 2.977
+    },
+    "contorno_final": {
+     "n": 338,
+     "p25": 1.002,
+     "mediana": 1.501,
+     "p75": 2.44
+    },
+    "cuadro_de_elipse": {
+     "n": 1,
+     "p25": 2.083,
+     "mediana": 2.083,
+     "p75": 2.083
+    },
+    "ejes_y_rejillas": {
+     "n": 12,
+     "p25": 0.952,
+     "mediana": 1.186,
+     "p75": 1.923
+    },
+    "ocultas": {
+     "n": 29,
+     "p25": 1.004,
+     "mediana": 1.376,
+     "p75": 2.698
+    },
+    "otras_construcciones": {
+     "n": 34,
+     "p25": 1.002,
+     "mediana": 1.508,
+     "p75": 2.24
+    },
+    "proporciones": {
+     "n": 4,
+     "p25": 0.96,
+     "mediana": 1.033,
+     "p75": 1.143
+    },
+    "secciones": {
+     "n": 74,
+     "p25": 0.982,
+     "mediana": 1.516,
+     "p75": 2.608
+    },
+    "sombreado": {
+     "n": 97,
+     "p25": 1.017,
+     "mediana": 2.019,
+     "p75": 5.45
+    },
+    "texto_marcas_fondo": {
+     "n": 16,
+     "p25": 1.491,
+     "mediana": 2.054,
+     "p75": 4.351
+    }
+   }
+  },
+  "repaso_frac": 0.378
+ },
+ "bocetos": [
+  {
+   "boceto": "Professional1/bumps/concept",
+   "trazos": 134,
+   "repasados": 28
+  },
+  {
+   "boceto": "Professional1/bumps/presentation",
+   "trazos": 90,
+   "repasados": 15
+  },
+  {
+   "boceto": "Professional1/flange/concept",
+   "trazos": 222,
+   "repasados": 36
+  },
+  {
+   "boceto": "Professional1/flange/presentation",
+   "trazos": 120,
+   "repasados": 7
+  },
+  {
+   "boceto": "Professional1/hairdryer/concept",
+   "trazos": 68,
+   "repasados": 4
+  },
+  {
+   "boceto": "Professional1/hairdryer/presentation",
+   "trazos": 34,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional1/house/concept",
+   "trazos": 85,
+   "repasados": 6
+  },
+  {
+   "boceto": "Professional1/house/presentation",
+   "trazos": 36,
+   "repasados": 5
+  },
+  {
+   "boceto": "Professional1/mixer/concept",
+   "trazos": 327,
+   "repasados": 72
+  },
+  {
+   "boceto": "Professional1/mixer/presentation",
+   "trazos": 99,
+   "repasados": 5
+  },
+  {
+   "boceto": "Professional1/mouse/concept",
+   "trazos": 17,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional1/mouse/presentation",
+   "trazos": 12,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional1/potato_chip/concept",
+   "trazos": 155,
+   "repasados": 16
+  },
+  {
+   "boceto": "Professional1/potato_chip/presentation",
+   "trazos": 70,
+   "repasados": 6
+  },
+  {
+   "boceto": "Professional1/shampoo_bottle/concept",
+   "trazos": 99,
+   "repasados": 16
+  },
+  {
+   "boceto": "Professional1/shampoo_bottle/presentation",
+   "trazos": 21,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional1/tubes/concept",
+   "trazos": 172,
+   "repasados": 29
+  },
+  {
+   "boceto": "Professional1/tubes/presentation",
+   "trazos": 27,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional1/vacuum_cleaner/concept",
+   "trazos": 164,
+   "repasados": 37
+  },
+  {
+   "boceto": "Professional1/vacuum_cleaner/presentation",
+   "trazos": 61,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional1/waffle_iron/concept",
+   "trazos": 89,
+   "repasados": 11
+  },
+  {
+   "boceto": "Professional1/waffle_iron/presentation",
+   "trazos": 56,
+   "repasados": 5
+  },
+  {
+   "boceto": "Professional1/wobble_surface/concept",
+   "trazos": 28,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional1/wobble_surface/presentation",
+   "trazos": 38,
+   "repasados": 2
+  },
+  {
+   "boceto": "Professional2/bumps/concept",
+   "trazos": 184,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional2/bumps/presentation",
+   "trazos": 122,
+   "repasados": 16
+  },
+  {
+   "boceto": "Professional2/flange/concept",
+   "trazos": 269,
+   "repasados": 52
+  },
+  {
+   "boceto": "Professional2/flange/presentation",
+   "trazos": 213,
+   "repasados": 61
+  },
+  {
+   "boceto": "Professional2/hairdryer/concept",
+   "trazos": 162,
+   "repasados": 9
+  },
+  {
+   "boceto": "Professional2/hairdryer/presentation",
+   "trazos": 96,
+   "repasados": 9
+  },
+  {
+   "boceto": "Professional2/house/concept",
+   "trazos": 60,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional2/house/presentation",
+   "trazos": 72,
+   "repasados": 4
+  },
+  {
+   "boceto": "Professional2/mixer/concept",
+   "trazos": 301,
+   "repasados": 16
+  },
+  {
+   "boceto": "Professional2/mixer/presentation",
+   "trazos": 148,
+   "repasados": 7
+  },
+  {
+   "boceto": "Professional2/mouse/concept",
+   "trazos": 114,
+   "repasados": 9
+  },
+  {
+   "boceto": "Professional2/mouse/presentation",
+   "trazos": 62,
+   "repasados": 9
+  },
+  {
+   "boceto": "Professional2/potato_chip/concept",
+   "trazos": 72,
+   "repasados": 3
+  },
+  {
+   "boceto": "Professional2/potato_chip/presentation",
+   "trazos": 33,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional2/shampoo_bottle/concept",
+   "trazos": 77,
+   "repasados": 4
+  },
+  {
+   "boceto": "Professional2/shampoo_bottle/presentation",
+   "trazos": 35,
+   "repasados": 3
+  },
+  {
+   "boceto": "Professional2/tubes/concept",
+   "trazos": 139,
+   "repasados": 7
+  },
+  {
+   "boceto": "Professional2/tubes/presentation",
+   "trazos": 35,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional2/vacuum_cleaner/concept",
+   "trazos": 143,
+   "repasados": 6
+  },
+  {
+   "boceto": "Professional2/vacuum_cleaner/presentation",
+   "trazos": 91,
+   "repasados": 8
+  },
+  {
+   "boceto": "Professional2/waffle_iron/concept",
+   "trazos": 102,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional2/waffle_iron/presentation",
+   "trazos": 65,
+   "repasados": 10
+  },
+  {
+   "boceto": "Professional2/wobble_surface/concept",
+   "trazos": 82,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional2/wobble_surface/presentation",
+   "trazos": 100,
+   "repasados": 11
+  },
+  {
+   "boceto": "Professional3/bumps/concept",
+   "trazos": 152,
+   "repasados": 32
+  },
+  {
+   "boceto": "Professional3/bumps/presentation",
+   "trazos": 76,
+   "repasados": 6
+  },
+  {
+   "boceto": "Professional3/flange/concept",
+   "trazos": 161,
+   "repasados": 45
+  },
+  {
+   "boceto": "Professional3/flange/presentation",
+   "trazos": 162,
+   "repasados": 55
+  },
+  {
+   "boceto": "Professional3/hairdryer/concept",
+   "trazos": 98,
+   "repasados": 25
+  },
+  {
+   "boceto": "Professional3/hairdryer/presentation",
+   "trazos": 75,
+   "repasados": 20
+  },
+  {
+   "boceto": "Professional3/house/concept",
+   "trazos": 76,
+   "repasados": 7
+  },
+  {
+   "boceto": "Professional3/house/presentation",
+   "trazos": 46,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional3/mixer/concept",
+   "trazos": 156,
+   "repasados": 48
+  },
+  {
+   "boceto": "Professional3/mixer/presentation",
+   "trazos": 134,
+   "repasados": 43
+  },
+  {
+   "boceto": "Professional3/mouse/concept",
+   "trazos": 29,
+   "repasados": 2
+  },
+  {
+   "boceto": "Professional3/mouse/presentation",
+   "trazos": 29,
+   "repasados": 6
+  },
+  {
+   "boceto": "Professional3/potato_chip/concept",
+   "trazos": 40,
+   "repasados": 1
+  },
+  {
+   "boceto": "Professional3/potato_chip/presentation",
+   "trazos": 16,
+   "repasados": 0
+  },
+  {
+   "boceto": "Professional3/shampoo_bottle/concept",
+   "trazos": 59,
+   "repasados": 2
+  },
+  {
+   "boceto": "Professional3/shampoo_bottle/presentation",
+   "trazos": 40,
+   "repasados": 3
+  },
+  {
+   "boceto": "Professional3/tubes/concept",
+   "trazos": 113,
+   "repasados": 20
+  },
+  {
+   "boceto": "Professional3/tubes/presentation",
+   "trazos": 60,
+   "repasados": 9
+  },
+  {
+   "boceto": "Professional3/vacuum_cleaner/concept",
+   "trazos": 99,
+   "repasados": 17
+  },
+  {
+   "boceto": "Professional3/vacuum_cleaner/presentation",
+   "trazos": 71,
+   "repasados": 15
+  },
+  {
+   "boceto": "Professional3/waffle_iron/concept",
+   "trazos": 116,
+   "repasados": 16
+  },
+  {
+   "boceto": "Professional3/waffle_iron/presentation",
+   "trazos": 85,
+   "repasados": 8
+  },
+  {
+   "boceto": "Professional3/wobble_surface/concept",
+   "trazos": 63,
+   "repasados": 10
+  },
+  {
+   "boceto": "Professional3/wobble_surface/presentation",
+   "trazos": 47,
+   "repasados": 12
+  },
+  {
+   "boceto": "Professional4/bumps/concept",
+   "trazos": 233,
+   "repasados": 54
+  },
+  {
+   "boceto": "Professional4/bumps/presentation",
+   "trazos": 208,
+   "repasados": 99
+  },
+  {
+   "boceto": "Professional4/flange/concept",
+   "trazos": 742,
+   "repasados": 451
+  },
+  {
+   "boceto": "Professional4/flange/presentation",
+   "trazos": 711,
+   "repasados": 467
+  },
+  {
+   "boceto": "Professional4/hairdryer/concept",
+   "trazos": 155,
+   "repasados": 52
+  },
+  {
+   "boceto": "Professional4/hairdryer/presentation",
+   "trazos": 93,
+   "repasados": 43
+  },
+  {
+   "boceto": "Professional4/house/concept",
+   "trazos": 110,
+   "repasados": 44
+  },
+  {
+   "boceto": "Professional4/house/presentation",
+   "trazos": 82,
+   "repasados": 41
+  },
+  {
+   "boceto": "Professional4/mixer/concept",
+   "trazos": 555,
+   "repasados": 220
+  },
+  {
+   "boceto": "Professional4/mixer/presentation",
+   "trazos": 322,
+   "repasados": 134
+  },
+  {
+   "boceto": "Professional4/mouse/concept",
+   "trazos": 216,
+   "repasados": 96
+  },
+  {
+   "boceto": "Professional4/mouse/presentation",
+   "trazos": 149,
+   "repasados": 95
+  },
+  {
+   "boceto": "Professional4/potato_chip/concept",
+   "trazos": 109,
+   "repasados": 59
+  },
+  {
+   "boceto": "Professional4/potato_chip/presentation",
+   "trazos": 121,
+   "repasados": 76
+  },
+  {
+   "boceto": "Professional4/shampoo_bottle/concept",
+   "trazos": 295,
+   "repasados": 96
+  },
+  {
+   "boceto": "Professional4/shampoo_bottle/presentation",
+   "trazos": 106,
+   "repasados": 47
+  },
+  {
+   "boceto": "Professional4/tubes/concept",
+   "trazos": 133,
+   "repasados": 72
+  },
+  {
+   "boceto": "Professional4/tubes/presentation",
+   "trazos": 65,
+   "repasados": 28
+  },
+  {
+   "boceto": "Professional4/vacuum_cleaner/concept",
+   "trazos": 162,
+   "repasados": 70
+  },
+  {
+   "boceto": "Professional4/vacuum_cleaner/presentation",
+   "trazos": 130,
+   "repasados": 73
+  },
+  {
+   "boceto": "Professional4/waffle_iron/concept",
+   "trazos": 92,
+   "repasados": 17
+  },
+  {
+   "boceto": "Professional4/waffle_iron/presentation",
+   "trazos": 55,
+   "repasados": 13
+  },
+  {
+   "boceto": "Professional4/wobble_surface/concept",
+   "trazos": 278,
+   "repasados": 167
+  },
+  {
+   "boceto": "Professional4/wobble_surface/presentation",
+   "trazos": 208,
+   "repasados": 110
+  },
+  {
+   "boceto": "Professional5/bumps/concept",
+   "trazos": 585,
+   "repasados": 239
+  },
+  {
+   "boceto": "Professional5/bumps/presentation",
+   "trazos": 424,
+   "repasados": 236
+  },
+  {
+   "boceto": "Professional5/flange/concept",
+   "trazos": 901,
+   "repasados": 560
+  },
+  {
+   "boceto": "Professional5/flange/presentation",
+   "trazos": 690,
+   "repasados": 395
+  },
+  {
+   "boceto": "Professional5/hairdryer/concept",
+   "trazos": 384,
+   "repasados": 144
+  },
+  {
+   "boceto": "Professional5/hairdryer/presentation",
+   "trazos": 348,
+   "repasados": 125
+  },
+  {
+   "boceto": "Professional5/house/concept",
+   "trazos": 139,
+   "repasados": 33
+  },
+  {
+   "boceto": "Professional5/house/presentation",
+   "trazos": 215,
+   "repasados": 97
+  },
+  {
+   "boceto": "Professional5/mixer/concept",
+   "trazos": 896,
+   "repasados": 349
+  },
+  {
+   "boceto": "Professional5/mixer/presentation",
+   "trazos": 655,
+   "repasados": 359
+  },
+  {
+   "boceto": "Professional5/mouse/concept",
+   "trazos": 331,
+   "repasados": 116
+  },
+  {
+   "boceto": "Professional5/mouse/presentation",
+   "trazos": 223,
+   "repasados": 145
+  },
+  {
+   "boceto": "Professional5/potato_chip/concept",
+   "trazos": 347,
+   "repasados": 116
+  },
+  {
+   "boceto": "Professional5/potato_chip/presentation",
+   "trazos": 283,
+   "repasados": 103
+  },
+  {
+   "boceto": "Professional5/shampoo_bottle/concept",
+   "trazos": 239,
+   "repasados": 32
+  },
+  {
+   "boceto": "Professional5/shampoo_bottle/presentation",
+   "trazos": 158,
+   "repasados": 70
+  },
+  {
+   "boceto": "Professional5/tubes/concept",
+   "trazos": 337,
+   "repasados": 112
+  },
+  {
+   "boceto": "Professional5/tubes/presentation",
+   "trazos": 511,
+   "repasados": 215
+  },
+  {
+   "boceto": "Professional5/vacuum_cleaner/concept",
+   "trazos": 720,
+   "repasados": 236
+  },
+  {
+   "boceto": "Professional5/vacuum_cleaner/presentation",
+   "trazos": 383,
+   "repasados": 198
+  },
+  {
+   "boceto": "Professional5/waffle_iron/concept",
+   "trazos": 357,
+   "repasados": 135
+  },
+  {
+   "boceto": "Professional5/waffle_iron/presentation",
+   "trazos": 373,
+   "repasados": 136
+  },
+  {
+   "boceto": "Professional5/wobble_surface/concept",
+   "trazos": 210,
+   "repasados": 72
+  },
+  {
+   "boceto": "Professional5/wobble_surface/presentation",
+   "trazos": 441,
+   "repasados": 189
+  },
+  {
+   "boceto": "Professional6/bumps/concept",
+   "trazos": 504,
+   "repasados": 247
+  },
+  {
+   "boceto": "Professional6/bumps/presentation",
+   "trazos": 347,
+   "repasados": 214
+  },
+  {
+   "boceto": "Professional6/flange/concept",
+   "trazos": 798,
+   "repasados": 565
+  },
+  {
+   "boceto": "Professional6/flange/presentation",
+   "trazos": 838,
+   "repasados": 597
+  },
+  {
+   "boceto": "Professional6/hairdryer/concept",
+   "trazos": 314,
+   "repasados": 105
+  },
+  {
+   "boceto": "Professional6/hairdryer/presentation",
+   "trazos": 105,
+   "repasados": 61
+  },
+  {
+   "boceto": "Professional6/house/concept",
+   "trazos": 248,
+   "repasados": 82
+  },
+  {
+   "boceto": "Professional6/house/presentation",
+   "trazos": 74,
+   "repasados": 47
+  },
+  {
+   "boceto": "Professional6/mixer/concept",
+   "trazos": 556,
+   "repasados": 257
+  },
+  {
+   "boceto": "Professional6/mixer/presentation",
+   "trazos": 402,
+   "repasados": 228
+  },
+  {
+   "boceto": "Professional6/mouse/concept",
+   "trazos": 233,
+   "repasados": 67
+  },
+  {
+   "boceto": "Professional6/mouse/presentation",
+   "trazos": 83,
+   "repasados": 59
+  },
+  {
+   "boceto": "Professional6/potato_chip/concept",
+   "trazos": 284,
+   "repasados": 111
+  },
+  {
+   "boceto": "Professional6/potato_chip/presentation",
+   "trazos": 46,
+   "repasados": 29
+  },
+  {
+   "boceto": "Professional6/shampoo_bottle/concept",
+   "trazos": 383,
+   "repasados": 163
+  },
+  {
+   "boceto": "Professional6/shampoo_bottle/presentation",
+   "trazos": 104,
+   "repasados": 61
+  },
+  {
+   "boceto": "Professional6/tubes/concept",
+   "trazos": 440,
+   "repasados": 276
+  },
+  {
+   "boceto": "Professional6/tubes/presentation",
+   "trazos": 115,
+   "repasados": 64
+  },
+  {
+   "boceto": "Professional6/vacuum_cleaner/concept",
+   "trazos": 664,
+   "repasados": 330
+  },
+  {
+   "boceto": "Professional6/vacuum_cleaner/presentation",
+   "trazos": 309,
+   "repasados": 177
+  },
+  {
+   "boceto": "Professional6/waffle_iron/concept",
+   "trazos": 377,
+   "repasados": 189
+  },
+  {
+   "boceto": "Professional6/waffle_iron/presentation",
+   "trazos": 196,
+   "repasados": 100
+  },
+  {
+   "boceto": "Professional6/wobble_surface/concept",
+   "trazos": 245,
+   "repasados": 81
+  },
+  {
+   "boceto": "Professional6/wobble_surface/presentation",
+   "trazos": 74,
+   "repasados": 29
+  },
+  {
+   "boceto": "student1/house/concept",
+   "trazos": 239,
+   "repasados": 96
+  },
+  {
+   "boceto": "student1/house/presentation",
+   "trazos": 164,
+   "repasados": 86
+  },
+  {
+   "boceto": "student1/shampoo_bottle/concept",
+   "trazos": 175,
+   "repasados": 19
+  },
+  {
+   "boceto": "student1/shampoo_bottle/presentation",
+   "trazos": 139,
+   "repasados": 66
+  },
+  {
+   "boceto": "student1/vacuum_cleaner/concept",
+   "trazos": 405,
+   "repasados": 111
+  },
+  {
+   "boceto": "student1/vacuum_cleaner/presentation",
+   "trazos": 331,
+   "repasados": 174
+  },
+  {
+   "boceto": "student1/wobble_surface/concept",
+   "trazos": 299,
+   "repasados": 117
+  },
+  {
+   "boceto": "student1/wobble_surface/presentation",
+   "trazos": 223,
+   "repasados": 137
+  },
+  {
+   "boceto": "student2/bumps/concept",
+   "trazos": 708,
+   "repasados": 412
+  },
+  {
+   "boceto": "student2/bumps/presentation",
+   "trazos": 196,
+   "repasados": 64
+  },
+  {
+   "boceto": "student2/house/concept",
+   "trazos": 334,
+   "repasados": 162
+  },
+  {
+   "boceto": "student2/house/presentation",
+   "trazos": 85,
+   "repasados": 39
+  },
+  {
+   "boceto": "student2/tubes/concept",
+   "trazos": 393,
+   "repasados": 198
+  },
+  {
+   "boceto": "student2/tubes/presentation",
+   "trazos": 170,
+   "repasados": 68
+  },
+  {
+   "boceto": "student2/wobble_surface/concept",
+   "trazos": 150,
+   "repasados": 72
+  },
+  {
+   "boceto": "student2/wobble_surface/presentation",
+   "trazos": 54,
+   "repasados": 18
+  },
+  {
+   "boceto": "student3/house/concept",
+   "trazos": 97,
+   "repasados": 5
+  },
+  {
+   "boceto": "student3/house/presentation",
+   "trazos": 143,
+   "repasados": 37
+  },
+  {
+   "boceto": "student3/mixer/concept",
+   "trazos": 522,
+   "repasados": 266
+  },
+  {
+   "boceto": "student3/mixer/presentation",
+   "trazos": 325,
+   "repasados": 172
+  },
+  {
+   "boceto": "student3/waffle_iron/concept",
+   "trazos": 248,
+   "repasados": 68
+  },
+  {
+   "boceto": "student3/waffle_iron/presentation",
+   "trazos": 233,
+   "repasados": 114
+  },
+  {
+   "boceto": "student3/wobble_surface/concept",
+   "trazos": 94,
+   "repasados": 23
+  },
+  {
+   "boceto": "student3/wobble_surface/presentation",
+   "trazos": 77,
+   "repasados": 39
+  },
+  {
+   "boceto": "student4/flange/concept",
+   "trazos": 253,
+   "repasados": 139
+  },
+  {
+   "boceto": "student4/flange/presentation",
+   "trazos": 48,
+   "repasados": 8
+  },
+  {
+   "boceto": "student4/house/concept",
+   "trazos": 116,
+   "repasados": 19
+  },
+  {
+   "boceto": "student4/house/presentation",
+   "trazos": 54,
+   "repasados": 4
+  },
+  {
+   "boceto": "student4/potato_chip/concept",
+   "trazos": 87,
+   "repasados": 23
+  },
+  {
+   "boceto": "student4/potato_chip/presentation",
+   "trazos": 44,
+   "repasados": 17
+  },
+  {
+   "boceto": "student4/wobble_surface/concept",
+   "trazos": 57,
+   "repasados": 6
+  },
+  {
+   "boceto": "student4/wobble_surface/presentation",
+   "trazos": 37,
+   "repasados": 10
+  },
+  {
+   "boceto": "student5/flange/concept",
+   "trazos": 208,
+   "repasados": 57
+  },
+  {
+   "boceto": "student5/flange/presentation",
+   "trazos": 136,
+   "repasados": 22
+  },
+  {
+   "boceto": "student5/house/concept",
+   "trazos": 111,
+   "repasados": 21
+  },
+  {
+   "boceto": "student5/house/presentation",
+   "trazos": 96,
+   "repasados": 31
+  },
+  {
+   "boceto": "student5/potato_chip/concept",
+   "trazos": 107,
+   "repasados": 15
+  },
+  {
+   "boceto": "student5/potato_chip/presentation",
+   "trazos": 69,
+   "repasados": 18
+  },
+  {
+   "boceto": "student5/wobble_surface/concept",
+   "trazos": 99,
+   "repasados": 22
+  },
+  {
+   "boceto": "student5/wobble_surface/presentation",
+   "trazos": 95,
+   "repasados": 30
+  },
+  {
+   "boceto": "student6/hairdryer/concept",
+   "trazos": 661,
+   "repasados": 90
+  },
+  {
+   "boceto": "student6/hairdryer/presentation",
+   "trazos": 578,
+   "repasados": 101
+  },
+  {
+   "boceto": "student6/house/concept",
+   "trazos": 334,
+   "repasados": 52
+  },
+  {
+   "boceto": "student6/house/presentation",
+   "trazos": 275,
+   "repasados": 48
+  },
+  {
+   "boceto": "student6/mouse/concept",
+   "trazos": 311,
+   "repasados": 40
+  },
+  {
+   "boceto": "student6/mouse/presentation",
+   "trazos": 272,
+   "repasados": 36
+  },
+  {
+   "boceto": "student6/wobble_surface/concept",
+   "trazos": 302,
+   "repasados": 74
+  },
+  {
+   "boceto": "student6/wobble_surface/presentation",
+   "trazos": 365,
+   "repasados": 85
+  },
+  {
+   "boceto": "student7/shampoo_bottle/concept",
+   "trazos": 184,
+   "repasados": 38
+  },
+  {
+   "boceto": "student7/shampoo_bottle/presentation",
+   "trazos": 92,
+   "repasados": 22
+  },
+  {
+   "boceto": "student7/vacuum_cleaner/concept",
+   "trazos": 259,
+   "repasados": 79
+  },
+  {
+   "boceto": "student7/vacuum_cleaner/presentation",
+   "trazos": 153,
+   "repasados": 49
+  },
+  {
+   "boceto": "student7/wobble_surface/concept",
+   "trazos": 177,
+   "repasados": 72
+  },
+  {
+   "boceto": "student7/wobble_surface/presentation",
+   "trazos": 75,
+   "repasados": 25
+  },
+  {
+   "boceto": "student8/hairdryer/concept",
+   "trazos": 161,
+   "repasados": 49
+  },
+  {
+   "boceto": "student8/hairdryer/presentation",
+   "trazos": 206,
+   "repasados": 94
+  },
+  {
+   "boceto": "student8/house/concept",
+   "trazos": 61,
+   "repasados": 3
+  },
+  {
+   "boceto": "student8/house/presentation",
+   "trazos": 67,
+   "repasados": 26
+  },
+  {
+   "boceto": "student8/mouse/concept",
+   "trazos": 93,
+   "repasados": 20
+  },
+  {
+   "boceto": "student8/mouse/presentation",
+   "trazos": 193,
+   "repasados": 82
+  },
+  {
+   "boceto": "student8/wobble_surface/concept",
+   "trazos": 78,
+   "repasados": 27
+  },
+  {
+   "boceto": "student8/wobble_surface/presentation",
+   "trazos": 32,
+   "repasados": 3
+  },
+  {
+   "boceto": "student9/bumps/concept",
+   "trazos": 332,
+   "repasados": 74
+  },
+  {
+   "boceto": "student9/bumps/presentation",
+   "trazos": 249,
+   "repasados": 63
+  },
+  {
+   "boceto": "student9/house/concept",
+   "trazos": 99,
+   "repasados": 9
+  },
+  {
+   "boceto": "student9/house/presentation",
+   "trazos": 156,
+   "repasados": 38
+  },
+  {
+   "boceto": "student9/tubes/concept",
+   "trazos": 294,
+   "repasados": 115
+  },
+  {
+   "boceto": "student9/tubes/presentation",
+   "trazos": 104,
+   "repasados": 41
+  },
+  {
+   "boceto": "student9/wobble_surface/concept",
+   "trazos": 147,
+   "repasados": 42
+  },
+  {
+   "boceto": "student9/wobble_surface/presentation",
+   "trazos": 191,
+   "repasados": 56
+  }
+ ]
+}

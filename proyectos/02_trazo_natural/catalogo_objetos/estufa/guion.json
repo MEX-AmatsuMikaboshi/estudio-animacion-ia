@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "estufa", "nombre": "Estufa de cuatro parrillas y horno",
+  "constructor": "ensamble_catalogo", "unidad": "mm", "mm_por_unidad": 350, "semilla": 3732,
+  "parametros": {"ancho": 762, "alto": 1200.15, "fondo": 707, "altura_parrilla": 905},
+  "camara": {"giro_inicial": 205, "alturas_hoja": [-18, 14, 51], "dibujos_por_segundo": 8, "vuelta_alta_unica": true}
+}

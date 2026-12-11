@@ -1,0 +1,74 @@
+{
+ "persona": {
+  "n_trazos": 667,
+  "duracion_ms": [
+   747.5,
+   1562.0,
+   2820.0
+  ],
+  "puntos": [
+   34.0,
+   69.0,
+   104.0
+  ],
+  "primer_intervalo_ms": [
+   37.0,
+   63.0,
+   111.0
+  ],
+  "ultimo_intervalo_ms": [
+   23.5,
+   55.0,
+   128.0
+  ],
+  "quieto_al_final": 0.324,
+  "quieto_al_inicio": 0.0,
+  "pasos_sin_moverse": 0.004,
+  "intervalo_ms": [
+   9.0,
+   16.0,
+   22.0
+  ],
+  "giro_mediano_rad": [
+   0.057,
+   0.083,
+   0.114
+  ]
+ },
+ "mano": {
+  "n_trazos": 683,
+  "duracion_ms": [
+   617.0,
+   1261.0,
+   2126.5
+  ],
+  "puntos": [
+   26.0,
+   57.0,
+   90.0
+  ],
+  "primer_intervalo_ms": [
+   26.5,
+   54.0,
+   97.5
+  ],
+  "ultimo_intervalo_ms": [
+   18.0,
+   45.0,
+   121.5
+  ],
+  "quieto_al_final": 0.157,
+  "quieto_al_inicio": 0.0,
+  "pasos_sin_moverse": 0.003,
+  "intervalo_ms": [
+   10.0,
+   16.0,
+   22.0
+  ],
+  "giro_mediano_rad": [
+   0.087,
+   0.121,
+   0.153
+  ]
+ }
+}

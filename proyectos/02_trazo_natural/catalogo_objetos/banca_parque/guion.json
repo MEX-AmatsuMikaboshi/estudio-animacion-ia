@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "banca_parque",
+  "nombre": "Banca de parque de madera y acero",
+  "constructor": "mobiliario_calle",
+  "unidad": "mm",
+  "mm_por_unidad": 420,
+  "semilla": 5141,
+  "parametros": {
+    "largo": 1800,
+    "fondo": 448,
+    "alto_asiento": 450,
+    "ancho_tabla": 115,
+    "grosor_tabla": 36
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [-19, 18, 51],
+    "dibujos_por_segundo": 12,
+    "paso_vuelta": 10,
+    "vuelta_alta_unica": true
+  }
+}

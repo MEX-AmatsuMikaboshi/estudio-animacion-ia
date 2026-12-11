@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "lavabo",
+  "nombre": "Lavabo ovalado empotrado con grifo y desagüe",
+  "constructor": "ensamble_catalogo",
+  "unidad": "mm",
+  "mm_por_unidad": 172,
+  "semilla": 3112,
+  "parametros": {
+    "ancho_taza": 432,
+    "fondo_taza": 356,
+    "profundidad_taza": 112,
+    "diametro_desague": 44,
+    "ancho_cubierta": 620,
+    "fondo_cubierta": 535,
+    "grosor_cubierta": 26,
+    "alto_grifo": 308,
+    "alcance_grifo": 157,
+    "alto_salida_grifo": 229,
+    "diametro_base_grifo": 67,
+    "ancho_grifo": 76,
+    "distancia_grifo_borde": 42
+  },
+  "camara": {
+    "giro_inicial": 197,
+    "alturas_hoja": [-26, 12, 61],
+    "dibujos_por_segundo": 12
+  }
+}

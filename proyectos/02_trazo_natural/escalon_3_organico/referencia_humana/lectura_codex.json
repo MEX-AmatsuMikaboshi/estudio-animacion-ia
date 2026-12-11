@@ -1,0 +1,11 @@
+{
+  "imagen": "hoja_a_ciegas.png",
+  "clave_de_comprobacion": "clave.json",
+  "criterios_observados": ["silueta repetida", "inclinación común", "cierre sin hueco"],
+  "celdas_marcadas_como_ficus_antes_de_abrir_la_clave": [
+    [1, 2], [1, 4], [1, 5], [2, 1], [2, 3], [2, 4], [3, 2], [3, 4], [4, 3], [4, 4]
+  ],
+  "aciertos": 20,
+  "total": 20,
+  "alcance": "Lectura de Codex en esta hoja. El encuadre y las diferencias de silueta también delatan el origen."
+}

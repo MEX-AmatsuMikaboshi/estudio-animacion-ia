@@ -1,0 +1,2870 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "cama",
+    "nombre": "Cama con colchón, almohadas y sábana doblada",
+    "constructor": "muebles_recamara",
+    "unidad": "mm",
+    "mm_por_unidad": 350,
+    "semilla": 4311,
+    "parametros": {
+      "ancho": 1679.575,
+      "largo": 2111.375,
+      "alto_cabecera": 1000.125,
+      "ancho_colchon": 1520.825,
+      "largo_colchon": 2019.3,
+      "grosor_colchon": 200,
+      "apoyo_colchon": 370,
+      "almohada": [
+        655,
+        462,
+        126
+      ]
+    },
+    "camara": {
+      "giro_inicial": 28,
+      "alturas_hoja": [
+        -20,
+        18,
+        54
+      ],
+      "dibujos_por_segundo": 12,
+      "paso_vuelta": 10
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 98,
+    "vistas_distintas": 111,
+    "muestras": 4679810,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.217,
+    "retorno": {
+      "regreso a la altura": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      },
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 8612,
+    "de_la_mano": 8575,
+    "video": {
+      "cuadros": 110,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "apoyos_mm": {
+      "colchon/base": 5.684341886080802e-14,
+      "sabana/colchon": 0.0,
+      "almohada_1/colchon": 0.0,
+      "almohada_2/colchon": 0.0,
+      "pata_1/piso": 0.0,
+      "pata_2/piso": 0.0,
+      "pata_3/piso": 0.0,
+      "pata_4/piso": 0.0
+    },
+    "hueco_sabana_almohada_mm": 152.75499999999988
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Cama con colchón, almohadas y sábana doblada",
+      "n_dibujos": 111,
+      "n_trazos": 7729,
+      "n_rasgos_medidos": 12,
+      "total": 85.1,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 83.9,
+          "ks": 0.161,
+          "n": 5710,
+          "mediana": 0.4927,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.893
+        },
+        "cv_vel": {
+          "nota": 94.6,
+          "ks": 0.054,
+          "n": 5240,
+          "mediana": 0.7421,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.886
+        },
+        "pos_pico": {
+          "nota": 80.2,
+          "ks": 0.198,
+          "n": 5240,
+          "mediana": 0.6786,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.896
+        },
+        "ley_potencia_pendiente": {
+          "nota": 83.0,
+          "ks": 0.17,
+          "n": 2669,
+          "mediana": -0.3593,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.85
+        },
+        "resid_isocronia": {
+          "nota": 84.9,
+          "ks": 0.151,
+          "n": 5240,
+          "mediana": -0.0304,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.918
+        },
+        "picos_por_unidad": {
+          "nota": 69.4,
+          "ks": 0.306,
+          "n": 2697,
+          "mediana": 5.8817,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.994
+        },
+        "temblor_rms": {
+          "nota": 82.9,
+          "ks": 0.171,
+          "n": 1114,
+          "mediana": 0.0035,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.98
+        },
+        "vel_inicio_rel": {
+          "nota": 92.0,
+          "ks": 0.08,
+          "n": 5710,
+          "mediana": 0.16,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.881
+        },
+        "vel_final_rel": {
+          "nota": 79.0,
+          "ks": 0.21,
+          "n": 5710,
+          "mediana": 0.7713,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "gancho_inicio_grados": {
+          "nota": 94.2,
+          "ks": 0.058,
+          "n": 5710,
+          "mediana": 24.2216,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.888
+        },
+        "gancho_final_grados": {
+          "nota": 86.5,
+          "ks": 0.135,
+          "n": 5710,
+          "mediana": 11.1886,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "pausa_ms": {
+          "nota": 90.6,
+          "ks": 0.094,
+          "n": 7618,
+          "mediana": 927.8543,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.995
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 7729,
+          "tasa": 0.7969983180230301
+        }
+      },
+      "exactitud_equilibrada": 0.8282646381967784
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 7,
+        "cama_cabecera": 6,
+        "cama_pata_1": 4,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 4,
+        "cama_colchon": 9,
+        "cama_sabana": 9,
+        "cama_almohada_2": 1
+      },
+      "trazos": 74,
+      "muestras": 39077,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 74,
+      "giro": 28,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 3,
+        "cama_cabecera": 2,
+        "cama_pata_1": 8,
+        "cama_pata_2": 4,
+        "cama_pata_3": 12,
+        "cama_pata_4": 4,
+        "cama_colchon": 1,
+        "cama_sabana": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 64,
+      "muestras": 32607,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 64,
+      "giro": 73,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 11,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 16,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 6,
+        "cama_sabana": 9,
+        "cama_almohada_2": 1
+      },
+      "trazos": 81,
+      "muestras": 34048,
+      "forma_media_pct": 0.099,
+      "por_la_mano": 80,
+      "giro": 118,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 3,
+        "cama_cabecera": 1,
+        "cama_pata_1": 4,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 1,
+        "cama_sabana": 1
+      },
+      "trazos": 37,
+      "muestras": 30327,
+      "forma_media_pct": 0.126,
+      "por_la_mano": 37,
+      "giro": 163,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 7,
+        "cama_cabecera": 8,
+        "cama_pata_1": 4,
+        "cama_pata_2": 1,
+        "cama_pata_3": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 1,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1
+      },
+      "trazos": 62,
+      "muestras": 32730,
+      "forma_media_pct": 0.121,
+      "por_la_mano": 62,
+      "giro": 208,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 3,
+        "cama_cabecera": 4,
+        "cama_pata_1": 4,
+        "cama_pata_2": 2,
+        "cama_pata_3": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1
+      },
+      "trazos": 76,
+      "muestras": 28472,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 75,
+      "giro": 253,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 3,
+        "cama_cabecera": 2,
+        "cama_pata_1": 4,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 1,
+        "cama_almohada_1": 2
+      },
+      "trazos": 51,
+      "muestras": 36255,
+      "forma_media_pct": 0.152,
+      "por_la_mano": 51,
+      "giro": 298,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 3,
+        "cama_cabecera": 2,
+        "cama_pata_1": 1,
+        "cama_pata_2": 2,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 1,
+        "cama_sabana": 1
+      },
+      "trazos": 46,
+      "muestras": 34277,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 46,
+      "giro": 343,
+      "altura": -20
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 13,
+        "cama_cabecera": 6,
+        "cama_pata_1": 5,
+        "cama_pata_2": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 6,
+        "cama_sabana": 7,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 4
+      },
+      "trazos": 99,
+      "muestras": 43512,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 99,
+      "giro": 28,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 4
+      },
+      "trazos": 51,
+      "muestras": 33623,
+      "forma_media_pct": 0.217,
+      "por_la_mano": 51,
+      "giro": 73,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 2
+      },
+      "trazos": 45,
+      "muestras": 32878,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 45,
+      "giro": 118,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 2,
+        "cama_colchon": 1,
+        "cama_sabana": 1
+      },
+      "trazos": 31,
+      "muestras": 29437,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 30,
+      "giro": 163,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 4,
+        "cama_cabecera": 8,
+        "cama_pata_1": 1,
+        "cama_pata_3": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 1,
+        "cama_sabana": 3,
+        "cama_almohada_1": 2
+      },
+      "trazos": 56,
+      "muestras": 32844,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 56,
+      "giro": 208,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 5,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 5
+      },
+      "trazos": 54,
+      "muestras": 29035,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 54,
+      "giro": 253,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 13,
+        "cama_cabecera": 10,
+        "cama_pata_1": 1,
+        "cama_pata_2": 7,
+        "cama_pata_3": 9,
+        "cama_colchon": 14,
+        "cama_sabana": 7,
+        "cama_almohada_1": 10,
+        "cama_almohada_2": 2
+      },
+      "trazos": 101,
+      "muestras": 39865,
+      "forma_media_pct": 0.112,
+      "por_la_mano": 99,
+      "giro": 298,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 5,
+        "cama_pata_1": 2,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 5
+      },
+      "trazos": 81,
+      "muestras": 39383,
+      "forma_media_pct": 0.161,
+      "por_la_mano": 80,
+      "giro": 343,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 11,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 1
+      },
+      "trazos": 76,
+      "muestras": 55621,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 76,
+      "giro": 28,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 13,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 10,
+        "cama_sabana": 4,
+        "cama_almohada_1": 9,
+        "cama_almohada_2": 2
+      },
+      "trazos": 103,
+      "muestras": 54430,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 103,
+      "giro": 73,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 3,
+        "cama_sabana": 5,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 2
+      },
+      "trazos": 71,
+      "muestras": 53278,
+      "forma_media_pct": 0.152,
+      "por_la_mano": 70,
+      "giro": 118,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 9,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 6
+      },
+      "trazos": 56,
+      "muestras": 48987,
+      "forma_media_pct": 0.204,
+      "por_la_mano": 54,
+      "giro": 163,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 15,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 1
+      },
+      "trazos": 74,
+      "muestras": 52397,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 74,
+      "giro": 208,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 9,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 5
+      },
+      "trazos": 83,
+      "muestras": 52428,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 83,
+      "giro": 253,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 10,
+        "cama_sabana": 11,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 6
+      },
+      "trazos": 95,
+      "muestras": 57776,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 95,
+      "giro": 298,
+      "altura": 54
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 6,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 8,
+        "cama_colchon": 8,
+        "cama_sabana": 11,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 13
+      },
+      "trazos": 100,
+      "muestras": 54284,
+      "forma_media_pct": 0.127,
+      "por_la_mano": 100,
+      "giro": 343,
+      "altura": 54
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 13,
+        "cama_cabecera": 6,
+        "cama_pata_1": 5,
+        "cama_pata_2": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 6,
+        "cama_sabana": 7,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 4
+      },
+      "trazos": 99,
+      "muestras": 43512,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 99,
+      "giro": 28,
+      "altura": 18,
+      "cuadro": 0,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 10,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 11,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 6
+      },
+      "trazos": 95,
+      "muestras": 44624,
+      "forma_media_pct": 0.128,
+      "por_la_mano": 95,
+      "giro": 38,
+      "altura": 18,
+      "cuadro": 1,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_1": 1,
+        "cama_pata_2": 5,
+        "cama_pata_4": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 7,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 15
+      },
+      "trazos": 75,
+      "muestras": 44703,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 75,
+      "giro": 48,
+      "altura": 18,
+      "cuadro": 2,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 6,
+        "cama_pata_1": 1,
+        "cama_pata_2": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 6,
+        "cama_sabana": 7,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 11
+      },
+      "trazos": 86,
+      "muestras": 42866,
+      "forma_media_pct": 0.151,
+      "por_la_mano": 86,
+      "giro": 58,
+      "altura": 18,
+      "cuadro": 3,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 3,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 6,
+        "cama_sabana": 7,
+        "cama_almohada_1": 8,
+        "cama_almohada_2": 1
+      },
+      "trazos": 70,
+      "muestras": 37045,
+      "forma_media_pct": 0.138,
+      "por_la_mano": 70,
+      "giro": 68,
+      "altura": 18,
+      "cuadro": 4,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 5,
+        "cama_sabana": 7,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 5
+      },
+      "trazos": 60,
+      "muestras": 30264,
+      "forma_media_pct": 0.186,
+      "por_la_mano": 60,
+      "giro": 78,
+      "altura": 18,
+      "cuadro": 5,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 3
+      },
+      "trazos": 54,
+      "muestras": 25718,
+      "forma_media_pct": 0.191,
+      "por_la_mano": 54,
+      "giro": 88,
+      "altura": 18,
+      "cuadro": 6,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_pata_2": 3,
+        "cama_pata_4": 1,
+        "cama_colchon": 4,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 60,
+      "muestras": 24691,
+      "forma_media_pct": 0.147,
+      "por_la_mano": 60,
+      "giro": 98,
+      "altura": 18,
+      "cuadro": 7,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_2": 1,
+        "cama_pata_4": 2,
+        "cama_colchon": 3,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 54,
+      "muestras": 29549,
+      "forma_media_pct": 0.203,
+      "por_la_mano": 53,
+      "giro": 108,
+      "altura": 18,
+      "cuadro": 8,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 2
+      },
+      "trazos": 45,
+      "muestras": 32878,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 45,
+      "giro": 118,
+      "altura": 18,
+      "cuadro": 9,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 1,
+        "cama_sabana": 4,
+        "cama_almohada_2": 1
+      },
+      "trazos": 35,
+      "muestras": 34000,
+      "forma_media_pct": 0.2,
+      "por_la_mano": 35,
+      "giro": 128,
+      "altura": 18,
+      "cuadro": 10,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_2": 1
+      },
+      "trazos": 35,
+      "muestras": 34754,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 35,
+      "giro": 138,
+      "altura": 18,
+      "cuadro": 11,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 3,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 1,
+        "cama_sabana": 4,
+        "cama_almohada_2": 1
+      },
+      "trazos": 38,
+      "muestras": 33404,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 38,
+      "giro": 148,
+      "altura": 18,
+      "cuadro": 12,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 3,
+        "cama_colchon": 1,
+        "cama_sabana": 3
+      },
+      "trazos": 35,
+      "muestras": 31186,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 35,
+      "giro": 158,
+      "altura": 18,
+      "cuadro": 13,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 1,
+        "cama_sabana": 1
+      },
+      "trazos": 31,
+      "muestras": 27692,
+      "forma_media_pct": 0.183,
+      "por_la_mano": 31,
+      "giro": 168,
+      "altura": 18,
+      "cuadro": 14,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_cabecera": 6,
+        "cama_pata_3": 2,
+        "cama_pata_4": 1,
+        "cama_sabana": 5
+      },
+      "trazos": 33,
+      "muestras": 22941,
+      "forma_media_pct": 0.144,
+      "por_la_mano": 32,
+      "giro": 178,
+      "altura": 18,
+      "cuadro": 15,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_cabecera": 4,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_sabana": 5
+      },
+      "trazos": 29,
+      "muestras": 24790,
+      "forma_media_pct": 0.165,
+      "por_la_mano": 29,
+      "giro": 188,
+      "altura": 18,
+      "cuadro": 16,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 5,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5
+      },
+      "trazos": 43,
+      "muestras": 29773,
+      "forma_media_pct": 0.154,
+      "por_la_mano": 43,
+      "giro": 198,
+      "altura": 18,
+      "cuadro": 17,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 4,
+        "cama_cabecera": 8,
+        "cama_pata_1": 1,
+        "cama_pata_3": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 1,
+        "cama_sabana": 3,
+        "cama_almohada_1": 2
+      },
+      "trazos": 56,
+      "muestras": 32844,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 56,
+      "giro": 208,
+      "altura": 18,
+      "cuadro": 18,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 4,
+        "cama_pata_1": 1,
+        "cama_pata_3": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1
+      },
+      "trazos": 47,
+      "muestras": 34587,
+      "forma_media_pct": 0.164,
+      "por_la_mano": 47,
+      "giro": 218,
+      "altura": 18,
+      "cuadro": 19,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 8,
+        "cama_pata_1": 5,
+        "cama_pata_3": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 1,
+        "cama_sabana": 4,
+        "cama_almohada_1": 5
+      },
+      "trazos": 59,
+      "muestras": 35397,
+      "forma_media_pct": 0.13,
+      "por_la_mano": 59,
+      "giro": 228,
+      "altura": 18,
+      "cuadro": 20,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 4,
+        "cama_pata_1": 5,
+        "cama_pata_3": 5,
+        "cama_pata_4": 1,
+        "cama_colchon": 5,
+        "cama_sabana": 7,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 1
+      },
+      "trazos": 65,
+      "muestras": 35084,
+      "forma_media_pct": 0.132,
+      "por_la_mano": 65,
+      "giro": 238,
+      "altura": 18,
+      "cuadro": 21,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 6,
+        "cama_sabana": 4,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 5
+      },
+      "trazos": 57,
+      "muestras": 30529,
+      "forma_media_pct": 0.14,
+      "por_la_mano": 57,
+      "giro": 248,
+      "altura": 18,
+      "cuadro": 22,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 5,
+        "cama_pata_3": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 11,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 1
+      },
+      "trazos": 69,
+      "muestras": 27039,
+      "forma_media_pct": 0.144,
+      "por_la_mano": 69,
+      "giro": 258,
+      "altura": 18,
+      "cuadro": 23,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 49,
+      "muestras": 24066,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 49,
+      "giro": 268,
+      "altura": 18,
+      "cuadro": 24,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_1": 1,
+        "cama_pata_3": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 3
+      },
+      "trazos": 54,
+      "muestras": 26605,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 54,
+      "giro": 278,
+      "altura": 18,
+      "cuadro": 25,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_1": 2,
+        "cama_pata_2": 1,
+        "cama_pata_3": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 6
+      },
+      "trazos": 59,
+      "muestras": 33810,
+      "forma_media_pct": 0.173,
+      "por_la_mano": 58,
+      "giro": 288,
+      "altura": 18,
+      "cuadro": 26,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 13,
+        "cama_cabecera": 10,
+        "cama_pata_1": 1,
+        "cama_pata_2": 7,
+        "cama_pata_3": 9,
+        "cama_colchon": 14,
+        "cama_sabana": 7,
+        "cama_almohada_1": 10,
+        "cama_almohada_2": 2
+      },
+      "trazos": 101,
+      "muestras": 39865,
+      "forma_media_pct": 0.112,
+      "por_la_mano": 99,
+      "giro": 298,
+      "altura": 18,
+      "cuadro": 27,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 13,
+        "cama_cabecera": 6,
+        "cama_pata_1": 9,
+        "cama_pata_2": 5,
+        "cama_pata_3": 9,
+        "cama_colchon": 17,
+        "cama_sabana": 15,
+        "cama_almohada_1": 20,
+        "cama_almohada_2": 9
+      },
+      "trazos": 147,
+      "muestras": 46069,
+      "forma_media_pct": 0.075,
+      "por_la_mano": 147,
+      "giro": 308,
+      "altura": 18,
+      "cuadro": 28,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 6,
+        "cama_pata_1": 5,
+        "cama_pata_2": 5,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 9,
+        "cama_almohada_2": 11
+      },
+      "trazos": 81,
+      "muestras": 43796,
+      "forma_media_pct": 0.132,
+      "por_la_mano": 81,
+      "giro": 318,
+      "altura": 18,
+      "cuadro": 29,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 2,
+        "cama_pata_1": 1,
+        "cama_pata_2": 9,
+        "cama_pata_3": 1,
+        "cama_colchon": 11,
+        "cama_sabana": 15,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 2
+      },
+      "trazos": 102,
+      "muestras": 43329,
+      "forma_media_pct": 0.115,
+      "por_la_mano": 102,
+      "giro": 328,
+      "altura": 18,
+      "cuadro": 30,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 2
+      },
+      "trazos": 56,
+      "muestras": 39718,
+      "forma_media_pct": 0.193,
+      "por_la_mano": 56,
+      "giro": 338,
+      "altura": 18,
+      "cuadro": 31,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 3,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 4
+      },
+      "trazos": 62,
+      "muestras": 36905,
+      "forma_media_pct": 0.164,
+      "por_la_mano": 61,
+      "giro": 348,
+      "altura": 18,
+      "cuadro": 32,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 2,
+        "cama_colchon": 8,
+        "cama_sabana": 7,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 1
+      },
+      "trazos": 74,
+      "muestras": 32007,
+      "forma_media_pct": 0.203,
+      "por_la_mano": 73,
+      "giro": 358,
+      "altura": 18,
+      "cuadro": 33,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_colchon": 9,
+        "cama_sabana": 7,
+        "cama_almohada_1": 8,
+        "cama_almohada_2": 4
+      },
+      "trazos": 88,
+      "muestras": 34852,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 88,
+      "giro": 368,
+      "altura": 18,
+      "cuadro": 34,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 9,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 11,
+        "cama_almohada_1": 9,
+        "cama_almohada_2": 4
+      },
+      "trazos": 100,
+      "muestras": 40934,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 100,
+      "giro": 378,
+      "altura": 18,
+      "cuadro": 35,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 13,
+        "cama_cabecera": 6,
+        "cama_pata_1": 5,
+        "cama_pata_2": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 6,
+        "cama_sabana": 7,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 4
+      },
+      "trazos": 99,
+      "muestras": 43512,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 99,
+      "giro": 388,
+      "altura": 18,
+      "cuadro": 36,
+      "fase": "regreso a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 6,
+        "cama_pata_1": 5,
+        "cama_pata_2": 5,
+        "cama_pata_4": 5,
+        "cama_colchon": 6,
+        "cama_sabana": 7,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 4
+      },
+      "trazos": 90,
+      "muestras": 43224,
+      "forma_media_pct": 0.108,
+      "por_la_mano": 90,
+      "giro": 388,
+      "altura": 18.182291666666668,
+      "cuadro": 37,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 14,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 11,
+        "cama_sabana": 7,
+        "cama_almohada_1": 10,
+        "cama_almohada_2": 1
+      },
+      "trazos": 100,
+      "muestras": 45069,
+      "forma_media_pct": 0.118,
+      "por_la_mano": 100,
+      "giro": 398,
+      "altura": 18.708333333333332,
+      "cuadro": 38,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 6,
+        "cama_pata_1": 1,
+        "cama_pata_2": 5,
+        "cama_pata_4": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 12,
+        "cama_almohada_1": 12,
+        "cama_almohada_2": 9
+      },
+      "trazos": 90,
+      "muestras": 46051,
+      "forma_media_pct": 0.154,
+      "por_la_mano": 90,
+      "giro": 408,
+      "altura": 19.546875,
+      "cuadro": 39,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 6,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 12,
+        "cama_sabana": 11,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 11
+      },
+      "trazos": 99,
+      "muestras": 44249,
+      "forma_media_pct": 0.138,
+      "por_la_mano": 99,
+      "giro": 418,
+      "altura": 20.666666666666668,
+      "cuadro": 40,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 6,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 1
+      },
+      "trazos": 58,
+      "muestras": 38713,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 58,
+      "giro": 428,
+      "altura": 22.036458333333336,
+      "cuadro": 41,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 5,
+        "cama_pata_2": 2,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 5
+      },
+      "trazos": 61,
+      "muestras": 34664,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 61,
+      "giro": 438,
+      "altura": 23.625,
+      "cuadro": 42,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 7,
+        "cama_cabecera": 5,
+        "cama_pata_2": 7,
+        "cama_pata_4": 1,
+        "cama_colchon": 4,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 65,
+      "muestras": 29718,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 63,
+      "giro": 448,
+      "altura": 25.401041666666668,
+      "cuadro": 43,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 7,
+        "cama_pata_2": 1,
+        "cama_pata_4": 7,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 2
+      },
+      "trazos": 71,
+      "muestras": 29116,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 70,
+      "giro": 458,
+      "altura": 27.333333333333332,
+      "cuadro": 44,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 3
+      },
+      "trazos": 55,
+      "muestras": 37313,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 55,
+      "giro": 468,
+      "altura": 29.390625,
+      "cuadro": 45,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 2,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 2
+      },
+      "trazos": 42,
+      "muestras": 40188,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 42,
+      "giro": 478,
+      "altura": 31.541666666666668,
+      "cuadro": 46,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 43,
+      "muestras": 44037,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 43,
+      "giro": 488,
+      "altura": 33.755208333333336,
+      "cuadro": 47,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 44,
+      "muestras": 46561,
+      "forma_media_pct": 0.188,
+      "por_la_mano": 44,
+      "giro": 498,
+      "altura": 36.0,
+      "cuadro": 48,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 46,
+      "muestras": 48468,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 46,
+      "giro": 508,
+      "altura": 38.244791666666664,
+      "cuadro": 49,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 2
+      },
+      "trazos": 50,
+      "muestras": 49038,
+      "forma_media_pct": 0.19,
+      "por_la_mano": 50,
+      "giro": 518,
+      "altura": 40.458333333333336,
+      "cuadro": 50,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 6,
+        "cama_cabecera": 4,
+        "cama_pata_3": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 64,
+      "muestras": 44048,
+      "forma_media_pct": 0.165,
+      "por_la_mano": 64,
+      "giro": 528,
+      "altura": 42.609375,
+      "cuadro": 51,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 6,
+        "cama_cabecera": 6,
+        "cama_pata_3": 1,
+        "cama_pata_4": 7,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 72,
+      "muestras": 36689,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 71,
+      "giro": 538,
+      "altura": 44.666666666666664,
+      "cuadro": 52,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_pata_3": 6,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 11,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 6
+      },
+      "trazos": 66,
+      "muestras": 40628,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 65,
+      "giro": 548,
+      "altura": 46.598958333333336,
+      "cuadro": 53,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 6,
+        "cama_colchon": 2,
+        "cama_sabana": 11,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 10
+      },
+      "trazos": 83,
+      "muestras": 49461,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 83,
+      "giro": 558,
+      "altura": 48.375,
+      "cuadro": 54,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 4,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 11,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 64,
+      "muestras": 51429,
+      "forma_media_pct": 0.176,
+      "por_la_mano": 64,
+      "giro": 568,
+      "altura": 49.963541666666664,
+      "cuadro": 55,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 4,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 11,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 5
+      },
+      "trazos": 64,
+      "muestras": 51209,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 64,
+      "giro": 578,
+      "altura": 51.333333333333336,
+      "cuadro": 56,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 11,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 1
+      },
+      "trazos": 57,
+      "muestras": 50465,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 57,
+      "giro": 588,
+      "altura": 52.453125,
+      "cuadro": 57,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 5,
+        "cama_pata_3": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 11,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 1
+      },
+      "trazos": 72,
+      "muestras": 53244,
+      "forma_media_pct": 0.114,
+      "por_la_mano": 72,
+      "giro": 598,
+      "altura": 53.291666666666664,
+      "cuadro": 58,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 3,
+        "cama_sabana": 9,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 5
+      },
+      "trazos": 68,
+      "muestras": 49810,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 68,
+      "giro": 608,
+      "altura": 53.817708333333336,
+      "cuadro": 59,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 13,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 4
+      },
+      "trazos": 90,
+      "muestras": 48849,
+      "forma_media_pct": 0.129,
+      "por_la_mano": 90,
+      "giro": 618,
+      "altura": 54.0,
+      "cuadro": 60,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 3,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 4
+      },
+      "trazos": 77,
+      "muestras": 38770,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 76,
+      "giro": 628,
+      "altura": 54,
+      "cuadro": 61,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 9,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 9,
+        "cama_almohada_2": 6
+      },
+      "trazos": 84,
+      "muestras": 48069,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 84,
+      "giro": 638,
+      "altura": 54,
+      "cuadro": 62,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 9,
+        "cama_pata_1": 1,
+        "cama_pata_3": 5,
+        "cama_colchon": 6,
+        "cama_sabana": 4,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 5
+      },
+      "trazos": 82,
+      "muestras": 54097,
+      "forma_media_pct": 0.123,
+      "por_la_mano": 82,
+      "giro": 648,
+      "altura": 54,
+      "cuadro": 63,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 10,
+        "cama_sabana": 11,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 6
+      },
+      "trazos": 95,
+      "muestras": 57776,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 95,
+      "giro": 658,
+      "altura": 54,
+      "cuadro": 64,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 7,
+        "cama_cabecera": 9,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 10,
+        "cama_sabana": 15,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 5
+      },
+      "trazos": 102,
+      "muestras": 55548,
+      "forma_media_pct": 0.105,
+      "por_la_mano": 101,
+      "giro": 668,
+      "altura": 54,
+      "cuadro": 65,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 9,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 14
+      },
+      "trazos": 89,
+      "muestras": 54974,
+      "forma_media_pct": 0.134,
+      "por_la_mano": 89,
+      "giro": 678,
+      "altura": 54,
+      "cuadro": 66,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 5,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 12,
+        "cama_sabana": 9,
+        "cama_almohada_1": 12,
+        "cama_almohada_2": 16
+      },
+      "trazos": 120,
+      "muestras": 58050,
+      "forma_media_pct": 0.097,
+      "por_la_mano": 120,
+      "giro": 688,
+      "altura": 54,
+      "cuadro": 67,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 6,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_colchon": 13,
+        "cama_sabana": 15,
+        "cama_almohada_1": 12,
+        "cama_almohada_2": 15
+      },
+      "trazos": 119,
+      "muestras": 57687,
+      "forma_media_pct": 0.122,
+      "por_la_mano": 118,
+      "giro": 698,
+      "altura": 54,
+      "cuadro": 68,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_colchon": 4,
+        "cama_sabana": 7,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 8
+      },
+      "trazos": 75,
+      "muestras": 49737,
+      "forma_media_pct": 0.173,
+      "por_la_mano": 75,
+      "giro": 708,
+      "altura": 54,
+      "cuadro": 69,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_colchon": 4,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 4
+      },
+      "trazos": 71,
+      "muestras": 40934,
+      "forma_media_pct": 0.217,
+      "por_la_mano": 71,
+      "giro": 718,
+      "altura": 54,
+      "cuadro": 70,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 5,
+        "cama_pata_1": 3,
+        "cama_pata_2": 1,
+        "cama_colchon": 4,
+        "cama_sabana": 4,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 4
+      },
+      "trazos": 71,
+      "muestras": 46760,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 70,
+      "giro": 728,
+      "altura": 54,
+      "cuadro": 71,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 9,
+        "cama_pata_1": 5,
+        "cama_pata_2": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 4,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 1
+      },
+      "trazos": 84,
+      "muestras": 54239,
+      "forma_media_pct": 0.147,
+      "por_la_mano": 84,
+      "giro": 738,
+      "altura": 54,
+      "cuadro": 72,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 11,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 1
+      },
+      "trazos": 76,
+      "muestras": 55621,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 76,
+      "giro": 748,
+      "altura": 54,
+      "cuadro": 73,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 7,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 4
+      },
+      "trazos": 72,
+      "muestras": 55256,
+      "forma_media_pct": 0.194,
+      "por_la_mano": 72,
+      "giro": 758,
+      "altura": 54,
+      "cuadro": 74,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 13,
+        "cama_pata_1": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 5,
+        "cama_colchon": 13,
+        "cama_sabana": 9,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 5
+      },
+      "trazos": 99,
+      "muestras": 56175,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 99,
+      "giro": 768,
+      "altura": 54,
+      "cuadro": 75,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 9,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 12,
+        "cama_sabana": 11,
+        "cama_almohada_1": 13,
+        "cama_almohada_2": 1
+      },
+      "trazos": 100,
+      "muestras": 56637,
+      "forma_media_pct": 0.122,
+      "por_la_mano": 99,
+      "giro": 778,
+      "altura": 54,
+      "cuadro": 76,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 9,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 16,
+        "cama_sabana": 7,
+        "cama_almohada_1": 9,
+        "cama_almohada_2": 5
+      },
+      "trazos": 105,
+      "muestras": 56994,
+      "forma_media_pct": 0.113,
+      "por_la_mano": 105,
+      "giro": 788,
+      "altura": 54,
+      "cuadro": 77,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 9,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 11
+      },
+      "trazos": 84,
+      "muestras": 51638,
+      "forma_media_pct": 0.152,
+      "por_la_mano": 84,
+      "giro": 798,
+      "altura": 54,
+      "cuadro": 78,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 9,
+        "cama_pata_2": 3,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 9,
+        "cama_almohada_2": 9
+      },
+      "trazos": 87,
+      "muestras": 40926,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 85,
+      "giro": 808,
+      "altura": 54,
+      "cuadro": 79,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 3,
+        "cama_pata_4": 1,
+        "cama_colchon": 3,
+        "cama_sabana": 5,
+        "cama_almohada_1": 8,
+        "cama_almohada_2": 4
+      },
+      "trazos": 86,
+      "muestras": 45498,
+      "forma_media_pct": 0.176,
+      "por_la_mano": 85,
+      "giro": 818,
+      "altura": 54,
+      "cuadro": 80,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 2,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 2
+      },
+      "trazos": 69,
+      "muestras": 53655,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 69,
+      "giro": 828,
+      "altura": 54,
+      "cuadro": 81,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 3,
+        "cama_sabana": 5,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 2
+      },
+      "trazos": 71,
+      "muestras": 53278,
+      "forma_media_pct": 0.152,
+      "por_la_mano": 70,
+      "giro": 838,
+      "altura": 54,
+      "cuadro": 82,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 5,
+        "cama_almohada_2": 2
+      },
+      "trazos": 61,
+      "muestras": 52300,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 60,
+      "giro": 848,
+      "altura": 54,
+      "cuadro": 83,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 56,
+      "muestras": 51054,
+      "forma_media_pct": 0.165,
+      "por_la_mano": 56,
+      "giro": 858,
+      "altura": 54,
+      "cuadro": 84,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_2": 1,
+        "cama_pata_4": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 5,
+        "cama_almohada_1": 3,
+        "cama_almohada_2": 1
+      },
+      "trazos": 58,
+      "muestras": 52494,
+      "forma_media_pct": 0.172,
+      "por_la_mano": 58,
+      "giro": 868,
+      "altura": 54,
+      "cuadro": 85,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 9,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 3
+      },
+      "trazos": 57,
+      "muestras": 51948,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 56,
+      "giro": 878,
+      "altura": 54,
+      "cuadro": 86,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 9,
+        "cama_almohada_1": 3,
+        "cama_almohada_2": 6
+      },
+      "trazos": 59,
+      "muestras": 45902,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 57,
+      "giro": 888,
+      "altura": 54,
+      "cuadro": 87,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 2,
+        "cama_colchon": 2,
+        "cama_sabana": 9,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 7
+      },
+      "trazos": 76,
+      "muestras": 38408,
+      "forma_media_pct": 0.139,
+      "por_la_mano": 76,
+      "giro": 898,
+      "altura": 54,
+      "cuadro": 88,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 2,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 7,
+        "cama_almohada_2": 3
+      },
+      "trazos": 61,
+      "muestras": 43114,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 61,
+      "giro": 908,
+      "altura": 54,
+      "cuadro": 89,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 2,
+        "cama_cabecera": 4,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 1
+      },
+      "trazos": 56,
+      "muestras": 49924,
+      "forma_media_pct": 0.196,
+      "por_la_mano": 56,
+      "giro": 918,
+      "altura": 54,
+      "cuadro": 90,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 15,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 1
+      },
+      "trazos": 74,
+      "muestras": 52397,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 74,
+      "giro": 928,
+      "altura": 54,
+      "cuadro": 91,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 9,
+        "cama_cabecera": 8,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 15,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 1
+      },
+      "trazos": 85,
+      "muestras": 51839,
+      "forma_media_pct": 0.122,
+      "por_la_mano": 84,
+      "giro": 938,
+      "altura": 54,
+      "cuadro": 92,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 5,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 7,
+        "cama_almohada_1": 1,
+        "cama_almohada_2": 1
+      },
+      "trazos": 55,
+      "muestras": 50641,
+      "forma_media_pct": 0.184,
+      "por_la_mano": 55,
+      "giro": 948,
+      "altura": 54,
+      "cuadro": 93,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 1,
+        "cama_pata_1": 5,
+        "cama_pata_3": 1,
+        "cama_colchon": 6,
+        "cama_sabana": 11,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 5
+      },
+      "trazos": 76,
+      "muestras": 53742,
+      "forma_media_pct": 0.129,
+      "por_la_mano": 75,
+      "giro": 958,
+      "altura": 54,
+      "cuadro": 94,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 3,
+        "cama_sabana": 9,
+        "cama_almohada_1": 2,
+        "cama_almohada_2": 8
+      },
+      "trazos": 70,
+      "muestras": 50261,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 70,
+      "giro": 968,
+      "altura": 54,
+      "cuadro": 95,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 5,
+        "cama_cabecera": 1,
+        "cama_pata_1": 1,
+        "cama_pata_3": 1,
+        "cama_colchon": 7,
+        "cama_sabana": 13,
+        "cama_almohada_1": 6,
+        "cama_almohada_2": 4
+      },
+      "trazos": 90,
+      "muestras": 48849,
+      "forma_media_pct": 0.129,
+      "por_la_mano": 90,
+      "giro": 978,
+      "altura": 54,
+      "cuadro": 96,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "cama_base": 1,
+        "cama_cabecera": 1,
+        "cama_pata_1": 3,
+        "cama_pata_3": 1,
+        "cama_colchon": 2,
+        "cama_sabana": 4,
+        "cama_almohada_1": 4,
+        "cama_almohada_2": 4
+      },
+      "trazos": 77,
+      "muestras": 38770,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 76,
+      "giro": 988,
+      "altura": 54,
+      "cuadro": 97,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

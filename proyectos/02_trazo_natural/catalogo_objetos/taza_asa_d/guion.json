@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "taza_asa_d",
+  "nombre": "Taza alta con asa en D",
+  "constructor": "referencias_estudiadas",
+  "unidad": "mm",
+  "mm_por_unidad": 32,
+  "semilla": 9103,
+  "parametros": {
+    "alto": 95,
+    "radio_boca": 38.5,
+    "radio_base": 38.4,
+    "pared": 6,
+    "grueso_fondo": 8,
+    "redondeo_base": 3,
+    "redondeo_labio_afuera": 2.4,
+    "redondeo_labio_adentro": 2.0,
+    "redondeo_fondo_adentro": 4,
+    "union_arriba": 83.6,
+    "union_abajo": 29.3,
+    "control_arriba": [
+      34.3,
+      6.9
+    ],
+    "control_abajo": [
+      29.5,
+      11.0
+    ],
+    "grueso_asa": 12.0,
+    "banda_pareja": 2
+  },
+  "camara": {
+    "giro_inicial": 345,
+    "alturas_hoja": [
+      0,
+      20,
+      45
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

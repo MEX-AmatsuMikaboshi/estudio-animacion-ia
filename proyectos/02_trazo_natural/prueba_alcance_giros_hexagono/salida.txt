@@ -1,0 +1,7 @@
+CPU, validación. 95 trazos de la mano en 60 hexágonos.
+Puntos habilitados: 420 en 72 trazos. Mínimos: {'solo_piso_1_px': 205, 'solo_piso_5_px_fuera_de_giros': 0, 'ambos_pisos': 234, 'sin_pisos': 0}.
+Pasos cortos en el control: 234. Llegan a 5 px: 67. Quedan cortos: 167.
+Pasos cortos extra al alargar un paso: {0: 58, 1: 9}.
+Limitados que llegan a 5 px al relajar los pisos: {'solo_piso_1_px': 44, 'solo_piso_5_px_fuera_de_giros': 139, 'sin_pisos': 154}.
+Comprobación por enumeración y reproducción de mínimos APROBADAS.
+Forma, frenado, juez fijo, examen formal y revisión externa NO EJECUTADOS.

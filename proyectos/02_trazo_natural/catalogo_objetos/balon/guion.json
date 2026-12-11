@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "balon",
+  "nombre": "Balón de fútbol",
+  "constructor": "balon_paneles",
+  "unidad": "mm",
+  "mm_por_unidad": 190,
+  "semilla": 2223,
+  "parametros": {
+    "radio": 110.2
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [
+      -20,
+      0,
+      55
+    ],
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

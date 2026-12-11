@@ -1,0 +1,117 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/diagnostico_v14.py --mano mano_v13_c2.pt --clase v13",
+ "_fecha": "2026-11-28 17:51",
+ "mano": "mano_v13_c2.pt",
+ "escala_rel": 0.46,
+ "largo_trazo_en_unidades_de_mano_p10_50_90": [
+  0.209,
+  0.392,
+  1.648
+ ],
+ "muestreo": {
+  "mano": {
+   "n": 889,
+   "puntos": [
+    9.0,
+    11.0,
+    16.0,
+    23.0,
+    34.0
+   ],
+   "ms_entre_puntos": [
+    1.4108,
+    3.7244,
+    9.3747,
+    19.2026,
+    36.065
+   ],
+   "paso_rel_al_trazo": [
+    0.0013,
+    0.009,
+    0.0302,
+    0.0703,
+    0.129
+   ],
+   "dur_ms": [
+    123.7875,
+    179.0304,
+    264.5835,
+    409.3781,
+    623.9499
+   ],
+   "frac_dt_cero": 0.0
+  },
+  "disenadores_control": {
+   "n": 25112,
+   "puntos": [
+    10.0,
+    20.0,
+    42.0,
+    99.0,
+    204.0
+   ],
+   "ms_entre_puntos": [
+    0.0,
+    0.0,
+    4.592,
+    8.0,
+    18.0
+   ],
+   "paso_rel_al_trazo": [
+    0.0,
+    0.0,
+    0.0036,
+    0.0192,
+    0.0494
+   ],
+   "dur_ms": [
+    107.476,
+    189.0,
+    310.4435,
+    576.0,
+    1306.9
+   ],
+   "frac_dt_cero": 0.4448
+  }
+ },
+ "giro_entre_pasos": {
+  "mano": {
+   "percentiles_10_25_50_75_90": [
+    0.322,
+    0.862,
+    2.315,
+    7.915,
+    48.528
+   ],
+   "frac_menos_de_0_5_grados": 0.1514
+  },
+  "disenadores_control": {
+   "percentiles_10_25_50_75_90": [
+    0.0,
+    0.476,
+    2.391,
+    7.82,
+    25.866
+   ],
+   "frac_menos_de_0_5_grados": 0.2544
+  }
+ },
+ "forma_media_frac": 0.010098599282342425,
+ "forma_peor_frac": 0.022810026961664034,
+ "naturalidad": 87.4,
+ "por_rasgo": {
+  "extremos_vs_centro": 86.3,
+  "cv_vel": 94.2,
+  "pos_pico": 88.8,
+  "ley_potencia_pendiente": 83.5,
+  "resid_isocronia": 85.2,
+  "picos_por_unidad": 80.9,
+  "temblor_rms": 87.7,
+  "vel_inicio_rel": 94.2,
+  "vel_final_rel": 86.4,
+  "gancho_inicio_grados": 83.9,
+  "gancho_final_grados": 84.2,
+  "pausa_ms": 93.5
+ },
+ "segundos": 37
+}

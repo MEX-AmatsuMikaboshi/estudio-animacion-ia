@@ -1,0 +1,70 @@
+{
+ "n_trazos": [
+  2760,
+  2918
+ ],
+ "original": {
+  "exactitud_balanceada": 0.7399,
+  "mano_reconocida_como_mano": 0.6943,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.1693
+ },
+ "mano_suave_k1": {
+  "exactitud_balanceada": 0.5177,
+  "mano_reconocida_como_mano": 0.2498,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.0833
+ },
+ "mano_suave_k2": {
+  "exactitud_balanceada": 0.5043,
+  "mano_reconocida_como_mano": 0.2231,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.072
+ },
+ "mano_suave_k4": {
+  "exactitud_balanceada": 0.4983,
+  "mano_reconocida_como_mano": 0.2111,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.0646
+ },
+ "mano_suave_k1_cuadricula": {
+  "exactitud_balanceada": 0.6073,
+  "mano_reconocida_como_mano": 0.4291,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.1244
+ },
+ "mano_suave_k2_cuadricula": {
+  "exactitud_balanceada": 0.6025,
+  "mano_reconocida_como_mano": 0.4195,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.1206
+ },
+ "mano_suave_k4_cuadricula": {
+  "exactitud_balanceada": 0.6039,
+  "mano_reconocida_como_mano": 0.4222,
+  "personas_reconocidas": 0.7855,
+  "giro_mediano_persona": 0.1226,
+  "giro_mediano_mano": 0.1095
+ },
+ "control_personas_suaves_k1_cuadricula": {
+  "exactitud_balanceada": 0.7401,
+  "mano_reconocida_como_mano": 0.6943,
+  "personas_reconocidas": 0.7859,
+  "giro_mediano_persona": 0.1107,
+  "giro_mediano_mano": 0.1693
+ },
+ "control_personas_suaves_k2_cuadricula": {
+  "exactitud_balanceada": 0.7423,
+  "mano_reconocida_como_mano": 0.6943,
+  "personas_reconocidas": 0.7902,
+  "giro_mediano_persona": 0.108,
+  "giro_mediano_mano": 0.1693
+ },
+ "nota": "exactitud_balanceada: promedio de acertar personas y mano (50 % = no distingue). giro: mediana por trazo de |cambio de dirección| entre pasos, en radianes. [MEDIDO] con este script."
+}

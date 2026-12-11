@@ -1,0 +1,6 @@
+{
+  "version": 1, "id": "lampara_buro", "nombre": "Lámpara de buró con pantalla y foco",
+  "constructor": "muebles_recamara", "unidad": "mm", "mm_por_unidad": 350, "semilla": 4313,
+  "parametros": {"alto": 558.8, "diametro_base": 152.4, "diametro_pantalla": 228.6},
+  "camara": {"giro_inicial": 17, "alturas_hoja": [-32, 12, 57], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

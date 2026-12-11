@@ -1,0 +1,442 @@
+[
+  {
+    "giro": 80,
+    "datos": {
+      "vigente": {
+        "cortes": 3017,
+        "aislados": 2642,
+        "dobles_aislados": 80,
+        "cerca_por_region": {
+          "esquinas": 191,
+          "paralelas": 164,
+          "union": 355
+        },
+        "dobles_por_region": {
+          "esquinas": 31,
+          "paralelas": 18,
+          "union": 49
+        },
+        "dobles_previstos_en_union": 37,
+        "sin_tinta": 27,
+        "sin_tinta_en_union": 4,
+        "regiones": {
+          "esquinas": {
+            "area": 580,
+            "oscuros": 200,
+            "carga": 179.65098039215687
+          },
+          "paralelas": {
+            "area": 391,
+            "oscuros": 205,
+            "carga": 183.01960784313727
+          },
+          "union": {
+            "area": 971,
+            "oscuros": 405,
+            "carga": 362.67058823529413
+          }
+        }
+      },
+      "afinada": {
+        "cortes": 3017,
+        "aislados": 2642,
+        "dobles_aislados": 79,
+        "cerca_por_region": {
+          "esquinas": 191,
+          "paralelas": 164,
+          "union": 355
+        },
+        "dobles_por_region": {
+          "esquinas": 34,
+          "paralelas": 27,
+          "union": 61
+        },
+        "dobles_previstos_en_union": 50,
+        "sin_tinta": 32,
+        "sin_tinta_en_union": 9,
+        "regiones": {
+          "esquinas": {
+            "area": 580,
+            "oscuros": 176,
+            "carga": 163.57254901960783
+          },
+          "paralelas": {
+            "area": 391,
+            "oscuros": 188,
+            "carga": 165.03529411764706
+          },
+          "union": {
+            "area": 971,
+            "oscuros": 364,
+            "carga": 328.6078431372549
+          }
+        }
+      },
+      "aros con tono suave": {
+        "cortes": 3017,
+        "aislados": 2642,
+        "dobles_aislados": 79,
+        "cerca_por_region": {
+          "esquinas": 191,
+          "paralelas": 164,
+          "union": 355
+        },
+        "dobles_por_region": {
+          "esquinas": 34,
+          "paralelas": 16,
+          "union": 50
+        },
+        "dobles_previstos_en_union": 39,
+        "sin_tinta": 32,
+        "sin_tinta_en_union": 9,
+        "regiones": {
+          "esquinas": {
+            "area": 580,
+            "oscuros": 176,
+            "carga": 163.57254901960783
+          },
+          "paralelas": {
+            "area": 391,
+            "oscuros": 176,
+            "carga": 156.93333333333334
+          },
+          "union": {
+            "area": 971,
+            "oscuros": 352,
+            "carga": 320.50588235294117
+          }
+        }
+      }
+    }
+  },
+  {
+    "giro": 85,
+    "datos": {
+      "vigente": {
+        "cortes": 3000,
+        "aislados": 2547,
+        "dobles_aislados": 86,
+        "cerca_por_region": {
+          "esquinas": 167,
+          "paralelas": 226,
+          "union": 383
+        },
+        "dobles_por_region": {
+          "esquinas": 54,
+          "paralelas": 35,
+          "union": 80
+        },
+        "dobles_previstos_en_union": 65,
+        "sin_tinta": 20,
+        "sin_tinta_en_union": 2,
+        "regiones": {
+          "esquinas": {
+            "area": 526,
+            "oscuros": 173,
+            "carga": 156.92156862745097
+          },
+          "paralelas": {
+            "area": 532,
+            "oscuros": 251,
+            "carga": 226.45490196078433
+          },
+          "union": {
+            "area": 1032,
+            "oscuros": 409,
+            "carga": 370.2980392156863
+          }
+        }
+      },
+      "afinada": {
+        "cortes": 3000,
+        "aislados": 2547,
+        "dobles_aislados": 86,
+        "cerca_por_region": {
+          "esquinas": 167,
+          "paralelas": 226,
+          "union": 383
+        },
+        "dobles_por_region": {
+          "esquinas": 54,
+          "paralelas": 49,
+          "union": 94
+        },
+        "dobles_previstos_en_union": 79,
+        "sin_tinta": 23,
+        "sin_tinta_en_union": 5,
+        "regiones": {
+          "esquinas": {
+            "area": 526,
+            "oscuros": 165,
+            "carga": 144.76470588235293
+          },
+          "paralelas": {
+            "area": 532,
+            "oscuros": 226,
+            "carga": 201.89019607843136
+          },
+          "union": {
+            "area": 1032,
+            "oscuros": 376,
+            "carga": 334.16470588235296
+          }
+        }
+      },
+      "aros con tono suave": {
+        "cortes": 3000,
+        "aislados": 2547,
+        "dobles_aislados": 86,
+        "cerca_por_region": {
+          "esquinas": 167,
+          "paralelas": 226,
+          "union": 383
+        },
+        "dobles_por_region": {
+          "esquinas": 54,
+          "paralelas": 31,
+          "union": 76
+        },
+        "dobles_previstos_en_union": 61,
+        "sin_tinta": 27,
+        "sin_tinta_en_union": 9,
+        "regiones": {
+          "esquinas": {
+            "area": 526,
+            "oscuros": 165,
+            "carga": 144.6156862745098
+          },
+          "paralelas": {
+            "area": 532,
+            "oscuros": 211,
+            "carga": 189.90196078431373
+          },
+          "union": {
+            "area": 1032,
+            "oscuros": 361,
+            "carga": 322.1764705882353
+          }
+        }
+      }
+    }
+  },
+  {
+    "giro": 90,
+    "datos": {
+      "vigente": {
+        "cortes": 3220,
+        "aislados": 2290,
+        "dobles_aislados": 36,
+        "cerca_por_region": {
+          "esquinas": 296,
+          "paralelas": 780,
+          "union": 858
+        },
+        "dobles_por_region": {
+          "esquinas": 96,
+          "paralelas": 244,
+          "union": 267
+        },
+        "dobles_previstos_en_union": 265,
+        "sin_tinta": 14,
+        "sin_tinta_en_union": 1,
+        "regiones": {
+          "esquinas": {
+            "area": 768,
+            "oscuros": 328,
+            "carga": 290.7921568627451
+          },
+          "paralelas": {
+            "area": 1746,
+            "oscuros": 903,
+            "carga": 805.7019607843138
+          },
+          "union": {
+            "area": 2102,
+            "oscuros": 1004,
+            "carga": 896.7529411764706
+          }
+        }
+      },
+      "afinada": {
+        "cortes": 3220,
+        "aislados": 2290,
+        "dobles_aislados": 38,
+        "cerca_por_region": {
+          "esquinas": 296,
+          "paralelas": 780,
+          "union": 858
+        },
+        "dobles_por_region": {
+          "esquinas": 117,
+          "paralelas": 334,
+          "union": 358
+        },
+        "dobles_previstos_en_union": 354,
+        "sin_tinta": 15,
+        "sin_tinta_en_union": 1,
+        "regiones": {
+          "esquinas": {
+            "area": 768,
+            "oscuros": 271,
+            "carga": 253.5686274509804
+          },
+          "paralelas": {
+            "area": 1746,
+            "oscuros": 765,
+            "carga": 696.2470588235294
+          },
+          "union": {
+            "area": 2102,
+            "oscuros": 862,
+            "carga": 785.4980392156863
+          }
+        }
+      },
+      "aros con tono suave": {
+        "cortes": 3220,
+        "aislados": 2290,
+        "dobles_aislados": 38,
+        "cerca_por_region": {
+          "esquinas": 296,
+          "paralelas": 780,
+          "union": 858
+        },
+        "dobles_por_region": {
+          "esquinas": 114,
+          "paralelas": 233,
+          "union": 257
+        },
+        "dobles_previstos_en_union": 253,
+        "sin_tinta": 20,
+        "sin_tinta_en_union": 6,
+        "regiones": {
+          "esquinas": {
+            "area": 768,
+            "oscuros": 243,
+            "carga": 235.83137254901962
+          },
+          "paralelas": {
+            "area": 1746,
+            "oscuros": 644,
+            "carga": 610.3372549019608
+          },
+          "union": {
+            "area": 2102,
+            "oscuros": 741,
+            "carga": 699.5686274509804
+          }
+        }
+      }
+    }
+  },
+  {
+    "giro": 105,
+    "datos": {
+      "vigente": {
+        "cortes": 3445,
+        "aislados": 2658,
+        "dobles_aislados": 36,
+        "cerca_por_region": {
+          "esquinas": 300,
+          "paralelas": 462,
+          "union": 688
+        },
+        "dobles_por_region": {
+          "esquinas": 56,
+          "paralelas": 135,
+          "union": 164
+        },
+        "dobles_previstos_en_union": 154,
+        "sin_tinta": 10,
+        "sin_tinta_en_union": 5,
+        "regiones": {
+          "esquinas": {
+            "area": 917,
+            "oscuros": 334,
+            "carga": 300.40784313725493
+          },
+          "paralelas": {
+            "area": 1004,
+            "oscuros": 445,
+            "carga": 403.36470588235295
+          },
+          "union": {
+            "area": 1802,
+            "oscuros": 709,
+            "carga": 644.564705882353
+          }
+        }
+      },
+      "afinada": {
+        "cortes": 3445,
+        "aislados": 2658,
+        "dobles_aislados": 41,
+        "cerca_por_region": {
+          "esquinas": 300,
+          "paralelas": 462,
+          "union": 688
+        },
+        "dobles_por_region": {
+          "esquinas": 70,
+          "paralelas": 152,
+          "union": 189
+        },
+        "dobles_previstos_en_union": 174,
+        "sin_tinta": 13,
+        "sin_tinta_en_union": 8,
+        "regiones": {
+          "esquinas": {
+            "area": 917,
+            "oscuros": 292,
+            "carga": 265.30196078431374
+          },
+          "paralelas": {
+            "area": 1004,
+            "oscuros": 388,
+            "carga": 351.6392156862745
+          },
+          "union": {
+            "area": 1802,
+            "oscuros": 624,
+            "carga": 567.1725490196078
+          }
+        }
+      },
+      "aros con tono suave": {
+        "cortes": 3445,
+        "aislados": 2658,
+        "dobles_aislados": 41,
+        "cerca_por_region": {
+          "esquinas": 300,
+          "paralelas": 462,
+          "union": 688
+        },
+        "dobles_por_region": {
+          "esquinas": 50,
+          "paralelas": 79,
+          "union": 116
+        },
+        "dobles_previstos_en_union": 101,
+        "sin_tinta": 46,
+        "sin_tinta_en_union": 41,
+        "regiones": {
+          "esquinas": {
+            "area": 917,
+            "oscuros": 272,
+            "carga": 255.90588235294118
+          },
+          "paralelas": {
+            "area": 1004,
+            "oscuros": 317,
+            "carga": 310.07450980392156
+          },
+          "union": {
+            "area": 1802,
+            "oscuros": 553,
+            "carga": 525.6039215686275
+          }
+        }
+      }
+    }
+  }
+]

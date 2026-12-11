@@ -1,0 +1,3079 @@
+{
+  "mode": "vista previa",
+  "hoja": [
+    {
+      "giro": 25.0,
+      "altura": 31.0,
+      "continuidad": {
+        "boceto": {
+          "cortes": 67,
+          "total_px": 1918.453,
+          "mayor_px": 104.46,
+          "guia_medida_px": 5215.136,
+          "por_linea": {
+            "cubierta.boca_taza": 511.831,
+            "cubierta.canto_alto_0": 219.898,
+            "cubierta.canto_alto_1": 173.934,
+            "cubierta.canto_alto_2": 372.173,
+            "cubierta.canto_alto_3": 165.821,
+            "cubierta.canto_bajo_0": 80.497,
+            "cubierta.canto_bajo_1": 105.382,
+            "base_grifo.silueta_0": 60.919,
+            "base_grifo.borde_grifo": 10.935,
+            "cano.silueta_0": 217.069
+          }
+        },
+        "limpia": {
+          "cortes": 0,
+          "total_px": 0.0,
+          "mayor_px": 0.0,
+          "guia_medida_px": 5215.136,
+          "por_linea": {}
+        }
+      },
+      "curvatura": {
+        "boceto": {
+          "p95_grados": 11.975,
+          "cambios": 284
+        },
+        "limpia": {
+          "p95_grados": 5.349,
+          "cambios": 258
+        }
+      },
+      "detalles": [
+        {
+          "nombre": "canto 0",
+          "mm": 26,
+          "px": 23.79,
+          "visible": true,
+          "contraste": 222.0,
+          "legible": true,
+          "xy": [
+            [
+              409.7001623684259,
+              757.9341575407849
+            ],
+            [
+              410.7267213148168,
+              781.7016504368032
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 1",
+          "mm": 26,
+          "px": 23.17,
+          "visible": true,
+          "contraste": 219.0,
+          "legible": true,
+          "xy": [
+            [
+              846.4662963025526,
+              683.6529322783292
+            ],
+            [
+              844.1802781904535,
+              706.7100106732503
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 2",
+          "mm": 26,
+          "px": 20.843,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              644.5353880485853,
+              483.922357179529
+            ],
+            [
+              643.8736289908817,
+              504.75463236392494
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 3",
+          "mm": 26,
+          "px": 21.542,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              267.83943432943744,
+              536.8449360789648
+            ],
+            [
+              269.6438118498155,
+              558.3114363755228
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 0",
+          "mm": 3.29,
+          "px": 3.36,
+          "visible": true,
+          "contraste": 27.0,
+          "legible": false,
+          "xy": [
+            [
+              581.0094244424337,
+              363.8418818901284
+            ],
+            [
+              581.6062199709535,
+              367.1489103177107
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 1",
+          "mm": 3.29,
+          "px": 3.48,
+          "visible": true,
+          "contraste": 140.0,
+          "legible": true,
+          "xy": [
+            [
+              573.3150946829717,
+              366.9773999772326
+            ],
+            [
+              573.5319936234645,
+              370.45102245312466
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 2",
+          "mm": 3.29,
+          "px": 3.477,
+          "visible": true,
+          "contraste": 150.0,
+          "legible": true,
+          "xy": [
+            [
+              562.7085495623126,
+              366.77435704723405
+            ],
+            [
+              562.399101479389,
+              370.23716031189724
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 3",
+          "mm": 3.29,
+          "px": 3.348,
+          "visible": true,
+          "contraste": 4.0,
+          "legible": false,
+          "xy": [
+            [
+              555.4872149920416,
+              363.3549178362639
+            ],
+            [
+              554.8218509902564,
+              366.6361659120088
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 4",
+          "mm": 3.29,
+          "px": 3.106,
+          "visible": false,
+          "contraste": -48.0,
+          "legible": false,
+          "xy": [
+            [
+              555.8744659219553,
+              358.7587456827125
+            ],
+            [
+              555.2313920667622,
+              361.7978946950193
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 5",
+          "mm": 3.29,
+          "px": 2.89,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              563.5599454822918,
+              355.6747412954
+            ],
+            [
+              563.2958720948681,
+              358.5526864768312
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 6",
+          "mm": 3.29,
+          "px": 2.899,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              574.0482724518217,
+              355.873277253561
+            ],
+            [
+              574.2985938705656,
+              358.761570040136
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 7",
+          "mm": 3.29,
+          "px": 3.124,
+          "visible": false,
+          "contraste": 146.0,
+          "legible": false,
+          "xy": [
+            [
+              581.2784602793283,
+              359.2412029994499
+            ],
+            [
+              581.8855943868097,
+              362.3056608082812
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 0",
+          "mm": 11.45,
+          "px": 9.41,
+          "visible": true,
+          "contraste": 110.0,
+          "legible": true,
+          "xy": [
+            [
+              656.7717013548837,
+              510.4783599873731
+            ],
+            [
+              657.1081087052121,
+              501.0744356073363
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 1",
+          "mm": 11.45,
+          "px": 9.344,
+          "visible": false,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              656.5836400777054,
+              498.4323453327278
+            ],
+            [
+              656.9159412834238,
+              489.09388465639574
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 2",
+          "mm": 11.45,
+          "px": 9.295,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              639.5796315492605,
+              489.704861727554
+            ],
+            [
+              639.8612601598081,
+              480.41428662223234
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 3",
+          "mm": 11.45,
+          "px": 9.29,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              615.7356882183362,
+              489.19275532582503
+            ],
+            [
+              615.949783557607,
+              479.90500193195913
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 4",
+          "mm": 11.45,
+          "px": 9.333,
+          "visible": false,
+          "contraste": -3.0,
+          "legible": false,
+          "xy": [
+            [
+              598.5888450171803,
+              497.1774494387027
+            ],
+            [
+              598.7556556389659,
+              487.8458504681868
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 5",
+          "mm": 11.45,
+          "px": 9.398,
+          "visible": true,
+          "contraste": 133.0,
+          "legible": true,
+          "xy": [
+            [
+              598.157110970499,
+              509.196492394987
+            ],
+            [
+              598.324466453728,
+              499.7994995546114
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 6",
+          "mm": 11.45,
+          "px": 9.448,
+          "visible": true,
+          "contraste": 190.0,
+          "legible": true,
+          "xy": [
+            [
+              615.1308745122712,
+              518.232302246314
+            ],
+            [
+              615.3487975342957,
+              508.78662575049185
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 7",
+          "mm": 11.45,
+          "px": 9.453,
+          "visible": true,
+          "contraste": 204.0,
+          "legible": true,
+          "xy": [
+            [
+              639.594697241164,
+              518.7713876955581
+            ],
+            [
+              639.883715786644,
+              509.3228196774629
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 0",
+          "mm": 2.4,
+          "px": 1.637,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              535.719198468111,
+              725.8339068839362
+            ],
+            [
+              536.7295613735639,
+              724.5455974935442
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 1",
+          "mm": 2.4,
+          "px": 1.626,
+          "visible": false,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              539.4981689943545,
+              721.0153578371535
+            ],
+            [
+              540.501355104675,
+              719.7361995473331
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 2",
+          "mm": 2.4,
+          "px": 1.614,
+          "visible": true,
+          "contraste": 5.0,
+          "legible": false,
+          "xy": [
+            [
+              543.2503316237746,
+              716.2309914241823
+            ],
+            [
+              544.2464171354306,
+              714.960887077146
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 0",
+          "mm": 6.6,
+          "px": 4.486,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              536.7295613735639,
+              724.5455974935442
+            ],
+            [
+              539.4981689943545,
+              721.0153578371535
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 1",
+          "mm": 6.6,
+          "px": 4.455,
+          "visible": false,
+          "contraste": -209.0,
+          "legible": false,
+          "xy": [
+            [
+              540.501355104675,
+              719.7361995473331
+            ],
+            [
+              543.2503316237746,
+              716.2309914241823
+            ]
+          ]
+        }
+      ],
+      "cierres": 1,
+      "max_cierre_px": 0.0,
+      "desague_visible": true,
+      "comparaciones": {
+        "guias": 14932,
+        "tinta_limpia": 15130,
+        "tinta_boceto": 6357
+      },
+      "desacuerdos": 0,
+      "mano": {
+        "trazos": 75,
+        "aprendidos": 75
+      }
+    },
+    {
+      "giro": 145.0,
+      "altura": 12.0,
+      "continuidad": {
+        "boceto": {
+          "cortes": 77,
+          "total_px": 2064.074,
+          "mayor_px": 137.882,
+          "guia_medida_px": 4906.904,
+          "por_linea": {
+            "cubierta.boca_taza": 308.824,
+            "cubierta.canto_alto_0": 327.219,
+            "cubierta.canto_alto_1": 56.923,
+            "cubierta.canto_alto_2": 266.405,
+            "cubierta.canto_alto_3": 67.483,
+            "cubierta.canto_bajo_1": 191.226,
+            "cubierta.canto_bajo_2": 286.896,
+            "taza.silueta_3": 105.983,
+            "base_grifo.silueta_0": 199.182,
+            "base_grifo.base_union": 4.476,
+            "base_grifo.borde_grifo": 31.406,
+            "cano.silueta_0": 201.328,
+            "cano.boquilla_junta": 16.718
+          }
+        },
+        "limpia": {
+          "cortes": 0,
+          "total_px": 0.0,
+          "mayor_px": 0.0,
+          "guia_medida_px": 4906.904,
+          "por_linea": {}
+        }
+      },
+      "curvatura": {
+        "boceto": {
+          "p95_grados": 20.163,
+          "cambios": 201
+        },
+        "limpia": {
+          "p95_grados": 10.435,
+          "cambios": 181
+        }
+      },
+      "detalles": [
+        {
+          "nombre": "canto 0",
+          "mm": 26,
+          "px": 23.577,
+          "visible": false,
+          "contraste": 219.0,
+          "legible": false,
+          "xy": [
+            [
+              397.00337932299374,
+              565.8389688339284
+            ],
+            [
+              397.37308409117884,
+              589.4130721303106
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 1",
+          "mm": 26,
+          "px": 28.646,
+          "visible": true,
+          "contraste": 220.0,
+          "legible": true,
+          "xy": [
+            [
+              249.19227311387993,
+              666.2593487522463
+            ],
+            [
+              250.11558297203067,
+              694.890440158155
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 2",
+          "mm": 26,
+          "px": 29.29,
+          "visible": true,
+          "contraste": 220.0,
+          "legible": true,
+          "xy": [
+            [
+              719.9951863975757,
+              679.4159364430657
+            ],
+            [
+              719.409810462471,
+              708.7003317161567
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 3",
+          "mm": 26,
+          "px": 24.024,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              781.3433005468745,
+              574.5133290720825
+            ],
+            [
+              780.707031661957,
+              598.529180502595
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 0",
+          "mm": 3.29,
+          "px": 3.706,
+          "visible": true,
+          "contraste": 156.0,
+          "legible": true,
+          "xy": [
+            [
+              568.1485409624544,
+              379.94550837154463
+            ],
+            [
+              567.5569948493157,
+              383.60434953294487
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 1",
+          "mm": 3.29,
+          "px": 3.642,
+          "visible": false,
+          "contraste": 1.0,
+          "legible": false,
+          "xy": [
+            [
+              565.6534618814778,
+              378.59819355843774
+            ],
+            [
+              564.9408687854417,
+              382.1694355221341
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 2",
+          "mm": 3.29,
+          "px": 3.523,
+          "visible": false,
+          "contraste": -88.0,
+          "legible": false,
+          "xy": [
+            [
+              571.3312514348046,
+              377.4457870497732
+            ],
+            [
+              570.9037002712294,
+              380.9427095853152
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 3",
+          "mm": 3.29,
+          "px": 3.479,
+          "visible": false,
+          "contraste": -23.0,
+          "legible": false,
+          "xy": [
+            [
+              581.8123080369465,
+              377.1517442508042
+            ],
+            [
+              581.9045026525586,
+              380.6297933935539
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 4",
+          "mm": 3.29,
+          "px": 3.568,
+          "visible": false,
+          "contraste": -174.0,
+          "legible": false,
+          "xy": [
+            [
+              591.0470303383094,
+              377.882963098097
+            ],
+            [
+              591.598387950623,
+              381.40801350351575
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 5",
+          "mm": 3.29,
+          "px": 3.676,
+          "visible": true,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              593.6705084940381,
+              379.22261213417175
+            ],
+            [
+              594.3560488635478,
+              382.834357111694
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 6",
+          "mm": 3.29,
+          "px": 3.71,
+          "visible": true,
+          "contraste": 174.0,
+          "legible": true,
+          "xy": [
+            [
+              588.055743006072,
+              380.3914582408674
+            ],
+            [
+              588.4626880030224,
+              384.0794626888977
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 7",
+          "mm": 3.29,
+          "px": 3.71,
+          "visible": true,
+          "contraste": 184.0,
+          "legible": true,
+          "xy": [
+            [
+              577.4462841000636,
+              380.6931673168941
+            ],
+            [
+              577.3203468490088,
+              384.4009498995165
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 0",
+          "mm": 11.45,
+          "px": 12.818,
+          "visible": true,
+          "contraste": 205.0,
+          "legible": true,
+          "xy": [
+            [
+              654.5094085972293,
+              673.0649615847175
+            ],
+            [
+              654.672285146074,
+              660.2479765742596
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 1",
+          "mm": 11.45,
+          "px": 12.916,
+          "visible": true,
+          "contraste": 205.0,
+          "legible": true,
+          "xy": [
+            [
+              680.7173679861196,
+              677.4918892204854
+            ],
+            [
+              680.9191469542775,
+              664.5772205715168
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 2",
+          "mm": 11.45,
+          "px": 12.877,
+          "visible": true,
+          "contraste": 182.0,
+          "legible": true,
+          "xy": [
+            [
+              709.4277337566693,
+              675.6999931899597
+            ],
+            [
+              709.6698896410137,
+              662.8248521106581
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 3",
+          "mm": 11.45,
+          "px": 12.726,
+          "visible": true,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              723.157739379174,
+              668.8274585114268
+            ],
+            [
+              723.4162362916002,
+              656.1040708408513
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 4",
+          "mm": 11.45,
+          "px": 12.554,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              714.2464642333691,
+              661.083795155499
+            ],
+            [
+              714.4888656602348,
+              648.5316846408559
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 5",
+          "mm": 11.45,
+          "px": 12.461,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              688.5517911528211,
+              656.9157769432865
+            ],
+            [
+              688.7568330630668,
+              644.4559825956378
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 6",
+          "mm": 11.45,
+          "px": 12.498,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              660.7613484470298,
+              658.5869260876403
+            ],
+            [
+              660.9285582380144,
+              646.0901073408955
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 7",
+          "mm": 11.45,
+          "px": 12.644,
+          "visible": false,
+          "contraste": -223.0,
+          "legible": false,
+          "xy": [
+            [
+              646.5178934798012,
+              665.2006091905074
+            ],
+            [
+              646.66721844253,
+              652.5574034667907
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 0",
+          "mm": 2.4,
+          "px": 1.533,
+          "visible": false,
+          "contraste": -60.0,
+          "legible": false,
+          "xy": [
+            [
+              534.0401428880234,
+              750.2317579468524
+            ],
+            [
+              535.4378640560209,
+              750.8606720990758
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 1",
+          "mm": 2.4,
+          "px": 1.544,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              539.2961801788633,
+              752.5967476976758
+            ],
+            [
+              540.7045326098535,
+              753.2304454590374
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 2",
+          "mm": 2.4,
+          "px": 1.556,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              544.5922515854758,
+              754.9797510713571
+            ],
+            [
+              546.0113570366863,
+              755.6182872273504
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 0",
+          "mm": 6.6,
+          "px": 4.231,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              535.4378640560209,
+              750.8606720990758
+            ],
+            [
+              539.2961801788633,
+              752.5967476976758
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 1",
+          "mm": 6.6,
+          "px": 4.263,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              540.7045326098535,
+              753.2304454590374
+            ],
+            [
+              544.5922515854758,
+              754.9797510713571
+            ]
+          ]
+        }
+      ],
+      "cierres": 0,
+      "max_cierre_px": 0.0,
+      "desague_visible": false,
+      "comparaciones": {
+        "guias": 15470,
+        "tinta_limpia": 18373,
+        "tinta_boceto": 6976
+      },
+      "desacuerdos": 0,
+      "mano": {
+        "trazos": 58,
+        "aprendidos": 58
+      }
+    },
+    {
+      "giro": 265.0,
+      "altura": 61.0,
+      "continuidad": {
+        "boceto": {
+          "cortes": 43,
+          "total_px": 783.779,
+          "mayor_px": 66.451,
+          "guia_medida_px": 5848.411,
+          "por_linea": {
+            "cubierta.boca_taza": 190.981,
+            "cubierta.canto_alto_0": 102.914,
+            "cubierta.canto_alto_1": 146.944,
+            "cubierta.canto_alto_2": 27.497,
+            "cubierta.canto_alto_3": 53.0,
+            "cubierta.canto_bajo_3": 87.935,
+            "base_grifo.silueta_0": 53.431,
+            "cano.silueta_0": 121.077
+          }
+        },
+        "limpia": {
+          "cortes": 0,
+          "total_px": 0.0,
+          "mayor_px": 0.0,
+          "guia_medida_px": 5848.411,
+          "por_linea": {}
+        }
+      },
+      "curvatura": {
+        "boceto": {
+          "p95_grados": 12.689,
+          "cambios": 317
+        },
+        "limpia": {
+          "p95_grados": 5.27,
+          "cambios": 283
+        }
+      },
+      "detalles": [
+        {
+          "nombre": "canto 0",
+          "mm": 26,
+          "px": 12.732,
+          "visible": false,
+          "contraste": -15.0,
+          "legible": false,
+          "xy": [
+            [
+              808.0333006950834,
+              556.0236473589628
+            ],
+            [
+              804.9157626339239,
+              568.3682343628567
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 1",
+          "mm": 26,
+          "px": 14.089,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              514.6409272735318,
+              320.5780298615611
+            ],
+            [
+              514.9163812715935,
+              334.66388106631535
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 2",
+          "mm": 26,
+          "px": 12.416,
+          "visible": false,
+          "contraste": -205.0,
+          "legible": false,
+          "xy": [
+            [
+              268.7939796190462,
+              597.7183145404217
+            ],
+            [
+              271.98531993372734,
+              609.7166751631377
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 3",
+          "mm": 26,
+          "px": 9.401,
+          "visible": true,
+          "contraste": 221.0,
+          "legible": true,
+          "xy": [
+            [
+              569.6459240200311,
+              876.2231914762551
+            ],
+            [
+              569.2701596459299,
+              885.6171736614103
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 0",
+          "mm": 3.29,
+          "px": 1.341,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              467.73356987797484,
+              444.36182097229596
+            ],
+            [
+              467.8035847917063,
+              445.70059114447866
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 1",
+          "mm": 3.29,
+          "px": 1.59,
+          "visible": false,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              478.3497813155929,
+              447.2258428057361
+            ],
+            [
+              478.93373506419704,
+              448.70442440895243
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 2",
+          "mm": 3.29,
+          "px": 2.068,
+          "visible": true,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              483.3788255256766,
+              455.70211764532917
+            ],
+            [
+              484.2083640933143,
+              457.59591079744837
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 3",
+          "mm": 3.29,
+          "px": 2.436,
+          "visible": true,
+          "contraste": 10.0,
+          "legible": false,
+          "xy": [
+            [
+              479.8434467236003,
+              464.8629241273979
+            ],
+            [
+              480.50325697228675,
+              467.20786461002666
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 4",
+          "mm": 3.29,
+          "px": 2.571,
+          "visible": true,
+          "contraste": 36.0,
+          "legible": true,
+          "xy": [
+            [
+              469.7710014033451,
+              469.31583595014155
+            ],
+            [
+              469.94084460803265,
+              471.88097367819984
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 5",
+          "mm": 3.29,
+          "px": 2.447,
+          "visible": true,
+          "contraste": 20.0,
+          "legible": false,
+          "xy": [
+            [
+              459.0933926865475,
+              466.41464270349786
+            ],
+            [
+              458.74318953618246,
+              468.8362489218495
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 6",
+          "mm": 3.29,
+          "px": 2.087,
+          "visible": true,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              454.1089860555733,
+              457.88528228407233
+            ],
+            [
+              453.5176353566351,
+              459.8863642771845
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 7",
+          "mm": 3.29,
+          "px": 1.608,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              457.7057619031143,
+              448.7616466387668
+            ],
+            [
+              457.2902469944847,
+              450.31530125928793
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 0",
+          "mm": 11.45,
+          "px": 5.622,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              316.1126348467891,
+              564.0981208465853
+            ],
+            [
+              314.9436150990811,
+              558.598545614552
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 1",
+          "mm": 11.45,
+          "px": 5.613,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              292.44804498216047,
+              574.64014244873
+            ],
+            [
+              291.15158155071595,
+              569.1792694095824
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 2",
+          "mm": 11.45,
+          "px": 5.547,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              283.0675254770757,
+              596.6146658991055
+            ],
+            [
+              281.71354061137265,
+              591.2355271137471
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 3",
+          "mm": 11.45,
+          "px": 5.459,
+          "visible": true,
+          "contraste": 59.0,
+          "legible": true,
+          "xy": [
+            [
+              293.69118976041,
+              617.2984283683569
+            ],
+            [
+              292.3856144990436,
+              611.9975327554182
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 4",
+          "mm": 11.45,
+          "px": 5.404,
+          "visible": true,
+          "contraste": 160.0,
+          "legible": true,
+          "xy": [
+            [
+              318.2781409638376,
+              624.3650498953489
+            ],
+            [
+              317.10056059390524,
+              619.0911772674065
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 5",
+          "mm": 11.45,
+          "px": 5.417,
+          "visible": true,
+          "contraste": 154.0,
+          "legible": true,
+          "xy": [
+            [
+              342.19606368694866,
+              613.5253281175211
+            ],
+            [
+              341.1487012850115,
+              608.2100647742768
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 6",
+          "mm": 11.45,
+          "px": 5.489,
+          "visible": false,
+          "contraste": -180.0,
+          "legible": false,
+          "xy": [
+            [
+              351.25443667284804,
+              591.3423675756706
+            ],
+            [
+              350.26126332772157,
+              585.9434877466333
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 7",
+          "mm": 11.45,
+          "px": 5.573,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              340.3774334792547,
+              570.956287853927
+            ],
+            [
+              339.3330761229118,
+              565.4818530317968
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 0",
+          "mm": 2.4,
+          "px": 2.282,
+          "visible": true,
+          "contraste": 93.0,
+          "legible": true,
+          "xy": [
+            [
+              549.6713648371266,
+              637.4357834067187
+            ],
+            [
+              547.3961168773578,
+              637.6147595273815
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 1",
+          "mm": 2.4,
+          "px": 2.283,
+          "visible": true,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              541.1380195583946,
+              638.1070355345171
+            ],
+            [
+              538.8619239134716,
+              638.2860783360004
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 2",
+          "mm": 2.4,
+          "px": 2.284,
+          "visible": true,
+          "contraste": 118.0,
+          "legible": true,
+          "xy": [
+            [
+              532.6014948089353,
+              638.7785377666326
+            ],
+            [
+              530.3245510050389,
+              638.9576472862077
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 0",
+          "mm": 6.6,
+          "px": 6.277,
+          "visible": true,
+          "contraste": 161.0,
+          "legible": true,
+          "xy": [
+            [
+              547.3961168773578,
+              637.6147595273815
+            ],
+            [
+              541.1380195583946,
+              638.1070355345171
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 1",
+          "mm": 6.6,
+          "px": 6.28,
+          "visible": true,
+          "contraste": 184.0,
+          "legible": true,
+          "xy": [
+            [
+              538.8619239134716,
+              638.2860783360004
+            ],
+            [
+              532.6014948089353,
+              638.7785377666326
+            ]
+          ]
+        }
+      ],
+      "cierres": 5,
+      "max_cierre_px": 0.0,
+      "desague_visible": true,
+      "comparaciones": {
+        "guias": 18388,
+        "tinta_limpia": 34878,
+        "tinta_boceto": 15682
+      },
+      "desacuerdos": 0,
+      "mano": {
+        "trazos": 128,
+        "aprendidos": 118
+      }
+    },
+    {
+      "giro": 62.0,
+      "altura": -26.0,
+      "continuidad": {
+        "boceto": {
+          "cortes": 61,
+          "total_px": 1623.831,
+          "mayor_px": 125.393,
+          "guia_medida_px": 4459.287,
+          "por_linea": {
+            "cubierta.canto_alto_0": 108.456,
+            "cubierta.canto_alto_1": 310.32,
+            "cubierta.canto_bajo_0": 71.477,
+            "cubierta.canto_bajo_1": 61.469,
+            "cubierta.canto_bajo_2": 311.734,
+            "cubierta.canto_bajo_3": 171.39,
+            "taza.silueta_1": 48.304,
+            "taza.silueta_2": 27.937,
+            "taza.silueta_3": 355.333,
+            "cano.silueta_0": 157.411
+          }
+        },
+        "limpia": {
+          "cortes": 0,
+          "total_px": 0.0,
+          "mayor_px": 0.0,
+          "guia_medida_px": 4459.287,
+          "por_linea": {}
+        }
+      },
+      "curvatura": {},
+      "detalles": [
+        {
+          "nombre": "canto 0",
+          "mm": 26,
+          "px": 26.896,
+          "visible": true,
+          "contraste": 220.0,
+          "legible": true,
+          "xy": [
+            [
+              271.5159094446735,
+              553.9652687259346
+            ],
+            [
+              269.7141822811949,
+              580.8012443642594
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 1",
+          "mm": 26,
+          "px": 28.574,
+          "visible": true,
+          "contraste": 223.0,
+          "legible": true,
+          "xy": [
+            [
+              719.4061430961797,
+              475.09631759788823
+            ],
+            [
+              720.7124957563626,
+              503.64060031735386
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 2",
+          "mm": 26,
+          "px": 24.373,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              777.1704032562154,
+              662.898715265527
+            ],
+            [
+              778.5752634790064,
+              687.2314911743161
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 3",
+          "mm": 26,
+          "px": 23.065,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              403.2641883951838,
+              715.9985249137213
+            ],
+            [
+              402.50666007261907,
+              739.0507832719474
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 0",
+          "mm": 3.29,
+          "px": 2.598,
+          "visible": true,
+          "contraste": 58.0,
+          "legible": true,
+          "xy": [
+            [
+              601.7273136602695,
+              403.10709951483625
+            ],
+            [
+              602.0952422947166,
+              405.67872457698166
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 1",
+          "mm": 3.29,
+          "px": 2.552,
+          "visible": true,
+          "contraste": 39.0,
+          "legible": true,
+          "xy": [
+            [
+              591.9013087425349,
+              402.6311379787529
+            ],
+            [
+              591.7644181971676,
+              405.1794881404842
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 2",
+          "mm": 3.29,
+          "px": 2.754,
+          "visible": true,
+          "contraste": -3.0,
+          "legible": false,
+          "xy": [
+            [
+              584.1347562431401,
+              405.7820576886797
+            ],
+            [
+              583.600354405733,
+              408.48407178005687
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 3",
+          "mm": 3.29,
+          "px": 2.997,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              582.993439130315,
+              410.6763680511381
+            ],
+            [
+              582.4033785831139,
+              413.615112950977
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 4",
+          "mm": 3.29,
+          "px": 3.132,
+          "visible": false,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              589.0710481665343,
+              414.4400510151995
+            ],
+            [
+              588.7919298822869,
+              417.5592231353723
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 5",
+          "mm": 3.29,
+          "px": 3.149,
+          "visible": false,
+          "contraste": -4.0,
+          "legible": false,
+          "xy": [
+            [
+              598.7914156131432,
+              414.90571375131486
+            ],
+            [
+              599.0060477201852,
+              418.0471116080381
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 6",
+          "mm": 3.29,
+          "px": 3.055,
+          "visible": false,
+          "contraste": -59.0,
+          "legible": false,
+          "xy": [
+            [
+              606.5346148494126,
+              411.80777572636595
+            ],
+            [
+              607.1443091273318,
+              414.8009069059032
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 7",
+          "mm": 3.29,
+          "px": 2.839,
+          "visible": true,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              607.7815669517338,
+              406.9237636582761
+            ],
+            [
+              608.45798818068,
+              409.68121308333474
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 0",
+          "mm": 11.45,
+          "px": 10.848,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              756.0534954473918,
+              642.5320905770126
+            ],
+            [
+              755.4809117384478,
+              631.6993543686822
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 1",
+          "mm": 11.45,
+          "px": 10.77,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              770.6630589793815,
+              650.416552920184
+            ],
+            [
+              770.0574431082354,
+              639.663876286219
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 2",
+          "mm": 11.45,
+          "px": 10.667,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              765.4458157886697,
+              660.3728804559374
+            ],
+            [
+              764.8609161831031,
+              649.7218638141372
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 3",
+          "mm": 11.45,
+          "px": 10.6,
+          "visible": false,
+          "contraste": -219.0,
+          "legible": false,
+          "xy": [
+            [
+              743.9690333420746,
+              666.6121468619647
+            ],
+            [
+              743.4438326435492,
+              656.0251568383687
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 4",
+          "mm": 11.45,
+          "px": 10.607,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              718.6594843094556,
+              665.6780263014451
+            ],
+            [
+              718.1989314283647,
+              655.0814347473439
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 5",
+          "mm": 11.45,
+          "px": 10.683,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              703.8380444640231,
+              658.0795853905358
+            ],
+            [
+              703.411806065444,
+              647.4050971962655
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 6",
+          "mm": 11.45,
+          "px": 10.786,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              708.3266676414343,
+              648.0676686023215
+            ],
+            [
+              707.8834824953124,
+              637.291100001754
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 7",
+          "mm": 11.45,
+          "px": 10.854,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              730.0152084787072,
+              641.5423616911389
+            ],
+            [
+              729.5110433216645,
+              630.6996034942715
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 0",
+          "mm": 2.4,
+          "px": 2.385,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              530.0428478936997,
+              749.1011433601687
+            ],
+            [
+              532.3900910139242,
+              749.5265303694526
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 1",
+          "mm": 2.4,
+          "px": 2.375,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              538.8310954585173,
+              750.6938230090013
+            ],
+            [
+              541.1682330141664,
+              751.1173786034415
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 2",
+          "mm": 2.4,
+          "px": 2.365,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              547.5815368603406,
+              752.2796511091082
+            ],
+            [
+              549.9086339723021,
+              752.7013870904563
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 0",
+          "mm": 6.6,
+          "px": 6.546,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              532.3900910139242,
+              749.5265303694526
+            ],
+            [
+              538.8310954585173,
+              750.6938230090013
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 1",
+          "mm": 6.6,
+          "px": 6.518,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              541.1682330141664,
+              751.1173786034415
+            ],
+            [
+              547.5815368603406,
+              752.2796511091082
+            ]
+          ]
+        }
+      ],
+      "cierres": 1,
+      "max_cierre_px": 0.0,
+      "desague_visible": false,
+      "comparaciones": {
+        "guias": 17323,
+        "tinta_limpia": 16303,
+        "tinta_boceto": 6998
+      },
+      "desacuerdos": 0,
+      "mano": {
+        "trazos": 55,
+        "aprendidos": 54
+      }
+    },
+    {
+      "giro": 324.0,
+      "altura": 47.0,
+      "continuidad": {
+        "boceto": {
+          "cortes": 74,
+          "total_px": 1538.288,
+          "mayor_px": 121.286,
+          "guia_medida_px": 6131.037,
+          "por_linea": {
+            "cubierta.boca_taza": 436.314,
+            "cubierta.canto_alto_0": 140.972,
+            "cubierta.canto_alto_1": 12.492,
+            "cubierta.canto_alto_2": 229.622,
+            "cubierta.canto_alto_3": 84.964,
+            "cubierta.canto_bajo_0": 306.313,
+            "cubierta.canto_bajo_3": 56.956,
+            "base_grifo.silueta_0": 97.422,
+            "cano.silueta_0": 173.235
+          }
+        },
+        "limpia": {
+          "cortes": 0,
+          "total_px": 0.0,
+          "mayor_px": 0.0,
+          "guia_medida_px": 6131.037,
+          "por_linea": {}
+        }
+      },
+      "curvatura": {
+        "boceto": {
+          "p95_grados": 22.206,
+          "cambios": 310
+        },
+        "limpia": {
+          "p95_grados": 4.353,
+          "cambios": 279
+        }
+      },
+      "detalles": [
+        {
+          "nombre": "canto 0",
+          "mm": 26,
+          "px": 16.98,
+          "visible": true,
+          "contraste": 222.0,
+          "legible": true,
+          "xy": [
+            [
+              713.366496194335,
+              770.8528392350715
+            ],
+            [
+              711.5162926497859,
+              787.7319403631068
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 1",
+          "mm": 26,
+          "px": 17.649,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              779.5800426678405,
+              461.5072557885644
+            ],
+            [
+              777.3616760215596,
+              479.01621442933043
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 2",
+          "mm": 26,
+          "px": 17.573,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              391.50097753436114,
+              438.77482658355376
+            ],
+            [
+              392.86054788579713,
+              456.29528926499773
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 3",
+          "mm": 26,
+          "px": 17.221,
+          "visible": true,
+          "contraste": 220.0,
+          "legible": true,
+          "xy": [
+            [
+              267.08122925360374,
+              740.6206085317109
+            ],
+            [
+              269.95624111057936,
+              757.6000899942122
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 0",
+          "mm": 3.29,
+          "px": 2.473,
+          "visible": false,
+          "contraste": -24.0,
+          "legible": false,
+          "xy": [
+            [
+              510.94097697159356,
+              373.0607525875646
+            ],
+            [
+              511.5585927237098,
+              375.4553154333534
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 1",
+          "mm": 3.29,
+          "px": 2.849,
+          "visible": true,
+          "contraste": -3.0,
+          "legible": false,
+          "xy": [
+            [
+              513.3666551624965,
+              380.15977228952164
+            ],
+            [
+              514.1053474154234,
+              382.9109590110339
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 2",
+          "mm": 3.29,
+          "px": 3.102,
+          "visible": true,
+          "contraste": 94.0,
+          "legible": true,
+          "xy": [
+            [
+              507.59145638149397,
+              386.42807528799875
+            ],
+            [
+              508.0491520111447,
+              389.49639190579717
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 3",
+          "mm": 3.29,
+          "px": 3.157,
+          "visible": true,
+          "contraste": 115.0,
+          "legible": true,
+          "xy": [
+            [
+              496.96687695402863,
+              388.15140836284814
+            ],
+            [
+              496.9029221072414,
+              391.30728085050174
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 4",
+          "mm": 3.29,
+          "px": 3.005,
+          "visible": true,
+          "contraste": 54.0,
+          "legible": true,
+          "xy": [
+            [
+              487.7802134717071,
+              384.29849029159095
+            ],
+            [
+              487.2659149624692,
+              387.25883017893807
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 5",
+          "mm": 3.29,
+          "px": 2.675,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              485.4439258943051,
+              377.1689596882944
+            ],
+            [
+              484.8175034669154,
+              379.76957294937597
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 6",
+          "mm": 3.29,
+          "px": 2.315,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              491.2630794742909,
+              370.96053816262173
+            ],
+            [
+              490.9220582407158,
+              373.2501111151944
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 7",
+          "mm": 3.29,
+          "px": 2.212,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              501.7982672451185,
+              369.26771693925417
+            ],
+            [
+              501.96994368592334,
+              371.47283697398524
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 0",
+          "mm": 11.45,
+          "px": 7.827,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              442.8634556227578,
+              451.1657597747911
+            ],
+            [
+              442.4640865155254,
+              443.3487956417318
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 1",
+          "mm": 11.45,
+          "px": 7.833,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              422.611659483513,
+              442.2909049280234
+            ],
+            [
+              422.1311820763778,
+              434.4725243828068
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 2",
+          "mm": 11.45,
+          "px": 7.839,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              398.74267433322046,
+              446.2462956964989
+            ],
+            [
+              398.1633438496486,
+              438.4285063267451
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 3",
+          "mm": 11.45,
+          "px": 7.841,
+          "visible": false,
+          "contraste": -1.0,
+          "legible": false,
+          "xy": [
+            [
+              384.91455738624705,
+              460.8278432562694
+            ],
+            [
+              384.2738358541121,
+              453.0127902734149
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 4",
+          "mm": 11.45,
+          "px": 7.836,
+          "visible": true,
+          "contraste": 121.0,
+          "legible": true,
+          "xy": [
+            [
+              389.3720740947037,
+              477.719902678445
+            ],
+            [
+              388.74450389328615,
+              469.9091153683967
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 5",
+          "mm": 11.45,
+          "px": 7.827,
+          "visible": true,
+          "contraste": 195.0,
+          "legible": true,
+          "xy": [
+            [
+              409.83553383773733,
+              486.91486756628655
+            ],
+            [
+              409.2907453019336,
+              479.10689660903233
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 6",
+          "mm": 11.45,
+          "px": 7.822,
+          "visible": true,
+          "contraste": 182.0,
+          "legible": true,
+          "xy": [
+            [
+              434.16870964744163,
+              482.7963662111881
+            ],
+            [
+              433.72666672796896,
+              474.9870906921076
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 7",
+          "mm": 11.45,
+          "px": 7.823,
+          "visible": true,
+          "contraste": -6.0,
+          "legible": false,
+          "xy": [
+            [
+              447.78513460048737,
+              467.89473460016853
+            ],
+            [
+              447.4028088841809,
+              460.08132308373484
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 0",
+          "mm": 2.4,
+          "px": 2.011,
+          "visible": true,
+          "contraste": 16.0,
+          "legible": false,
+          "xy": [
+            [
+              545.8103700622754,
+              686.4724582632987
+            ],
+            [
+              544.4402923315727,
+              685.0005182494699
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 1",
+          "mm": 2.4,
+          "px": 2.001,
+          "visible": true,
+          "contraste": 31.0,
+          "legible": true,
+          "xy": [
+            [
+              540.6818845696678,
+              680.9626810895336
+            ],
+            [
+              539.318564257021,
+              679.4980008930158
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 2",
+          "mm": 2.4,
+          "px": 1.991,
+          "visible": true,
+          "contraste": 19.0,
+          "legible": false,
+          "xy": [
+            [
+              535.5786706808036,
+              675.4800544079853
+            ],
+            [
+              534.2220579163995,
+              674.0225804512539
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 0",
+          "mm": 6.6,
+          "px": 5.516,
+          "visible": true,
+          "contraste": 172.0,
+          "legible": true,
+          "xy": [
+            [
+              544.4402923315727,
+              685.0005182494699
+            ],
+            [
+              540.6818845696678,
+              680.9626810895336
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 1",
+          "mm": 6.6,
+          "px": 5.489,
+          "visible": true,
+          "contraste": -15.0,
+          "legible": false,
+          "xy": [
+            [
+              539.318564257021,
+              679.4980008930158
+            ],
+            [
+              535.5786706808036,
+              675.4800544079853
+            ]
+          ]
+        }
+      ],
+      "cierres": 6,
+      "max_cierre_px": 0.0,
+      "desague_visible": true,
+      "comparaciones": {
+        "guias": 17083,
+        "tinta_limpia": 30623,
+        "tinta_boceto": 14173
+      },
+      "desacuerdos": 0,
+      "mano": {
+        "trazos": 111,
+        "aprendidos": 101
+      }
+    },
+    {
+      "giro": 202.0,
+      "altura": 61.0,
+      "continuidad": {
+        "boceto": {
+          "cortes": 95,
+          "total_px": 1259.969,
+          "mayor_px": 75.969,
+          "guia_medida_px": 6357.939,
+          "por_linea": {
+            "cubierta.boca_taza": 245.9,
+            "cubierta.canto_alto_0": 45.987,
+            "cubierta.canto_alto_1": 102.913,
+            "cubierta.canto_alto_2": 227.911,
+            "cubierta.canto_alto_3": 103.43,
+            "cubierta.canto_bajo_2": 186.95,
+            "cubierta.canto_bajo_3": 104.41,
+            "base_grifo.silueta_0": 109.74,
+            "cano.silueta_0": 132.726
+          }
+        },
+        "limpia": {
+          "cortes": 0,
+          "total_px": 0.0,
+          "mayor_px": 0.0,
+          "guia_medida_px": 6357.939,
+          "por_linea": {}
+        }
+      },
+      "curvatura": {
+        "boceto": {
+          "p95_grados": 11.339,
+          "cambios": 300
+        },
+        "limpia": {
+          "p95_grados": 5.812,
+          "cambios": 275
+        }
+      },
+      "detalles": [
+        {
+          "nombre": "canto 0",
+          "mm": 26,
+          "px": 13.804,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              635.4115833529659,
+              368.04050131374515
+            ],
+            [
+              634.3604085681958,
+              381.80460031026007
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 1",
+          "mm": 26,
+          "px": 13.37,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              257.478665111153,
+              475.867645968132
+            ],
+            [
+              260.6907881839322,
+              488.8458444947776
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 2",
+          "mm": 26,
+          "px": 10.117,
+          "visible": true,
+          "contraste": 219.0,
+          "legible": true,
+          "xy": [
+            [
+              431.84685899342395,
+              813.3276290895932
+            ],
+            [
+              433.1955501293665,
+              823.3540880506056
+            ]
+          ]
+        },
+        {
+          "nombre": "canto 3",
+          "mm": 26,
+          "px": 11.813,
+          "visible": true,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              839.5808505170133,
+              683.720485727318
+            ],
+            [
+              835.9715775819329,
+              694.9687493217333
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 0",
+          "mm": 3.29,
+          "px": 1.764,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              499.0492554629078,
+              504.0467606731682
+            ],
+            [
+              498.4293451170696,
+              505.6983122740977
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 1",
+          "mm": 3.29,
+          "px": 1.329,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              507.09320336154985,
+              497.0337956725813
+            ],
+            [
+              506.8635079243634,
+              498.34279189199395
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 2",
+          "mm": 3.29,
+          "px": 1.343,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              518.4516856704395,
+              496.9481683754121
+            ],
+            [
+              518.771131752314,
+              498.2529909421855
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 3",
+          "mm": 3.29,
+          "px": 1.789,
+          "visible": false,
+          "contraste": -2.0,
+          "legible": false,
+          "xy": [
+            [
+              526.5261003749702,
+              503.83920734943564
+            ],
+            [
+              527.2373917076029,
+              505.48060011537405
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 4",
+          "mm": 3.29,
+          "px": 2.244,
+          "visible": true,
+          "contraste": -5.0,
+          "legible": false,
+          "xy": [
+            [
+              526.5873404016245,
+              513.7180076499856
+            ],
+            [
+              527.3037307260386,
+              515.8443241367157
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 5",
+          "mm": 3.29,
+          "px": 2.497,
+          "visible": true,
+          "contraste": 14.0,
+          "legible": false,
+          "xy": [
+            [
+              518.544227411903,
+              520.7987714538937
+            ],
+            [
+              518.8704868492525,
+              523.274422792207
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 6",
+          "mm": 3.29,
+          "px": 2.491,
+          "visible": false,
+          "contraste": -80.0,
+          "legible": false,
+          "xy": [
+            [
+              507.10752369440115,
+              520.8855821953223
+            ],
+            [
+              506.87686670415223,
+              523.3655255248237
+            ]
+          ]
+        },
+        {
+          "nombre": "boquilla 7",
+          "mm": 3.29,
+          "px": 2.225,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              499.03227484381284,
+              513.92674439489
+            ],
+            [
+              498.4096887404057,
+              516.063338050327
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 0",
+          "mm": 11.45,
+          "px": 4.787,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              419.3659004673855,
+              756.6076780948068
+            ],
+            [
+              418.70147821014217,
+              751.8668640178286
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 1",
+          "mm": 11.45,
+          "px": 4.681,
+          "visible": false,
+          "contraste": -110.0,
+          "legible": false,
+          "xy": [
+            [
+              418.77961024499825,
+              782.0927561096075
+            ],
+            [
+              418.1073631939564,
+              777.4606410908029
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 2",
+          "mm": 11.45,
+          "px": 4.589,
+          "visible": true,
+          "contraste": 101.0,
+          "legible": true,
+          "xy": [
+            [
+              437.8641328219961,
+              800.1651590762071
+            ],
+            [
+              437.2949759952229,
+              795.6112961483524
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 3",
+          "mm": 11.45,
+          "px": 4.574,
+          "visible": true,
+          "contraste": 153.0,
+          "legible": true,
+          "xy": [
+            [
+              465.444071986226,
+              799.9390808590682
+            ],
+            [
+              465.02863071791813,
+              795.3842330351304
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 4",
+          "mm": 11.45,
+          "px": 4.644,
+          "visible": false,
+          "contraste": -40.0,
+          "legible": false,
+          "xy": [
+            [
+              485.0411674745064,
+              781.5522256286836
+            ],
+            [
+              484.73642867600825,
+              776.9177851041595
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 5",
+          "mm": 11.45,
+          "px": 4.753,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              485.1769383352432,
+              756.0744720366756
+            ],
+            [
+              484.87503019406756,
+              751.3314043383724
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 6",
+          "mm": 11.45,
+          "px": 4.834,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              466.09038869494987,
+              738.4217089520374
+            ],
+            [
+              465.68531253728037,
+              733.6045079207405
+            ]
+          ]
+        },
+        {
+          "nombre": "junta base 7",
+          "mm": 11.45,
+          "px": 4.848,
+          "visible": false,
+          "contraste": 0.0,
+          "legible": false,
+          "xy": [
+            [
+              438.9609941999646,
+              738.6404619235366
+            ],
+            [
+              438.4071971845156,
+              733.8241738866429
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 0",
+          "mm": 2.4,
+          "px": 2.08,
+          "visible": true,
+          "contraste": 33.0,
+          "legible": true,
+          "xy": [
+            [
+              543.629413096055,
+              630.1197158246766
+            ],
+            [
+              542.7768976065736,
+              632.0168904022759
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 1",
+          "mm": 2.4,
+          "px": 2.088,
+          "visible": true,
+          "contraste": 52.0,
+          "legible": true,
+          "xy": [
+            [
+              540.4278356545374,
+              637.2444559674709
+            ],
+            [
+              539.5719382115379,
+              639.1491566912998
+            ]
+          ]
+        },
+        {
+          "nombre": "barra 2",
+          "mm": 2.4,
+          "px": 2.096,
+          "visible": true,
+          "contraste": 75.0,
+          "legible": true,
+          "xy": [
+            [
+              537.2135482076018,
+              644.3974807566531
+            ],
+            [
+              536.3542486466336,
+              646.3097525003636
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 0",
+          "mm": 6.6,
+          "px": 5.731,
+          "visible": true,
+          "contraste": 177.0,
+          "legible": true,
+          "xy": [
+            [
+              542.7768976065736,
+              632.0168904022759
+            ],
+            [
+              540.4278356545374,
+              637.2444559674709
+            ]
+          ]
+        },
+        {
+          "nombre": "hueco 1",
+          "mm": 6.6,
+          "px": 5.754,
+          "visible": true,
+          "contraste": 181.0,
+          "legible": true,
+          "xy": [
+            [
+              539.5719382115379,
+              639.1491566912998
+            ],
+            [
+              537.2135482076018,
+              644.3974807566531
+            ]
+          ]
+        }
+      ],
+      "cierres": 5,
+      "max_cierre_px": 0.0,
+      "desague_visible": true,
+      "comparaciones": {
+        "guias": 19869,
+        "tinta_limpia": 37637,
+        "tinta_boceto": 17214
+      },
+      "desacuerdos": 0,
+      "mano": {
+        "trazos": 111,
+        "aprendidos": 102
+      }
+    }
+  ],
+  "resumen": {
+    "vistas_hoja": 6,
+    "dibujos_giro": 0,
+    "boceto": {
+      "cortes": 417,
+      "longitud_cortes_px": 9188.394,
+      "mayor_corte_px": 137.882,
+      "mediana_de_p95_grados": 12.689
+    },
+    "limpia": {
+      "cortes": 0,
+      "longitud_cortes_px": 0.0,
+      "mayor_corte_px": 0.0,
+      "mediana_de_p95_grados": 5.349
+    },
+    "giro_limpia": {
+      "cortes": 0,
+      "mayor_corte_px": 0.0
+    },
+    "comparaciones": {
+      "guias": 103065,
+      "tinta_limpia": 152944,
+      "tinta_boceto": 67400
+    },
+    "desacuerdos": 0,
+    "cierres": 18,
+    "max_cierre_px": 0.0,
+    "trazos_aprendidos": 508,
+    "trazos_total": 538,
+    "detalle_min_hoja": {
+      "nombre": "barra 1",
+      "mm": 2.4,
+      "px": 2.001,
+      "visible": true,
+      "contraste": 31.0,
+      "legible": true,
+      "xy": [
+        [
+          540.6818845696678,
+          680.9626810895336
+        ],
+        [
+          539.318564257021,
+          679.4980008930158
+        ]
+      ]
+    }
+  }
+}

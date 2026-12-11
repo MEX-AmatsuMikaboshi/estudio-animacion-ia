@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\USUARIO\Documents\Estudio_Animacion_IA\proyectos\02_trazo_natural\nivel_2_figuras\hoja_figuras.py", line 135, in <module>
+    main()
+  File "C:\Users\USUARIO\Documents\Estudio_Animacion_IA\proyectos\02_trazo_natural\nivel_2_figuras\hoja_figuras.py", line 111, in main
+    dib = pl.dibujar(cat, n=10, semilla=7100 + 100 * ci + int(round(lam * 1000)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\Documents\Estudio_Animacion_IA\herramientas\trazo_figuras.py", line 349, in dibujar
+    items = [self.planear(cat, rng) for _ in range(n)]
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\Documents\Estudio_Animacion_IA\herramientas\trazo_figuras.py", line 340, in planear
+    guias = [m1.guia_de(tramo(Q, a, t["th0"], t["dth"], rng)) for t in plan["trazos"]]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USUARIO\Documents\Estudio_Animacion_IA\herramientas\trazo_figuras.py", line 314, in tramo
+    aa = np.concatenate([a[:-1] + k * A for k in vueltas])
+                         ~~~~~~~^~~~~~~
+MemoryError

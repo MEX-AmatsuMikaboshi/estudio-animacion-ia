@@ -1,0 +1,899 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "botella_vidrio",
+    "nombre": "Botella de vidrio",
+    "constructor": "muebles_tiendita",
+    "unidad": "mm",
+    "mm_por_unidad": 45,
+    "semilla": 7405,
+    "parametros": {
+      "ancho": 60,
+      "alto": 215.6,
+      "fondo": 60
+    },
+    "camara": {
+      "giro_inicial": 25,
+      "alturas_hoja": [
+        5,
+        19,
+        37
+      ],
+      "dibujos_por_segundo": 12,
+      "vuelta_alta_unica": true
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 17,
+    "vistas_distintas": 32,
+    "muestras": 39088,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.141,
+    "retorno": {
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 180,
+    "de_la_mano": 180,
+    "video": {
+      "cuadros": 29,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "parametros_mm": {
+      "ancho": 60,
+      "alto": 215.6,
+      "fondo": 60
+    },
+    "limites_mm": [
+      [
+        -30.0,
+        0.0,
+        -30.0
+      ],
+      [
+        30.0,
+        215.60000000000002,
+        30.0
+      ]
+    ]
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Botella de vidrio",
+      "n_dibujos": 32,
+      "n_trazos": 140,
+      "n_rasgos_medidos": 12,
+      "total": 66.1,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 78.5,
+          "ks": 0.215,
+          "n": 140,
+          "mediana": 0.5214,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.879
+        },
+        "cv_vel": {
+          "nota": 76.4,
+          "ks": 0.236,
+          "n": 140,
+          "mediana": 0.5833,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.964
+        },
+        "pos_pico": {
+          "nota": 73.1,
+          "ks": 0.269,
+          "n": 140,
+          "mediana": 0.619,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.857
+        },
+        "ley_potencia_pendiente": {
+          "nota": 66.7,
+          "ks": 0.333,
+          "n": 106,
+          "mediana": -0.3142,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.877
+        },
+        "resid_isocronia": {
+          "nota": 72.9,
+          "ks": 0.271,
+          "n": 140,
+          "mediana": -0.1775,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.771
+        },
+        "picos_por_unidad": {
+          "nota": 38.2,
+          "ks": 0.618,
+          "n": 108,
+          "mediana": 1.4322,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 1.0
+        },
+        "temblor_rms": {
+          "nota": 47.7,
+          "ks": 0.523,
+          "n": 44,
+          "mediana": 0.0137,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.727
+        },
+        "vel_inicio_rel": {
+          "nota": 74.2,
+          "ks": 0.258,
+          "n": 140,
+          "mediana": 0.2148,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.814
+        },
+        "vel_final_rel": {
+          "nota": 61.2,
+          "ks": 0.388,
+          "n": 140,
+          "mediana": 0.5152,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.857
+        },
+        "gancho_inicio_grados": {
+          "nota": 64.1,
+          "ks": 0.359,
+          "n": 140,
+          "mediana": 13.7941,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.971
+        },
+        "gancho_final_grados": {
+          "nota": 78.9,
+          "ks": 0.211,
+          "n": 140,
+          "mediana": 11.775,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.886
+        },
+        "pausa_ms": {
+          "nota": 61.5,
+          "ks": 0.385,
+          "n": 108,
+          "mediana": 601.0668,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 1.0
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 140,
+          "tasa": 0.8285714285714286
+        }
+      },
+      "exactitud_equilibrada": 0.8440511934709776
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1086,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 4,
+      "giro": 25,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1090,
+      "forma_media_pct": 0.121,
+      "por_la_mano": 4,
+      "giro": 70,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1090,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 4,
+      "giro": 115,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1087,
+      "forma_media_pct": 0.121,
+      "por_la_mano": 4,
+      "giro": 160,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1086,
+      "forma_media_pct": 0.121,
+      "por_la_mano": 4,
+      "giro": 205,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1081,
+      "forma_media_pct": 0.123,
+      "por_la_mano": 4,
+      "giro": 250,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1084,
+      "forma_media_pct": 0.129,
+      "por_la_mano": 4,
+      "giro": 295,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1081,
+      "forma_media_pct": 0.14,
+      "por_la_mano": 4,
+      "giro": 340,
+      "altura": 5
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1122,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 4,
+      "giro": 25,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1136,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 4,
+      "giro": 70,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1123,
+      "forma_media_pct": 0.081,
+      "por_la_mano": 4,
+      "giro": 115,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1134,
+      "forma_media_pct": 0.087,
+      "por_la_mano": 4,
+      "giro": 160,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1121,
+      "forma_media_pct": 0.079,
+      "por_la_mano": 4,
+      "giro": 205,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1131,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 4,
+      "giro": 250,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1120,
+      "forma_media_pct": 0.079,
+      "por_la_mano": 4,
+      "giro": 295,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1130,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 4,
+      "giro": 340,
+      "altura": 19
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1338,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 4,
+      "giro": 25,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1348,
+      "forma_media_pct": 0.081,
+      "por_la_mano": 5,
+      "giro": 70,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1346,
+      "forma_media_pct": 0.087,
+      "por_la_mano": 4,
+      "giro": 115,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1352,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 5,
+      "giro": 160,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1341,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 4,
+      "giro": 205,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1341,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 250,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1317,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 4,
+      "giro": 295,
+      "altura": 37
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1328,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 340,
+      "altura": 37
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1338,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 4,
+      "giro": 25.0,
+      "altura": 37,
+      "cuadro": 0,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1338,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 5,
+      "giro": 47.5,
+      "altura": 37,
+      "cuadro": 1,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1348,
+      "forma_media_pct": 0.081,
+      "por_la_mano": 5,
+      "giro": 70.0,
+      "altura": 37,
+      "cuadro": 2,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1338,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 5,
+      "giro": 92.5,
+      "altura": 37,
+      "cuadro": 3,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1346,
+      "forma_media_pct": 0.087,
+      "por_la_mano": 4,
+      "giro": 115.0,
+      "altura": 37,
+      "cuadro": 4,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1342,
+      "forma_media_pct": 0.081,
+      "por_la_mano": 5,
+      "giro": 137.5,
+      "altura": 37,
+      "cuadro": 5,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1352,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 5,
+      "giro": 160.0,
+      "altura": 37,
+      "cuadro": 6,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1342,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 182.5,
+      "altura": 37,
+      "cuadro": 7,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1341,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 4,
+      "giro": 205.0,
+      "altura": 37,
+      "cuadro": 8,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1335,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 5,
+      "giro": 227.5,
+      "altura": 37,
+      "cuadro": 9,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1341,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 250.0,
+      "altura": 37,
+      "cuadro": 10,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1333,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 272.5,
+      "altura": 37,
+      "cuadro": 11,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1317,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 4,
+      "giro": 295.0,
+      "altura": 37,
+      "cuadro": 12,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1315,
+      "forma_media_pct": 0.083,
+      "por_la_mano": 5,
+      "giro": 317.5,
+      "altura": 37,
+      "cuadro": 13,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 5,
+      "muestras": 1328,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 340.0,
+      "altura": 37,
+      "cuadro": 14,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 10
+      },
+      "trazos": 5,
+      "muestras": 1332,
+      "forma_media_pct": 0.082,
+      "por_la_mano": 5,
+      "giro": 362.5,
+      "altura": 37,
+      "cuadro": 15,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "botella_tapa": 2,
+        "botella_cristal": 9
+      },
+      "trazos": 4,
+      "muestras": 1338,
+      "forma_media_pct": 0.085,
+      "por_la_mano": 4,
+      "giro": 385,
+      "altura": 37,
+      "cuadro": 16,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

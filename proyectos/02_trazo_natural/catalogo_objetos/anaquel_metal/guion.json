@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "anaquel_metal",
+  "nombre": "Anaquel de metal",
+  "constructor": "muebles_tiendita",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 7401,
+  "parametros": {
+    "ancho": 1219,
+    "alto": 1890,
+    "fondo": 457
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      5,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

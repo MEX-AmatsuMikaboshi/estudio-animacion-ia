@@ -1,0 +1,38 @@
+[
+  {
+    "id": "01_parque", "titulo": "El parque antes de la ráfaga",
+    "desde": 0, "hasta": 42, "testigo": 39,
+    "ojo": [2340, 1600, -6500], "mira": [100, 1380, 1350], "campo": 48,
+    "accion": "La copa se inclina. Una hoja se suelta."
+  },
+  {
+    "id": "02_hoja", "titulo": "El vuelo de la hoja",
+    "desde": 42, "hasta": 78, "testigo": 60,
+    "ojo": [820, 1770, -3820], "mira": [-690, 2000, 1070], "campo": 21,
+    "accion": "La hoja se aleja de la copa hacia la derecha."
+  },
+  {
+    "id": "03_columpio", "titulo": "El columpio vacío",
+    "desde": 78, "hasta": 126, "testigo": 94,
+    "ojo": [2990, 1140, -4030], "mira": [770, 1000, 2020], "campo": 22,
+    "accion": "La hoja cruza por delante. El asiento se mece."
+  },
+  {
+    "id": "04_banca", "titulo": "El balón llega a la banca",
+    "desde": 126, "hasta": 168, "testigo": 154,
+    "ojo": [3960, 845, -4050], "mira": [1120, 430, -460], "campo": 25,
+    "accion": "El balón toca la pata y se queda quieto."
+  },
+  {
+    "id": "05_margarita", "titulo": "La margarita recibe el último soplo",
+    "desde": 168, "hasta": 222, "testigo": 180,
+    "ojo": [2460, 740, -3850], "mira": [2245, 260, 150], "campo": 17,
+    "accion": "El tallo se dobla. La hoja aterriza junto a la raíz."
+  },
+  {
+    "id": "06_calma", "titulo": "El parque vuelve a la calma",
+    "desde": 222, "hasta": 270, "testigo": 260,
+    "ojo": [2340, 1600, -6500], "mira": [100, 1380, 1350], "campo": 48,
+    "accion": "El balón y la hoja quedan donde el viento los dejó."
+  }
+]

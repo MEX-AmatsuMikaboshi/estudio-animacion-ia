@@ -1,0 +1,33 @@
+{
+  "espejo": {
+    "vertices": 2572,
+    "angulos": 2450,
+    "error_angulo_grados": 1.0942358130705543e-12,
+    "error_simetria_mm": 1.1457501614131615e-13,
+    "error_proyeccion_px": 4.547473508864641e-13,
+    "comparaciones": 31749,
+    "desacuerdos": 0,
+    "pixeles_modificados": 8532,
+    "pixeles_fuera": 0
+  },
+  "charco": {
+    "vertices": 1824,
+    "angulos": 1751,
+    "error_angulo_grados": 9.947598300641403e-13,
+    "error_simetria_mm": 5.828670879282072e-14,
+    "error_proyeccion_px": 4.547473508864641e-13,
+    "comparaciones": 10785,
+    "desacuerdos": 0
+  },
+  "ventana": {
+    "vertices": 1520,
+    "angulos": 1520,
+    "error_angulo_grados": 2.5579538487363607e-13,
+    "error_simetria_mm": 3.1086244689504383e-13,
+    "error_proyeccion_px": 6.821210263296962e-13,
+    "comparaciones": 49862,
+    "desacuerdos": 0,
+    "pixeles_modificados": 2973,
+    "pixeles_fuera": 0
+  }
+}

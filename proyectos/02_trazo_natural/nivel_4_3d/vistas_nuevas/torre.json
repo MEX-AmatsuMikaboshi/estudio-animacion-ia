@@ -1,0 +1,24 @@
+{
+  "modo": "3d",
+  "piezas": [
+    {
+      "nombre": "cuerpo",
+      "figura": "cilindro",
+      "diametro": 0.9296,
+      "alto": 1.2303
+    },
+    {
+      "nombre": "remate",
+      "figura": "cono",
+      "sobre": "cuerpo",
+      "diametro": 1.0999,
+      "alto": 0.6595
+    }
+  ],
+  "semilla": 1818,
+  "camara": {
+    "vuelta": 26.7268,
+    "altura": -2.2977,
+    "distancia": 3.9187
+  }
+}

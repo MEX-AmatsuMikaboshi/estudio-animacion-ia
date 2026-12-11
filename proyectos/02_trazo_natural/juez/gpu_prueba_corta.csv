@@ -1,0 +1,5 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 02:35:06,0,44.0,25.25,1332.0,0.0,29.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I herramientas/trazo_juez.py entrenar --minutos 0.5
+2026-11-28 02:35:37,30,51.0,71.59,16023.0,100.0,34.0,1556.0,
+2026-11-28 02:35:53,47,53.0,44.84,1041.0,0.0,36.0,1506.0,terminó solo (código 3221226505)
+2026-11-28 02:35:53,47,53.0,44.84,1041.0,0.0,36.0,1506.0,"fin (código 3221226505, veces que pidió enfriar: 0)"

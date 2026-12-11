@@ -1,0 +1,477 @@
+{
+  "paso_mano": 32229,
+  "epoca_juez": 16,
+  "n_pares": 720,
+  "grupos": {
+    "persona": {
+      "aciertos": 554,
+      "error_medio": 0.0030342656532464755,
+      "medidas": {
+        "nombre": "persona",
+        "n_dibujos": 720,
+        "n_trazos": 720,
+        "n_rasgos_medidos": 11,
+        "total": 95.8,
+        "por_rasgo": {
+          "extremos_vs_centro": {
+            "nota": 96.2,
+            "ks": 0.038,
+            "n": 720,
+            "mediana": 0.5351,
+            "mediana_humana": 0.5067,
+            "frac_en_rango_humano_p5_p95": 0.897
+          },
+          "cv_vel": {
+            "nota": 93.9,
+            "ks": 0.061,
+            "n": 714,
+            "mediana": 0.6737,
+            "mediana_humana": 0.6355,
+            "frac_en_rango_humano_p5_p95": 0.884
+          },
+          "pos_pico": {
+            "nota": 96.4,
+            "ks": 0.036,
+            "n": 714,
+            "mediana": 0.4603,
+            "mediana_humana": 0.4681,
+            "frac_en_rango_humano_p5_p95": 0.913
+          },
+          "ley_potencia_pendiente": {
+            "nota": 96.8,
+            "ks": 0.032,
+            "n": 671,
+            "mediana": -0.2792,
+            "mediana_humana": -0.2783,
+            "frac_en_rango_humano_p5_p95": 0.887
+          },
+          "resid_isocronia": {
+            "nota": 94.2,
+            "ks": 0.058,
+            "n": 714,
+            "mediana": 0.0775,
+            "mediana_humana": 0.0099,
+            "frac_en_rango_humano_p5_p95": 0.902
+          },
+          "picos_por_unidad": {
+            "nota": 96.2,
+            "ks": 0.038,
+            "n": 675,
+            "mediana": 1.2224,
+            "mediana_humana": 1.1748,
+            "frac_en_rango_humano_p5_p95": 0.907
+          },
+          "temblor_rms": {
+            "nota": 95.7,
+            "ks": 0.043,
+            "n": 604,
+            "mediana": 0.0275,
+            "mediana_humana": 0.0278,
+            "frac_en_rango_humano_p5_p95": 0.876
+          },
+          "vel_inicio_rel": {
+            "nota": 95.2,
+            "ks": 0.048,
+            "n": 720,
+            "mediana": 0.6073,
+            "mediana_humana": 0.5581,
+            "frac_en_rango_humano_p5_p95": 0.893
+          },
+          "vel_final_rel": {
+            "nota": 96.0,
+            "ks": 0.04,
+            "n": 720,
+            "mediana": 0.3862,
+            "mediana_humana": 0.3807,
+            "frac_en_rango_humano_p5_p95": 0.953
+          },
+          "gancho_inicio_grados": {
+            "nota": 97.2,
+            "ks": 0.028,
+            "n": 720,
+            "mediana": 13.0956,
+            "mediana_humana": 13.1242,
+            "frac_en_rango_humano_p5_p95": 0.885
+          },
+          "gancho_final_grados": {
+            "nota": 96.4,
+            "ks": 0.036,
+            "n": 720,
+            "mediana": 11.5601,
+            "mediana_humana": 13.37,
+            "frac_en_rango_humano_p5_p95": 0.908
+          },
+          "pausa_ms": null
+        }
+      },
+      "diagnostico": {
+        "duracion_ms_cuartiles": [
+          620.25,
+          1155.0,
+          1985.0
+        ],
+        "puntos_cuartiles": [
+          35.0,
+          60.5,
+          96.0
+        ],
+        "primer_intervalo_ms_cuartiles": [
+          27.0,
+          57.0,
+          101.25
+        ],
+        "ultimo_intervalo_ms_cuartiles": [
+          16.0,
+          34.0,
+          105.0
+        ],
+        "fraccion_sin_desplazamiento_final": 0.44166666666666665
+      },
+      "error_mediano": 0.002623393504993679,
+      "n_error_mayor_005": 1,
+      "peor": {
+        "id": "4761393955864576",
+        "categoria": "zigzag",
+        "error": 0.0639361956767051,
+        "puntos": 13
+      },
+      "por_categoria": {
+        "line": {
+          "n": 180,
+          "aciertos": 130,
+          "error_medio": 0.0024383204237151254
+        },
+        "squiggle": {
+          "n": 180,
+          "aciertos": 140,
+          "error_medio": 0.0034559115998016618
+        },
+        "zigzag": {
+          "n": 180,
+          "aciertos": 134,
+          "error_medio": 0.0031765730492689355
+        },
+        "circle": {
+          "n": 180,
+          "aciertos": 150,
+          "error_medio": 0.003066257540200179
+        }
+      }
+    },
+    "mano": {
+      "aciertos": 521,
+      "error_medio": 0.007471650685015214,
+      "medidas": {
+        "nombre": "mano",
+        "n_dibujos": 720,
+        "n_trazos": 720,
+        "n_rasgos_medidos": 11,
+        "total": 94.0,
+        "por_rasgo": {
+          "extremos_vs_centro": {
+            "nota": 96.5,
+            "ks": 0.035,
+            "n": 720,
+            "mediana": 0.5057,
+            "mediana_humana": 0.5067,
+            "frac_en_rango_humano_p5_p95": 0.907
+          },
+          "cv_vel": {
+            "nota": 96.5,
+            "ks": 0.035,
+            "n": 719,
+            "mediana": 0.619,
+            "mediana_humana": 0.6355,
+            "frac_en_rango_humano_p5_p95": 0.908
+          },
+          "pos_pico": {
+            "nota": 92.2,
+            "ks": 0.078,
+            "n": 719,
+            "mediana": 0.4167,
+            "mediana_humana": 0.4681,
+            "frac_en_rango_humano_p5_p95": 0.926
+          },
+          "ley_potencia_pendiente": {
+            "nota": 93.2,
+            "ks": 0.068,
+            "n": 673,
+            "mediana": -0.2875,
+            "mediana_humana": -0.2783,
+            "frac_en_rango_humano_p5_p95": 0.875
+          },
+          "resid_isocronia": {
+            "nota": 91.9,
+            "ks": 0.081,
+            "n": 719,
+            "mediana": -0.1176,
+            "mediana_humana": 0.0099,
+            "frac_en_rango_humano_p5_p95": 0.915
+          },
+          "picos_por_unidad": {
+            "nota": 92.6,
+            "ks": 0.074,
+            "n": 676,
+            "mediana": 1.0295,
+            "mediana_humana": 1.1748,
+            "frac_en_rango_humano_p5_p95": 0.922
+          },
+          "temblor_rms": {
+            "nota": 88.7,
+            "ks": 0.113,
+            "n": 564,
+            "mediana": 0.034,
+            "mediana_humana": 0.0278,
+            "frac_en_rango_humano_p5_p95": 0.92
+          },
+          "vel_inicio_rel": {
+            "nota": 96.8,
+            "ks": 0.032,
+            "n": 720,
+            "mediana": 0.567,
+            "mediana_humana": 0.5581,
+            "frac_en_rango_humano_p5_p95": 0.883
+          },
+          "vel_final_rel": {
+            "nota": 94.0,
+            "ks": 0.06,
+            "n": 720,
+            "mediana": 0.4386,
+            "mediana_humana": 0.3807,
+            "frac_en_rango_humano_p5_p95": 0.956
+          },
+          "gancho_inicio_grados": {
+            "nota": 96.9,
+            "ks": 0.031,
+            "n": 720,
+            "mediana": 12.7031,
+            "mediana_humana": 13.1242,
+            "frac_en_rango_humano_p5_p95": 0.899
+          },
+          "gancho_final_grados": {
+            "nota": 94.4,
+            "ks": 0.056,
+            "n": 720,
+            "mediana": 13.2593,
+            "mediana_humana": 13.37,
+            "frac_en_rango_humano_p5_p95": 0.912
+          },
+          "pausa_ms": null
+        }
+      },
+      "diagnostico": {
+        "duracion_ms_cuartiles": [
+          535.75,
+          921.0,
+          1582.0
+        ],
+        "puntos_cuartiles": [
+          30.0,
+          50.0,
+          76.0
+        ],
+        "primer_intervalo_ms_cuartiles": [
+          23.0,
+          54.0,
+          96.0
+        ],
+        "ultimo_intervalo_ms_cuartiles": [
+          16.0,
+          29.0,
+          74.0
+        ],
+        "fraccion_sin_desplazamiento_final": 0.11527777777777778
+      },
+      "error_mediano": 0.0033424496272673413,
+      "n_error_mayor_005": 22,
+      "peor": {
+        "id": "5970437471207424",
+        "categoria": "zigzag",
+        "error": 0.17186314480646175,
+        "puntos": 97
+      },
+      "por_categoria": {
+        "line": {
+          "n": 180,
+          "aciertos": 124,
+          "error_medio": 0.004009999264418069
+        },
+        "squiggle": {
+          "n": 180,
+          "aciertos": 129,
+          "error_medio": 0.008663924553351757
+        },
+        "zigzag": {
+          "n": 180,
+          "aciertos": 139,
+          "error_medio": 0.009005709691183191
+        },
+        "circle": {
+          "n": 180,
+          "aciertos": 129,
+          "error_medio": 0.00820696923110784
+        }
+      }
+    },
+    "continua": {
+      "aciertos": 536,
+      "error_medio": 0.007370797791474141,
+      "medidas": {
+        "nombre": "continua",
+        "n_dibujos": 720,
+        "n_trazos": 720,
+        "n_rasgos_medidos": 11,
+        "total": 93.8,
+        "por_rasgo": {
+          "extremos_vs_centro": {
+            "nota": 96.6,
+            "ks": 0.034,
+            "n": 720,
+            "mediana": 0.5048,
+            "mediana_humana": 0.5067,
+            "frac_en_rango_humano_p5_p95": 0.906
+          },
+          "cv_vel": {
+            "nota": 96.5,
+            "ks": 0.035,
+            "n": 719,
+            "mediana": 0.62,
+            "mediana_humana": 0.6355,
+            "frac_en_rango_humano_p5_p95": 0.908
+          },
+          "pos_pico": {
+            "nota": 92.3,
+            "ks": 0.077,
+            "n": 719,
+            "mediana": 0.4167,
+            "mediana_humana": 0.4681,
+            "frac_en_rango_humano_p5_p95": 0.925
+          },
+          "ley_potencia_pendiente": {
+            "nota": 93.2,
+            "ks": 0.068,
+            "n": 674,
+            "mediana": -0.2865,
+            "mediana_humana": -0.2783,
+            "frac_en_rango_humano_p5_p95": 0.875
+          },
+          "resid_isocronia": {
+            "nota": 91.8,
+            "ks": 0.082,
+            "n": 719,
+            "mediana": -0.1182,
+            "mediana_humana": 0.0099,
+            "frac_en_rango_humano_p5_p95": 0.915
+          },
+          "picos_por_unidad": {
+            "nota": 92.4,
+            "ks": 0.076,
+            "n": 676,
+            "mediana": 1.027,
+            "mediana_humana": 1.1748,
+            "frac_en_rango_humano_p5_p95": 0.925
+          },
+          "temblor_rms": {
+            "nota": 88.7,
+            "ks": 0.113,
+            "n": 564,
+            "mediana": 0.034,
+            "mediana_humana": 0.0278,
+            "frac_en_rango_humano_p5_p95": 0.92
+          },
+          "vel_inicio_rel": {
+            "nota": 96.8,
+            "ks": 0.032,
+            "n": 720,
+            "mediana": 0.5676,
+            "mediana_humana": 0.5581,
+            "frac_en_rango_humano_p5_p95": 0.886
+          },
+          "vel_final_rel": {
+            "nota": 94.0,
+            "ks": 0.06,
+            "n": 720,
+            "mediana": 0.4375,
+            "mediana_humana": 0.3807,
+            "frac_en_rango_humano_p5_p95": 0.956
+          },
+          "gancho_inicio_grados": {
+            "nota": 96.0,
+            "ks": 0.04,
+            "n": 720,
+            "mediana": 12.0113,
+            "mediana_humana": 13.1242,
+            "frac_en_rango_humano_p5_p95": 0.899
+          },
+          "gancho_final_grados": {
+            "nota": 93.7,
+            "ks": 0.063,
+            "n": 720,
+            "mediana": 14.8849,
+            "mediana_humana": 13.37,
+            "frac_en_rango_humano_p5_p95": 0.925
+          },
+          "pausa_ms": null
+        }
+      },
+      "diagnostico": {
+        "duracion_ms_cuartiles": [
+          535.75,
+          921.0,
+          1582.0
+        ],
+        "puntos_cuartiles": [
+          30.0,
+          50.0,
+          76.0
+        ],
+        "primer_intervalo_ms_cuartiles": [
+          23.0,
+          54.0,
+          96.0
+        ],
+        "ultimo_intervalo_ms_cuartiles": [
+          15.75,
+          29.0,
+          74.0
+        ],
+        "fraccion_sin_desplazamiento_final": 0.0
+      },
+      "error_mediano": 0.003260469854947635,
+      "n_error_mayor_005": 22,
+      "peor": {
+        "id": "5970437471207424",
+        "categoria": "zigzag",
+        "error": 0.17173983998598946,
+        "puntos": 98
+      },
+      "por_categoria": {
+        "line": {
+          "n": 180,
+          "aciertos": 127,
+          "error_medio": 0.003920519758512474
+        },
+        "squiggle": {
+          "n": 180,
+          "aciertos": 133,
+          "error_medio": 0.008586747444390797
+        },
+        "zigzag": {
+          "n": 180,
+          "aciertos": 139,
+          "error_medio": 0.008878153690377253
+        },
+        "circle": {
+          "n": 180,
+          "aciertos": 137,
+          "error_medio": 0.008097770272616042
+        }
+      }
+    }
+  },
+  "exactitud_juez": 0.7465277777777778,
+  "intervalo_95_juez": [
+    0.7236111111111111,
+    0.7680555555555556
+  ]
+}

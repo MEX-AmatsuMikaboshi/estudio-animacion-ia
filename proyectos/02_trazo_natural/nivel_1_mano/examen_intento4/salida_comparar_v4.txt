@@ -1,0 +1,189 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_1_mano/examen_intento4/comparar_v4.py",
+ "_mano_v4_paso": 32229,
+ "_temp_dt": 1.0,
+ "n": 480,
+ "persona": {
+  "llamados_humanos_juez_intento2": 396,
+  "naturalidad": 95.5,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 96.1,
+   "cv_vel": 97.3,
+   "pos_pico": 93.7,
+   "ley_potencia_pendiente": 96.4,
+   "resid_isocronia": 95.2,
+   "picos_por_unidad": 96.2,
+   "temblor_rms": 94.8,
+   "vel_inicio_rel": 94.5,
+   "vel_final_rel": 94.8,
+   "gancho_inicio_grados": 95.1,
+   "gancho_final_grados": 96.6,
+   "pausa_ms": null
+  },
+  "error_forma": 0.0028,
+  "puntos_max": 282,
+  "corr_paso_intervalo": [
+   -0.222,
+   -0.081,
+   0.111
+  ],
+  "giro_mediano_rad": [
+   0.06,
+   0.095,
+   0.139
+  ],
+  "autocorrelacion_paso": [
+   0.275,
+   0.596,
+   0.811
+  ],
+  "fraccion_pasos_cortos": [
+   0.008,
+   0.058,
+   0.167
+  ],
+  "duracion_ms_cuartiles": [
+   619.0,
+   1117.5,
+   1864.5
+  ],
+  "puntos_cuartiles": [
+   36.0,
+   63.5,
+   99.2
+  ],
+  "primer_intervalo_ms_cuartiles": [
+   23.0,
+   51.0,
+   105.2
+  ],
+  "ultimo_intervalo_ms_cuartiles": [
+   17.0,
+   33.0,
+   88.2
+  ],
+  "fraccion_sin_desplazamiento_final": 0.465
+ },
+ "mano_v2": {
+  "llamados_humanos_juez_intento2": 30,
+  "naturalidad": 92.7,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 97.9,
+   "cv_vel": 95.4,
+   "pos_pico": 93.8,
+   "ley_potencia_pendiente": 83.3,
+   "resid_isocronia": 92.2,
+   "picos_por_unidad": 94.1,
+   "temblor_rms": 88.8,
+   "vel_inicio_rel": 95.0,
+   "vel_final_rel": 93.3,
+   "gancho_inicio_grados": 94.4,
+   "gancho_final_grados": 91.0,
+   "pausa_ms": null
+  },
+  "error_forma": 0.0099,
+  "puntos_max": 299,
+  "corr_paso_intervalo": [
+   -0.032,
+   0.087,
+   0.257
+  ],
+  "giro_mediano_rad": [
+   0.102,
+   0.142,
+   0.181
+  ],
+  "autocorrelacion_paso": [
+   0.323,
+   0.549,
+   0.755
+  ],
+  "fraccion_pasos_cortos": [
+   0.052,
+   0.123,
+   0.221
+  ],
+  "duracion_ms_cuartiles": [
+   565.0,
+   1031.5,
+   1619.5
+  ],
+  "puntos_cuartiles": [
+   34.0,
+   56.0,
+   84.0
+  ],
+  "primer_intervalo_ms_cuartiles": [
+   26.0,
+   56.0,
+   98.0
+  ],
+  "ultimo_intervalo_ms_cuartiles": [
+   14.0,
+   32.5,
+   96.0
+  ],
+  "fraccion_sin_desplazamiento_final": 0.15
+ },
+ "mano_v4": {
+  "llamados_humanos_juez_intento2": 257,
+  "naturalidad": 94.4,
+  "naturalidad_por_rasgo": {
+   "extremos_vs_centro": 96.5,
+   "cv_vel": 95.7,
+   "pos_pico": 96.5,
+   "ley_potencia_pendiente": 95.1,
+   "resid_isocronia": 92.5,
+   "picos_por_unidad": 91.9,
+   "temblor_rms": 90.5,
+   "vel_inicio_rel": 94.8,
+   "vel_final_rel": 95.1,
+   "gancho_inicio_grados": 96.1,
+   "gancho_final_grados": 94.2,
+   "pausa_ms": null
+  },
+  "error_forma": 0.0069,
+  "puntos_max": 299,
+  "corr_paso_intervalo": [
+   -0.223,
+   -0.079,
+   0.089
+  ],
+  "giro_mediano_rad": [
+   0.091,
+   0.134,
+   0.172
+  ],
+  "autocorrelacion_paso": [
+   0.3,
+   0.556,
+   0.769
+  ],
+  "fraccion_pasos_cortos": [
+   0.03,
+   0.098,
+   0.197
+  ],
+  "duracion_ms_cuartiles": [
+   546.8,
+   967.0,
+   1606.5
+  ],
+  "puntos_cuartiles": [
+   30.0,
+   54.0,
+   78.2
+  ],
+  "primer_intervalo_ms_cuartiles": [
+   24.0,
+   47.0,
+   84.5
+  ],
+  "ultimo_intervalo_ms_cuartiles": [
+   14.0,
+   29.0,
+   87.2
+  ],
+  "fraccion_sin_desplazamiento_final": 0.127
+ }
+}

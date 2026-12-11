@@ -1,0 +1,86 @@
+{
+ "intento2_persona": {
+  "paso_px_cuantiles_10_25_50_75_90": [
+   5.0,
+   5.831,
+   7.071,
+   9.899,
+   14.765
+  ],
+  "frac_pasos_hasta_1px": 0.01,
+  "frac_pasos_hasta_2px": 0.013,
+  "dt_ms_cuantiles": [
+   8.0,
+   12.0,
+   17.0,
+   29.0,
+   50.0
+  ],
+  "giro_mediano": 0.1226,
+  "puntos_por_trazo_mediana": 28.0,
+  "frac_pasos_horiz_o_vert": 0.212
+ },
+ "intento2_mano": {
+  "paso_px_cuantiles_10_25_50_75_90": [
+   2.236,
+   4.123,
+   7.071,
+   11.402,
+   18.358
+  ],
+  "frac_pasos_hasta_1px": 0.027,
+  "frac_pasos_hasta_2px": 0.067,
+  "dt_ms_cuantiles": [
+   7.0,
+   10.0,
+   16.0,
+   25.0,
+   48.0
+  ],
+  "giro_mediano": 0.1693,
+  "puntos_por_trazo_mediana": 26.0,
+  "frac_pasos_horiz_o_vert": 0.175
+ },
+ "intento3_persona": {
+  "paso_px_cuantiles_10_25_50_75_90": [
+   5.0,
+   5.831,
+   7.071,
+   9.899,
+   14.765
+  ],
+  "frac_pasos_hasta_1px": 0.01,
+  "frac_pasos_hasta_2px": 0.013,
+  "dt_ms_cuantiles": [
+   8.0,
+   12.0,
+   17.0,
+   29.0,
+   50.0
+  ],
+  "giro_mediano": 0.1226,
+  "puntos_por_trazo_mediana": 28.0,
+  "frac_pasos_horiz_o_vert": 0.212
+ },
+ "intento3_mano": {
+  "paso_px_cuantiles_10_25_50_75_90": [
+   2.828,
+   4.123,
+   7.071,
+   11.18,
+   17.464
+  ],
+  "frac_pasos_hasta_1px": 0.018,
+  "frac_pasos_hasta_2px": 0.057,
+  "dt_ms_cuantiles": [
+   7.0,
+   10.0,
+   16.0,
+   25.0,
+   48.0
+  ],
+  "giro_mediano": 0.1143,
+  "puntos_por_trazo_mediana": 26.0,
+  "frac_pasos_horiz_o_vert": 0.173
+ }
+}

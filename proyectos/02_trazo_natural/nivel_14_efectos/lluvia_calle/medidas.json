@@ -1,0 +1,707 @@
+{
+  "instantes": 193,
+  "frecuencia_hz": 48,
+  "muestras_de_guias": {
+    "capa_0": 2560,
+    "capa_1": 2420,
+    "capa_2": 2137,
+    "charco": 474,
+    "anillos": 957,
+    "concreto": 2259,
+    "tapa": 785,
+    "alero": 731,
+    "balon": 256
+  },
+  "charco_radios_mm": [
+    316.0,
+    229.0
+  ],
+  "margen_anillos_mm": 12.132216326613948,
+  "altura_anillos_sobre_banqueta_mm": 1.8000000000000114,
+  "alturas_tapa_mm": [
+    768.5123494915584,
+    770.3579860118973
+  ],
+  "error_contacto_tapa_mm": 2.275957200481571e-14,
+  "altura_visual_inicio_tapa_mm": 0.35,
+  "distancia_min_escurrido_al_canto_mm": 9.0,
+  "movimiento_balon_mm": 0.0,
+  "error_apoyo_balon_mm": 0.0,
+  "inicio_lluvia_s": 0.5,
+  "capas": [
+    {
+      "distancia_z_mm": 1810.0,
+      "velocidad_guia_mm_s": 2400.0,
+      "gotas": 24
+    },
+    {
+      "distancia_z_mm": 720.0,
+      "velocidad_guia_mm_s": 3280.0,
+      "gotas": 23
+    },
+    {
+      "distancia_z_mm": -1150.0,
+      "velocidad_guia_mm_s": 4000.0,
+      "gotas": 18
+    }
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "98",
+    "pares_identicos": 49,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "dibujos_con_efecto_visible": {
+    "capa_0": 42,
+    "capa_1": 42,
+    "capa_2": 40,
+    "charco": 40,
+    "anillos": 39,
+    "concreto": 38,
+    "tapa": 40,
+    "alero": 35,
+    "balon": 32
+  },
+  "cuadros": [
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "guias": {},
+      "comparaciones": 0,
+      "desacuerdos": 0
+    },
+    {
+      "comparaciones": 3488,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 1,
+        "lluvia_capa_1": 3
+      }
+    },
+    {
+      "comparaciones": 3643,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 1,
+        "lluvia_capa_1": 3,
+        "lluvia_concreto": 2
+      }
+    },
+    {
+      "comparaciones": 14816,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 3,
+        "lluvia_capa_1": 2,
+        "lluvia_capa_2": 3,
+        "lluvia_charco": 3,
+        "lluvia_concreto": 3,
+        "lluvia_tapa": 3
+      }
+    },
+    {
+      "comparaciones": 19353,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 3,
+        "lluvia_capa_1": 2,
+        "lluvia_capa_2": 3,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 2,
+        "lluvia_concreto": 3,
+        "lluvia_tapa": 3
+      }
+    },
+    {
+      "comparaciones": 17774,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 5,
+        "lluvia_capa_1": 2,
+        "lluvia_capa_2": 4,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 2,
+        "lluvia_concreto": 1,
+        "lluvia_tapa": 3
+      }
+    },
+    {
+      "comparaciones": 20080,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 4,
+        "lluvia_capa_1": 3,
+        "lluvia_capa_2": 5,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 3,
+        "lluvia_tapa": 3
+      }
+    },
+    {
+      "comparaciones": 24901,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 5,
+        "lluvia_capa_1": 5,
+        "lluvia_capa_2": 5,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 3,
+        "lluvia_tapa": 3
+      }
+    },
+    {
+      "comparaciones": 32640,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 8,
+        "lluvia_capa_1": 6,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_tapa": 6,
+        "lluvia_alero": 2
+      }
+    },
+    {
+      "comparaciones": 38218,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 11,
+        "lluvia_capa_1": 10,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 4,
+        "lluvia_tapa": 3,
+        "lluvia_alero": 2
+      }
+    },
+    {
+      "comparaciones": 39558,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 13,
+        "lluvia_capa_1": 10,
+        "lluvia_capa_2": 5,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 5,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 3
+      }
+    },
+    {
+      "comparaciones": 37410,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 13,
+        "lluvia_capa_1": 9,
+        "lluvia_capa_2": 4,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 8,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 3,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 35617,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 15,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 3,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 7,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 38498,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 15,
+        "lluvia_capa_2": 1,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 6,
+        "lluvia_concreto": 8,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 39605,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 17,
+        "lluvia_capa_1": 17,
+        "lluvia_capa_2": 2,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 5,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 43684,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 18,
+        "lluvia_capa_2": 3,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 9,
+        "lluvia_concreto": 6,
+        "lluvia_tapa": 2,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 45986,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 18,
+        "lluvia_capa_2": 5,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 7,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 48454,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 17,
+        "lluvia_capa_1": 14,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 6,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 48588,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 17,
+        "lluvia_capa_1": 13,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 8,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 53506,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 17,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 9,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 10,
+        "lluvia_concreto": 9,
+        "lluvia_tapa": 2,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 55479,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 9,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 8,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 55622,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 12,
+        "lluvia_capa_1": 14,
+        "lluvia_capa_2": 9,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 8,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 51852,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 12,
+        "lluvia_capa_1": 16,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 9,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 55466,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 13,
+        "lluvia_capa_1": 16,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 12,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 56496,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 14,
+        "lluvia_capa_1": 17,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 13,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 51591,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 13,
+        "lluvia_capa_1": 15,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 11,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 45037,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 11,
+        "lluvia_capa_1": 13,
+        "lluvia_capa_2": 4,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 12,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 35931,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 13,
+        "lluvia_capa_1": 13,
+        "lluvia_capa_2": 2,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 6,
+        "lluvia_concreto": 13,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 40805,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 14,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 4,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 6,
+        "lluvia_concreto": 14,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 45515,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 13,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 5,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 13,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 48485,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 14,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 14,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 52550,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 17,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 16,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 55191,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 19,
+        "lluvia_capa_1": 18,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 6,
+        "lluvia_concreto": 14,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 55201,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 20,
+        "lluvia_capa_1": 17,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 14,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 53944,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 20,
+        "lluvia_capa_1": 17,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 16,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 53405,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 20,
+        "lluvia_capa_1": 16,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 8,
+        "lluvia_concreto": 13,
+        "lluvia_tapa": 2,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 55476,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 21,
+        "lluvia_capa_1": 14,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 13,
+        "lluvia_tapa": 2,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 57792,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 19,
+        "lluvia_capa_1": 13,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 9,
+        "lluvia_concreto": 13,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 53146,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 18,
+        "lluvia_capa_1": 13,
+        "lluvia_capa_2": 7,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 15,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 51481,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 17,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 5,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 14,
+        "lluvia_tapa": 8,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 47575,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 16,
+        "lluvia_capa_1": 12,
+        "lluvia_capa_2": 4,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 12,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 48019,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 15,
+        "lluvia_capa_1": 15,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 5,
+        "lluvia_concreto": 16,
+        "lluvia_tapa": 5,
+        "lluvia_alero": 5,
+        "lluvia_balon": 2
+      }
+    },
+    {
+      "comparaciones": 47852,
+      "desacuerdos": 0,
+      "guias": {
+        "lluvia_capa_0": 11,
+        "lluvia_capa_1": 16,
+        "lluvia_capa_2": 6,
+        "lluvia_charco": 3,
+        "lluvia_anillos": 7,
+        "lluvia_concreto": 15,
+        "lluvia_tapa": 2,
+        "lluvia_alero": 6,
+        "lluvia_balon": 2
+      }
+    }
+  ],
+  "desacuerdos": 0,
+  "comparaciones": 2607123
+}

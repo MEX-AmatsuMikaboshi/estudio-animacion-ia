@@ -1,0 +1,30 @@
+Salida de: python -I herramientas/trazo_juez.py preparar   (2026-11-28 02:34, copiada de la consola)
+
+  circle       listo (3500 humanos en total, 0 s)
+  cup          listo (4003 humanos en total, 0 s)
+  ear          listo (7504 humanos en total, 1 s)
+  eye          listo (8004 humanos en total, 1 s)
+  face         listo (11508 humanos en total, 1 s)
+  hexagon      listo (15009 humanos en total, 1 s)
+  leaf         listo (18512 humanos en total, 1 s)
+  line         listo (22012 humanos en total, 1 s)
+  moon         listo (25521 humanos en total, 1 s)
+  mouth        listo (29025 humanos en total, 2 s)
+  nose         listo (32526 humanos en total, 2 s)
+  octagon      listo (36031 humanos en total, 2 s)
+  smiley_face  listo (39534 humanos en total, 2 s)
+  square       listo (43035 humanos en total, 2 s)
+  squiggle     listo (46537 humanos en total, 2 s)
+  star         listo (47037 humanos en total, 3 s)
+  triangle     listo (50538 humanos en total, 3 s)
+  zigzag       listo (54038 humanos en total, 3 s)
+  negativos de trazos humanos listos (19 s)
+{
+ "entreno": {"humano": 45021, "suavizado": 11255, "vel_pareja": 11248, "minimum_jerk": 11248, "mj_seno": 11250, "bezier": 7203, "motor": 1803, "calco": 458},
+ "prueba": {"humano": 7514, "suavizado": 1879, "vel_pareja": 1877, "minimum_jerk": 1878, "mj_seno": 1877, "bezier": 900, "motor": 1726, "calco": 460},
+ "prueba_cat_nueva": {"humano": 1503, "suavizado": 376, "vel_pareja": 376, "minimum_jerk": 375, "mj_seno": 375, "bezier": 900, "motor": 0, "calco": 0}
+}
+guardado proyectos\02_trazo_natural\juez\datos_juez.npz: 121502 trazos, largo mediano 41 puntos (81 s)
+
+Entrenamiento (vigilante, 10 min): 31 épocas, exactitud en dibujos no vistos de 0.9687 (época 1) a 0.9923 (época 31);
+temperatura máxima 74 °C, consumo máximo 181 W; el proceso salió con 0xC0000409 después de guardar el .pt.

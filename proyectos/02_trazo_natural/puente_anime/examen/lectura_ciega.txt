@@ -1,0 +1,18 @@
+Lectura a ciegas de hoja_a_ciegas.png (Claude, 2026-11-28 13:50, ANTES de abrir clave.json)
+
+- A: casi todo rojo en el cuadro de velocidad, también trazos cortos: todos los trazos a la misma velocidad.
+  Creo que es "parejo_humano" (velocidad pareja a la velocidad de la gente).
+- C: los trazos largos en rojo y los cortos en azul, cada trazo de un solo color: la velocidad depende del largo
+  (todos duran lo mismo). Creo que es "svg_hoy" (180 ms por trazo).
+- B: el color cambia DENTRO de cada trazo (morado, azul y rojo mezclados) y el orden es otro: contorno de la cabeza,
+  luego rasgos sueltos de la cara, la quijada, y al final los mechones. Creo que es "mano".
+- ¿Cuál se ve más hecho a mano? B. Pero la prueba es FÁCIL de resolver por dos pistas que no son la naturalidad del
+  trazo: (1) A y C siguen el mismo orden (el del archivo) y B otro; (2) en B la línea se ve un poco más gruesa.
+  Para un examen justo de la velocidad hay que poner las tres en el mismo orden.
+
+Clave (abierta después): A = parejo_humano, B = mano, C = svg_hoy. Acerté 3 de 3, pero por las pistas de arriba.
+
+Segunda hoja (13:55): las tres versiones en el MISMO orden (el de la mano). La clave salió igual (misma semilla), así que
+esta segunda lectura YA NO es a ciegas para mí; lo que veo: el orden ya no delata a nadie; quedan dos pistas: el color
+de la velocidad (en B cambia dentro de cada trazo, que es justo lo que se quiere mostrar) y la línea de B un poco más
+gruesa (eso NO debería delatarla: pendiente de arreglar). La revisión externa sí la ve a ciegas.

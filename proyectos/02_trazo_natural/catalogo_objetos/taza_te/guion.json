@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "taza_te",
+  "nombre": "Taza de té baja y ancha",
+  "constructor": "taza_perfil_asa_eliptica",
+  "unidad": "mm",
+  "semilla": 3105,
+  "parametros": {
+    "alto": 66,
+    "radio_exterior": 60,
+    "radio_interior": 53,
+    "fondo": 8,
+    "radio_base_exterior": 30,
+    "radio_base_interior": 27,
+    "asa": {
+      "centro_x": 44.75,
+      "centro_y": 40,
+      "radio_horizontal": 34,
+      "radio_vertical": 16,
+      "radio_tubo": 4.8,
+      "inclinacion_x": 7.25
+    }
+  },
+  "camara": {
+    "giro_inicial": 23,
+    "alturas_hoja": [
+      -20,
+      0,
+      62
+    ],
+    "dibujos_por_segundo": 12
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "nombre": "Carrito de juguete",
+  "modo": "3d",
+  "semilla": 2563,
+  "camara": {"vuelta": 25, "altura": 0},
+  "piezas": [
+    {"nombre": "carroceria", "figura": "caja", "tam": [1.36, 0.48, 2.45], "en": [0, 0.36, 0]},
+    {"nombre": "rueda_frente_i", "figura": "cilindro", "tam": [0.66, 0.34], "en": [-0.79, 0.16, -0.82]},
+    {"nombre": "rueda_frente_d", "figura": "cilindro", "tam": [0.66, 0.34], "en": [0.79, 0.16, -0.82]},
+    {"nombre": "rueda_atras_i", "figura": "cilindro", "tam": [0.66, 0.34], "en": [-0.79, 0.16, 0.82]},
+    {"nombre": "rueda_atras_d", "figura": "cilindro", "tam": [0.66, 0.34], "en": [0.79, 0.16, 0.82]}
+  ],
+  "ruedas": ["rueda_frente_i", "rueda_frente_d", "rueda_atras_i", "rueda_atras_d"]
+}

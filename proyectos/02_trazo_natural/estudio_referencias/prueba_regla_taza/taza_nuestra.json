@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "taza_labio_grueso",
+  "nombre": "Taza nuestra (prueba E-01): cónica, asa baja",
+  "nota": "El id reusa el constructor de taza de referencias_estudiadas; las medidas son nuevas [DECISIÓN DE DISEÑO]. Es más baja, se abre hacia arriba (las de Arrietty y la de asa en D son cilindros) y el asa queda más baja y más corta.",
+  "constructor": "referencias_estudiadas",
+  "unidad": "mm",
+  "mm_por_unidad": 32,
+  "semilla": 9201,
+  "parametros": {
+    "alto": 86,
+    "radio_boca": 45,
+    "radio_base": 35,
+    "pared": 8,
+    "grueso_fondo": 10,
+    "redondeo_base": 6,
+    "redondeo_labio_afuera": 3.4,
+    "redondeo_labio_adentro": 3.0,
+    "redondeo_fondo_adentro": 5,
+    "union_arriba": 70,
+    "union_abajo": 24,
+    "control_arriba": [26.0, 4.0],
+    "control_abajo": [22.0, -2.0],
+    "grueso_asa": 10.0,
+    "banda_pareja": 1,
+    "union_asa": 1
+  },
+  "camara": {
+    "giro_inicial": 345,
+    "alturas_hoja": [0, 20, 45],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

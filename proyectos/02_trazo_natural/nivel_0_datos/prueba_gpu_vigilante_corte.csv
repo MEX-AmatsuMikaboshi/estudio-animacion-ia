@@ -1,0 +1,7 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 02:17:36,0,69.0,30.06,1028.0,0.0,55.0,405.0,inicio: python -I proyectos/02_trazo_natural/nivel_0_datos/prueba_gpu.py --segundos 120 --continuar
+2026-11-28 02:17:41,5,67.0,41.22,1332.0,0.0,55.0,1303.0,PARADO: 67 °C > 60 °C
+2026-11-28 02:19:18,0,49.0,26.21,1332.0,0.0,40.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I proyectos/02_trazo_natural/nivel_0_datos/prueba_gpu.py --segundos 120 --continuar
+2026-11-28 02:19:48,30,66.0,190.33,1758.0,79.0,44.0,1556.0,
+2026-11-28 02:20:03,46,71.0,175.36,1758.0,74.0,49.0,1556.0,PARADO: 71 °C > 70 °C
+2026-11-28 02:20:04,46,69.0,56.22,1332.0,0.0,51.0,1556.0,fin (código 3)

@@ -1,0 +1,482 @@
+{
+  "mano": "v5",
+  "paso_mano": 55487,
+  "lam": 1.0,
+  "epoca_juez": 16,
+  "n_trazos_examen": 1319,
+  "n_trazos_personas": 675,
+  "exactitud_juez_balanceada": 0.7216229583620888,
+  "acierta_personas": 0.7274074074074074,
+  "acierta_mano": 0.7158385093167702,
+  "intervalo_95_juez": [
+    0.6961731093383525,
+    0.7455168478966145
+  ],
+  "por_figura": {
+    "circle": {
+      "exactitud_balanceada": 0.7146657953696789,
+      "trazos": 207
+    },
+    "square": {
+      "exactitud_balanceada": 0.7150596877869606,
+      "trazos": 256
+    },
+    "triangle": {
+      "exactitud_balanceada": 0.7229438473475487,
+      "trazos": 264
+    },
+    "hexagon": {
+      "exactitud_balanceada": 0.6962848858281987,
+      "trazos": 333
+    },
+    "star": {
+      "exactitud_balanceada": 0.7645813454198473,
+      "trazos": 259
+    }
+  },
+  "naturalidad_persona": 96.2,
+  "naturalidad_por_rasgo_persona": {
+    "extremos_vs_centro": 96.5,
+    "cv_vel": 96.6,
+    "pos_pico": 97.7,
+    "ley_potencia_pendiente": 95.4,
+    "resid_isocronia": 97.0,
+    "picos_por_unidad": 97.2,
+    "temblor_rms": 96.7,
+    "vel_inicio_rel": 95.3,
+    "vel_final_rel": 97.2,
+    "gancho_inicio_grados": 96.0,
+    "gancho_final_grados": 96.7,
+    "pausa_ms": 91.6
+  },
+  "naturalidad_mano": 91.0,
+  "naturalidad_por_rasgo_mano": {
+    "extremos_vs_centro": 94.0,
+    "cv_vel": 91.3,
+    "pos_pico": 87.1,
+    "ley_potencia_pendiente": 91.2,
+    "resid_isocronia": 96.9,
+    "picos_por_unidad": 91.9,
+    "temblor_rms": 93.3,
+    "vel_inicio_rel": 92.9,
+    "vel_final_rel": 94.2,
+    "gancho_inicio_grados": 81.7,
+    "gancho_final_grados": 87.4,
+    "pausa_ms": 90.5
+  },
+  "forma_error_medio_pct": 0.72,
+  "forma_error_mediano_pct": 0.31,
+  "forma_trazos_error_mas_10pct": 6,
+  "dibujo_completo": {
+    "circle": {
+      "rechazados_por_el_filtro": {
+        "persona": 0,
+        "mano": 1
+      },
+      "n_trazos": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 1.04,
+        "media_mano": 1.03,
+        "ks": 0.02,
+        "n": [
+          100,
+          99
+        ]
+      },
+      "contra_reloj": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 0.78,
+        "media_mano": 0.859,
+        "ks": 0.079,
+        "n": [
+          100,
+          99
+        ]
+      },
+      "inicio_grados": {
+        "mediana_persona": 85.123,
+        "mediana_mano": 81.172,
+        "media_persona": 117.991,
+        "media_mano": 92.933,
+        "ks": 0.158,
+        "n": [
+          100,
+          99
+        ]
+      },
+      "vueltas": {
+        "mediana_persona": 1.022,
+        "mediana_mano": 1.02,
+        "media_persona": 1.038,
+        "media_mano": 1.029,
+        "ks": 0.118,
+        "n": [
+          100,
+          99
+        ]
+      },
+      "hueco": {
+        "mediana_persona": 0.083,
+        "mediana_mano": 0.073,
+        "media_persona": 0.118,
+        "media_mano": 0.12,
+        "ks": 0.096,
+        "n": [
+          96,
+          97
+        ]
+      },
+      "pausa_ms": null,
+      "duracion_ms": {
+        "mediana_persona": 1287.0,
+        "mediana_mano": 1401.0,
+        "media_persona": 1504.1,
+        "media_mano": 1757.424,
+        "ks": 0.103,
+        "n": [
+          100,
+          99
+        ]
+      }
+    },
+    "square": {
+      "rechazados_por_el_filtro": {
+        "persona": 0,
+        "mano": 3
+      },
+      "n_trazos": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 1.35,
+        "media_mano": 1.206,
+        "ks": 0.058,
+        "n": [
+          100,
+          97
+        ]
+      },
+      "contra_reloj": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 0.86,
+        "media_mano": 0.804,
+        "ks": 0.056,
+        "n": [
+          100,
+          97
+        ]
+      },
+      "inicio_grados": {
+        "mediana_persona": 138.638,
+        "mediana_mano": 139.12,
+        "media_persona": 132.052,
+        "media_mano": 140.106,
+        "ks": 0.076,
+        "n": [
+          100,
+          97
+        ]
+      },
+      "vueltas": {
+        "mediana_persona": 1.001,
+        "mediana_mano": 0.999,
+        "media_persona": 1.003,
+        "media_mano": 0.998,
+        "ks": 0.119,
+        "n": [
+          100,
+          97
+        ]
+      },
+      "hueco": {
+        "mediana_persona": 0.062,
+        "mediana_mano": 0.047,
+        "media_persona": 0.08,
+        "media_mano": 0.067,
+        "ks": 0.217,
+        "n": [
+          83,
+          83
+        ]
+      },
+      "pausa_ms": {
+        "mediana_persona": 573.0,
+        "mediana_mano": 412.5,
+        "media_persona": 703.412,
+        "media_mano": 427.643,
+        "ks": 0.244,
+        "n": [
+          17,
+          14
+        ]
+      },
+      "duracion_ms": {
+        "mediana_persona": 2100.5,
+        "mediana_mano": 2379.0,
+        "media_persona": 2356.0,
+        "media_mano": 2814.093,
+        "ks": 0.161,
+        "n": [
+          100,
+          97
+        ]
+      }
+    },
+    "triangle": {
+      "rechazados_por_el_filtro": {
+        "persona": 0,
+        "mano": 12
+      },
+      "n_trazos": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 1.27,
+        "media_mano": 1.398,
+        "ks": 0.076,
+        "n": [
+          100,
+          88
+        ]
+      },
+      "contra_reloj": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 0.54,
+        "media_mano": 0.693,
+        "ks": 0.153,
+        "n": [
+          100,
+          88
+        ]
+      },
+      "inicio_grados": {
+        "mediana_persona": 202.22,
+        "mediana_mano": 112.009,
+        "media_persona": 164.851,
+        "media_mano": 154.459,
+        "ks": 0.175,
+        "n": [
+          100,
+          88
+        ]
+      },
+      "vueltas": {
+        "mediana_persona": 1.002,
+        "mediana_mano": 0.998,
+        "media_persona": 1.001,
+        "media_mano": 1.0,
+        "ks": 0.171,
+        "n": [
+          100,
+          88
+        ]
+      },
+      "hueco": {
+        "mediana_persona": 0.054,
+        "mediana_mano": 0.043,
+        "media_persona": 0.067,
+        "media_mano": 0.069,
+        "ks": 0.236,
+        "n": [
+          80,
+          66
+        ]
+      },
+      "pausa_ms": {
+        "mediana_persona": 471.5,
+        "mediana_mano": 597.5,
+        "media_persona": 583.65,
+        "media_mano": 680.318,
+        "ks": 0.191,
+        "n": [
+          20,
+          22
+        ]
+      },
+      "duracion_ms": {
+        "mediana_persona": 1768.0,
+        "mediana_mano": 1766.5,
+        "media_persona": 1997.93,
+        "media_mano": 1954.693,
+        "ks": 0.099,
+        "n": [
+          100,
+          88
+        ]
+      }
+    },
+    "hexagon": {
+      "rechazados_por_el_filtro": {
+        "persona": 0,
+        "mano": 2
+      },
+      "n_trazos": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 1.78,
+        "media_mano": 1.561,
+        "ks": 0.066,
+        "n": [
+          100,
+          98
+        ]
+      },
+      "contra_reloj": {
+        "mediana_persona": 0.0,
+        "mediana_mano": 0.0,
+        "media_persona": 0.39,
+        "media_mano": 0.327,
+        "ks": 0.063,
+        "n": [
+          100,
+          98
+        ]
+      },
+      "inicio_grados": {
+        "mediana_persona": 127.704,
+        "mediana_mano": 123.55,
+        "media_persona": 130.004,
+        "media_mano": 127.392,
+        "ks": 0.103,
+        "n": [
+          100,
+          98
+        ]
+      },
+      "vueltas": {
+        "mediana_persona": 0.985,
+        "mediana_mano": 0.985,
+        "media_persona": 0.947,
+        "media_mano": 0.953,
+        "ks": 0.108,
+        "n": [
+          100,
+          98
+        ]
+      },
+      "hueco": {
+        "mediana_persona": 0.098,
+        "mediana_mano": 0.106,
+        "media_persona": 0.24,
+        "media_mano": 0.197,
+        "ks": 0.134,
+        "n": [
+          74,
+          79
+        ]
+      },
+      "pausa_ms": {
+        "mediana_persona": 414.0,
+        "mediana_mano": 445.0,
+        "media_persona": 476.404,
+        "media_mano": 527.474,
+        "ks": 0.241,
+        "n": [
+          26,
+          19
+        ]
+      },
+      "duracion_ms": {
+        "mediana_persona": 3703.5,
+        "mediana_mano": 2545.5,
+        "media_persona": 3881.74,
+        "media_mano": 2745.796,
+        "ks": 0.391,
+        "n": [
+          100,
+          98
+        ]
+      }
+    },
+    "star": {
+      "rechazados_por_el_filtro": {
+        "persona": 0,
+        "mano": 13
+      },
+      "n_trazos": {
+        "mediana_persona": 1.0,
+        "mediana_mano": 1.0,
+        "media_persona": 1.31,
+        "media_mano": 1.322,
+        "ks": 0.021,
+        "n": [
+          100,
+          87
+        ]
+      },
+      "contra_reloj": {
+        "mediana_persona": 0.0,
+        "mediana_mano": 0.0,
+        "media_persona": 0.27,
+        "media_mano": 0.23,
+        "ks": 0.04,
+        "n": [
+          100,
+          87
+        ]
+      },
+      "inicio_grados": {
+        "mediana_persona": 155.118,
+        "mediana_mano": 168.278,
+        "media_persona": 172.174,
+        "media_mano": 173.543,
+        "ks": 0.108,
+        "n": [
+          100,
+          87
+        ]
+      },
+      "vueltas": {
+        "mediana_persona": 1.983,
+        "mediana_mano": 1.974,
+        "media_persona": 1.597,
+        "media_mano": 1.602,
+        "ks": 0.097,
+        "n": [
+          100,
+          87
+        ]
+      },
+      "hueco": {
+        "mediana_persona": 0.074,
+        "mediana_mano": 0.039,
+        "media_persona": 0.106,
+        "media_mano": 0.088,
+        "ks": 0.316,
+        "n": [
+          83,
+          74
+        ]
+      },
+      "pausa_ms": {
+        "mediana_persona": 490.5,
+        "mediana_mano": 637.0,
+        "media_persona": 600.059,
+        "media_mano": 709.923,
+        "ks": 0.412,
+        "n": [
+          17,
+          13
+        ]
+      },
+      "duracion_ms": {
+        "mediana_persona": 2622.0,
+        "mediana_mano": 2869.0,
+        "media_persona": 3231.73,
+        "media_mano": 3181.207,
+        "ks": 0.084,
+        "n": [
+          100,
+          87
+        ]
+      }
+    }
+  },
+  "aprueba": {
+    "juez": false,
+    "naturalidad": true,
+    "forma": true
+  }
+}

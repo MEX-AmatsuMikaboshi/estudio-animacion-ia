@@ -1,0 +1,6 @@
+Validación en CPU. Juez fijo (época 13). 814 trazos en 600 dibujos.
+piso_con_pausa: juez 68.20 %, AUC 0.768, frenado 0.101, forma 0.764 %, pasos de 1 a <5 px 0.79 %
+mezcla_25_pct: juez 54.34 %, AUC 0.549, frenado 0.123, forma 0.744 %, pasos de 1 a <5 px 14.38 %
+separacion_con_tiempos_de_mezcla: juez 58.61 %, AUC 0.637, frenado 0.122, forma 0.744 %, pasos de 1 a <5 px 0.75 %
+separacion_con_tiempos_del_recorrido: juez 61.46 %, AUC 0.682, frenado 0.112, forma 0.744 %, pasos de 1 a <5 px 0.75 %
+Integridad del control APROBADA. 25358 puntos y 129 pausas finales conservadas. Examen formal NO EJECUTADO.

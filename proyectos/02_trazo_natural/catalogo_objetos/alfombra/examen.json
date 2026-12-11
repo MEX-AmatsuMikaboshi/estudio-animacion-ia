@@ -1,0 +1,847 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "alfombra",
+    "nombre": "Alfombra rectangular con orilla cosida",
+    "constructor": "muebles_sala",
+    "unidad": "mm",
+    "mm_por_unidad": 350,
+    "semilla": 6103,
+    "parametros": {
+      "ancho": 2400,
+      "fondo": 1700,
+      "espesor": 15
+    },
+    "camara": {
+      "giro_inicial": 24,
+      "alturas_hoja": [
+        -14,
+        12,
+        53
+      ],
+      "dibujos_por_segundo": 12,
+      "vuelta_alta_unica": true
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 17,
+    "vistas_distintas": 32,
+    "muestras": 158086,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.178,
+    "retorno": {
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 744,
+    "de_la_mano": 744,
+    "video": {
+      "cuadros": 29,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "extension_x_y_z_mm": [
+      2400.0,
+      15.0,
+      1699.9999999999998
+    ],
+    "apoyo_y_mm": 0.0
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Alfombra rectangular con orilla cosida",
+      "n_dibujos": 32,
+      "n_trazos": 576,
+      "n_rasgos_medidos": 12,
+      "total": 82.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 79.6,
+          "ks": 0.204,
+          "n": 565,
+          "mediana": 0.4926,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "cv_vel": {
+          "nota": 93.7,
+          "ks": 0.063,
+          "n": 542,
+          "mediana": 0.7265,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.847
+        },
+        "pos_pico": {
+          "nota": 78.6,
+          "ks": 0.214,
+          "n": 542,
+          "mediana": 0.6667,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.921
+        },
+        "ley_potencia_pendiente": {
+          "nota": 77.1,
+          "ks": 0.229,
+          "n": 295,
+          "mediana": -0.3359,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.803
+        },
+        "resid_isocronia": {
+          "nota": 79.8,
+          "ks": 0.202,
+          "n": 542,
+          "mediana": 0.0728,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.917
+        },
+        "picos_por_unidad": {
+          "nota": 68.2,
+          "ks": 0.318,
+          "n": 298,
+          "mediana": 5.9393,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.987
+        },
+        "temblor_rms": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 153,
+          "mediana": 0.0036,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.922
+        },
+        "vel_inicio_rel": {
+          "nota": 87.4,
+          "ks": 0.126,
+          "n": 565,
+          "mediana": 0.1206,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.858
+        },
+        "vel_final_rel": {
+          "nota": 75.8,
+          "ks": 0.242,
+          "n": 565,
+          "mediana": 0.7322,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.841
+        },
+        "gancho_inicio_grados": {
+          "nota": 86.7,
+          "ks": 0.133,
+          "n": 565,
+          "mediana": 19.8719,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.899
+        },
+        "gancho_final_grados": {
+          "nota": 91.0,
+          "ks": 0.09,
+          "n": 565,
+          "mediana": 7.9422,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.848
+        },
+        "pausa_ms": {
+          "nota": 86.8,
+          "ks": 0.132,
+          "n": 544,
+          "mediana": 768.9052,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.996
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 576,
+          "tasa": 0.890625
+        }
+      },
+      "exactitud_equilibrada": 0.8750779791852633
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 5
+      },
+      "trazos": 19,
+      "muestras": 4728,
+      "forma_media_pct": 0.107,
+      "por_la_mano": 19,
+      "giro": 24,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 5
+      },
+      "trazos": 19,
+      "muestras": 4185,
+      "forma_media_pct": 0.101,
+      "por_la_mano": 19,
+      "giro": 69,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 6
+      },
+      "trazos": 20,
+      "muestras": 4257,
+      "forma_media_pct": 0.096,
+      "por_la_mano": 20,
+      "giro": 114,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 19,
+      "muestras": 4713,
+      "forma_media_pct": 0.107,
+      "por_la_mano": 19,
+      "giro": 159,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 5
+      },
+      "trazos": 19,
+      "muestras": 4728,
+      "forma_media_pct": 0.111,
+      "por_la_mano": 19,
+      "giro": 204,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 5
+      },
+      "trazos": 19,
+      "muestras": 4185,
+      "forma_media_pct": 0.11,
+      "por_la_mano": 19,
+      "giro": 249,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 6
+      },
+      "trazos": 20,
+      "muestras": 4257,
+      "forma_media_pct": 0.091,
+      "por_la_mano": 20,
+      "giro": 294,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 19,
+      "muestras": 4713,
+      "forma_media_pct": 0.117,
+      "por_la_mano": 19,
+      "giro": 339,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 4659,
+      "forma_media_pct": 0.128,
+      "por_la_mano": 18,
+      "giro": 24,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 12,
+      "muestras": 4084,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 12,
+      "giro": 69,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 12,
+      "muestras": 4177,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 12,
+      "giro": 114,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 4629,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 18,
+      "giro": 159,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 4659,
+      "forma_media_pct": 0.128,
+      "por_la_mano": 18,
+      "giro": 204,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 12,
+      "muestras": 4084,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 12,
+      "giro": 249,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 12,
+      "muestras": 4177,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 12,
+      "giro": 294,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 4629,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 18,
+      "giro": 339,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5487,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 18,
+      "giro": 24,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5216,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 18,
+      "giro": 69,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 21,
+      "muestras": 5214,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 21,
+      "giro": 114,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5490,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 18,
+      "giro": 159,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5487,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 18,
+      "giro": 204,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5216,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 18,
+      "giro": 249,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 21,
+      "muestras": 5214,
+      "forma_media_pct": 0.16,
+      "por_la_mano": 21,
+      "giro": 294,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5490,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 18,
+      "giro": 339,
+      "altura": 53
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5487,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 18,
+      "giro": 24.0,
+      "altura": 53,
+      "cuadro": 0,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 16,
+      "muestras": 5737,
+      "forma_media_pct": 0.17,
+      "por_la_mano": 16,
+      "giro": 46.5,
+      "altura": 53,
+      "cuadro": 1,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5216,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 18,
+      "giro": 69.0,
+      "altura": 53,
+      "cuadro": 2,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 23,
+      "muestras": 5212,
+      "forma_media_pct": 0.131,
+      "por_la_mano": 23,
+      "giro": 91.5,
+      "altura": 53,
+      "cuadro": 3,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 21,
+      "muestras": 5214,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 21,
+      "giro": 114.0,
+      "altura": 53,
+      "cuadro": 4,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 16,
+      "muestras": 5753,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 16,
+      "giro": 136.5,
+      "altura": 53,
+      "cuadro": 5,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5490,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 18,
+      "giro": 159.0,
+      "altura": 53,
+      "cuadro": 6,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 21,
+      "muestras": 5502,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 21,
+      "giro": 181.5,
+      "altura": 53,
+      "cuadro": 7,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5487,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 18,
+      "giro": 204.0,
+      "altura": 53,
+      "cuadro": 8,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 16,
+      "muestras": 5737,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 16,
+      "giro": 226.5,
+      "altura": 53,
+      "cuadro": 9,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5216,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 18,
+      "giro": 249.0,
+      "altura": 53,
+      "cuadro": 10,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 23,
+      "muestras": 5212,
+      "forma_media_pct": 0.131,
+      "por_la_mano": 23,
+      "giro": 271.5,
+      "altura": 53,
+      "cuadro": 11,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 21,
+      "muestras": 5214,
+      "forma_media_pct": 0.16,
+      "por_la_mano": 21,
+      "giro": 294.0,
+      "altura": 53,
+      "cuadro": 12,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 16,
+      "muestras": 5753,
+      "forma_media_pct": 0.14,
+      "por_la_mano": 16,
+      "giro": 316.5,
+      "altura": 53,
+      "cuadro": 13,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5490,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 18,
+      "giro": 339.0,
+      "altura": 53,
+      "cuadro": 14,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 21,
+      "muestras": 5502,
+      "forma_media_pct": 0.144,
+      "por_la_mano": 21,
+      "giro": 361.5,
+      "altura": 53,
+      "cuadro": 15,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "alfombra_tejido": 4
+      },
+      "trazos": 18,
+      "muestras": 5487,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 18,
+      "giro": 384,
+      "altura": 53,
+      "cuadro": 16,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

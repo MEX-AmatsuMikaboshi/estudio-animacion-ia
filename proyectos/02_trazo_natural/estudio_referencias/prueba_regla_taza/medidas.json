@@ -1,0 +1,714 @@
+{
+ "guion": {
+  "version": 1,
+  "id": "taza_labio_grueso",
+  "nombre": "Taza nuestra (prueba E-01): cónica, asa baja",
+  "nota": "El id reusa el constructor de taza de referencias_estudiadas; las medidas son nuevas [DECISIÓN DE DISEÑO]. Es más baja, se abre hacia arriba (las de Arrietty y la de asa en D son cilindros) y el asa queda más baja y más corta.",
+  "constructor": "referencias_estudiadas",
+  "unidad": "mm",
+  "mm_por_unidad": 32,
+  "semilla": 9201,
+  "parametros": {
+   "alto": 86,
+   "radio_boca": 45,
+   "radio_base": 35,
+   "pared": 8,
+   "grueso_fondo": 10,
+   "redondeo_base": 6,
+   "redondeo_labio_afuera": 3.4,
+   "redondeo_labio_adentro": 3.0,
+   "redondeo_fondo_adentro": 5,
+   "union_arriba": 70,
+   "union_abajo": 24,
+   "control_arriba": [
+    26.0,
+    4.0
+   ],
+   "control_abajo": [
+    22.0,
+    -2.0
+   ],
+   "grueso_asa": 10.0,
+   "banda_pareja": 1,
+   "union_asa": 1
+  },
+  "camara": {
+   "giro_inicial": 345,
+   "alturas_hoja": [
+    0,
+    20,
+    45
+   ],
+   "dibujos_por_segundo": 12,
+   "vuelta_alta_unica": true
+  }
+ },
+ "giro_asa": 126.0,
+ "vistas": [
+  {
+   "version": "sin reglas",
+   "banda_pareja": 0,
+   "union_asa": 0,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 0,
+   "archivo": "vistas/b0_u0_lado_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.164,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "sin reglas",
+   "banda_pareja": 0,
+   "union_asa": 0,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 20,
+   "archivo": "vistas/b0_u0_lado_20.png",
+   "banda": {
+    "frente_px": 7.48,
+    "lado_izq_px": 16.97,
+    "lado_der_px": 18.05,
+    "frente_entre_lado": 0.441
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.173,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "sin reglas",
+   "banda_pareja": 0,
+   "union_asa": 0,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 45,
+   "archivo": "vistas/b0_u0_lado_45.png",
+   "banda": {
+    "frente_px": 17.05,
+    "lado_izq_px": 20.49,
+    "lado_der_px": null,
+    "frente_entre_lado": 0.832
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.171,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "sin reglas",
+   "banda_pareja": 0,
+   "union_asa": 0,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 0,
+   "archivo": "vistas/b0_u0_asa_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 4,
+   "aplastado": null,
+   "forma_media_pct": 0.196,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "sin reglas",
+   "banda_pareja": 0,
+   "union_asa": 0,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 20,
+   "archivo": "vistas/b0_u0_asa_20.png",
+   "banda": {
+    "frente_px": 7.0,
+    "lado_izq_px": 17.02,
+    "lado_der_px": 16.56,
+    "frente_entre_lado": 0.423
+   },
+   "puntas_abiertas_asa": 4,
+   "aplastado": null,
+   "forma_media_pct": 0.165,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "sin reglas",
+   "banda_pareja": 0,
+   "union_asa": 0,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 45,
+   "archivo": "vistas/b0_u0_asa_45.png",
+   "banda": {
+    "frente_px": 16.01,
+    "lado_izq_px": 19.5,
+    "lado_der_px": 20.5,
+    "frente_entre_lado": 0.821
+   },
+   "puntas_abiertas_asa": 4,
+   "aplastado": null,
+   "forma_media_pct": 0.183,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "solo banda del labio",
+   "banda_pareja": 1,
+   "union_asa": 0,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 0,
+   "archivo": "vistas/b1_u0_lado_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.164,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "solo banda del labio",
+   "banda_pareja": 1,
+   "union_asa": 0,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 20,
+   "archivo": "vistas/b1_u0_lado_20.png",
+   "banda": {
+    "frente_px": 23.51,
+    "lado_izq_px": 16.44,
+    "lado_der_px": 16.51,
+    "frente_entre_lado": 1.43
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.5457201325616894,
+   "forma_media_pct": 0.189,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2666,
+   "zona_distinta_px": [
+    74,
+    94,
+    390,
+    401
+   ]
+  },
+  {
+   "version": "solo banda del labio",
+   "banda_pareja": 1,
+   "union_asa": 0,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 45,
+   "archivo": "vistas/b1_u0_lado_45.png",
+   "banda": {
+    "frente_px": 21.04,
+    "lado_izq_px": 20.0,
+    "lado_der_px": 20.6,
+    "frente_entre_lado": 1.052
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.9921918825828201,
+   "forma_media_pct": 0.181,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2732,
+   "zona_distinta_px": [
+    65,
+    68,
+    394,
+    399
+   ]
+  },
+  {
+   "version": "solo banda del labio",
+   "banda_pareja": 1,
+   "union_asa": 0,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 0,
+   "archivo": "vistas/b1_u0_asa_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 4,
+   "aplastado": null,
+   "forma_media_pct": 0.196,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "solo banda del labio",
+   "banda_pareja": 1,
+   "union_asa": 0,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 20,
+   "archivo": "vistas/b1_u0_asa_20.png",
+   "banda": {
+    "frente_px": 21.64,
+    "lado_izq_px": 16.5,
+    "lado_der_px": 16.49,
+    "frente_entre_lado": 1.312
+   },
+   "puntas_abiertas_asa": 3,
+   "aplastado": 0.5222479038968297,
+   "forma_media_pct": 0.17,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2387,
+   "zona_distinta_px": [
+    123,
+    89,
+    388,
+    385
+   ]
+  },
+  {
+   "version": "solo banda del labio",
+   "banda_pareja": 1,
+   "union_asa": 0,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 45,
+   "archivo": "vistas/b1_u0_asa_45.png",
+   "banda": {
+    "frente_px": 19.96,
+    "lado_izq_px": 19.03,
+    "lado_der_px": 19.95,
+    "frente_entre_lado": 1.049
+   },
+   "puntas_abiertas_asa": 4,
+   "aplastado": 0.9855863552579818,
+   "forma_media_pct": 0.197,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2688,
+   "zona_distinta_px": [
+    116,
+    52,
+    400,
+    375
+   ]
+  },
+  {
+   "version": "solo unión del asa",
+   "banda_pareja": 0,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 0,
+   "archivo": "vistas/b0_u1_lado_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.164,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "solo unión del asa",
+   "banda_pareja": 0,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 20,
+   "archivo": "vistas/b0_u1_lado_20.png",
+   "banda": {
+    "frente_px": 7.48,
+    "lado_izq_px": 16.97,
+    "lado_der_px": 18.05,
+    "frente_entre_lado": 0.441
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.173,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "solo unión del asa",
+   "banda_pareja": 0,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 45,
+   "archivo": "vistas/b0_u1_lado_45.png",
+   "banda": {
+    "frente_px": 17.05,
+    "lado_izq_px": 20.49,
+    "lado_der_px": null,
+    "frente_entre_lado": 0.832
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.171,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "solo unión del asa",
+   "banda_pareja": 0,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 0,
+   "archivo": "vistas/b0_u1_asa_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.18,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 380,
+   "zona_distinta_px": [
+    125,
+    99,
+    385,
+    376
+   ]
+  },
+  {
+   "version": "solo unión del asa",
+   "banda_pareja": 0,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 20,
+   "archivo": "vistas/b0_u1_asa_20.png",
+   "banda": {
+    "frente_px": 7.0,
+    "lado_izq_px": 17.02,
+    "lado_der_px": 16.56,
+    "frente_entre_lado": 0.423
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.158,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 592,
+   "zona_distinta_px": [
+    124,
+    89,
+    386,
+    385
+   ]
+  },
+  {
+   "version": "solo unión del asa",
+   "banda_pareja": 0,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 45,
+   "archivo": "vistas/b0_u1_asa_45.png",
+   "banda": {
+    "frente_px": 16.01,
+    "lado_izq_px": 19.5,
+    "lado_der_px": 20.5,
+    "frente_entre_lado": 0.821
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.19,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 602,
+   "zona_distinta_px": [
+    116,
+    52,
+    400,
+    375
+   ]
+  },
+  {
+   "version": "las dos",
+   "banda_pareja": 1,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 0,
+   "archivo": "vistas/b1_u1_lado_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.164,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "las dos",
+   "banda_pareja": 1,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 20,
+   "archivo": "vistas/b1_u1_lado_20.png",
+   "banda": {
+    "frente_px": 23.51,
+    "lado_izq_px": 16.44,
+    "lado_der_px": 16.51,
+    "frente_entre_lado": 1.43
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.5457201325616894,
+   "forma_media_pct": 0.189,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2666,
+   "zona_distinta_px": [
+    74,
+    94,
+    390,
+    401
+   ]
+  },
+  {
+   "version": "las dos",
+   "banda_pareja": 1,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 45,
+   "archivo": "vistas/b1_u1_lado_45.png",
+   "banda": {
+    "frente_px": 21.04,
+    "lado_izq_px": 20.0,
+    "lado_der_px": 20.6,
+    "frente_entre_lado": 1.052
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.9921918825828201,
+   "forma_media_pct": 0.181,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2732,
+   "zona_distinta_px": [
+    65,
+    68,
+    394,
+    399
+   ]
+  },
+  {
+   "version": "las dos",
+   "banda_pareja": 1,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 0,
+   "archivo": "vistas/b1_u1_asa_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.18,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 380,
+   "zona_distinta_px": [
+    125,
+    99,
+    385,
+    376
+   ]
+  },
+  {
+   "version": "las dos",
+   "banda_pareja": 1,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 20,
+   "archivo": "vistas/b1_u1_asa_20.png",
+   "banda": {
+    "frente_px": 21.64,
+    "lado_izq_px": 16.5,
+    "lado_der_px": 16.49,
+    "frente_entre_lado": 1.312
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.5222479038968297,
+   "forma_media_pct": 0.181,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2629,
+   "zona_distinta_px": [
+    123,
+    89,
+    391,
+    385
+   ]
+  },
+  {
+   "version": "las dos",
+   "banda_pareja": 1,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 45,
+   "archivo": "vistas/b1_u1_asa_45.png",
+   "banda": {
+    "frente_px": 19.96,
+    "lado_izq_px": 19.03,
+    "lado_der_px": 19.48,
+    "frente_entre_lado": 1.049
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.9855863552579818,
+   "forma_media_pct": 0.195,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2749,
+   "zona_distinta_px": [
+    116,
+    52,
+    400,
+    373
+   ]
+  },
+  {
+   "version": "las dos, banda medida en la vista",
+   "banda_pareja": 2,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 0,
+   "archivo": "vistas/b2_u1_lado_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.164,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 0,
+   "zona_distinta_px": null
+  },
+  {
+   "version": "las dos, banda medida en la vista",
+   "banda_pareja": 2,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 20,
+   "archivo": "vistas/b2_u1_lado_20.png",
+   "banda": {
+    "frente_px": 10.52,
+    "lado_izq_px": 15.98,
+    "lado_der_px": 16.51,
+    "frente_entre_lado": 0.658
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.9827722816135207,
+   "forma_media_pct": 0.173,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2423,
+   "zona_distinta_px": [
+    74,
+    94,
+    390,
+    401
+   ]
+  },
+  {
+   "version": "las dos, banda medida en la vista",
+   "banda_pareja": 2,
+   "union_asa": 1,
+   "vista": "de lado",
+   "giro": 345.0,
+   "altura": 45,
+   "archivo": "vistas/b2_u1_lado_45.png",
+   "banda": {
+    "frente_px": 20.02,
+    "lado_izq_px": 20.0,
+    "lado_der_px": 20.6,
+    "frente_entre_lado": 1.001
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 1.0,
+   "forma_media_pct": 0.183,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2813,
+   "zona_distinta_px": [
+    65,
+    68,
+    394,
+    399
+   ]
+  },
+  {
+   "version": "las dos, banda medida en la vista",
+   "banda_pareja": 2,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 0,
+   "archivo": "vistas/b2_u1_asa_00.png",
+   "banda": null,
+   "puntas_abiertas_asa": 0,
+   "aplastado": null,
+   "forma_media_pct": 0.18,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 380,
+   "zona_distinta_px": [
+    125,
+    99,
+    385,
+    376
+   ]
+  },
+  {
+   "version": "las dos, banda medida en la vista",
+   "banda_pareja": 2,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 20,
+   "archivo": "vistas/b2_u1_asa_20.png",
+   "banda": {
+    "frente_px": 10.0,
+    "lado_izq_px": 15.53,
+    "lado_der_px": 15.52,
+    "frente_entre_lado": 0.644
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 0.9618197883503683,
+   "forma_media_pct": 0.175,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2603,
+   "zona_distinta_px": [
+    123,
+    89,
+    391,
+    385
+   ]
+  },
+  {
+   "version": "las dos, banda medida en la vista",
+   "banda_pareja": 2,
+   "union_asa": 1,
+   "vista": "asa a la cámara",
+   "giro": 126.0,
+   "altura": 45,
+   "archivo": "vistas/b2_u1_asa_45.png",
+   "banda": {
+    "frente_px": 19.0,
+    "lado_izq_px": 19.03,
+    "lado_der_px": 19.48,
+    "frente_entre_lado": 0.998
+   },
+   "puntas_abiertas_asa": 0,
+   "aplastado": 1.0,
+   "forma_media_pct": 0.199,
+   "desacuerdos": 0,
+   "px_distintos_vs_sin_reglas": 2851,
+   "zona_distinta_px": [
+    116,
+    52,
+    400,
+    373
+   ]
+  }
+ ]
+}

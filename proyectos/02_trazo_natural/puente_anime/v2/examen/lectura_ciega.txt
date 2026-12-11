@@ -1,0 +1,14 @@
+Lectura a ciegas de v2/examen/hoja_a_ciegas.png (Claude, 2026-11-28, ANTES de abrir clave.json)
+
+Mi lectura:
+  A = SVG de hoy (todo rojo y parejo)
+  B = parejo con velocidad y pausa de la gente (todo azul-morado, lento)
+  C = parejo con los tiempos de la mano (cada trazo de un solo color: largos rojos, cortos azules)
+  D = la mano (el color cambia DENTRO de cada trazo)
+
+Clave real: A = parejo_humano, B = parejo_mano, C = svg_hoy, D = mano.
+Resultado: acerté 1 de 4 (solo la mano). Las tres versiones de velocidad pareja se confunden entre sí; la mano se
+reconoce por el cuadro de velocidad (que es justo lo que se quería que cambiara). En los 7 cuadros en negro, con el
+mismo pintor y el mismo orden, ya no vi diferencia de grosor ni de orden entre las filas.
+Ojo: no hay trazos de anime HUMANOS con tiempo en la hoja, así que esto no prueba "humano contra máquina", solo que
+ya no hay pistas ajenas al tiempo (grosor, orden).

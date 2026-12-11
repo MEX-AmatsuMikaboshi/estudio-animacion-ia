@@ -1,0 +1,129 @@
+{
+ "_como": "python -I herramientas/trazo_juez.py evaluar",
+ "_fecha": "2026-11-28 02:46",
+ "_paso": 11945,
+ "_epocas": 31,
+ "prueba": {
+  "exactitud_total": 0.9917,
+  "n": 18111,
+  "exactitud_equilibrada": 0.9916,
+  "por_tipo": {
+   "humano": {
+    "n": 7514,
+    "exactitud": 0.9915,
+    "p_humano_media": 0.991
+   },
+   "suavizado": {
+    "n": 1879,
+    "exactitud": 0.9766,
+    "p_humano_media": 0.024,
+    "con_disfraz": 0.9606,
+    "sin_disfraz": 0.9934
+   },
+   "vel_pareja": {
+    "n": 1877,
+    "exactitud": 0.9984,
+    "p_humano_media": 0.002,
+    "con_disfraz": 0.9968,
+    "sin_disfraz": 1.0
+   },
+   "minimum_jerk": {
+    "n": 1878,
+    "exactitud": 0.9968,
+    "p_humano_media": 0.003,
+    "con_disfraz": 0.9935,
+    "sin_disfraz": 1.0
+   },
+   "mj_seno": {
+    "n": 1877,
+    "exactitud": 0.9952,
+    "p_humano_media": 0.005,
+    "con_disfraz": 0.9904,
+    "sin_disfraz": 1.0
+   },
+   "bezier": {
+    "n": 900,
+    "exactitud": 0.9878,
+    "p_humano_media": 0.012,
+    "con_disfraz": 0.9763,
+    "sin_disfraz": 1.0
+   },
+   "motor": {
+    "n": 1726,
+    "exactitud": 0.9936,
+    "p_humano_media": 0.007,
+    "con_disfraz": 0.987,
+    "sin_disfraz": 1.0
+   },
+   "calco": {
+    "n": 460,
+    "exactitud": 0.9935,
+    "p_humano_media": 0.006,
+    "con_disfraz": 0.987,
+    "sin_disfraz": 1.0
+   }
+  }
+ },
+ "prueba_cat_nueva": {
+  "exactitud_total": 0.9933,
+  "n": 3905,
+  "exactitud_equilibrada": 0.9932,
+  "por_tipo": {
+   "humano": {
+    "n": 1503,
+    "exactitud": 0.9927,
+    "p_humano_media": 0.992
+   },
+   "suavizado": {
+    "n": 376,
+    "exactitud": 0.9681,
+    "p_humano_media": 0.032,
+    "con_disfraz": 0.9362,
+    "sin_disfraz": 1.0
+   },
+   "vel_pareja": {
+    "n": 376,
+    "exactitud": 0.9973,
+    "p_humano_media": 0.003,
+    "con_disfraz": 0.9943,
+    "sin_disfraz": 1.0
+   },
+   "minimum_jerk": {
+    "n": 375,
+    "exactitud": 1.0,
+    "p_humano_media": 0.0,
+    "con_disfraz": 1.0,
+    "sin_disfraz": 1.0
+   },
+   "mj_seno": {
+    "n": 375,
+    "exactitud": 0.9973,
+    "p_humano_media": 0.001,
+    "con_disfraz": 0.9945,
+    "sin_disfraz": 1.0
+   },
+   "bezier": {
+    "n": 900,
+    "exactitud": 0.9989,
+    "p_humano_media": 0.002,
+    "con_disfraz": 0.9978,
+    "sin_disfraz": 1.0
+   }
+  },
+  "humanos_por_categoria": {
+   "cup": 0.996,
+   "eye": 0.986,
+   "star": 0.996
+  }
+ },
+ "controles_humanos_transformados": {
+  "espejo": {
+   "n": 7514,
+   "fraccion_dicha_humana": 0.9888
+  },
+  "giro_90": {
+   "n": 7514,
+   "fraccion_dicha_humana": 0.9895
+  }
+ }
+}

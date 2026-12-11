@@ -1,0 +1,35 @@
+{
+ "diseñador_construccion": {
+  "n": 587,
+  "largo": 0.475574666508404,
+  "duracion_s": 0.784,
+  "puntos": 124.0,
+  "temblor": 0.00814556924254474,
+  "vel": 0.5610678328320969
+ },
+ "diseñador_contorno": {
+  "n": 1076,
+  "largo": 0.24839470459338006,
+  "duracion_s": 0.822296500000002,
+  "puntos": 116.0,
+  "temblor": 0.0035540768945398794,
+  "vel": 0.2546198463467654
+ },
+ "mano_v13_construccion": {
+  "n": 23,
+  "largo": 0.9329132525898152,
+  "duracion_s": 0.6190465691645258,
+  "puntos": 37.0,
+  "temblor": 0.01651065689787223,
+  "vel": 1.6429984895517022
+ },
+ "mano_v13_contorno": {
+  "n": 9,
+  "largo": 0.2141037673199396,
+  "duracion_s": 0.5217954391389067,
+  "puntos": 18.0,
+  "temblor": 0.005450788014824407,
+  "vel": 0.42934866021246615
+ },
+ "_como": "python -I ../../nivel_2_figuras/cpu.py diagnostico_duracion.py (desde nivel_4_3d/elipse_caja)"
+}

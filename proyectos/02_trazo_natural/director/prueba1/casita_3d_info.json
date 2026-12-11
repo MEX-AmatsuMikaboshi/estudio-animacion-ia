@@ -1,0 +1,81 @@
+{
+ "guion": {
+  "modo": "3d",
+  "camara": {
+   "vuelta": 35.0,
+   "altura": 20.0,
+   "distancia": 3.6
+  },
+  "semilla": 1,
+  "piezas": [
+   {
+    "nombre": "base",
+    "figura": "caja",
+    "ancho": 1.4,
+    "alto": 1.0,
+    "fondo": 1.0,
+    "giro": 0.0,
+    "relacion": null,
+    "respecto_a": null,
+    "base": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "nombre": "techo",
+    "figura": "piramide",
+    "ancho": 1.4,
+    "alto": 0.9,
+    "fondo": 1.0,
+    "giro": 0.0,
+    "relacion": "sobre",
+    "respecto_a": "base",
+    "base": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "nombre": "bola",
+    "figura": "pelota",
+    "ancho": 0.42,
+    "alto": 0.42,
+    "fondo": 0.42,
+    "giro": 0.0,
+    "relacion": "en_la_punta_de",
+    "respecto_a": "techo",
+    "base": [
+     0.0,
+     1.9,
+     0.0
+    ]
+   }
+  ]
+ },
+ "avisos": [],
+ "medidas": {
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "trazos": 82,
+  "por_la_mano": 73,
+  "fuera_de_guia_por_vuelta": [
+   23,
+   17,
+   10,
+   9
+  ],
+  "de_un_toque": 9,
+  "escala_mano_px": 245.5,
+  "forma_media_pct": 0.426,
+  "forma_p95_pct": 1.22,
+  "segundos": 0.9,
+  "tiempo_de_dibujo_s": 213.9
+ },
+ "camara": {
+  "vuelta": 35.0,
+  "altura": 20.0,
+  "distancia": 3.6
+ }
+}

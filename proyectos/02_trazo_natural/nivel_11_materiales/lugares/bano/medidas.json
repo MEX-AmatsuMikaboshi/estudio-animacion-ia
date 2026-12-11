@@ -1,0 +1,206 @@
+{
+  "tela": {
+    "pasos": 216,
+    "dt_s": 0.011111111111111112,
+    "nodos": 713,
+    "flexion": 0.24,
+    "margen_nodos_mm": 2.5,
+    "cambio_maximo_ultimo_paso_mm": 0.043099531686419064,
+    "correccion_maxima_de_pose_mm": 2.962050451191205,
+    "suavizado_del_desplazamiento_en_celdas": 0,
+    "fraccion_de_guia_horizontal": 0,
+    "cruces_propios": {
+      "pares_candidatos": 8267,
+      "pares_con_cruce": 0,
+      "indices": []
+    },
+    "estiramiento_p95_pct": 9.225789463525828,
+    "estiramiento_maximo_pct": 18.293183142206182,
+    "triangulos": 1320,
+    "altura_mm": 403.8650897192971,
+    "contactos": {
+      "toallero_barra": {
+        "triangulos_interiores": 0,
+        "candidatos": 132,
+        "muestras": 59400,
+        "holgura_muestreada_mm": 1.2000000001603013
+      },
+      "toallero_soporte_-1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 11.0
+      },
+      "toallero_soporte_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 11.0
+      },
+      "pared_fisica": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 41.566667123737915
+      },
+      "cubierta": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 217.00006074359231
+      },
+      "taza": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 290.5801600169753
+      },
+      "base_grifo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 489.0
+      },
+      "cano": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 513.43
+      },
+      "rejilla": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 549.2910084101597
+      },
+      "barra_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 564.2784806405516
+      },
+      "barra_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 558.404449416967
+      },
+      "barra_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 558.3624579440673
+      },
+      "costado_izq": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 239.43364299005887
+      },
+      "costado_der": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 798.42875035628
+      },
+      "trasera": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 257.834456944676
+      },
+      "travesano": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 487.1942733538854
+      },
+      "travesano_bajo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 872.4018127820714
+      },
+      "pie_mueble": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 806.0980523642728
+      },
+      "puerta_izq": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 514.0484028800768
+      },
+      "puerta_der": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 690.2910694073607
+      },
+      "tirador_izq": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 656.709034654757
+      },
+      "tirador_der": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 720.9901221217825
+      },
+      "marco_espejo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 292.12095862470403
+      },
+      "espejo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 301.77163738632913
+      },
+      "vaso": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 716.0655403166529
+      },
+      "tubo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 260.3825817762881
+      },
+      "tapa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 271.75580417830423
+      },
+      "cepillo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 316.81799378456674
+      }
+    },
+    "caida_bajo_la_barra_mm": 384.83763398522655,
+    "grifo_geometria_igual": true
+  },
+  "plano": {
+    "unidad": "mm",
+    "cuadro": [
+      1920,
+      1080
+    ],
+    "mira": [
+      0,
+      -43,
+      32
+    ],
+    "ojo_inicio": [
+      374.19556241818,
+      893.8301836125004,
+      -1919.0325937363634
+    ],
+    "ojo_fin": [
+      260,
+      920,
+      -1900
+    ],
+    "campo_horizontal_grados": 84.59298965179565,
+    "dibujos_por_segundo": 12,
+    "dibujos": 32,
+    "piso_y": -850,
+    "pared_z": 267.5,
+    "vaso_xz": [
+      241,
+      124
+    ],
+    "pasta_xz": [
+      -246,
+      118
+    ],
+    "cepillo_xz": [
+      -265,
+      -53
+    ],
+    "cepillo_giro": -91,
+    "semilla": 3112
+  },
+  "visibilidad": 99752,
+  "desacuerdos": 0,
+  "nuevos_trazos": [
+    [
+      "cano",
+      "brillo_metal_curvo_0"
+    ],
+    [
+      "cano",
+      "brillo_metal_curvo_1"
+    ],
+    [
+      "vaso",
+      "canto_vidrio_0"
+    ],
+    [
+      "vaso",
+      "brillo_vidrio_1"
+    ],
+    [
+      "vaso",
+      "brillo_vidrio_2"
+    ]
+  ],
+  "trazos_de_tela": 11
+}

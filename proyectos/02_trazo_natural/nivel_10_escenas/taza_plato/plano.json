@@ -1,0 +1,15 @@
+{
+  "dibujos_por_segundo": 12,
+  "dibujos": 35,
+  "semilla": 4037,
+  "plato_xz_mm": [128, -555],
+  "plato_perfil_radio_y_mm": [[0, 7], [68, 7], [75, 6.91], [84, 6.38], [94, 4.91], [104, 2.87], [114, 0.95], [120, 0.23], [125, 0]],
+  "t_inicio_empuje_s": 0.5,
+  "duracion_empuje_s": 0.25,
+  "velocidad_salida_mm_s": 700,
+  "friccion_tablero": 0.055,
+  "friccion_plato": 0.075,
+  "ojo": [-101, 1190, -1460],
+  "mira": [-80, 829, -530],
+  "campo_horizontal_grados": 43
+}

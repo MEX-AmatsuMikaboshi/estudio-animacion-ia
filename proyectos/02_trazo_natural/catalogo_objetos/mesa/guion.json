@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "id": "mesa",
+  "nombre": "Mesa rectangular de cuatro patas",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 3105,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "tablero",
+        "figura": "caja",
+        "tam": [
+          1250,
+          40,
+          750
+        ],
+        "en": [
+          0,
+          710,
+          0
+        ]
+      },
+      {
+        "nombre": "pata_1",
+        "figura": "caja",
+        "tam": [
+          55,
+          710,
+          55
+        ],
+        "en": [
+          545,
+          0,
+          300
+        ]
+      },
+      {
+        "nombre": "pata_2",
+        "figura": "caja",
+        "tam": [
+          55,
+          710,
+          55
+        ],
+        "en": [
+          545,
+          0,
+          -300
+        ]
+      },
+      {
+        "nombre": "pata_3",
+        "figura": "caja",
+        "tam": [
+          55,
+          710,
+          55
+        ],
+        "en": [
+          -545,
+          0,
+          300
+        ]
+      },
+      {
+        "nombre": "pata_4",
+        "figura": "caja",
+        "tam": [
+          55,
+          710,
+          55
+        ],
+        "en": [
+          -545,
+          0,
+          -300
+        ]
+      }
+    ]
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [
+      -20,
+      10,
+      55
+    ],
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

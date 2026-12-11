@@ -1,0 +1,35 @@
+{
+  "humano": {
+    "trazos": 3,
+    "hueco_mediano_pct_diagonal": 3.608583754942242,
+    "error_radial_mediano_pct_radio": 1.0257917702001562
+  },
+  "personas": [
+    "Professional5",
+    "Professional6"
+  ],
+  "objetos": [
+    "mixer",
+    "vacuum_cleaner",
+    "waffle_iron"
+  ],
+  "entintado": {
+    "balon": {
+      "trazos": 3,
+      "hueco_mediano_pct_diagonal": 0.0,
+      "error_radial_mediano_pct_radio": 0.06240011077689281
+    },
+    "tapa_tapa": {
+      "trazos": 3,
+      "hueco_mediano_pct_diagonal": 0.0,
+      "error_radial_mediano_pct_radio": 0.702304165140451
+    }
+  },
+  "dibujos": [
+    5,
+    18,
+    45
+  ],
+  "fuente": "https://repo-sam.inria.fr/d3/OpenSketch/",
+  "alcance": "Geometría 2D de elipses antes del recorte final de los píxeles. Sin prueba de movimiento."
+}

@@ -1,0 +1,40 @@
+{
+ "bocetos_consultados": 112,
+ "personas_consultadas": [
+  "Professional1",
+  "Professional2",
+  "Professional3",
+  "student1",
+  "student2",
+  "student3",
+  "student4",
+  "student5"
+ ],
+ "referencia": {
+  "0.03": {
+   "dibujos": 0,
+   "trazos": 0
+  },
+  "0.05": {
+   "dibujos": 0,
+   "trazos": 0
+  },
+  "0.07": {
+   "dibujos": 0,
+   "trazos": 0
+  }
+ },
+ "intento2": {
+  "dibujos": 30,
+  "personas": [],
+  "trazos": 1398,
+  "largo_mediana_por_dibujo": 0.1323267438086274,
+  "largo_p25_p50_p75_por_trazo": [
+   0.06955822445045276,
+   0.11142952273855752,
+   0.16363203778060392
+  ],
+  "repasos_por_trazo": 0.4678111587982833,
+  "puntos_mediana": 14.0
+ }
+}

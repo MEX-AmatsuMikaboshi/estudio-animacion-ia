@@ -1,0 +1,417 @@
+{
+ "id": "G0256",
+ "objeto": "silla",
+ "obra": "Kiki's Delivery Service · Studio Ghibli",
+ "fuente": "https://www.ghibli.jp/gallery/majo006.jpg",
+ "escala": "[SUPUESTO] asiento a 450 mm del piso; todo lo demás es proporción medida",
+ "medidas": {
+  "ts": {
+   "grupo": "Asiento",
+   "valor": 46.7,
+   "error_tipico": 5.3,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "grueso del asiento"
+  },
+  "s_ox": {
+   "grupo": "Asiento",
+   "valor": -11.7,
+   "error_tipico": 9.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento a los lados"
+  },
+  "s_ob": {
+   "grupo": "Asiento",
+   "valor": 7.1,
+   "error_tipico": 5.5,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento atrás (hacia el respaldo)"
+  },
+  "s_of": {
+   "grupo": "Asiento",
+   "valor": -1.5,
+   "error_tipico": 40.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento al frente"
+  },
+  "ha": {
+   "grupo": "Asiento",
+   "valor": 59.2,
+   "error_tipico": 6.2,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "alto del faldón bajo el asiento"
+  },
+  "ia": {
+   "grupo": "Asiento",
+   "valor": 2.5,
+   "error_tipico": 15.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "remetido del faldón respecto a la cara de la pata"
+  },
+  "W": {
+   "grupo": "Cuerpo",
+   "valor": 379.9,
+   "error_tipico": 16.0,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho exterior entre patas traseras, bajo el asiento"
+  },
+  "Wf": {
+   "grupo": "Cuerpo",
+   "valor": 439.4,
+   "error_tipico": 20.3,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho exterior entre patas delanteras, bajo el asiento"
+  },
+  "D": {
+   "grupo": "Cuerpo",
+   "valor": 343.5,
+   "error_tipico": 25.1,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "fondo exterior entre patas, bajo el asiento"
+  },
+  "lb_x": {
+   "grupo": "Patas traseras",
+   "valor": 34.9,
+   "error_tipico": 4.2,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "pata trasera: ancho (x) arriba"
+  },
+  "lb_z": {
+   "grupo": "Patas traseras",
+   "valor": 33.1,
+   "error_tipico": 5.4,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: fondo (z) arriba"
+  },
+  "lb_k": {
+   "grupo": "Patas traseras",
+   "valor": 0.871,
+   "error_tipico": 0.115,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: adelgazamiento abajo (abajo/arriba)"
+  },
+  "lb_dx": {
+   "grupo": "Patas traseras",
+   "valor": 40.4,
+   "error_tipico": 3.1,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "pata trasera: abre hacia afuera en el piso"
+  },
+  "lb_dz": {
+   "grupo": "Patas traseras",
+   "valor": 38.5,
+   "error_tipico": 16.4,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: abre hacia atrás en el piso"
+  },
+  "lf_x": {
+   "grupo": "Patas delanteras",
+   "valor": 36.3,
+   "error_tipico": 10.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: ancho (x) arriba"
+  },
+  "lf_z": {
+   "grupo": "Patas delanteras",
+   "valor": 31.5,
+   "error_tipico": 13.5,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: fondo (z) arriba"
+  },
+  "lf_k": {
+   "grupo": "Patas delanteras",
+   "valor": 0.756,
+   "error_tipico": 0.169,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: adelgazamiento abajo"
+  },
+  "lf_dx": {
+   "grupo": "Patas delanteras",
+   "valor": 14.9,
+   "error_tipico": 6.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: abre hacia afuera en el piso"
+  },
+  "lf_dz": {
+   "grupo": "Patas delanteras",
+   "valor": -18.3,
+   "error_tipico": 17.4,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: abre hacia el frente en el piso"
+  },
+  "p_k": {
+   "grupo": "Respaldo",
+   "valor": 0.993,
+   "error_tipico": 0.157,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "poste del respaldo: grosor arriba / abajo"
+  },
+  "p_dz": {
+   "grupo": "Respaldo",
+   "valor": 17.1,
+   "error_tipico": 14.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "poste del respaldo: inclinación hacia atrás (arriba)"
+  },
+  "Ht": {
+   "grupo": "Respaldo",
+   "valor": 967.2,
+   "error_tipico": 10.3,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "alto total (borde de arriba del panel)"
+  },
+  "hp": {
+   "grupo": "Respaldo",
+   "valor": 156.2,
+   "error_tipico": 5.2,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "alto del panel del respaldo"
+  },
+  "Wp": {
+   "grupo": "Respaldo",
+   "valor": 401.1,
+   "error_tipico": 19.1,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho del panel del respaldo"
+  },
+  "tp": {
+   "grupo": "Respaldo",
+   "valor": 44.8,
+   "error_tipico": 10.2,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "grueso del panel del respaldo"
+  },
+  "zp": {
+   "grupo": "Respaldo",
+   "valor": 6.3,
+   "error_tipico": 6.9,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "panel adelante(-)/atrás(+) respecto al poste"
+  },
+  "yr": {
+   "grupo": "Respaldo",
+   "valor": 536.8,
+   "error_tipico": 5.4,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "altura del centro del riel bajo la cruz"
+  },
+  "hr": {
+   "grupo": "Respaldo",
+   "valor": 28.8,
+   "error_tipico": 4.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "alto del riel bajo la cruz"
+  },
+  "tr": {
+   "grupo": "Respaldo",
+   "valor": 41.6,
+   "error_tipico": 31.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "grueso del riel bajo la cruz"
+  },
+  "wx": {
+   "grupo": "Respaldo",
+   "valor": 26.7,
+   "error_tipico": 3.3,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho de las barras de la cruz"
+  },
+  "tx": {
+   "grupo": "Respaldo",
+   "valor": 18.0,
+   "error_tipico": 27.5,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "grueso de las barras de la cruz"
+  },
+  "zx": {
+   "grupo": "Respaldo",
+   "valor": 0.3,
+   "error_tipico": 4.4,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "la cruz va remetida respecto a la cara de atrás de los postes"
+  },
+  "yst": {
+   "grupo": "Travesaños de abajo",
+   "valor": 119.7,
+   "error_tipico": 4.6,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "altura de los largueros laterales (centro)"
+  },
+  "hst": {
+   "grupo": "Travesaños de abajo",
+   "valor": 30.1,
+   "error_tipico": 10.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "alto de los largueros laterales"
+  },
+  "wst": {
+   "grupo": "Travesaños de abajo",
+   "valor": 25.5,
+   "error_tipico": 30.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "ancho de los largueros laterales"
+  },
+  "fh": {
+   "grupo": "Travesaños de abajo",
+   "valor": 0.348,
+   "error_tipico": 0.429,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "travesaño central: fracción del fondo desde atrás"
+  },
+  "dyh": {
+   "grupo": "Travesaños de abajo",
+   "valor": 0.1,
+   "error_tipico": 30.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "travesaño central: altura respecto a los largueros"
+  },
+  "hh": {
+   "grupo": "Travesaños de abajo",
+   "valor": 17.8,
+   "error_tipico": 8.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "travesaño central: alto"
+  },
+  "wh": {
+   "grupo": "Travesaños de abajo",
+   "valor": 17.0,
+   "error_tipico": 30.3,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "travesaño central: ancho"
+  }
+ },
+ "lectura_facil": {
+  "alto_asiento_mm": 450.0,
+  "alto_total_mm": 967.2,
+  "ancho_patas_atras_mm": 379.9,
+  "ancho_patas_frente_mm": 439.4,
+  "ancho_asiento_mm": 416.0,
+  "fondo_asiento_mm": 349.1,
+  "respaldo_inclinacion_grados": 2.7,
+  "pata_trasera_abre_atras_grados": 5.5,
+  "pata_trasera_abre_lado_grados": 5.7,
+  "pata_delantera_abre_frente_grados": -2.6,
+  "pata_delantera_abre_lado_grados": 2.1,
+  "alto_respaldo_sobre_asiento_mm": 517.2
+ },
+ "camara": {
+  "cx": 2410.178,
+  "cy": 807.283,
+  "cz": 3222.42,
+  "yaw": -20.576,
+  "pitch": 3.729,
+  "roll": -0.798,
+  "logf": 3.274
+ },
+ "camara_error_tipico": {
+  "cx": 616.816,
+  "cy": 180.658,
+  "cz": 888.488,
+  "yaw": 4.613,
+  "pitch": 1.994,
+  "roll": 1.017,
+  "logf": 0.131
+ },
+ "ajuste": {
+  "rms_marcas_px": 2.53,
+  "ruido_estimado_px": 2.86,
+  "tinta": {
+   "ronda": 3,
+   "muestras": 9617,
+   "mediana_px": 1.8893939538562545,
+   "media_px": 3.461278233355535,
+   "cerca_2px": 0.5113860871373609,
+   "tinta_explicada": 0.9582483822356174
+  },
+  "residuos_por_marca": {
+   "panel_sup_izq": 2.85,
+   "panel_sup_der": 3.42,
+   "panel_inf_izq": 2.4,
+   "panel_inf_der": 1.06,
+   "panel_inf_der_lejos": 1.1,
+   "panel_sup_der_lejos": 2.56,
+   "asiento_sup_izq": 1.88,
+   "asiento_inf_izq": 3.96,
+   "asiento_sup_der": 0.99,
+   "asiento_inf_der": 0.46,
+   "pata_ti_base_a": 4.45,
+   "pata_ti_base_b": 1.97,
+   "pata_ti_base_c": 3.39,
+   "pata_td_base_a": 0.6,
+   "pata_td_base_b": 2.21,
+   "pata_td_base_c": 1.62,
+   "pata_fi_base_a": 6.62,
+   "pata_fi_base_c": 1.43,
+   "pata_fd_base_a": 1.4,
+   "pata_fd_base_b": 1.7,
+   "pata_fd_base_c": 1.54,
+   "cruz_centro": 2.12,
+   "poste_d_a": 0.9,
+   "poste_d_b": 0.57,
+   "poste_d_c": 2.56,
+   "poste_i_a": 2.43,
+   "poste_i_b": 1.26,
+   "riel_arriba": 2.9,
+   "riel_abajo": 0.61,
+   "faldon_t_abajo": 0.21,
+   "pata_ti_a": 3.35,
+   "pata_ti_b": 1.0,
+   "pata_ti_c": 0.55,
+   "pata_td_a": 0.08,
+   "pata_td_b": 1.67,
+   "pata_td_c": 0.54,
+   "pata_fi_a": 5.98,
+   "pata_fi_c": 0.92,
+   "pata_fd_a": 1.37,
+   "pata_fd_c": 1.09,
+   "larguero_i_arriba": 1.09,
+   "larguero_i_abajo": 3.29,
+   "travesano_arriba": 4.96,
+   "travesano_abajo": 1.45,
+   "poste_i_c": 2.63,
+   "riel_arriba_lejos": 4.92,
+   "cruz_a_orilla_sup": 2.24,
+   "cruz_a_orilla_inf": 1.57,
+   "cruz_b_orilla_sup": 0.98,
+   "cruz_b_orilla_inf": 1.86
+  }
+ }
+}

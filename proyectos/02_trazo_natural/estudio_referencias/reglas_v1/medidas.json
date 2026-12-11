@@ -1,0 +1,630 @@
+{
+  "silla": {
+    "camara": {
+      "giro": 25,
+      "altura": 16,
+      "campo": 31.05413384879003,
+      "semilla": 2531
+    },
+    "guias_base": 51,
+    "omitidas": [
+      "respaldo/(6, 7)"
+    ],
+    "afinadas": [],
+    "redondeos": [
+      {
+        "centro_px": [
+          362.787906970183,
+          88.7053813425095
+        ],
+        "recorte_tangente_px": 9.754451023781154,
+        "aristas": [
+          "(5, 7)",
+          "(3, 7)"
+        ]
+      }
+    ],
+    "ancho_guia_px": 286.05428222232126,
+    "guias_propuesta": 51,
+    "relacion_nominal": 1.226,
+    "cuenta_tipos": {
+      "contorno": 32,
+      "interior": 19,
+      "detalle": 0
+    },
+    "pesos_propuesta": [
+      {
+        "pieza": "asiento",
+        "guia": "(2, 3)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(6, 7)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(4, 5)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(0, 4)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(3, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(3, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "asiento",
+        "guia": "(2, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(2, 3)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(3, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "(2, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "respaldo",
+        "guia": "remate_respaldo_1",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "poste_i",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "poste_i",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_i",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "poste_i",
+        "guia": "(4, 5)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_i",
+        "guia": "(0, 4)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_i",
+        "guia": "(2, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_d",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "poste_d",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_d",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "poste_d",
+        "guia": "(4, 5)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_d",
+        "guia": "(0, 4)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "poste_d",
+        "guia": "(2, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_frente_i",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_i",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_frente_i",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_i",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_i",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_d",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_d",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_frente_d",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_d",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_frente_d",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_i",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_i",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_atras_i",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_i",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_i",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_d",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_d",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_atras_d",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_d",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      },
+      {
+        "pieza": "pata_atras_d",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 1.9616
+      }
+    ],
+    "comparaciones_visibilidad": 14189,
+    "desacuerdos_visibilidad": 0,
+    "pixeles_distintos": 13134,
+    "sha256_guion": "4b811c96d96c31330dc908d18ce53f5185beca2364364d70292f6149e1721689"
+  },
+  "mesa": {
+    "camara": {
+      "giro": 24,
+      "altura": 23,
+      "campo": 31.054133848790038,
+      "semilla": 3105
+    },
+    "guias_base": 29,
+    "omitidas": [],
+    "afinadas": [],
+    "redondeos": [],
+    "ancho_guia_px": 361.4483730779029,
+    "guias_propuesta": 29,
+    "relacion_nominal": 1.3333333333333333,
+    "cuenta_tipos": {
+      "contorno": 22,
+      "interior": 7,
+      "detalle": 0
+    },
+    "pesos_propuesta": [
+      {
+        "pieza": "tablero",
+        "guia": "(2, 3)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(6, 7)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(3, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "tablero",
+        "guia": "(2, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_1",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_1",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_1",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_1",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_1",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_2",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_2",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_2",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_2",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_2",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_3",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_3",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_3",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_3",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_3",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_4",
+        "guia": "(0, 2)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_4",
+        "guia": "(4, 6)",
+        "tipo": "interior",
+        "grosor_nominal_px": 1.6
+      },
+      {
+        "pieza": "pata_4",
+        "guia": "(5, 7)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_4",
+        "guia": "(4, 5)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      },
+      {
+        "pieza": "pata_4",
+        "guia": "(0, 4)",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.1333333333333333
+      }
+    ],
+    "comparaciones_visibilidad": 9806,
+    "desacuerdos_visibilidad": 0,
+    "pixeles_distintos": 13948,
+    "sha256_guion": "bdeb07468a679bc96907d84b72422a9a3ff1190506fe531e57ce00491a211d6e"
+  },
+  "taza": {
+    "camara": {
+      "giro": 24,
+      "altura": 24,
+      "campo": 31.054133848790038,
+      "semilla": 2222
+    },
+    "guias_base": 9,
+    "omitidas": [],
+    "afinadas": [
+      "taza_cuerpo/borde_interior"
+    ],
+    "redondeos": [],
+    "ancho_guia_px": 338.3939680653632,
+    "guias_propuesta": 9,
+    "relacion_nominal": null,
+    "cuenta_tipos": {
+      "contorno": 7,
+      "interior": 1,
+      "detalle": 1
+    },
+    "pesos_propuesta": [
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "base",
+        "tipo": "contorno",
+        "grosor_nominal_px": 3.1
+      },
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "borde_exterior",
+        "tipo": "interior",
+        "grosor_nominal_px": 3.1
+      },
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "borde_interior",
+        "tipo": "detalle",
+        "grosor_nominal_px": 1.152
+      },
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "lado_1",
+        "tipo": "contorno",
+        "grosor_nominal_px": 3.1
+      },
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "lado_1",
+        "tipo": "contorno",
+        "grosor_nominal_px": 3.1
+      },
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "lado_1",
+        "tipo": "contorno",
+        "grosor_nominal_px": 3.1
+      },
+      {
+        "pieza": "taza_cuerpo",
+        "guia": "lado_2",
+        "tipo": "contorno",
+        "grosor_nominal_px": 3.1
+      },
+      {
+        "pieza": "taza_asa",
+        "guia": "asa_1_1",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.767707883581121
+      },
+      {
+        "pieza": "taza_asa",
+        "guia": "asa_2_1",
+        "tipo": "contorno",
+        "grosor_nominal_px": 2.767707883581121
+      }
+    ],
+    "comparaciones_visibilidad": 8521,
+    "desacuerdos_visibilidad": 0,
+    "pixeles_distintos": 2687,
+    "sha256_guion": "ef2126082463c26e0b2a777f7b542e1092832884440ec6f0e289571ce2afc750"
+  }
+}

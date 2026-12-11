@@ -1,0 +1,254 @@
+{
+  "pasos": 216,
+  "dt_s": 0.011111111111111112,
+  "nodos": 1300,
+  "flexion": 0.4,
+  "margen_nodos_mm": 2.6,
+  "cambio_maximo_ultimo_paso_mm": 0.00035966573050349727,
+  "correccion_maxima_de_pose_mm": 1.9131361113936305,
+  "suavizado_del_desplazamiento_en_celdas": 0,
+  "fraccion_de_guia_horizontal": 0,
+  "cruces_propios": {
+    "pares_candidatos": 15268,
+    "pares_con_cruce": 0,
+    "indices": []
+  },
+  "estiramiento_p95_pct": 7.381568601886757,
+  "estiramiento_maximo_pct": 35.355668700328025,
+  "parametros": {
+    "titulo": "Felpa de toalla",
+    "flexion": 0.4,
+    "traccion": 0.92,
+    "onda": 2.3,
+    "amplitud": 31,
+    "orilla": 0.71,
+    "pliegues": [
+      [
+        0.2,
+        0.18,
+        0.61
+      ],
+      [
+        0.48,
+        0.1,
+        0.67
+      ],
+      [
+        0.79,
+        0.22,
+        0.63
+      ]
+    ]
+  },
+  "triangulos": 2448,
+  "contactos": {
+    "cubierta": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 230.7526647376461
+    },
+    "taza": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 306.18328195148604
+    },
+    "base_grifo": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 501.18044813465144
+    },
+    "cano": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 525.6104481346514
+    },
+    "rejilla": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 557.5933201547648
+    },
+    "barra_0": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 570.5100155229132
+    },
+    "barra_1": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 565.2579692810313
+    },
+    "barra_2": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 565.907847367802
+    },
+    "costado_izq": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 255.7101720275145
+    },
+    "costado_der": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 811.9050400072355
+    },
+    "trasera": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 273.34627894154426
+    },
+    "travesano": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 463.62862839794343
+    },
+    "travesano_bajo": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 880.9035390109107
+    },
+    "pie_mueble": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 835.239597086433
+    },
+    "puerta_izq": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 494.2828814147081
+    },
+    "puerta_der": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 680.5147221477281
+    },
+    "tirador_izq": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 647.1979104366742
+    },
+    "tirador_der": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 713.8750702593799
+    },
+    "marco_espejo": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 303.18356948745077
+    },
+    "espejo": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 313.18044813465144
+    },
+    "vaso": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 728.1804481346514
+    },
+    "tubo": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 267.9054412307884
+    },
+    "tapa": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 279.1158229274188
+    },
+    "cepillo": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 305.455145046604
+    },
+    "toallero_barra": {
+      "triangulos_interiores": 0,
+      "candidatos": 175,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.2000000000295756
+    },
+    "toallero_soporte_-1": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 44.698645267009965
+    },
+    "toallero_soporte_1": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 38.983558541338425
+    },
+    "pared_fisica": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 17.375745624678387
+    }
+  },
+  "gravedad_efectiva_mm_s2": 2000.0,
+  "fraccion_de_guia_en_profundidad": 0.056,
+  "caida_mm": 370.10921205459283,
+  "amplitud_borde_frontal_mm": 40.879573322961335,
+  "desplazamiento_maximo_mm": 84.87643080375872,
+  "separacion_hilera_superior_mm": 3.973628904244322,
+  "comparaciones": 100043,
+  "desacuerdos": 0,
+  "guias_de_tela": [
+    "borde_tela",
+    "borde_tela",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "junta_dobladillo",
+    "junta_dobladillo",
+    "pliegue_0",
+    "pliegue_1",
+    "pliegue_2",
+    "banda",
+    "bucle_0",
+    "bucle_1",
+    "bucle_2",
+    "bucle_3",
+    "bucle_4",
+    "bucle_5",
+    "bucle_6",
+    "bucle_7",
+    "bucle_8",
+    "bucle_9",
+    "bucle_10",
+    "bucle_11",
+    "bucle_12",
+    "bucle_13",
+    "bucle_14",
+    "bucle_15",
+    "bucle_16",
+    "bucle_17",
+    "bucle_18",
+    "bucle_19",
+    "bucle_20",
+    "bucle_21",
+    "bucle_22"
+  ],
+  "tamaño_imagen": [
+    1920,
+    1080
+  ],
+  "camara": {
+    "unidad": "mm",
+    "cuadro": [
+      1920,
+      1080
+    ],
+    "mira": [
+      0,
+      -43,
+      32
+    ],
+    "ojo_inicio": [
+      374.19556241818,
+      893.8301836125004,
+      -1919.0325937363634
+    ],
+    "ojo_fin": [
+      260,
+      920,
+      -1900
+    ],
+    "campo_horizontal_grados": 84.59298965179565,
+    "dibujos_por_segundo": 12,
+    "dibujos": 32,
+    "piso_y": -850,
+    "pared_z": 267.5,
+    "vaso_xz": [
+      241,
+      124
+    ],
+    "pasta_xz": [
+      -246,
+      118
+    ],
+    "cepillo_xz": [
+      -265,
+      -53
+    ],
+    "cepillo_giro": -91,
+    "semilla": 3112
+  }
+}

@@ -1,0 +1,2389 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "156",
+    "pares_identicos": 78,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "escena": {
+    "instantes": 309,
+    "poses_auditadas": 23,
+    "deriva_anclas_mm": 0.0,
+    "desplazamiento_maximo_mm": 110.68201583222923,
+    "cruces_propios": 0,
+    "cruces_con_solidos": 0,
+    "contacto": {
+      "apoyo_plato_mm": 530.225,
+      "apoyo_cera_mm": 540.2249999999999,
+      "error_cera_plato_mm": 1.1368683772161603e-13,
+      "holgura_radial_fondo_mm": 13.699999999999996,
+      "punta_mecha_mm": [
+        344.8,
+        631.225,
+        1469.3
+      ],
+      "margen_al_canto_buro_mm": 25.025000000000034,
+      "error_plato_buro_mm": 0.0
+    },
+    "inicio_soplo_s": 1.45,
+    "apagado_s": 2.83,
+    "inicio_humo_s": 2.96,
+    "sentido_x_soplo": 1,
+    "cera_sha256": "d1d4dceb4a12829bc94535cdab728080469b9834b9f711b6f6d735bd573102e5",
+    "cuadros": [
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 28.072820699450567
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 1.7764244476704887,
+        "alto_mm": 30.66781341605852
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 2.388979098604236,
+        "alto_mm": 27.751311203625058
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 1.4363331458494955,
+        "alto_mm": 27.673976014154874
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -0.4573631109011638,
+        "alto_mm": 24.923763669838216
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -2.0514062573732157,
+        "alto_mm": 22.661768430714325
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -2.301418259191532,
+        "alto_mm": 28.65484074418852
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -1.0435973751001832,
+        "alto_mm": 31.035209082841515
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 0.8979629533709259,
+        "alto_mm": 27.30030281363277
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 2.251199944259373,
+        "alto_mm": 26.88918747339023
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 2.1295058594272667,
+        "alto_mm": 24.847757483824648
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 0.6126116831916425,
+        "alto_mm": 23.16610505027262
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -1.3056506661344873,
+        "alto_mm": 29.20037164696849
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -2.368482671999698,
+        "alto_mm": 31.2540292961458
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -1.8795428309678133,
+        "alto_mm": 26.75463823018452
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -0.15917255364288163,
+        "alto_mm": 26.14826103879484
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 1.6654836829849315,
+        "alto_mm": 24.91519407922414
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 2.398955795162108,
+        "alto_mm": 23.769444959843884
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 1.5606908163770803,
+        "alto_mm": 29.679176430187823
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -0.30010056684224484,
+        "alto_mm": 31.31856561312102
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -1.9642734075790682,
+        "alto_mm": 26.140110149078136
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": -2.3260573774040854,
+        "alto_mm": 25.485233886077378
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 0.061577033104533774,
+        "alto_mm": 25.459680655101238
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 4.857943542861424,
+        "alto_mm": 25.5398412570095
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 10.32199147680098,
+        "alto_mm": 32.23222877986697
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 15.033913578282794,
+        "alto_mm": 34.652985542952486
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 18.514429636618868,
+        "alto_mm": 30.219227471203677
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 21.227859825875502,
+        "alto_mm": 30.88661876758409
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 23.96697417862703,
+        "alto_mm": 32.49308748754091
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 27.0226497555498,
+        "alto_mm": 32.89136929368917
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 29.682355799765343,
+        "alto_mm": 38.3317809372065
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 32.33125256283152,
+        "alto_mm": 36.78617181532337
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 37.67217927568644,
+        "alto_mm": 20.307083854923697
+      },
+      {
+        "etapa": "llama",
+        "desvio_x_mm": 42.256100550120415,
+        "alto_mm": 7.634496313666083
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 61.55077932075358,
+        "alto_mm": 44.082429422779484
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 53.82480900513089,
+        "alto_mm": 50.618259658603534
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 46.80991425653669,
+        "alto_mm": 57.0432839779464
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 41.9685419971583,
+        "alto_mm": 63.359580222098735
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 40.40681049041565,
+        "alto_mm": 69.5722394718721
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 42.67506702283519,
+        "alto_mm": 75.6892249557433
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 48.66334716804643,
+        "alto_mm": 81.72115136062847
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 57.610003742941096,
+        "alto_mm": 87.68099066136561
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 68.2224020261115,
+        "alto_mm": 93.58371262141172
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 78.8893814164287,
+        "alto_mm": 99.44586992775119
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 87.9494479774282,
+        "alto_mm": 105.28513945739468
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 93.96908105973787,
+        "alto_mm": 111.11983238859625
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 95.98375154978683,
+        "alto_mm": 116.96838673333974
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 93.66056682068991,
+        "alto_mm": 122.84885635481356
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 87.35479945232576,
+        "alto_mm": 128.77841063100772
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 78.05064276102775,
+        "alto_mm": 134.7728586305235
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 67.19627401051278,
+        "alto_mm": 140.8462109873682
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 56.46132110575157,
+        "alto_mm": 147.01029161673273
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 47.45804057773353,
+        "alto_mm": 153.27441003248177
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 41.47366540311642,
+        "alto_mm": 159.6451033475985
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 38.98019244551501,
+        "alto_mm": 165.87180906068568
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 40.208478562566235,
+        "alto_mm": 171.40788580989044
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 45.51265730234442,
+        "alto_mm": 173.15343789601695
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 53.82783960210261,
+        "alto_mm": 170.9945236138967
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 62.78129336128919,
+        "alto_mm": 168.38803973776473
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 69.46193333363831,
+        "alto_mm": 165.44538295972947
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 71.5648737526848,
+        "alto_mm": 162.28358838577125
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 68.38522794093909,
+        "alto_mm": 159.022507599871
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 61.14514021367396,
+        "alto_mm": 155.7832175811707
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 52.46303724034327,
+        "alto_mm": 152.68753239109984
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 45.23537286096007,
+        "alto_mm": 149.85847324535987
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 41.508503471875414,
+        "alto_mm": 147.4215447191307
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 41.875755337189226,
+        "alto_mm": 145.50663392555455
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 45.590704318829815,
+        "alto_mm": 144.25024429456664
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 51.19291704818262,
+        "alto_mm": 143.79749084474437
+      },
+      {
+        "etapa": "humo",
+        "desvio_x_mm": 57.198595996585624,
+        "alto_mm": 144.1447085837881
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      },
+      {
+        "etapa": "apagada",
+        "desvio_x_mm": 0.0,
+        "alto_mm": 0.0
+      }
+    ]
+  },
+  "efectos_visibles": {
+    "llama": 34,
+    "humo": 36
+  },
+  "comparaciones": 26033449,
+  "desacuerdos": 0,
+  "por_dibujo": [
+    {
+      "comparaciones": 333783,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333785,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333781,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333778,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333777,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333779,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333781,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333783,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333787,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333784,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333775,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333779,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333782,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333782,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333781,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333782,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333757,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333733,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333707,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333709,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333716,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333743,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333767,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333780,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333830,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333846,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333871,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 2
+      }
+    },
+    {
+      "comparaciones": 333969,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_llama": 1
+      }
+    },
+    {
+      "comparaciones": 333841,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333928,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333969,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 1
+      }
+    },
+    {
+      "comparaciones": 333975,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 1
+      }
+    },
+    {
+      "comparaciones": 333874,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 1
+      }
+    },
+    {
+      "comparaciones": 333867,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333840,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333814,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333777,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333752,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333723,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333784,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333686,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333691,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333762,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333691,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333694,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333688,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333697,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333702,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333711,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 2
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 4
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2,
+        "efecto_humo": 3
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    },
+    {
+      "comparaciones": 333712,
+      "desacuerdos": 0,
+      "guias": {
+        "cama_travesaño": 1,
+        "cama_cabecera": 1,
+        "cama_costado_1": 1,
+        "cama_colchon_blando": 5,
+        "cama_cobija": 5,
+        "cama_almohada_blanda_2": 10,
+        "buro_costado_-1": 1,
+        "buro_costado_1": 1,
+        "buro_cubierta": 7,
+        "buro_frente_cajon": 2,
+        "ropero_costado_0": 1,
+        "ropero_puerta_0": 2,
+        "celular_cuerpo": 3,
+        "cortina": 8,
+        "vela_plato": 11,
+        "vela_cera": 3,
+        "vela_mecha": 2,
+        "cuarto_juntas_y_ventana": 2
+      }
+    }
+  ],
+  "tira_dibujos": [
+    1,
+    17,
+    27,
+    33,
+    37,
+    44,
+    55,
+    74
+  ]
+}

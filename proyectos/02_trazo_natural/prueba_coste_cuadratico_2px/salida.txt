@@ -1,0 +1,23 @@
+Validación en CPU. Juez fijo (época 13). 814 trazos en 600 dibujos.
+piso_con_pausa: <1 px 0.00 %, 1 a <5 px 0.79 %, distancia 1.46 pp, frenado 0.101, variación de velocidad 0.042, forma 0.764 %, juez 68.20 %, AUC 0.768
+mezcla_25_pct: <1 px 4.65 %, 1 a <5 px 14.38 %, distancia 16.78 pp, frenado 0.123, variación de velocidad 0.042, forma 0.744 %, juez 54.34 %, AUC 0.549
+tope_5_fijo: <1 px 5.92 %, 1 a <5 px 2.67 %, distancia 6.35 pp, frenado 0.098, variación de velocidad 0.061, forma 0.743 %, juez 54.59 %, AUC 0.557
+tope_5_fijo_peso_subpixel_2: <1 px 0.95 %, 1 a <5 px 8.77 %, distancia 7.48 pp, frenado 0.111, variación de velocidad 0.063, forma 0.742 %, juez 55.11 %, AUC 0.560
+tope_10_fijo: <1 px 4.25 %, 1 a <5 px 1.45 %, distancia 5.00 pp, frenado 0.085, variación de velocidad 0.085, forma 0.743 %, juez 55.24 %, AUC 0.578
+intervalo_64_16: <1 px 0.28 %, 1 a <5 px 6.42 %, distancia 4.45 pp, frenado 0.108, variación de velocidad 0.060, forma 0.742 %, juez 54.72 %, AUC 0.563
+cuadratico_0.25: <1 px 0.28 %, 1 a <5 px 6.42 %, distancia 4.45 pp, frenado 0.108, variación de velocidad 0.060, forma 0.741 %, juez 54.59 %, AUC 0.564
+cuadratico_1: <1 px 0.28 %, 1 a <5 px 6.42 %, distancia 4.45 pp, frenado 0.100, variación de velocidad 0.060, forma 0.742 %, juez 54.98 %, AUC 0.565
+cuadratico_4: <1 px 0.28 %, 1 a <5 px 6.42 %, distancia 4.45 pp, frenado 0.100, variación de velocidad 0.062, forma 0.741 %, juez 55.11 %, AUC 0.567
+cuadratico_16: <1 px 0.28 %, 1 a <5 px 6.42 %, distancia 4.45 pp, frenado 0.098, variación de velocidad 0.067, forma 0.741 %, juez 55.11 %, AUC 0.566
+Variante visualizada: cuadratico_0.25. Examen formal NO EJECUTADO.
+Control 64/16 reproducido en 814 puntuaciones por trazo.
+personas: franjas [1, 32, 0, 25] (0.00 %, 0.11 %, 0.00 %, 0.09 %); hexágonos de 1 a <5 px 4.24 %.
+intervalo_64_16: franjas [1, 430, 19, 13] (0.00 %, 1.73 %, 0.08 %, 0.05 %); hexágonos de 1 a <5 px 9.80 %.
+cuadratico_0.25: franjas [1, 333, 23, 13] (0.00 %, 1.34 %, 0.09 %, 0.05 %); hexágonos de 1 a <5 px 9.80 %.
+cuadratico_1: franjas [1, 237, 51, 24] (0.00 %, 0.95 %, 0.21 %, 0.10 %); hexágonos de 1 a <5 px 9.80 %.
+cuadratico_4: franjas [7, 107, 110, 80] (0.03 %, 0.43 %, 0.44 %, 0.32 %); hexágonos de 1 a <5 px 9.80 %.
+cuadratico_16: franjas [7, 84, 181, 156] (0.03 %, 0.34 %, 0.73 %, 0.63 %); hexágonos de 1 a <5 px 9.80 %.
+cuadratico_0.25: mejora_franja_justo_sobre_1_px=True, conserva_o_mejora_ambas_franjas_de_2_px=False, mejora_frenado=True.
+cuadratico_1: mejora_franja_justo_sobre_1_px=True, conserva_o_mejora_ambas_franjas_de_2_px=False, mejora_frenado=True.
+cuadratico_4: mejora_franja_justo_sobre_1_px=True, conserva_o_mejora_ambas_franjas_de_2_px=False, mejora_frenado=True.
+cuadratico_16: mejora_franja_justo_sobre_1_px=True, conserva_o_mejora_ambas_franjas_de_2_px=False, mejora_frenado=True.

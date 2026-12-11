@@ -1,0 +1,96 @@
+{
+ "mano": "v8_c3",
+ "paso_mano": 88846,
+ "epoca_juez": 15,
+ "n_trazos_examen": 5667,
+ "n_trazos_personas": 2760,
+ "exactitud_juez_balanceada": 0.6813648838635378,
+ "acierta_personas": 0.6561594202898551,
+ "acierta_mano": 0.7065703474372205,
+ "intervalo_95_juez": [
+  0.6650925515361067,
+  0.6966973427749485
+ ],
+ "por_rasgo": {
+  "eye": {
+   "exactitud_balanceada": 0.6738,
+   "trazos": 969
+  },
+  "nose": {
+   "exactitud_balanceada": 0.6534,
+   "trazos": 357
+  },
+  "ear": {
+   "exactitud_balanceada": 0.6382,
+   "trazos": 419
+  },
+  "mouth": {
+   "exactitud_balanceada": 0.7071,
+   "trazos": 761
+  },
+  "face": {
+   "exactitud_balanceada": 0.6816,
+   "trazos": 1116
+  },
+  "leaf": {
+   "exactitud_balanceada": 0.7066,
+   "trazos": 988
+  },
+  "cup": {
+   "exactitud_balanceada": 0.6727,
+   "trazos": 627
+  },
+  "moon": {
+   "exactitud_balanceada": 0.686,
+   "trazos": 430
+  }
+ },
+ "naturalidad_persona": 96.9,
+ "naturalidad_por_rasgo_persona": {
+  "extremos_vs_centro": 96.8,
+  "cv_vel": 95.6,
+  "pos_pico": 98.7,
+  "ley_potencia_pendiente": 98.6,
+  "resid_isocronia": 95.2,
+  "picos_por_unidad": 97.4,
+  "temblor_rms": 97.2,
+  "vel_inicio_rel": 98.8,
+  "vel_final_rel": 96.9,
+  "gancho_inicio_grados": 97.1,
+  "gancho_final_grados": 95.6,
+  "pausa_ms": 95.4
+ },
+ "naturalidad_mano": 94.5,
+ "naturalidad_por_rasgo_mano": {
+  "extremos_vs_centro": 92.3,
+  "cv_vel": 94.1,
+  "pos_pico": 96.4,
+  "ley_potencia_pendiente": 94.6,
+  "resid_isocronia": 93.6,
+  "picos_por_unidad": 95.9,
+  "temblor_rms": 88.4,
+  "vel_inicio_rel": 93.5,
+  "vel_final_rel": 94.3,
+  "gancho_inicio_grados": 96.8,
+  "gancho_final_grados": 96.2,
+  "pausa_ms": 97.8
+ },
+ "forma_error_medio_pct": 1.53,
+ "forma_error_mediano_pct": 0.76,
+ "forma_trazos_error_mas_10pct": 38,
+ "forma_error_medio_pct_por_rasgo": {
+  "eye": 1.71,
+  "nose": 1.23,
+  "ear": 0.98,
+  "mouth": 1.24,
+  "face": 2.11,
+  "leaf": 1.38,
+  "cup": 1.19,
+  "moon": 1.64
+ },
+ "aprueba": {
+  "juez": false,
+  "naturalidad": true,
+  "forma": true
+ }
+}

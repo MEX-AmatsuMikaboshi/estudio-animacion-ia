@@ -1,0 +1,15 @@
+{
+  "nombre": "Botella",
+  "modo": "3d",
+  "semilla": 2547,
+  "camara": {"vuelta": 25, "altura": 0},
+  "piezas": [
+    {"nombre": "cuerpo", "figura": "cilindro", "tam": [1.24, 1.77], "en": [0, 0, 0]},
+    {"nombre": "hombros", "figura": "cono", "tam": [1.24, 0.45], "sobre": "cuerpo"},
+    {"nombre": "cuello", "figura": "cilindro", "tam": [0.42, 0.22], "sobre": "hombros"},
+    {"nombre": "tapa", "figura": "cilindro", "tam": [0.54, 0.26], "sobre": "cuello"}
+  ],
+  "diametro_superior": {"hombros": 0.42},
+  "aros_omitidos": {"cuerpo": ["superior"], "hombros": ["superior"]},
+  "etiqueta": {"pieza": "cuerpo", "giros": [-138, -42], "alturas": [0.55, 1.19]}
+}

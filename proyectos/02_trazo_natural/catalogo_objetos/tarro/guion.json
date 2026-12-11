@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "id": "tarro",
+  "nombre": "Tarro con tapa circular",
+  "constructor": "perfil_revolucion",
+  "unidad": "mm",
+  "mm_por_unidad": 80,
+  "semilla": 3104,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "tarro",
+        "figura": "revolución",
+        "perfil": [
+          [
+            0,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            56,
+            2
+          ],
+          [
+            59,
+            6
+          ],
+          [
+            60,
+            12
+          ],
+          [
+            60,
+            118
+          ],
+          [
+            59,
+            130
+          ],
+          [
+            56,
+            138
+          ],
+          [
+            52,
+            145
+          ],
+          [
+            52,
+            149
+          ],
+          [
+            57,
+            149
+          ],
+          [
+            58,
+            151
+          ],
+          [
+            58,
+            163
+          ],
+          [
+            55,
+            165
+          ],
+          [
+            0,
+            165
+          ]
+        ],
+        "anillos": {
+          "base": 1,
+          "cuello": 8,
+          "canto_abajo": 10,
+          "canto_arriba": 13
+        }
+      }
+    ]
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [
+      -20,
+      0,
+      55
+    ],
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

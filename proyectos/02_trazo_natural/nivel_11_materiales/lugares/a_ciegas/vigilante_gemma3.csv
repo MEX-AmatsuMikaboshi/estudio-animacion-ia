@@ -1,0 +1,8 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-12-03 02:12:57,0,43.0,25.3,1264.0,0.0,28.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I -B -X utf8 proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas.py leer --modelo gemma3:4b --capas-gpu 0
+2026-12-03 02:13:28,31,43.0,25.17,1264.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:13:40,43,43.0,25.29,1264.0,0.0,28.0,405.0,terminó solo (código 1)
+2026-12-03 02:13:40,44,43.0,25.3,1264.0,0.0,28.0,405.0,"fin (código 1, veces que pidió enfriar: 0)"
+2026-12-03 02:16:22,0,44.0,32.01,1263.0,0.0,27.0,1189.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I -B -X utf8 proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas.py leer --modelo gemma3:4b --capas-gpu 18
+2026-12-03 02:16:40,19,44.0,27.34,3485.0,0.0,27.0,949.0,terminó solo (código 1)
+2026-12-03 02:16:41,19,44.0,27.53,3485.0,0.0,27.0,949.0,"fin (código 1, veces que pidió enfriar: 0)"

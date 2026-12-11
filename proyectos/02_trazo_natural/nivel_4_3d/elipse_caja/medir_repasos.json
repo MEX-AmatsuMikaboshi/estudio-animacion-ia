@@ -1,0 +1,61 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/medir_repasos.py",
+ "_que": "fracción de trazos de contorno que repasan (>= 70 % de puntos a <= N px) un contorno anterior",
+ "personas": [
+  "Professional1",
+  "Professional2",
+  "Professional3",
+  "student1",
+  "student2",
+  "student3",
+  "student4",
+  "student5"
+ ],
+ "resultados": {
+  "2px": {
+   "trazos_contorno": 7974,
+   "repasos": 2676,
+   "fraccion": 0.3356,
+   "por_persona": {
+    "Professional1": 0.2236,
+    "Professional2": 0.2818,
+    "Professional3": 0.2372,
+    "student1": 0.4877,
+    "student2": 0.4432,
+    "student3": 0.4478,
+    "student4": 0.2807,
+    "student5": 0.1978
+   }
+  },
+  "3px": {
+   "trazos_contorno": 7974,
+   "repasos": 3649,
+   "fraccion": 0.4576,
+   "por_persona": {
+    "Professional1": 0.3306,
+    "Professional2": 0.3997,
+    "Professional3": 0.3455,
+    "student1": 0.6081,
+    "student2": 0.5646,
+    "student3": 0.6097,
+    "student4": 0.4278,
+    "student5": 0.2978
+   }
+  },
+  "5px": {
+   "trazos_contorno": 7974,
+   "repasos": 4673,
+   "fraccion": 0.586,
+   "por_persona": {
+    "Professional1": 0.4554,
+    "Professional2": 0.5298,
+    "Professional3": 0.4594,
+    "student1": 0.7489,
+    "student2": 0.6886,
+    "student3": 0.7482,
+    "student4": 0.545,
+    "student5": 0.42
+   }
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "id": "silla_barrotes",
+  "nombre": "Silla de comedor con tres barrotes",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "semilla": 3101,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "asiento",
+        "figura": "caja",
+        "tam": [
+          420,
+          32,
+          446
+        ],
+        "en": [
+          0,
+          418,
+          -38
+        ]
+      },
+      {
+        "nombre": "pata_frente_i",
+        "figura": "caja",
+        "tam": [
+          36,
+          422,
+          36
+        ],
+        "en": [
+          -178,
+          0,
+          -208
+        ]
+      },
+      {
+        "nombre": "poste_trasero_i",
+        "figura": "caja",
+        "tam": [
+          40,
+          900,
+          43
+        ],
+        "en": [
+          -174,
+          0,
+          203.5
+        ]
+      },
+      {
+        "nombre": "larguero_i",
+        "figura": "caja",
+        "tam": [
+          31,
+          32,
+          397
+        ],
+        "en": [
+          -176,
+          388,
+          0
+        ]
+      },
+      {
+        "nombre": "pata_frente_d",
+        "figura": "caja",
+        "tam": [
+          36,
+          422,
+          36
+        ],
+        "en": [
+          178,
+          0,
+          -208
+        ]
+      },
+      {
+        "nombre": "poste_trasero_d",
+        "figura": "caja",
+        "tam": [
+          40,
+          900,
+          43
+        ],
+        "en": [
+          174,
+          0,
+          203.5
+        ]
+      },
+      {
+        "nombre": "larguero_d",
+        "figura": "caja",
+        "tam": [
+          31,
+          32,
+          397
+        ],
+        "en": [
+          176,
+          388,
+          0
+        ]
+      },
+      {
+        "nombre": "riel_inferior",
+        "figura": "caja",
+        "tam": [
+          315,
+          38,
+          30
+        ],
+        "en": [
+          0,
+          498,
+          205
+        ]
+      },
+      {
+        "nombre": "travesano_superior",
+        "figura": "caja",
+        "tam": [
+          374,
+          54,
+          40
+        ],
+        "en": [
+          0,
+          842,
+          204
+        ]
+      },
+      {
+        "nombre": "barrote_1",
+        "figura": "caja",
+        "tam": [
+          31,
+          320,
+          24
+        ],
+        "en": [
+          -97,
+          530,
+          205
+        ]
+      },
+      {
+        "nombre": "barrote_2",
+        "figura": "caja",
+        "tam": [
+          31,
+          320,
+          24
+        ],
+        "en": [
+          0,
+          530,
+          205
+        ]
+      },
+      {
+        "nombre": "barrote_3",
+        "figura": "caja",
+        "tam": [
+          31,
+          320,
+          24
+        ],
+        "en": [
+          97,
+          530,
+          205
+        ]
+      }
+    ]
+  },
+  "camara": {
+    "giro_inicial": 22,
+    "alturas_hoja": [
+      -17,
+      7,
+      54
+    ],
+    "dibujos_por_segundo": 12
+  },
+  "mm_por_unidad": 280
+}

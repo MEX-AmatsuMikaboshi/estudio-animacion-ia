@@ -1,0 +1,62 @@
+{
+  "hoja_01.png": {
+    "carriles": {
+      "Izquierda": "media",
+      "Centro": "pesada",
+      "Derecha": "ligera"
+    },
+    "correcta": [
+      "Centro",
+      "Izquierda",
+      "Derecha"
+    ]
+  },
+  "hoja_02.png": {
+    "carriles": {
+      "Izquierda": "ligera",
+      "Centro": "pesada",
+      "Derecha": "media"
+    },
+    "correcta": [
+      "Centro",
+      "Derecha",
+      "Izquierda"
+    ]
+  },
+  "hoja_03.png": {
+    "carriles": {
+      "Izquierda": "media",
+      "Centro": "ligera",
+      "Derecha": "pesada"
+    },
+    "correcta": [
+      "Derecha",
+      "Izquierda",
+      "Centro"
+    ]
+  },
+  "hoja_04.png": {
+    "carriles": {
+      "Izquierda": "pesada",
+      "Centro": "media",
+      "Derecha": "ligera"
+    },
+    "correcta": [
+      "Izquierda",
+      "Centro",
+      "Derecha"
+    ]
+  },
+  "hoja_05.png": {
+    "carriles": {
+      "Izquierda": "pesada",
+      "Centro": "ligera",
+      "Derecha": "media"
+    },
+    "correcta": [
+      "Izquierda",
+      "Derecha",
+      "Centro"
+    ]
+  }
+}

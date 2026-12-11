@@ -1,0 +1,29 @@
+{
+ "_como": "python -I ../../nivel_2_figuras/cpu.py diagnostico_v15_tiempo.py --mano mano_v15_c2.pt",
+ "_fecha": "2026-11-28 18:32",
+ "mano": "mano_v15_c2.pt",
+ "trazos": 800,
+ "pasos": 44668,
+ "real": {
+  "percentiles_ms": [
+   4.0,
+   4.0,
+   5.0,
+   6.0,
+   8.0
+  ],
+  "frac_1ms": 0.04372257544550909,
+  "media_ms": 5.64726448059082
+ },
+ "sorteado_con_puntos_verdaderos": {
+  "percentiles_ms": [
+   4.0,
+   4.0,
+   5.0,
+   6.0,
+   8.0
+  ],
+  "frac_1ms": 0.046722485895943404,
+  "media_ms": 5.917412913047372
+ }
+}

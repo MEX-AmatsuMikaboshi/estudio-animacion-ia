@@ -1,0 +1,108 @@
+{
+ "bocetos_consultados": 112,
+ "etiquetas_contorno": {
+  "0": 1446,
+  "24": 61
+ },
+ "apoyos": {
+  "circulos": 6,
+  "circulos_dibujos": 5,
+  "elipses": 55,
+  "elipses_dibujos": 29,
+  "elipses_075": 13,
+  "elipses_075_dibujos": 8
+ },
+ "referencia": {
+  "0.55": {
+   "0.03": {
+    "dibujos": 4,
+    "personas": [
+     "Professional1",
+     "student1",
+     "student2",
+     "student4"
+    ],
+    "trazos": 8,
+    "largo_mediana_por_dibujo": 0.1932943695436022,
+    "largo_p25_p50_p75_por_trazo": [
+     0.15754857570262387,
+     0.17248435913377722,
+     0.2207008868507
+    ],
+    "repasos_por_trazo": 0.375,
+    "puntos_mediana": 33.0
+   },
+   "0.05": {
+    "dibujos": 8,
+    "personas": [
+     "Professional1",
+     "Professional2",
+     "Professional3",
+     "student1",
+     "student2",
+     "student4"
+    ],
+    "trazos": 13,
+    "largo_mediana_por_dibujo": 0.1932943695436022,
+    "largo_p25_p50_p75_por_trazo": [
+     0.15341212964531964,
+     0.176482427128581,
+     0.2914759346238059
+    ],
+    "repasos_por_trazo": 0.23076923076923078,
+    "puntos_mediana": 37.0
+   },
+   "0.07": {
+    "dibujos": 9,
+    "personas": [
+     "Professional1",
+     "Professional2",
+     "Professional3",
+     "student1",
+     "student2",
+     "student4"
+    ],
+    "trazos": 18,
+    "largo_mediana_por_dibujo": 0.28512233040307294,
+    "largo_p25_p50_p75_por_trazo": [
+     0.1613171160760373,
+     0.2309146023914001,
+     0.399518460907314
+    ],
+    "repasos_por_trazo": 0.16666666666666666,
+    "puntos_mediana": 33.0
+   }
+  },
+  "0.75": {
+   "0.05": {
+    "dibujos": 1,
+    "personas": [
+     "student1"
+    ],
+    "trazos": 2,
+    "largo_mediana_por_dibujo": 0.22288189799018843,
+    "largo_p25_p50_p75_por_trazo": [
+     0.2207008868507,
+     0.22288189799018843,
+     0.22506290912967686
+    ],
+    "repasos_por_trazo": 0.5,
+    "puntos_mediana": 27.5
+   }
+  }
+ },
+ "intento2": {
+  "dibujos": 30,
+  "personas": [],
+  "trazos": 1398,
+  "largo_mediana_por_dibujo": 0.1323267438086274,
+  "largo_p25_p50_p75_por_trazo": [
+   0.06955822445045276,
+   0.11142952273855752,
+   0.16363203778060392
+  ],
+  "repasos_por_trazo": 0.4678111587982833,
+  "puntos_mediana": 14.0
+ },
+ "pasa_a_desarrollo": false
+}

@@ -1,0 +1,2908 @@
+{
+  "semilla": 1818,
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "vistas": {
+    "casita": [
+      {
+        "sector": 1,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 9.6548,
+          "altura": 41.3213,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 144.74285956636226,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4546504042812526,
+            "cobertura_p95_pct": 0.48918252892234865
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.42970414548834523,
+            "cobertura_p95_pct": 0.7102023541512071
+          }
+        },
+        "forma_media_pct": 0.4546504042812526,
+        "cobertura_p95_pct": 0.7102023541512071,
+        "trazos": 81,
+        "por_la_mano": 80,
+        "fuera_de_guia_por_vuelta": [
+          4,
+          2,
+          2,
+          1
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 66.6,
+        "trazos_ocultos": 12,
+        "max_presion_oculta_relativa": 0.49413974766801383,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 170,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 400,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 280,
+              "tapados": 170,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 120,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 2,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 70.6219,
+          "altura": 30.7765,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 143.90508106217186,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.35897970475330887,
+            "cobertura_p95_pct": 0.4928763128766874
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.5022048268316015,
+            "cobertura_p95_pct": 0.8439058020948949
+          }
+        },
+        "forma_media_pct": 0.5022048268316015,
+        "cobertura_p95_pct": 0.8439058020948949,
+        "trazos": 76,
+        "por_la_mano": 75,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          2,
+          1,
+          1
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 66.2,
+        "trazos_ocultos": 13,
+        "max_presion_oculta_relativa": 0.4770263914153566,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 178,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 400,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 178,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 3,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 120.2988,
+          "altura": 32.0714,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 144.02489015255236,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4448591190221046,
+            "cobertura_p95_pct": 0.6367707858200727
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.3677952123299574,
+            "cobertura_p95_pct": 0.7986694095667468
+          }
+        },
+        "forma_media_pct": 0.4448591190221046,
+        "cobertura_p95_pct": 0.7986694095667468,
+        "trazos": 77,
+        "por_la_mano": 77,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 66.3,
+        "trazos_ocultos": 13,
+        "max_presion_oculta_relativa": 0.49117506495765906,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 176,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 400,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 176,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 4,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 153.4006,
+          "altura": 36.3455,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 154.17855552701656,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.42828848470609177,
+            "cobertura_p95_pct": 0.561892152445769
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.46274879297427507,
+            "cobertura_p95_pct": 0.8550099531203452
+          }
+        },
+        "forma_media_pct": 0.46274879297427507,
+        "cobertura_p95_pct": 0.8550099531203452,
+        "trazos": 85,
+        "por_la_mano": 83,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 70.9,
+        "trazos_ocultos": 11,
+        "max_presion_oculta_relativa": 0.4652031527357486,
+        "tapado": {
+          "puntos": 640,
+          "tapados": 180,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 480,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 180,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 5,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 217.856,
+          "altura": 42.9932,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 153.6606710968381,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.5055574077934811,
+            "cobertura_p95_pct": 0.7496744517773268
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.3648717698697492,
+            "cobertura_p95_pct": 0.7505110727194046
+          }
+        },
+        "forma_media_pct": 0.5055574077934811,
+        "cobertura_p95_pct": 0.7505110727194046,
+        "trazos": 89,
+        "por_la_mano": 87,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          1,
+          1,
+          0
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 70.7,
+        "trazos_ocultos": 11,
+        "max_presion_oculta_relativa": 0.4948942785175025,
+        "tapado": {
+          "puntos": 640,
+          "tapados": 182,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 480,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 182,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 6,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 245.7337,
+          "altura": 41.3288,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 140.09239748347514,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.41838459396111416,
+            "cobertura_p95_pct": 0.6758084170400319
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.45454415619945787,
+            "cobertura_p95_pct": 0.7245814600689132
+          }
+        },
+        "forma_media_pct": 0.45454415619945787,
+        "cobertura_p95_pct": 0.7245814600689132,
+        "trazos": 96,
+        "por_la_mano": 94,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          1,
+          0
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 64.4,
+        "trazos_ocultos": 11,
+        "max_presion_oculta_relativa": 0.4718289418621394,
+        "tapado": {
+          "puntos": 640,
+          "tapados": 184,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 480,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 184,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 7,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 293.7511,
+          "altura": 44.1093,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 142.0672847540112,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.3389337035223691,
+            "cobertura_p95_pct": 0.6077295141153808
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.5150091709190513,
+            "cobertura_p95_pct": 0.6368195737233913
+          }
+        },
+        "forma_media_pct": 0.5150091709190513,
+        "cobertura_p95_pct": 0.6368195737233913,
+        "trazos": 113,
+        "por_la_mano": 113,
+        "fuera_de_guia_por_vuelta": [
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 65.4,
+        "trazos_ocultos": 10,
+        "max_presion_oculta_relativa": 0.513277361450404,
+        "tapado": {
+          "puntos": 680,
+          "tapados": 186,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 520,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 186,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 320,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 320,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 8,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 324.4965,
+          "altura": 40.5185,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 154.20863638310823,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4282121723286377,
+            "cobertura_p95_pct": 0.5681025329156455
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.5262262417434252,
+            "cobertura_p95_pct": 0.6086402671544365
+          }
+        },
+        "forma_media_pct": 0.5262262417434252,
+        "cobertura_p95_pct": 0.6086402671544365,
+        "trazos": 100,
+        "por_la_mano": 98,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 70.9,
+        "trazos_ocultos": 11,
+        "max_presion_oculta_relativa": 0.48152194983122715,
+        "tapado": {
+          "puntos": 640,
+          "tapados": 180,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 480,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 180,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 1,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 36.8845,
+          "altura": -3.4968,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 152.0552119586012,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.48105127712875484,
+            "cobertura_p95_pct": 0.43836097499029647
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.3608857853188259,
+            "cobertura_p95_pct": 0.3523113838199844
+          }
+        },
+        "forma_media_pct": 0.48105127712875484,
+        "cobertura_p95_pct": 0.43836097499029647,
+        "trazos": 106,
+        "por_la_mano": 106,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 69.9,
+        "trazos_ocultos": 8,
+        "max_presion_oculta_relativa": 0.5035472238305757,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 70,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 560,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 70,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 2,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 71.6877,
+          "altura": -1.3428,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 125.28494466799775,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4849457052745612,
+            "cobertura_p95_pct": 0.5807473169597799
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.42055200511866253,
+            "cobertura_p95_pct": 0.5383966964688642
+          }
+        },
+        "forma_media_pct": 0.4849457052745612,
+        "cobertura_p95_pct": 0.5807473169597799,
+        "trazos": 98,
+        "por_la_mano": 97,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 57.6,
+        "trazos_ocultos": 8,
+        "max_presion_oculta_relativa": 0.4937746049002435,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 68,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 560,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 68,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 3,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 99.4304,
+          "altura": 3.941,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 131.2658271090438,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4578069699640338,
+            "cobertura_p95_pct": 0.596818256788423
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.6940043393722137,
+            "cobertura_p95_pct": 0.5875307617080041
+          }
+        },
+        "forma_media_pct": 0.6940043393722137,
+        "cobertura_p95_pct": 0.596818256788423,
+        "trazos": 79,
+        "por_la_mano": 78,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 60.4,
+        "trazos_ocultos": 11,
+        "max_presion_oculta_relativa": 0.49117506495765906,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 166,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 400,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 166,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 4,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 161.0221,
+          "altura": 2.1669,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 150.11486759869584,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4769533187023986,
+            "cobertura_p95_pct": 0.5954534050580697
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.48310359622844284,
+            "cobertura_p95_pct": 0.9474322309924689
+          }
+        },
+        "forma_media_pct": 0.48310359622844284,
+        "cobertura_p95_pct": 0.9474322309924689,
+        "trazos": 79,
+        "por_la_mano": 79,
+        "fuera_de_guia_por_vuelta": [
+          7,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 69.1,
+        "trazos_ocultos": 10,
+        "max_presion_oculta_relativa": 0.5082610993637929,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 163,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 400,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 163,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 5,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 210.2756,
+          "altura": -2.5162,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 152.906898159195,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.6242500669731033,
+            "cobertura_p95_pct": 0.5061790116066934
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.39207729596763874,
+            "cobertura_p95_pct": 0.49304273741562843
+          }
+        },
+        "forma_media_pct": 0.6242500669731033,
+        "cobertura_p95_pct": 0.5061790116066934,
+        "trazos": 95,
+        "por_la_mano": 94,
+        "fuera_de_guia_por_vuelta": [
+          4,
+          1,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 70.3,
+        "trazos_ocultos": 8,
+        "max_presion_oculta_relativa": 0.49221627704600746,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 69,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 560,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 69,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 6,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 255.5224,
+          "altura": 0.0846,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 127.05335205438621,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.5377922790134911,
+            "cobertura_p95_pct": 0.4765700009124506
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.5866395717712468,
+            "cobertura_p95_pct": 0.4989962252401945
+          }
+        },
+        "forma_media_pct": 0.5866395717712468,
+        "cobertura_p95_pct": 0.4989962252401945,
+        "trazos": 101,
+        "por_la_mano": 100,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 58.4,
+        "trazos_ocultos": 8,
+        "max_presion_oculta_relativa": 0.48324655171685893,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 67,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 560,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 67,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 7,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 305.3432,
+          "altura": 3.6288,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 140.8592788812649,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4472715200431964,
+            "cobertura_p95_pct": 0.4505662878388525
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.33842483761801173,
+            "cobertura_p95_pct": 0.6489947185466799
+          }
+        },
+        "forma_media_pct": 0.4472715200431964,
+        "cobertura_p95_pct": 0.6489947185466799,
+        "trazos": 82,
+        "por_la_mano": 81,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 64.8,
+        "trazos_ocultos": 10,
+        "max_presion_oculta_relativa": 0.49117506495765906,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 163,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 400,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 163,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 8,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 342.3088,
+          "altura": -0.4887,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 149.30655973481848,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.7017700420345044,
+            "cobertura_p95_pct": 0.5462400284440722
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.40482553097645874,
+            "cobertura_p95_pct": 0.47758333556958854
+          }
+        },
+        "forma_media_pct": 0.7017700420345044,
+        "cobertura_p95_pct": 0.5462400284440722,
+        "trazos": 110,
+        "por_la_mano": 109,
+        "fuera_de_guia_por_vuelta": [
+          6,
+          1,
+          1,
+          1
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 68.7,
+        "trazos_ocultos": 8,
+        "max_presion_oculta_relativa": 0.5045729336797328,
+        "tapado": {
+          "puntos": 560,
+          "tapados": 67,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 560,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 280,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 280,
+              "tapados": 67,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 280,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 1,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 32.9849,
+          "altura": -22.3002,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 151.94572449874505,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.5086603461281612,
+            "cobertura_p95_pct": 0.5999217422522399
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.37298758755892497,
+            "cobertura_p95_pct": 0.5959928391703545
+          }
+        },
+        "forma_media_pct": 0.5086603461281612,
+        "cobertura_p95_pct": 0.5999217422522399,
+        "trazos": 107,
+        "por_la_mano": 107,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 69.9,
+        "trazos_ocultos": 7,
+        "max_presion_oculta_relativa": 0.509962580830673,
+        "tapado": {
+          "puntos": 600,
+          "tapados": 70,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 600,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 240,
+              "tapados": 70,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 240,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 2,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 74.7706,
+          "altura": -36.1085,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 138.63685595400952,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.42684403182211395,
+            "cobertura_p95_pct": 0.5459264637685503
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.4829008154162064,
+            "cobertura_p95_pct": 0.7758306985972477
+          }
+        },
+        "forma_media_pct": 0.4829008154162064,
+        "cobertura_p95_pct": 0.7758306985972477,
+        "trazos": 104,
+        "por_la_mano": 102,
+        "fuera_de_guia_por_vuelta": [
+          4,
+          2,
+          1,
+          1
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 63.8,
+        "trazos_ocultos": 9,
+        "max_presion_oculta_relativa": 0.5068001104797141,
+        "tapado": {
+          "puntos": 520,
+          "tapados": 68,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 520,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 160,
+              "tapados": 68,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 160,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 3,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 108.0627,
+          "altura": -34.1766,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 136.44392303111374,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.4248668115331225,
+            "cobertura_p95_pct": 0.5673858277041156
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.3352394947982023,
+            "cobertura_p95_pct": 0.7739567524898727
+          }
+        },
+        "forma_media_pct": 0.4248668115331225,
+        "cobertura_p95_pct": 0.7739567524898727,
+        "trazos": 91,
+        "por_la_mano": 90,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          2,
+          1,
+          1
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 62.8,
+        "trazos_ocultos": 9,
+        "max_presion_oculta_relativa": 0.4795782677065131,
+        "tapado": {
+          "puntos": 520,
+          "tapados": 68,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 520,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 160,
+              "tapados": 68,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 160,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 4,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 153.4068,
+          "altura": -33.4104,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 151.2380290871379,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.5167895400622238,
+            "cobertura_p95_pct": 0.6228403891371853
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.42768449386877094,
+            "cobertura_p95_pct": 0.4987924696867004
+          }
+        },
+        "forma_media_pct": 0.5167895400622238,
+        "cobertura_p95_pct": 0.6228403891371853,
+        "trazos": 112,
+        "por_la_mano": 111,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          1,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 69.6,
+        "trazos_ocultos": 7,
+        "max_presion_oculta_relativa": 0.4974973112977028,
+        "tapado": {
+          "puntos": 600,
+          "tapados": 69,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 600,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 240,
+              "tapados": 69,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 240,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 5,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 214.376,
+          "altura": -37.8193,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 151.1727153694623,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.6197858915292224,
+            "cobertura_p95_pct": 1.1224513426053422
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.44084732058387577,
+            "cobertura_p95_pct": 0.5136948338797235
+          }
+        },
+        "forma_media_pct": 0.6197858915292224,
+        "cobertura_p95_pct": 1.1224513426053422,
+        "trazos": 116,
+        "por_la_mano": 116,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 69.5,
+        "trazos_ocultos": 7,
+        "max_presion_oculta_relativa": 0.5021377137638383,
+        "tapado": {
+          "puntos": 600,
+          "tapados": 70,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 600,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 240,
+              "tapados": 70,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 240,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 6,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 246.7478,
+          "altura": -35.8024,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 140.44118761532457,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.440078707154747,
+            "cobertura_p95_pct": 0.5926028824689683
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.603462804928506,
+            "cobertura_p95_pct": 0.9522067601451314
+          }
+        },
+        "forma_media_pct": 0.603462804928506,
+        "cobertura_p95_pct": 0.9522067601451314,
+        "trazos": 94,
+        "por_la_mano": 93,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 64.6,
+        "trazos_ocultos": 9,
+        "max_presion_oculta_relativa": 0.4805847678411688,
+        "tapado": {
+          "puntos": 520,
+          "tapados": 69,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 520,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 160,
+              "tapados": 69,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 160,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 7,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 292.7444,
+          "altura": -25.4227,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 124.03165957785853,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.42747270868684834,
+            "cobertura_p95_pct": 0.5882879557403585
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.37760435573320267,
+            "cobertura_p95_pct": 0.5293909692143233
+          }
+        },
+        "forma_media_pct": 0.42747270868684834,
+        "cobertura_p95_pct": 0.5882879557403585,
+        "trazos": 107,
+        "por_la_mano": 106,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 57.1,
+        "trazos_ocultos": 7,
+        "max_presion_oculta_relativa": 0.5008550873486765,
+        "tapado": {
+          "puntos": 600,
+          "tapados": 69,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 600,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 240,
+              "tapados": 69,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 240,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 8,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 338.616,
+          "altura": -29.2148,
+          "distancia": 4.2716
+        },
+        "lado_proyectado_px": 149.85449842279655,
+        "piezas": {
+          "muros": {
+            "visible": true,
+            "forma_media_pct": 0.5584167072595394,
+            "cobertura_p95_pct": 0.6671884724959419
+          },
+          "techo": {
+            "visible": true,
+            "forma_media_pct": 0.47689128860598223,
+            "cobertura_p95_pct": 0.48948303766713913
+          }
+        },
+        "forma_media_pct": 0.5584167072595394,
+        "cobertura_p95_pct": 0.6671884724959419,
+        "trazos": 115,
+        "por_la_mano": 113,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 68.9,
+        "trazos_ocultos": 7,
+        "max_presion_oculta_relativa": 0.5078747231090421,
+        "tapado": {
+          "puntos": 600,
+          "tapados": 68,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 600,
+          "firmes_tapados": 0,
+          "piezas": {
+            "muros": {
+              "puntos": 360,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 360,
+              "firmes_tapados": 0
+            },
+            "techo": {
+              "puntos": 240,
+              "tapados": 68,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 240,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      }
+    ],
+    "torre": [
+      {
+        "sector": 1,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 22.6404,
+          "altura": 30.3281,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 151.24789482939235,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.2979045983113488,
+            "cobertura_p95_pct": 0.4805946419648118
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.34783616222078295,
+            "cobertura_p95_pct": 0.5121872219416901
+          }
+        },
+        "forma_media_pct": 0.34783616222078295,
+        "cobertura_p95_pct": 0.5121872219416901,
+        "trazos": 58,
+        "por_la_mano": 58,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          2,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 69.6,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.5115552889655711,
+        "tapado": {
+          "puntos": 423,
+          "tapados": 139,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 295,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 139,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 139,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 156,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 156,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 2,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 71.5832,
+          "altura": 33.5186,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 148.14742660684874,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.29327251699067264,
+            "cobertura_p95_pct": 0.40007698445901124
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.35130435426287965,
+            "cobertura_p95_pct": 0.46634309434219356
+          }
+        },
+        "forma_media_pct": 0.35130435426287965,
+        "cobertura_p95_pct": 0.46634309434219356,
+        "trazos": 57,
+        "por_la_mano": 57,
+        "fuera_de_guia_por_vuelta": [
+          4,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 68.1,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.5115552889655711,
+        "tapado": {
+          "puntos": 424,
+          "tapados": 141,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 296,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 266,
+              "tapados": 141,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 138,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 158,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 158,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 3,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 114.6601,
+          "altura": 37.8803,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 143.14600338294082,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.3584036454285948,
+            "cobertura_p95_pct": 0.6534249301369927
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.3078084248039104,
+            "cobertura_p95_pct": 0.604026655108168
+          }
+        },
+        "forma_media_pct": 0.3584036454285948,
+        "cobertura_p95_pct": 0.6534249301369927,
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 65.8,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 428,
+          "tapados": 143,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 300,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 266,
+              "tapados": 143,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 138,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 162,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 4,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 141.4009,
+          "altura": 35.2441,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 146.28003201882854,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.3002407016225634,
+            "cobertura_p95_pct": 0.4398546452702095
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.29369804494259305,
+            "cobertura_p95_pct": 0.5545878834966746
+          }
+        },
+        "forma_media_pct": 0.3002407016225634,
+        "cobertura_p95_pct": 0.5545878834966746,
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 67.3,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 426,
+          "tapados": 142,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 298,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 142,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 139,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 159,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 159,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 5,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 218.6902,
+          "altura": 35.1756,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 146.35257496078776,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.23165874733954356,
+            "cobertura_p95_pct": 0.36310365216091295
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.30403540272276874,
+            "cobertura_p95_pct": 0.507456812330506
+          }
+        },
+        "forma_media_pct": 0.30403540272276874,
+        "cobertura_p95_pct": 0.507456812330506,
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 67.3,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 426,
+          "tapados": 142,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 298,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 266,
+              "tapados": 142,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 138,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 160,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 160,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 6,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 238.5333,
+          "altura": 35.4813,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 146.00687475159106,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.24034610311998342,
+            "cobertura_p95_pct": 0.36692772176190724
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.30506667477246746,
+            "cobertura_p95_pct": 0.5036676833223648
+          }
+        },
+        "forma_media_pct": 0.30506667477246746,
+        "cobertura_p95_pct": 0.5036676833223648,
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 67.2,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 426,
+          "tapados": 142,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 298,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 266,
+              "tapados": 142,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 138,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 160,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 160,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 7,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 306.9547,
+          "altura": 46.5311,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 130.67682123859564,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.31307350190380207,
+            "cobertura_p95_pct": 0.41239271151852447
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.3056453437221102,
+            "cobertura_p95_pct": 0.5081548535516519
+          }
+        },
+        "forma_media_pct": 0.31307350190380207,
+        "cobertura_p95_pct": 0.5081548535516519,
+        "trazos": 58,
+        "por_la_mano": 58,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 60.1,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.4916222183500737,
+        "tapado": {
+          "puntos": 438,
+          "tapados": 149,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 310,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 266,
+              "tapados": 149,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 138,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 172,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 172,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 8,
+        "fila": "arriba",
+        "camara": {
+          "vuelta": 353.4259,
+          "altura": 41.9541,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 137.6878702027598,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.30193377449904085,
+            "cobertura_p95_pct": 0.5656822797291028
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.36836008391552566,
+            "cobertura_p95_pct": 0.42996884027762217
+          }
+        },
+        "forma_media_pct": 0.36836008391552566,
+        "cobertura_p95_pct": 0.5656822797291028,
+        "trazos": 63,
+        "por_la_mano": 62,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 63.3,
+        "trazos_ocultos": 5,
+        "max_presion_oculta_relativa": 0.505050272709737,
+        "tapado": {
+          "puntos": 433,
+          "tapados": 146,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 305,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 146,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 139,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 166,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 166,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 1,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 26.7268,
+          "altura": -2.2977,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 153.65909968392003,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.49274310277709,
+            "cobertura_p95_pct": 0.541266396118144
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.29625220221239884,
+            "cobertura_p95_pct": 0.4926783786012216
+          }
+        },
+        "forma_media_pct": 0.49274310277709,
+        "cobertura_p95_pct": 0.541266396118144,
+        "trazos": 66,
+        "por_la_mano": 66,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 70.7,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49306684881181295,
+        "tapado": {
+          "puntos": 408,
+          "tapados": 45,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 363,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 45,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 163,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 2,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 57.4155,
+          "altura": -2.4995,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 153.5034056024017,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.4646802161855731,
+            "cobertura_p95_pct": 0.5815258592726267
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.2730645290629755,
+            "cobertura_p95_pct": 0.4269069129983136
+          }
+        },
+        "forma_media_pct": 0.4646802161855731,
+        "cobertura_p95_pct": 0.5815258592726267,
+        "trazos": 66,
+        "por_la_mano": 66,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 70.6,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49306684881181295,
+        "tapado": {
+          "puntos": 408,
+          "tapados": 45,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 363,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 45,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 163,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 3,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 120.4552,
+          "altura": 2.947,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 156.9446358030515,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.4630970515151679,
+            "cobertura_p95_pct": 0.5101183798686603
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.30993087065626024,
+            "cobertura_p95_pct": 0.36784317870698974
+          }
+        },
+        "forma_media_pct": 0.4630970515151679,
+        "cobertura_p95_pct": 0.5101183798686603,
+        "trazos": 61,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 72.2,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49306684881181295,
+        "tapado": {
+          "puntos": 408,
+          "tapados": 45,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 363,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 45,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 163,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 4,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 146.5774,
+          "altura": -3.7291,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 152.5192953437919,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.4772264239524856,
+            "cobertura_p95_pct": 0.5299861697520974
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.2995781694506237,
+            "cobertura_p95_pct": 0.49018975559663863
+          }
+        },
+        "forma_media_pct": 0.4772264239524856,
+        "cobertura_p95_pct": 0.5299861697520974,
+        "trazos": 69,
+        "por_la_mano": 68,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          1,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 70.2,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.5056329877131827,
+        "tapado": {
+          "puntos": 406,
+          "tapados": 44,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 362,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 198,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 198,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 44,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 164,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 5,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 187.9915,
+          "altura": 0.154,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 155.36916489626424,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.47211179948792004,
+            "cobertura_p95_pct": 0.5783760268215484
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.31896471660353587,
+            "cobertura_p95_pct": 0.3960228959901164
+          }
+        },
+        "forma_media_pct": 0.47211179948792004,
+        "cobertura_p95_pct": 0.5783760268215484,
+        "trazos": 61,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 71.5,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49306684881181295,
+        "tapado": {
+          "puntos": 408,
+          "tapados": 45,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 363,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 45,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 163,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 6,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 254.41,
+          "altura": 3.7839,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 157.33919752127196,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.42591431808089353,
+            "cobertura_p95_pct": 0.47639118046009243
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.3440799991833719,
+            "cobertura_p95_pct": 0.5030797527146618
+          }
+        },
+        "forma_media_pct": 0.42591431808089353,
+        "cobertura_p95_pct": 0.5030797527146618,
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          3,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 72.4,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49108631298372923,
+        "tapado": {
+          "puntos": 406,
+          "tapados": 130,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 278,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 130,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 139,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 139,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 139,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 7,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 304.3613,
+          "altura": 0.4261,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 155.54056038450807,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.47881674524432455,
+            "cobertura_p95_pct": 0.5782325101149889
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.32002213598666024,
+            "cobertura_p95_pct": 0.40156103548054417
+          }
+        },
+        "forma_media_pct": 0.47881674524432455,
+        "cobertura_p95_pct": 0.5782325101149889,
+        "trazos": 61,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 71.5,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49306684881181295,
+        "tapado": {
+          "puntos": 408,
+          "tapados": 46,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 362,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 200,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 200,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 46,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 8,
+        "fila": "ojos",
+        "camara": {
+          "vuelta": 338.7352,
+          "altura": 3.5386,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 157.2266681491412,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.4426990927726759,
+            "cobertura_p95_pct": 0.5913449471966574
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.3420570100878755,
+            "cobertura_p95_pct": 0.5009733266081733
+          }
+        },
+        "forma_media_pct": 0.4426990927726759,
+        "cobertura_p95_pct": 0.5913449471966574,
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 72.3,
+        "trazos_ocultos": 3,
+        "max_presion_oculta_relativa": 0.49108631298372923,
+        "tapado": {
+          "puntos": 407,
+          "tapados": 130,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 279,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 268,
+              "tapados": 130,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 140,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 139,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 139,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 1,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 32.7807,
+          "altura": -33.0926,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 139.46160735401017,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.3625206302347067,
+            "cobertura_p95_pct": 0.54520946106131
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.2842700249787955,
+            "cobertura_p95_pct": 0.5881932306427601
+          }
+        },
+        "forma_media_pct": 0.3625206302347067,
+        "cobertura_p95_pct": 0.5881932306427601,
+        "trazos": 75,
+        "por_la_mano": 75,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 64.2,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 46,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 429,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 46,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 2,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 61.0274,
+          "altura": -29.9344,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 141.26677568117773,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.3581038130511987,
+            "cobertura_p95_pct": 0.4870482600170912
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.2909385037673715,
+            "cobertura_p95_pct": 0.45957950674199766
+          }
+        },
+        "forma_media_pct": 0.3581038130511987,
+        "cobertura_p95_pct": 0.4870482600170912,
+        "trazos": 73,
+        "por_la_mano": 72,
+        "fuera_de_guia_por_vuelta": [
+          2,
+          1,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 65.0,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 45,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 430,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 45,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 163,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 3,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 100.5394,
+          "altura": -37.2154,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 136.56127239682175,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.3488316836311009,
+            "cobertura_p95_pct": 0.5976443988167075
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.23747816694858476,
+            "cobertura_p95_pct": 0.4141019745564533
+          }
+        },
+        "forma_media_pct": 0.3488316836311009,
+        "cobertura_p95_pct": 0.5976443988167075,
+        "trazos": 72,
+        "por_la_mano": 72,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 62.8,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 46,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 429,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 46,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 4,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 152.2381,
+          "altura": -26.1791,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 142.94402015802882,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.3664094791397401,
+            "cobertura_p95_pct": 0.468749477881846
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.30359691951880574,
+            "cobertura_p95_pct": 0.4814335305399429
+          }
+        },
+        "forma_media_pct": 0.3664094791397401,
+        "cobertura_p95_pct": 0.4814335305399429,
+        "trazos": 74,
+        "por_la_mano": 74,
+        "fuera_de_guia_por_vuelta": [
+          4,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 65.8,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5115552889655711,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 45,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 430,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 45,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 163,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 5,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 216.4596,
+          "altura": -35.3435,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 137.95599672948921,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.31101162405784094,
+            "cobertura_p95_pct": 0.4883655939584695
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.306456947683906,
+            "cobertura_p95_pct": 0.6371086662707017
+          }
+        },
+        "forma_media_pct": 0.31101162405784094,
+        "cobertura_p95_pct": 0.6371086662707017,
+        "trazos": 72,
+        "por_la_mano": 72,
+        "fuera_de_guia_por_vuelta": [
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 63.5,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 474,
+          "tapados": 46,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 428,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 266,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 266,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 46,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 6,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 236.6687,
+          "altura": -37.2615,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 136.5251095032629,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.31510853550309104,
+            "cobertura_p95_pct": 0.46685607580602095
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.23854267527722753,
+            "cobertura_p95_pct": 0.4126783149299962
+          }
+        },
+        "forma_media_pct": 0.31510853550309104,
+        "cobertura_p95_pct": 0.46685607580602095,
+        "trazos": 72,
+        "por_la_mano": 72,
+        "fuera_de_guia_por_vuelta": [
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 62.8,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 47,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 428,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 47,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 161,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 7,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 307.3556,
+          "altura": -24.6551,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 143.4832415716614,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.34536813593434396,
+            "cobertura_p95_pct": 0.45685931072993213
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.308904437278518,
+            "cobertura_p95_pct": 0.43369253501518057
+          }
+        },
+        "forma_media_pct": 0.34536813593434396,
+        "cobertura_p95_pct": 0.45685931072993213,
+        "trazos": 74,
+        "por_la_mano": 74,
+        "fuera_de_guia_por_vuelta": [
+          1,
+          0
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 66.0,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5115552889655711,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 46,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 429,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 46,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      },
+      {
+        "sector": 8,
+        "fila": "abajo",
+        "camara": {
+          "vuelta": 328.6096,
+          "altura": -29.4229,
+          "distancia": 3.9187
+        },
+        "lado_proyectado_px": 141.52484294100535,
+        "piezas": {
+          "cuerpo": {
+            "visible": true,
+            "forma_media_pct": 0.33983797640298424,
+            "cobertura_p95_pct": 0.5054846913752093
+          },
+          "remate": {
+            "visible": true,
+            "forma_media_pct": 0.24896736399906114,
+            "cobertura_p95_pct": 0.3990578897178955
+          }
+        },
+        "forma_media_pct": 0.33983797640298424,
+        "cobertura_p95_pct": 0.5054846913752093,
+        "trazos": 73,
+        "por_la_mano": 72,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          1,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 65.1,
+        "trazos_ocultos": 2,
+        "max_presion_oculta_relativa": 0.5096365890134944,
+        "tapado": {
+          "puntos": 475,
+          "tapados": 46,
+          "desacuerdos": 0,
+          "roces_si_no": 0,
+          "puntos_contorno": 429,
+          "firmes_tapados": 0,
+          "piezas": {
+            "cuerpo": {
+              "puntos": 267,
+              "tapados": 0,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 267,
+              "firmes_tapados": 0
+            },
+            "remate": {
+              "puntos": 208,
+              "tapados": 46,
+              "desacuerdos": 0,
+              "roces_si_no": 0,
+              "puntos_contorno": 162,
+              "firmes_tapados": 0
+            }
+          }
+        }
+      }
+    ]
+  }
+}

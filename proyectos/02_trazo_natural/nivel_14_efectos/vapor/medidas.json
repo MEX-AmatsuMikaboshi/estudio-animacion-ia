@@ -1,0 +1,833 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "88",
+    "pares_identicos": 44,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "efecto": {
+    "volutas_emitidas": 7,
+    "margen_min_sobre_labio_mm": 2.260524357788313,
+    "altura_max_sobre_labio_mm": 213.74631021995378,
+    "nacimientos_s": [
+      0.0,
+      0.47,
+      0.91,
+      1.39,
+      1.91,
+      2.35,
+      2.83
+    ],
+    "duracion_individual_s": 1.19,
+    "apoyo_taza_mm": 0.0
+  },
+  "comparaciones": 13441205,
+  "dibujos_con_efecto": 43,
+  "desacuerdos": 0,
+  "cuadros": [
+    {
+      "comparaciones": 293850,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1
+      }
+    },
+    {
+      "comparaciones": 296075,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 1
+      }
+    },
+    {
+      "comparaciones": 298476,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 2
+      }
+    },
+    {
+      "comparaciones": 298987,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 2
+      }
+    },
+    {
+      "comparaciones": 300138,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 2
+      }
+    },
+    {
+      "comparaciones": 301272,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 2
+      }
+    },
+    {
+      "comparaciones": 303742,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 3
+      }
+    },
+    {
+      "comparaciones": 303598,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 3
+      }
+    },
+    {
+      "comparaciones": 305511,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 4
+      }
+    },
+    {
+      "comparaciones": 305909,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306323,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306085,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 308693,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 310775,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 7
+      }
+    },
+    {
+      "comparaciones": 310823,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 8
+      }
+    },
+    {
+      "comparaciones": 307422,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 307503,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 308407,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 308042,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 309183,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 7
+      }
+    },
+    {
+      "comparaciones": 306041,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306477,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 305949,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 304870,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306617,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 307771,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 8
+      }
+    },
+    {
+      "comparaciones": 304642,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 304974,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 305509,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306937,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 306959,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 305297,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 4
+      }
+    },
+    {
+      "comparaciones": 305985,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306813,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 307003,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 308039,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 6
+      }
+    },
+    {
+      "comparaciones": 309283,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 7
+      }
+    },
+    {
+      "comparaciones": 310437,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 8
+      }
+    },
+    {
+      "comparaciones": 306848,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306634,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 306168,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 305495,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 304813,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 5
+      }
+    },
+    {
+      "comparaciones": 300830,
+      "desacuerdos": 0,
+      "guias": {
+        "mesa_tablero": 1,
+        "plato_1": 3,
+        "taza_1_cuerpo": 5,
+        "taza_1_asa": 2,
+        "mueble_costado_der": 1,
+        "mueble_frente_0": 2,
+        "mueble_frente_1": 2,
+        "mueble_tirador_1": 1,
+        "mueble_frente_2": 1,
+        "mueble_tirador_2": 8,
+        "te_superficie": 1,
+        "efecto_vapor": 3
+      }
+    }
+  ],
+  "tira_dibujos": [
+    0,
+    5,
+    9,
+    14,
+    20,
+    26,
+    33,
+    41
+  ]
+}

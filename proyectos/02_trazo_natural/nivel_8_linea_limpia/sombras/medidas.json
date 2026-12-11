@@ -1,0 +1,41 @@
+{
+  "luz_hacia_la_fuente": [
+    -0.5724523723537684,
+    0.7480044332089242,
+    0.33583872511421087
+  ],
+  "casos": {
+    "taza": {
+      "error_producto_normal_luz": 1.0107098241258825e-16,
+      "limites_visibles": 1,
+      "marcas_entintadas": 22,
+      "pixeles_modificados": 1579,
+      "comparaciones": 2700,
+      "desacuerdos": 0
+    },
+    "silla": {
+      "piezas_proyectadas": 12,
+      "error_plano_mm": 7.771561172376096e-14,
+      "limites_visibles": 7,
+      "marcas_entintadas": 84,
+      "pixeles_modificados": 6557,
+      "comparaciones": 160,
+      "desacuerdos": 0
+    },
+    "sala": {
+      "suelo": {
+        "piezas_proyectadas": 18,
+        "error_plano_mm": 7.771561172376096e-14
+      },
+      "alfombra": {
+        "piezas_proyectadas": 18,
+        "error_plano_mm": 1.0200174038743626e-13
+      },
+      "limites_visibles": 8,
+      "marcas_entintadas": 51,
+      "pixeles_modificados": 2904,
+      "comparaciones": 10241,
+      "desacuerdos": 0
+    }
+  }
+}

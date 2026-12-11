@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "id": "silla_taburete",
+  "nombre": "Taburete alto de asiento redondo",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "semilla": 3102,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "asiento",
+        "figura": "cilindro",
+        "tam": [
+          300,
+          37,
+          300
+        ],
+        "en": [
+          0,
+          653,
+          0
+        ]
+      },
+      {
+        "nombre": "collarin",
+        "figura": "cilindro",
+        "tam": [
+          145,
+          47,
+          145
+        ],
+        "en": [
+          0,
+          607,
+          0
+        ]
+      },
+      {
+        "nombre": "pata_1",
+        "figura": "caja",
+        "tam": [
+          44,
+          656,
+          44
+        ],
+        "en": [
+          -90,
+          0,
+          -90
+        ]
+      },
+      {
+        "nombre": "pata_2",
+        "figura": "caja",
+        "tam": [
+          44,
+          656,
+          44
+        ],
+        "en": [
+          90,
+          0,
+          -90
+        ]
+      },
+      {
+        "nombre": "pata_3",
+        "figura": "caja",
+        "tam": [
+          44,
+          656,
+          44
+        ],
+        "en": [
+          90,
+          0,
+          90
+        ]
+      },
+      {
+        "nombre": "pata_4",
+        "figura": "caja",
+        "tam": [
+          44,
+          656,
+          44
+        ],
+        "en": [
+          -90,
+          0,
+          90
+        ]
+      },
+      {
+        "nombre": "apoyapies_1",
+        "figura": "caja",
+        "tam": [
+          204,
+          34,
+          30
+        ],
+        "en": [
+          0,
+          265,
+          -90
+        ]
+      },
+      {
+        "nombre": "apoyapies_2",
+        "figura": "caja",
+        "tam": [
+          204,
+          34,
+          30
+        ],
+        "en": [
+          0,
+          265,
+          90
+        ]
+      },
+      {
+        "nombre": "travesano_lateral_1",
+        "figura": "caja",
+        "tam": [
+          30,
+          34,
+          204
+        ],
+        "en": [
+          -90,
+          287,
+          0
+        ]
+      },
+      {
+        "nombre": "travesano_lateral_2",
+        "figura": "caja",
+        "tam": [
+          30,
+          34,
+          204
+        ],
+        "en": [
+          90,
+          287,
+          0
+        ]
+      }
+    ]
+  },
+  "camara": {
+    "giro_inicial": 18,
+    "alturas_hoja": [
+      -18,
+      4,
+      53
+    ],
+    "dibujos_por_segundo": 12
+  },
+  "mm_por_unidad": 260
+}

@@ -1,0 +1,50 @@
+intento2 0 {'exactitud_balanceada': 0.7399, 'mano_reconocida_como_mano': 0.6943, 'personas_reconocidas': 0.7855}
+intento2 3 {'exactitud_balanceada': 0.6988, 'mano_reconocida_como_mano': 0.6131, 'personas_reconocidas': 0.7844}
+intento2 4 {'exactitud_balanceada': 0.6742, 'mano_reconocida_como_mano': 0.561, 'personas_reconocidas': 0.7873}
+intento2 5 {'exactitud_balanceada': 0.6579, 'mano_reconocida_como_mano': 0.5284, 'personas_reconocidas': 0.7873}
+intento3 0 {'exactitud_balanceada': 0.9405, 'mano_reconocida_como_mano': 0.9455, 'personas_reconocidas': 0.9355}
+intento3 3 {'exactitud_balanceada': 0.8668, 'mano_reconocida_como_mano': 0.7995, 'personas_reconocidas': 0.9341}
+intento3 4 {'exactitud_balanceada': 0.8196, 'mano_reconocida_como_mano': 0.7048, 'personas_reconocidas': 0.9344}
+intento3 5 {'exactitud_balanceada': 0.7753, 'mano_reconocida_como_mano': 0.615, 'personas_reconocidas': 0.9355}
+{
+"0-1": [
+0.0094,
+0.0179
+],
+"1-2": [
+0.003,
+0.0369
+],
+"2-3": [
+0.0036,
+0.0766
+],
+"3-4": [
+0.003,
+0.0929
+],
+"4-5": [
+0.0496,
+0.098
+],
+"5-6": [
+0.2136,
+0.0946
+],
+"6-7": [
+0.1727,
+0.0744
+],
+"7-8": [
+0.1409,
+0.0731
+],
+"8-9": [
+0.0961,
+0.0645
+],
+"9-10": [
+0.0679,
+0.0531
+]
+}

@@ -1,0 +1,4 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 02:46:55,0,62.0,50.51,1041.0,0.0,51.0,1531.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I herramientas/trazo_juez.py calificar proyectos/02_trazo_natural/datos/procesado/eye.npz
+2026-11-28 02:47:05,10,61.0,45.04,1041.0,0.0,50.0,1442.0,terminó solo (código 0)
+2026-11-28 02:47:05,10,61.0,45.04,1041.0,0.0,50.0,1442.0,"fin (código 0, veces que pidió enfriar: 0)"

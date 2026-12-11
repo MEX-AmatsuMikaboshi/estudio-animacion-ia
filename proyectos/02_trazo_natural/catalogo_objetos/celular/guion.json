@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "celular",
+  "nombre": "Celular con pantalla y dos cámaras traseras",
+  "constructor": "ensamble_catalogo",
+  "unidad": "mm",
+  "mm_por_unidad": 38,
+  "semilla": 3110,
+  "parametros": {
+    "ancho": 71.6,
+    "alto": 147.6,
+    "grosor": 7.8,
+    "radio_esquina": 11,
+    "margen_pantalla": 3.6,
+    "ancho_modulo": 23,
+    "alto_modulo": 35,
+    "resalte_camara": 2.7,
+    "radio_lente": 6.1
+  },
+  "camara": {
+    "giro_inicial": 18,
+    "alturas_hoja": [-24, 8, 55],
+    "dibujos_por_segundo": 12
+  }
+}

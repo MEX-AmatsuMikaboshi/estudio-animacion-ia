@@ -1,0 +1,342 @@
+{
+ "id": "G1129",
+ "objeto": "mesa",
+ "obra": "Porco Rosso · Studio Ghibli",
+ "fuente": "https://www.ghibli.jp/gallery/porco001.jpg",
+ "diseno": {
+  "respaldo": false,
+  "alto_mm": 720,
+  "largueros": [],
+  "limites": {
+   "W": [
+    300,
+    1400
+   ],
+   "Wf": [
+    300,
+    1400
+   ],
+   "D": [
+    250,
+    1400
+   ],
+   "s_ox": [
+    -15,
+    200
+   ],
+   "s_ob": [
+    -20,
+    200
+   ],
+   "s_of": [
+    -20,
+    200
+   ],
+   "ha": [
+    10,
+    200
+   ],
+   "lb_x": [
+    15,
+    120
+   ],
+   "lb_z": [
+    15,
+    120
+   ],
+   "lf_x": [
+    15,
+    120
+   ],
+   "lf_z": [
+    15,
+    120
+   ],
+   "lb_dx": [
+    -80,
+    80
+   ],
+   "lf_dx": [
+    -80,
+    80
+   ],
+   "lb_dz": [
+    -80,
+    80
+   ],
+   "lf_dz": [
+    -80,
+    80
+   ]
+  },
+  "iniciales": {
+   "W": 500,
+   "Wf": 500,
+   "D": 500,
+   "ts": 30,
+   "s_ox": 60,
+   "s_ob": 20,
+   "s_of": 20,
+   "ha": 80,
+   "lb_x": 45,
+   "lb_z": 45,
+   "lf_x": 45,
+   "lf_z": 45,
+   "lb_k": 1.0,
+   "lf_k": 1.0,
+   "lb_dx": 0,
+   "lb_dz": 0,
+   "lf_dx": 0,
+   "lf_dz": 0
+  },
+  "rejilla": {
+   "az": [
+    -40,
+    -20,
+    0,
+    20,
+    40
+   ],
+   "el": [
+    0,
+    8
+   ],
+   "logf": [
+    2.9,
+    3.3
+   ]
+  },
+  "previas": [
+   {
+    "num": "D",
+    "den": "W",
+    "media": 1.0,
+    "sd": 0.25,
+    "fuente": "mesa auxiliar que se supone casi cuadrada (fondo = ancho); el dibujo no deja medir bien el fondo porque las patas de atrás no siguen una perspectiva exacta"
+   }
+  ]
+ },
+ "escala": "[SUPUESTO] tablero a 720 mm del piso; todo lo demás es proporción medida",
+ "medidas": {
+  "ts": {
+   "grupo": "Asiento",
+   "valor": 44.1,
+   "error_tipico": 2.8,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "grueso del asiento"
+  },
+  "s_ox": {
+   "grupo": "Asiento",
+   "valor": 65.2,
+   "error_tipico": 4.2,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "vuelo del asiento a los lados"
+  },
+  "s_ob": {
+   "grupo": "Asiento",
+   "valor": 52.6,
+   "error_tipico": 17.2,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento atrás (hacia el respaldo)"
+  },
+  "s_of": {
+   "grupo": "Asiento",
+   "valor": -19.5,
+   "error_tipico": 109.9,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "vuelo del asiento al frente"
+  },
+  "ha": {
+   "grupo": "Asiento",
+   "valor": 115.6,
+   "error_tipico": 3.6,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "alto del faldón bajo el asiento"
+  },
+  "ia": {
+   "grupo": "Asiento",
+   "valor": 12.3,
+   "error_tipico": 15.0,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "remetido del faldón respecto a la cara de la pata"
+  },
+  "W": {
+   "grupo": "Cuerpo",
+   "valor": 513.2,
+   "error_tipico": 14.9,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho exterior entre patas traseras, bajo el asiento"
+  },
+  "Wf": {
+   "grupo": "Cuerpo",
+   "valor": 454.9,
+   "error_tipico": 17.9,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "ancho exterior entre patas delanteras, bajo el asiento"
+  },
+  "D": {
+   "grupo": "Cuerpo",
+   "valor": 496.0,
+   "error_tipico": 192.1,
+   "unidad": "mm",
+   "estado": "supuesto",
+   "que_es": "fondo exterior entre patas, bajo el asiento",
+   "supuesto_de": "mesa auxiliar que se supone casi cuadrada (fondo = ancho); el dibujo no deja medir bien el fondo porque las patas de atrás no siguen una perspectiva exacta"
+  },
+  "lb_x": {
+   "grupo": "Patas traseras",
+   "valor": 57.2,
+   "error_tipico": 3.8,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "pata trasera: ancho (x) arriba"
+  },
+  "lb_z": {
+   "grupo": "Patas traseras",
+   "valor": 60.7,
+   "error_tipico": 24.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: fondo (z) arriba"
+  },
+  "lb_k": {
+   "grupo": "Patas traseras",
+   "valor": 0.769,
+   "error_tipico": 0.091,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: adelgazamiento abajo (abajo/arriba)"
+  },
+  "lb_dx": {
+   "grupo": "Patas traseras",
+   "valor": 11.4,
+   "error_tipico": 6.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: abre hacia afuera en el piso"
+  },
+  "lb_dz": {
+   "grupo": "Patas traseras",
+   "valor": -19.3,
+   "error_tipico": 23.3,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata trasera: abre hacia atrás en el piso"
+  },
+  "lf_x": {
+   "grupo": "Patas delanteras",
+   "valor": 47.7,
+   "error_tipico": 6.6,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: ancho (x) arriba"
+  },
+  "lf_z": {
+   "grupo": "Patas delanteras",
+   "valor": 62.8,
+   "error_tipico": 27.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: fondo (z) arriba"
+  },
+  "lf_k": {
+   "grupo": "Patas delanteras",
+   "valor": 0.901,
+   "error_tipico": 0.164,
+   "unidad": "",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: adelgazamiento abajo"
+  },
+  "lf_dx": {
+   "grupo": "Patas delanteras",
+   "valor": -31.9,
+   "error_tipico": 12.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: abre hacia afuera en el piso"
+  },
+  "lf_dz": {
+   "grupo": "Patas delanteras",
+   "valor": -23.0,
+   "error_tipico": 41.8,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "pata delantera: abre hacia el frente en el piso"
+  }
+ },
+ "lectura_facil": {
+  "alto_tablero_mm": 720.0,
+  "ancho_patas_mm": 513.2,
+  "ancho_patas_lejos_mm": 454.9,
+  "ancho_tablero_mm": 643.6,
+  "fondo_tablero_mm": 529.1,
+  "pata_cerca_abre_lado_grados": 1.0,
+  "pata_cerca_abre_fondo_grados": -1.6
+ },
+ "camara": {
+  "cx": 1038.065,
+  "cy": 660.96,
+  "cz": 3520.64,
+  "yaw": -9.597,
+  "pitch": -2.205,
+  "roll": -1.406,
+  "logf": 3.195
+ },
+ "camara_error_tipico": {
+  "cx": 135.913,
+  "cy": 40.846,
+  "cz": 1654.158,
+  "yaw": 3.757,
+  "pitch": 1.194,
+  "roll": 0.31,
+  "logf": 0.193
+ },
+ "ajuste": {
+  "rms_marcas_px": 2.09,
+  "ruido_estimado_px": 2.07,
+  "tinta": {
+   "ronda": 3,
+   "muestras": 3707,
+   "mediana_px": 1.7385553204051383,
+   "media_px": 3.4979944268609007,
+   "cerca_2px": 0.5246830321014297,
+   "tinta_explicada": 0.643157717555967
+  },
+  "residuos_por_marca": {
+   "tablero_sup_izq": 1.38,
+   "tablero_inf_izq": 0.87,
+   "tablero_sup_der": 1.49,
+   "tablero_inf_der": 1.89,
+   "pata_ti_base_a": 1.84,
+   "pata_ti_base_b": 2.57,
+   "pata_ti_base_c": 2.66,
+   "pata_fi_base_a": 3.68,
+   "pata_fi_base_b": 3.59,
+   "tablero_arriba": 0.36,
+   "tablero_abajo": 1.64,
+   "tablero_punta_izq": 0.95,
+   "tablero_punta_der": 0.98,
+   "tablero_arriba_lejos": 4.32,
+   "faldon_abajo": 1.36,
+   "pata_ti_a": 1.11,
+   "pata_ti_b": 2.28,
+   "pata_ti_c": 2.52,
+   "pata_td_a": 0.93,
+   "pata_td_b": 1.88,
+   "pata_fi_a": 0.52,
+   "pata_fi_b": 0.52,
+   "pata_fi_c": 0.26,
+   "pata_fd_a": 2.39,
+   "pata_fd_b": 0.09,
+   "pata_fd_c": 1.16
+  }
+ }
+}

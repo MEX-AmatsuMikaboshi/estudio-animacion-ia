@@ -1,0 +1,884 @@
+{
+  "_como": "python -I -B ../../nivel_2_figuras/cpu.py correr.py giros",
+  "solidos": {
+    "cilindro": {
+      "semilla_mano": 37000,
+      "cuadros": [
+        {
+          "grados": 0.0,
+          "trazos": 37,
+          "red": 37,
+          "ocultos": 2
+        },
+        {
+          "grados": 7.5,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 15.0,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 22.5,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 30.0,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 37.5,
+          "trazos": 43,
+          "red": 43,
+          "ocultos": 2
+        },
+        {
+          "grados": 45.0,
+          "trazos": 43,
+          "red": 43,
+          "ocultos": 2
+        },
+        {
+          "grados": 52.5,
+          "trazos": 43,
+          "red": 43,
+          "ocultos": 2
+        },
+        {
+          "grados": 60.0,
+          "trazos": 39,
+          "red": 39,
+          "ocultos": 2
+        },
+        {
+          "grados": 67.5,
+          "trazos": 39,
+          "red": 39,
+          "ocultos": 2
+        },
+        {
+          "grados": 75.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 82.5,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 90.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 97.5,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 105.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 112.5,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 120.0,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 127.5,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 135.0,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 142.5,
+          "trazos": 51,
+          "red": 51,
+          "ocultos": 1
+        },
+        {
+          "grados": 150.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 157.5,
+          "trazos": 51,
+          "red": 51,
+          "ocultos": 1
+        },
+        {
+          "grados": 165.0,
+          "trazos": 51,
+          "red": 51,
+          "ocultos": 1
+        },
+        {
+          "grados": 172.5,
+          "trazos": 50,
+          "red": 50,
+          "ocultos": 1
+        },
+        {
+          "grados": 180.0,
+          "trazos": 50,
+          "red": 50,
+          "ocultos": 1
+        },
+        {
+          "grados": 187.5,
+          "trazos": 50,
+          "red": 50,
+          "ocultos": 1
+        },
+        {
+          "grados": 195.0,
+          "trazos": 51,
+          "red": 51,
+          "ocultos": 1
+        },
+        {
+          "grados": 202.5,
+          "trazos": 51,
+          "red": 51,
+          "ocultos": 1
+        },
+        {
+          "grados": 210.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 217.5,
+          "trazos": 51,
+          "red": 51,
+          "ocultos": 1
+        },
+        {
+          "grados": 225.0,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 232.5,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 240.0,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 247.5,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 1
+        },
+        {
+          "grados": 255.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 262.5,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 270.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 277.5,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 285.0,
+          "trazos": 49,
+          "red": 49,
+          "ocultos": 1
+        },
+        {
+          "grados": 292.5,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 2
+        },
+        {
+          "grados": 300.0,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 2
+        },
+        {
+          "grados": 307.5,
+          "trazos": 43,
+          "red": 43,
+          "ocultos": 2
+        },
+        {
+          "grados": 315.0,
+          "trazos": 43,
+          "red": 43,
+          "ocultos": 2
+        },
+        {
+          "grados": 322.5,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 330.0,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 337.5,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 345.0,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        },
+        {
+          "grados": 352.5,
+          "trazos": 42,
+          "red": 42,
+          "ocultos": 2
+        }
+      ]
+    },
+    "cono": {
+      "semilla_mano": 38000,
+      "cuadros": [
+        {
+          "grados": 0.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 7.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 15.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 22.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 30.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 37.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 45.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 52.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 60.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 67.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 75.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 82.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 90.0,
+          "trazos": 35,
+          "red": 35,
+          "ocultos": 1
+        },
+        {
+          "grados": 97.5,
+          "trazos": 35,
+          "red": 35,
+          "ocultos": 1
+        },
+        {
+          "grados": 105.0,
+          "trazos": 30,
+          "red": 30,
+          "ocultos": 1
+        },
+        {
+          "grados": 112.5,
+          "trazos": 30,
+          "red": 30,
+          "ocultos": 1
+        },
+        {
+          "grados": 120.0,
+          "trazos": 44,
+          "red": 44,
+          "ocultos": 1
+        },
+        {
+          "grados": 127.5,
+          "trazos": 31,
+          "red": 31,
+          "ocultos": 1
+        },
+        {
+          "grados": 135.0,
+          "trazos": 31,
+          "red": 31,
+          "ocultos": 1
+        },
+        {
+          "grados": 142.5,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 150.0,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 157.5,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 165.0,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 1
+        },
+        {
+          "grados": 172.5,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 1
+        },
+        {
+          "grados": 180.0,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 1
+        },
+        {
+          "grados": 187.5,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 1
+        },
+        {
+          "grados": 195.0,
+          "trazos": 38,
+          "red": 38,
+          "ocultos": 1
+        },
+        {
+          "grados": 202.5,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 210.0,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 217.5,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 225.0,
+          "trazos": 32,
+          "red": 32,
+          "ocultos": 1
+        },
+        {
+          "grados": 232.5,
+          "trazos": 31,
+          "red": 31,
+          "ocultos": 1
+        },
+        {
+          "grados": 240.0,
+          "trazos": 44,
+          "red": 44,
+          "ocultos": 1
+        },
+        {
+          "grados": 247.5,
+          "trazos": 30,
+          "red": 30,
+          "ocultos": 1
+        },
+        {
+          "grados": 255.0,
+          "trazos": 30,
+          "red": 30,
+          "ocultos": 1
+        },
+        {
+          "grados": 262.5,
+          "trazos": 35,
+          "red": 35,
+          "ocultos": 1
+        },
+        {
+          "grados": 270.0,
+          "trazos": 35,
+          "red": 35,
+          "ocultos": 1
+        },
+        {
+          "grados": 277.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 285.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 292.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 300.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 307.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 315.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 322.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 330.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 337.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 345.0,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        },
+        {
+          "grados": 352.5,
+          "trazos": 34,
+          "red": 34,
+          "ocultos": 1
+        }
+      ]
+    },
+    "piramide": {
+      "semilla_mano": 39000,
+      "cuadros": [
+        {
+          "grados": 0.0,
+          "trazos": 61,
+          "red": 60,
+          "ocultos": 5
+        },
+        {
+          "grados": 7.5,
+          "trazos": 54,
+          "red": 54,
+          "ocultos": 3
+        },
+        {
+          "grados": 15.0,
+          "trazos": 71,
+          "red": 71,
+          "ocultos": 3
+        },
+        {
+          "grados": 22.5,
+          "trazos": 88,
+          "red": 88,
+          "ocultos": 3
+        },
+        {
+          "grados": 30.0,
+          "trazos": 71,
+          "red": 71,
+          "ocultos": 3
+        },
+        {
+          "grados": 37.5,
+          "trazos": 71,
+          "red": 71,
+          "ocultos": 3
+        },
+        {
+          "grados": 45.0,
+          "trazos": 58,
+          "red": 58,
+          "ocultos": 3
+        },
+        {
+          "grados": 52.5,
+          "trazos": 72,
+          "red": 71,
+          "ocultos": 3
+        },
+        {
+          "grados": 60.0,
+          "trazos": 78,
+          "red": 78,
+          "ocultos": 3
+        },
+        {
+          "grados": 67.5,
+          "trazos": 86,
+          "red": 86,
+          "ocultos": 3
+        },
+        {
+          "grados": 75.0,
+          "trazos": 87,
+          "red": 87,
+          "ocultos": 3
+        },
+        {
+          "grados": 82.5,
+          "trazos": 87,
+          "red": 87,
+          "ocultos": 3
+        },
+        {
+          "grados": 90.0,
+          "trazos": 81,
+          "red": 81,
+          "ocultos": 3
+        },
+        {
+          "grados": 97.5,
+          "trazos": 58,
+          "red": 58,
+          "ocultos": 1
+        },
+        {
+          "grados": 105.0,
+          "trazos": 59,
+          "red": 57,
+          "ocultos": 1
+        },
+        {
+          "grados": 112.5,
+          "trazos": 72,
+          "red": 72,
+          "ocultos": 3
+        },
+        {
+          "grados": 120.0,
+          "trazos": 72,
+          "red": 72,
+          "ocultos": 3
+        },
+        {
+          "grados": 127.5,
+          "trazos": 67,
+          "red": 67,
+          "ocultos": 3
+        },
+        {
+          "grados": 135.0,
+          "trazos": 69,
+          "red": 69,
+          "ocultos": 3
+        },
+        {
+          "grados": 142.5,
+          "trazos": 66,
+          "red": 65,
+          "ocultos": 3
+        },
+        {
+          "grados": 150.0,
+          "trazos": 64,
+          "red": 63,
+          "ocultos": 3
+        },
+        {
+          "grados": 157.5,
+          "trazos": 61,
+          "red": 61,
+          "ocultos": 3
+        },
+        {
+          "grados": 165.0,
+          "trazos": 61,
+          "red": 61,
+          "ocultos": 3
+        },
+        {
+          "grados": 172.5,
+          "trazos": 70,
+          "red": 70,
+          "ocultos": 1
+        },
+        {
+          "grados": 180.0,
+          "trazos": 72,
+          "red": 72,
+          "ocultos": 1
+        },
+        {
+          "grados": 187.5,
+          "trazos": 77,
+          "red": 77,
+          "ocultos": 1
+        },
+        {
+          "grados": 195.0,
+          "trazos": 66,
+          "red": 65,
+          "ocultos": 3
+        },
+        {
+          "grados": 202.5,
+          "trazos": 60,
+          "red": 58,
+          "ocultos": 3
+        },
+        {
+          "grados": 210.0,
+          "trazos": 60,
+          "red": 58,
+          "ocultos": 3
+        },
+        {
+          "grados": 217.5,
+          "trazos": 60,
+          "red": 58,
+          "ocultos": 3
+        },
+        {
+          "grados": 225.0,
+          "trazos": 83,
+          "red": 83,
+          "ocultos": 3
+        },
+        {
+          "grados": 232.5,
+          "trazos": 83,
+          "red": 83,
+          "ocultos": 3
+        },
+        {
+          "grados": 240.0,
+          "trazos": 79,
+          "red": 79,
+          "ocultos": 3
+        },
+        {
+          "grados": 247.5,
+          "trazos": 79,
+          "red": 79,
+          "ocultos": 3
+        },
+        {
+          "grados": 255.0,
+          "trazos": 65,
+          "red": 65,
+          "ocultos": 1
+        },
+        {
+          "grados": 262.5,
+          "trazos": 58,
+          "red": 58,
+          "ocultos": 1
+        },
+        {
+          "grados": 270.0,
+          "trazos": 68,
+          "red": 67,
+          "ocultos": 3
+        },
+        {
+          "grados": 277.5,
+          "trazos": 68,
+          "red": 67,
+          "ocultos": 3
+        },
+        {
+          "grados": 285.0,
+          "trazos": 86,
+          "red": 86,
+          "ocultos": 3
+        },
+        {
+          "grados": 292.5,
+          "trazos": 87,
+          "red": 87,
+          "ocultos": 3
+        },
+        {
+          "grados": 300.0,
+          "trazos": 78,
+          "red": 78,
+          "ocultos": 3
+        },
+        {
+          "grados": 307.5,
+          "trazos": 72,
+          "red": 72,
+          "ocultos": 3
+        },
+        {
+          "grados": 315.0,
+          "trazos": 50,
+          "red": 50,
+          "ocultos": 3
+        },
+        {
+          "grados": 322.5,
+          "trazos": 52,
+          "red": 52,
+          "ocultos": 3
+        },
+        {
+          "grados": 330.0,
+          "trazos": 72,
+          "red": 72,
+          "ocultos": 3
+        },
+        {
+          "grados": 337.5,
+          "trazos": 72,
+          "red": 72,
+          "ocultos": 3
+        },
+        {
+          "grados": 345.0,
+          "trazos": 71,
+          "red": 71,
+          "ocultos": 3
+        },
+        {
+          "grados": 352.5,
+          "trazos": 57,
+          "red": 56,
+          "ocultos": 3
+        }
+      ]
+    }
+  }
+}

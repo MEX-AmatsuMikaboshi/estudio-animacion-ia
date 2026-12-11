@@ -1,0 +1,7 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 11:51:12,0,48.0,26.73,1276.0,0.0,35.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I examen_intento2/examen.py entrenar --continuar
+2026-11-28 11:51:43,31,54.0,58.78,3866.0,53.0,35.0,1556.0,freno 0.15
+2026-11-28 11:52:14,62,57.0,130.41,3866.0,53.0,38.0,1556.0,freno 0.25
+2026-11-28 11:52:45,93,59.0,69.0,3866.0,63.0,40.0,1556.0,freno 0.00
+2026-11-28 11:52:47,95,59.0,52.27,1276.0,0.0,41.0,1556.0,terminó solo (código 3221226505)
+2026-11-28 11:52:47,95,59.0,52.03,1276.0,0.0,41.0,1556.0,"fin (código 3221226505, veces que pidió enfriar: 0)"

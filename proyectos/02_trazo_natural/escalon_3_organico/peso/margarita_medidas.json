@@ -1,0 +1,32 @@
+{
+  "instantes": 193,
+  "petalo": "pétalo 14",
+  "impacto_s": 1.25,
+  "error_contacto_mm": 0.0,
+  "margen_previo_mm": 12.798207427297426,
+  "margen_salpicadura_mm": 0.0,
+  "muestras_agua": [
+    648,
+    896
+  ],
+  "flexion_petalo_grados": 19.19166291298413,
+  "rebote_petalo_grados": 6.614721649330663,
+  "desplazamiento_cabeza_tallo_mm": 112.98828934996837,
+  "movimiento_base_tallo_mm": 0.0,
+  "jacobiano_global_min": 0.9378943507611077,
+  "error_sector_mm": 8.447134769835803e-14,
+  "dibujos_agua_visible": 9,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "98",
+    "pares_identicos": 49,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "mano": {
+    "trazos": 7620,
+    "por_la_mano": 7468
+  }
+}

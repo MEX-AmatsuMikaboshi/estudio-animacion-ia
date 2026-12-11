@@ -1,0 +1,205 @@
+{
+  "piso_px": 5.0,
+  "orden": {
+    "nivel_1": "filtrar y redondear",
+    "nivel_2": "filtrar puntos ya redondeados"
+  },
+  "reproduccion_nivel_1_sin_piso": {
+    "entreno": {
+      "originales": 2600,
+      "iguales_punto_a_punto": 2599
+    },
+    "validacion": {
+      "originales": 480,
+      "iguales_punto_a_punto": 480
+    },
+    "examen": {
+      "originales": 720,
+      "iguales_punto_a_punto": 720
+    }
+  },
+  "nivel_1": {
+    "entreno": {
+      "persona": {
+        "trazos": 2600,
+        "puntos": 188353,
+        "puntos_mediana": 61.0,
+        "pasos_de_1_a_menos_de_5_pct": 1.3932480229121467,
+        "pasos_mediana_px": 9.671914211541674,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 45.61538461538461
+      },
+      "mano_original": {
+        "trazos": 2600,
+        "puntos": 155824,
+        "puntos_mediana": 50.0,
+        "pasos_de_1_a_menos_de_5_pct": 13.856837049026263,
+        "pasos_mediana_px": 12.206556452559315,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 11.115384615384617
+      },
+      "mano_5px": {
+        "trazos": 2600,
+        "puntos": 140610,
+        "puntos_mediana": 47.0,
+        "pasos_de_1_a_menos_de_5_pct": 1.2767190783276574,
+        "pasos_mediana_px": 13.928389524130754,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 6.730769230769231
+      },
+      "puntos_reducidos_pct": 9.763579422938701
+    },
+    "validacion": {
+      "persona": {
+        "trazos": 480,
+        "puntos": 33583,
+        "puntos_mediana": 60.0,
+        "pasos_de_1_a_menos_de_5_pct": 1.235537564571187,
+        "pasos_mediana_px": 9.999998617173306,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 44.583333333333336
+      },
+      "mano_original": {
+        "trazos": 480,
+        "puntos": 27577,
+        "puntos_mediana": 51.0,
+        "pasos_de_1_a_menos_de_5_pct": 11.27800125475145,
+        "pasos_mediana_px": 13.341664887274982,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 11.041666666666666
+      },
+      "mano_5px": {
+        "trazos": 480,
+        "puntos": 25303,
+        "puntos_mediana": 47.5,
+        "pasos_de_1_a_menos_de_5_pct": 1.4019256334850743,
+        "pasos_mediana_px": 14.422211185395556,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 6.875000000000001
+      },
+      "puntos_reducidos_pct": 8.246002103201944
+    },
+    "examen": {
+      "persona": {
+        "trazos": 720,
+        "puntos": 51675,
+        "puntos_mediana": 60.5,
+        "pasos_de_1_a_menos_de_5_pct": 1.5523501128446668,
+        "pasos_mediana_px": 9.43398141321115,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 44.166666666666664
+      },
+      "mano_original": {
+        "trazos": 720,
+        "puntos": 43650,
+        "puntos_mediana": 50.0,
+        "pasos_de_1_a_menos_de_5_pct": 13.740973678080595,
+        "pasos_mediana_px": 12.041588983396917,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 11.527777777777779
+      },
+      "mano_5px": {
+        "trazos": 720,
+        "puntos": 39385,
+        "puntos_mediana": 47.5,
+        "pasos_de_1_a_menos_de_5_pct": 1.2362601836286047,
+        "pasos_mediana_px": 13.152951801184702,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 8.472222222222223
+      },
+      "puntos_reducidos_pct": 9.770904925544102
+    }
+  },
+  "nivel_2": {
+    "entreno": {
+      "persona": {
+        "trazos": 1980,
+        "puntos": 143920,
+        "puntos_mediana": 65.0,
+        "pasos_de_1_a_menos_de_5_pct": 2.083979146118078,
+        "pasos_mediana_px": 8.062258973465251,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 32.57575757575758
+      },
+      "mano_original": {
+        "trazos": 1983,
+        "puntos": 145195,
+        "puntos_mediana": 68.0,
+        "pasos_de_1_a_menos_de_5_pct": 22.813032427450214,
+        "pasos_mediana_px": 8.246212134507534,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 36.2077660110943
+      },
+      "mano_5px": {
+        "trazos": 1983,
+        "puntos": 122699,
+        "puntos_mediana": 60.0,
+        "pasos_de_1_a_menos_de_5_pct": 0.7844859007919415,
+        "pasos_mediana_px": 10.049874622295613,
+        "trazos_de_menos_de_3_puntos": 3,
+        "ultimo_punto_quieto_pct": 25.819465456379227
+      },
+      "puntos_reducidos_pct": 15.493646475429594
+    },
+    "validacion": {
+      "persona": {
+        "trazos": 428,
+        "puntos": 29833,
+        "puntos_mediana": 60.5,
+        "pasos_de_1_a_menos_de_5_pct": 2.224111545655501,
+        "pasos_mediana_px": 7.810249141695345,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 30.8411214953271
+      },
+      "mano_original": {
+        "trazos": 386,
+        "puntos": 29570,
+        "puntos_mediana": 71.0,
+        "pasos_de_1_a_menos_de_5_pct": 20.768229166666664,
+        "pasos_mediana_px": 8.54400409761574,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 33.41968911917099
+      },
+      "mano_5px": {
+        "trazos": 386,
+        "puntos": 25314,
+        "puntos_mediana": 64.5,
+        "pasos_de_1_a_menos_de_5_pct": 0.7822528883183568,
+        "pasos_mediana_px": 10.049875967476467,
+        "trazos_de_menos_de_3_puntos": 2,
+        "ultimo_punto_quieto_pct": 22.53886010362694
+      },
+      "puntos_reducidos_pct": 14.392965843760567
+    },
+    "examen": {
+      "persona": {
+        "trazos": 662,
+        "puntos": 48695,
+        "puntos_mediana": 63.0,
+        "pasos_de_1_a_menos_de_5_pct": 1.994462140611663,
+        "pasos_mediana_px": 8.062254284656433,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 32.62839879154079
+      },
+      "mano_original": {
+        "trazos": 661,
+        "puntos": 49663,
+        "puntos_mediana": 67.0,
+        "pasos_de_1_a_menos_de_5_pct": 25.852006040569776,
+        "pasos_mediana_px": 7.810252313278379,
+        "trazos_de_menos_de_3_puntos": 0,
+        "ultimo_punto_quieto_pct": 37.367624810892586
+      },
+      "mano_5px": {
+        "trazos": 661,
+        "puntos": 40976,
+        "puntos_mediana": 59.0,
+        "pasos_de_1_a_menos_de_5_pct": 0.7714250279052461,
+        "pasos_mediana_px": 9.848852070614482,
+        "trazos_de_menos_de_3_puntos": 1,
+        "ultimo_punto_quieto_pct": 26.4750378214826
+      },
+      "puntos_reducidos_pct": 17.491895374826328
+    }
+  }
+}

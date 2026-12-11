@@ -1,0 +1,18 @@
+[vigilante] modo suave: 5 min, pausa 72 �C / sigue 65 �C, alto 78 �C, 120 W, arranca bajo 55 �C
+[vigilante] GPU: libre (1272 MiB ocupados por el escritorio, 46 �C)
+Entreno 16850 trazos (8399 de personas); validaci�n 3338; �poca 1 de 16.
+�poca 1: validaci�n 0.6083, p�rdida 0.6702
+�poca 2: validaci�n 0.6431, p�rdida 0.6547
+�poca 3: validaci�n 0.6494, p�rdida 0.6379
+�poca 4: validaci�n 0.6694, p�rdida 0.6221
+�poca 5: validaci�n 0.6698, p�rdida 0.6103
+�poca 6: validaci�n 0.6800, p�rdida 0.5985
+�poca 7: validaci�n 0.6789, p�rdida 0.5846
+�poca 8: validaci�n 0.6959, p�rdida 0.5597
+�poca 9: validaci�n 0.7036, p�rdida 0.5250
+�poca 10: validaci�n 0.7099, p�rdida 0.4917
+�poca 11: validaci�n 0.7214, p�rdida 0.4601
+�poca 12: validaci�n 0.7331, p�rdida 0.4301
+�poca 13: validaci�n 0.7393, p�rdida 0.4024
+me detengo antes de la �poca 14 (tiempo o se�al); seguir con --continuar
+[vigilante] fin. c�digo=3221226505  temperatura m�xima=64 �C  consumo m�ximo=150 W  duraci�n=283 s  CSV=proyectos/02_trazo_natural/nivel_3_rasgos/gpu_juez.csv

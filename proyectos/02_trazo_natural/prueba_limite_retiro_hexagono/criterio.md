@@ -1,0 +1,7 @@
+# T11 · Límite de 0,5 px al retirar un punto del giro
+
+[DECISIÓN DE DISEÑO] Mantener los casos de validación, la escala, las zonas de giro y el juez fijo en CPU. Partir de la malla de 32 divisiones con dos vecinos por lado. Aplicar la [regla de retirada anterior](../prueba_retirar_punto_hexagono/criterio.md) y aceptar solo candidatos cuya distancia al nuevo segmento sea de 0,5 px o menos. Filtrar antes de elegir, de modo que una segunda opción válida siga contando. Conservar extremos, pausas, posiciones y tiempos de los puntos restantes.
+
+- Comparar con dos vecinos, con la retirada sin límite y con el control 64/16. Reproducir los conteos, la selección sin límite y las puntuaciones originales de los controles. Medir los pasos cortos y menores de 1 px por zona, el error de forma, el frenado y el juez con las mismas agrupaciones y anchos fijados en dos vecinos.
+- Aplicar las [ocho condiciones de validación](../prueba_pisos_giros_hexagono/criterio.md). Usar el intervalo pareado por dibujo de la ronda anterior. Informar cuánta reducción se conserva frente a dos vecinos y cuánto baja el mayor recorte. Solo proponer un relevo si hay evidencia de ventaja frente a la retirada sin límite, considerando conjuntamente los pasos cortos y la forma. El examen formal y la revisión externa quedan NO EJECUTADOS.
+- Revisar la ampliación del mayor recorte permitido y clasificar 24 figuras a ciegas antes de abrir la clave. Guardar la lectura. La hoja da un diagnóstico visual.

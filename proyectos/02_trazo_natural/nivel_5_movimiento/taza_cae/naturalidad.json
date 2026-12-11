@@ -1,0 +1,338 @@
+{
+  "control": {
+    "nombre": "OpenSketch control",
+    "n_dibujos": 102,
+    "n_trazos": 12323,
+    "n_rasgos_medidos": 12,
+    "total": 86.3,
+    "por_rasgo": {
+      "extremos_vs_centro": {
+        "nota": 93.8,
+        "ks": 0.062,
+        "n": 8814,
+        "mediana": 0.7499,
+        "mediana_humana": 0.7234,
+        "frac_en_rango_humano_p5_p95": 0.852
+      },
+      "cv_vel": {
+        "nota": 95.8,
+        "ks": 0.042,
+        "n": 8606,
+        "mediana": 0.7234,
+        "mediana_humana": 0.7088,
+        "frac_en_rango_humano_p5_p95": 0.887
+      },
+      "pos_pico": {
+        "nota": 88.5,
+        "ks": 0.115,
+        "n": 8606,
+        "mediana": 0.7442,
+        "mediana_humana": 0.7778,
+        "frac_en_rango_humano_p5_p95": 0.873
+      },
+      "ley_potencia_pendiente": {
+        "nota": 81.7,
+        "ks": 0.183,
+        "n": 5444,
+        "mediana": -0.3416,
+        "mediana_humana": -0.4104,
+        "frac_en_rango_humano_p5_p95": 0.87
+      },
+      "resid_isocronia": {
+        "nota": 71.6,
+        "ks": 0.284,
+        "n": 8606,
+        "mediana": 0.3353,
+        "mediana_humana": -0.1445,
+        "frac_en_rango_humano_p5_p95": 0.753
+      },
+      "picos_por_unidad": {
+        "nota": 83.5,
+        "ks": 0.165,
+        "n": 5545,
+        "mediana": 6.691,
+        "mediana_humana": 3.6321,
+        "frac_en_rango_humano_p5_p95": 0.876
+      },
+      "temblor_rms": {
+        "nota": 76.3,
+        "ks": 0.237,
+        "n": 3675,
+        "mediana": 0.002,
+        "mediana_humana": 0.0036,
+        "frac_en_rango_humano_p5_p95": 0.851
+      },
+      "vel_inicio_rel": {
+        "nota": 86.1,
+        "ks": 0.139,
+        "n": 8814,
+        "mediana": 0.1497,
+        "mediana_humana": 0.1287,
+        "frac_en_rango_humano_p5_p95": 0.706
+      },
+      "vel_final_rel": {
+        "nota": 91.6,
+        "ks": 0.084,
+        "n": 8814,
+        "mediana": 1.1076,
+        "mediana_humana": 1.2191,
+        "frac_en_rango_humano_p5_p95": 0.838
+      },
+      "gancho_inicio_grados": {
+        "nota": 92.9,
+        "ks": 0.071,
+        "n": 8814,
+        "mediana": 35.9827,
+        "mediana_humana": 30.0916,
+        "frac_en_rango_humano_p5_p95": 0.86
+      },
+      "gancho_final_grados": {
+        "nota": 91.2,
+        "ks": 0.088,
+        "n": 8814,
+        "mediana": 11.2552,
+        "mediana_humana": 8.8314,
+        "frac_en_rango_humano_p5_p95": 0.884
+      },
+      "pausa_ms": {
+        "nota": 82.2,
+        "ks": 0.178,
+        "n": 12221,
+        "mediana": 476.544,
+        "mediana_humana": 858.5,
+        "frac_en_rango_humano_p5_p95": 0.718
+      }
+    }
+  },
+  "personas_referencia": [
+    "Professional1",
+    "Professional2",
+    "Professional3",
+    "student1",
+    "student2",
+    "student3",
+    "student4",
+    "student5"
+  ],
+  "personas_control": [
+    "Professional4",
+    "Professional5",
+    "Professional6",
+    "student6",
+    "student7",
+    "student8",
+    "student9"
+  ],
+  "tomas": {
+    "fija": {
+      "nombre": "fija",
+      "n_dibujos": 30,
+      "n_trazos": 1555,
+      "n_rasgos_medidos": 12,
+      "total": 84.4,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 81.0,
+          "ks": 0.19,
+          "n": 1269,
+          "mediana": 0.4555,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.89
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 1133,
+          "mediana": 0.7127,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.903
+        },
+        "pos_pico": {
+          "nota": 78.3,
+          "ks": 0.217,
+          "n": 1133,
+          "mediana": 0.6842,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.911
+        },
+        "ley_potencia_pendiente": {
+          "nota": 89.1,
+          "ks": 0.109,
+          "n": 522,
+          "mediana": -0.3883,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.881
+        },
+        "resid_isocronia": {
+          "nota": 88.1,
+          "ks": 0.119,
+          "n": 1133,
+          "mediana": -0.0127,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.938
+        },
+        "picos_por_unidad": {
+          "nota": 71.7,
+          "ks": 0.283,
+          "n": 529,
+          "mediana": 5.7223,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.998
+        },
+        "temblor_rms": {
+          "nota": 80.9,
+          "ks": 0.191,
+          "n": 194,
+          "mediana": 0.0038,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.995
+        },
+        "vel_inicio_rel": {
+          "nota": 90.5,
+          "ks": 0.095,
+          "n": 1269,
+          "mediana": 0.1716,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "vel_final_rel": {
+          "nota": 77.2,
+          "ks": 0.228,
+          "n": 1269,
+          "mediana": 0.7836,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.878
+        },
+        "gancho_inicio_grados": {
+          "nota": 89.5,
+          "ks": 0.105,
+          "n": 1269,
+          "mediana": 20.4922,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.911
+        },
+        "gancho_final_grados": {
+          "nota": 88.9,
+          "ks": 0.111,
+          "n": 1269,
+          "mediana": 10.0692,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.849
+        },
+        "pausa_ms": {
+          "nota": 82.0,
+          "ks": 0.18,
+          "n": 1525,
+          "mediana": 834.3721,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.997
+        }
+      }
+    },
+    "orbita": {
+      "nombre": "orbita",
+      "n_dibujos": 36,
+      "n_trazos": 1663,
+      "n_rasgos_medidos": 12,
+      "total": 85.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 83.7,
+          "ks": 0.163,
+          "n": 1301,
+          "mediana": 0.4977,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "cv_vel": {
+          "nota": 92.7,
+          "ks": 0.073,
+          "n": 1163,
+          "mediana": 0.7482,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.891
+        },
+        "pos_pico": {
+          "nota": 78.5,
+          "ks": 0.215,
+          "n": 1163,
+          "mediana": 0.6774,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.892
+        },
+        "ley_potencia_pendiente": {
+          "nota": 88.9,
+          "ks": 0.111,
+          "n": 590,
+          "mediana": -0.3858,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.88
+        },
+        "resid_isocronia": {
+          "nota": 86.4,
+          "ks": 0.136,
+          "n": 1163,
+          "mediana": 0.0024,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.94
+        },
+        "picos_por_unidad": {
+          "nota": 71.4,
+          "ks": 0.286,
+          "n": 592,
+          "mediana": 5.3814,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 1.0
+        },
+        "temblor_rms": {
+          "nota": 84.1,
+          "ks": 0.159,
+          "n": 217,
+          "mediana": 0.0049,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 1.0
+        },
+        "vel_inicio_rel": {
+          "nota": 92.5,
+          "ks": 0.075,
+          "n": 1301,
+          "mediana": 0.1519,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.872
+        },
+        "vel_final_rel": {
+          "nota": 78.5,
+          "ks": 0.215,
+          "n": 1301,
+          "mediana": 0.7857,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.882
+        },
+        "gancho_inicio_grados": {
+          "nota": 90.5,
+          "ks": 0.095,
+          "n": 1301,
+          "mediana": 23.6452,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.926
+        },
+        "gancho_final_grados": {
+          "nota": 88.3,
+          "ks": 0.117,
+          "n": 1301,
+          "mediana": 10.0087,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.869
+        },
+        "pausa_ms": {
+          "nota": 88.1,
+          "ks": 0.119,
+          "n": 1627,
+          "mediana": 916.2566,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.997
+        }
+      }
+    }
+  }
+}

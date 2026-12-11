@@ -1,0 +1,5249 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "taza",
+    "nombre": "Taza hueca",
+    "constructor": "taza_cilindrica_asa_eliptica",
+    "unidad": "mm",
+    "semilla": 2222,
+    "parametros": {
+      "alto": 72,
+      "radio_exterior": 44,
+      "radio_interior": 38,
+      "fondo": 6.4,
+      "asa": {
+        "centro_x": 42,
+        "centro_y": 36.8,
+        "radio_horizontal": 30.4,
+        "radio_vertical": 21.6,
+        "radio_tubo": 4.56
+      }
+    },
+    "camara": {
+      "giro_inicial": 24,
+      "alturas_hoja": [
+        -20,
+        0,
+        62
+      ],
+      "dibujos_por_segundo": 12
+    }
+  },
+  "luz": [
+    -0.517256186983242,
+    0.701990539477257,
+    -0.48954603410913977
+  ],
+  "umbrales": {
+    "sombra": 0.2,
+    "brillo": 0.945
+  },
+  "paleta": {
+    "pared_exterior": [
+      [
+        129,
+        178,
+        178
+      ],
+      [
+        70,
+        115,
+        123
+      ],
+      [
+        212,
+        232,
+        216
+      ]
+    ],
+    "labio": [
+      [
+        170,
+        202,
+        193
+      ],
+      [
+        100,
+        150,
+        153
+      ],
+      [
+        224,
+        236,
+        212
+      ]
+    ],
+    "pared_interior": [
+      [
+        142,
+        186,
+        185
+      ],
+      [
+        75,
+        123,
+        133
+      ],
+      [
+        210,
+        230,
+        215
+      ]
+    ],
+    "base": [
+      [
+        112,
+        157,
+        159
+      ],
+      [
+        62,
+        104,
+        112
+      ],
+      [
+        202,
+        225,
+        208
+      ]
+    ],
+    "fondo_interior": [
+      [
+        147,
+        187,
+        182
+      ],
+      [
+        80,
+        126,
+        134
+      ],
+      [
+        213,
+        230,
+        216
+      ]
+    ],
+    "asa": [
+      [
+        126,
+        173,
+        173
+      ],
+      [
+        70,
+        115,
+        123
+      ],
+      [
+        210,
+        228,
+        212
+      ]
+    ]
+  },
+  "fondo": [
+    250,
+    246,
+    236
+  ],
+  "tinta": [
+    34,
+    50,
+    54
+  ],
+  "muestras_por_pixel": 4,
+  "pruebas": {
+    "mascara_contra_rayos": "APROBADA",
+    "hueco_asa": "APROBADA",
+    "interior": "APROBADA",
+    "luz_fija": "APROBADA",
+    "tres_tonos": "APROBADA",
+    "retorno": "APROBADA",
+    "trazo_de_catalogo": "APROBADA",
+    "video": "APROBADA",
+    "preferencia_visual_del_usuario": "NO EJECUTADA"
+  },
+  "resumen": {
+    "muestras_de_mascara": 171000,
+    "desacuerdos": 0,
+    "vistas_nivel": 72,
+    "vistas_altas": 72,
+    "vistas_con_hueco_a_nivel": 38,
+    "hueco_mayor_px": 5039.0,
+    "paredes_sondeadas": {
+      "iluminado": 22,
+      "en_sombra": 29
+    },
+    "errores_sondas_pared": {
+      "iluminado": 0,
+      "en_sombra": 0
+    },
+    "subpixeles_base_sombra_brillo": [
+      16596068,
+      29967122,
+      2400932
+    ],
+    "pixeles_distintos_en_retornos": {
+      "regreso a la altura": {
+        "sin_tinta": 0,
+        "tinta": 0,
+        "compuesto": 0
+      },
+      "regreso desde arriba": {
+        "sin_tinta": 0,
+        "tinta": 0,
+        "compuesto": 0
+      }
+    },
+    "cuadros_con_trazo_de_catalogo": 190,
+    "trazos": 8554,
+    "trazos_mano": 8540,
+    "peor_forma_media_pct": 0.292,
+    "video": {
+      "cuadros": 190,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "cuadros": [
+    {
+      "cuadro": 0,
+      "fase": "vuelta a la altura",
+      "giro": 24,
+      "altura": 0,
+      "manchas": [
+        123915,
+        111837,
+        3420
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4453.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.226,
+      "forma_p95_pct": 0.712,
+      "pixeles_recortados_3x": 248
+    },
+    {
+      "cuadro": 1,
+      "fase": "vuelta a la altura",
+      "giro": 29.0,
+      "altura": 0,
+      "manchas": [
+        111693,
+        121289,
+        3524
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3954.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.719,
+      "pixeles_recortados_3x": 207
+    },
+    {
+      "cuadro": 2,
+      "fase": "vuelta a la altura",
+      "giro": 34.0,
+      "altura": 0,
+      "manchas": [
+        99581,
+        130084,
+        3492
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3332.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.691,
+      "pixeles_recortados_3x": 167
+    },
+    {
+      "cuadro": 3,
+      "fase": "vuelta a la altura",
+      "giro": 39.0,
+      "altura": 0,
+      "manchas": [
+        88429,
+        138369,
+        3353
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        2497.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 30,
+      "por_la_mano": 30,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.714,
+      "pixeles_recortados_3x": 104
+    },
+    {
+      "cuadro": 4,
+      "fase": "vuelta a la altura",
+      "giro": 44.0,
+      "altura": 0,
+      "manchas": [
+        77775,
+        145637,
+        3104
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1625.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 30,
+      "por_la_mano": 30,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.712,
+      "pixeles_recortados_3x": 111
+    },
+    {
+      "cuadro": 5,
+      "fase": "vuelta a la altura",
+      "giro": 49.0,
+      "altura": 0,
+      "manchas": [
+        67133,
+        152363,
+        2823
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        690.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 30,
+      "por_la_mano": 30,
+      "forma_media_pct": 0.256,
+      "forma_p95_pct": 0.857,
+      "pixeles_recortados_3x": 136
+    },
+    {
+      "cuadro": 6,
+      "fase": "vuelta a la altura",
+      "giro": 54.0,
+      "altura": 0,
+      "manchas": [
+        57357,
+        157144,
+        2515
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.262,
+      "forma_p95_pct": 0.815,
+      "pixeles_recortados_3x": 116
+    },
+    {
+      "cuadro": 7,
+      "fase": "vuelta a la altura",
+      "giro": 59.0,
+      "altura": 0,
+      "manchas": [
+        48362,
+        158671,
+        2244
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 29,
+      "por_la_mano": 29,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.684,
+      "pixeles_recortados_3x": 15
+    },
+    {
+      "cuadro": 8,
+      "fase": "vuelta a la altura",
+      "giro": 64.0,
+      "altura": 0,
+      "manchas": [
+        39769,
+        162616,
+        1993
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 37,
+      "por_la_mano": 37,
+      "forma_media_pct": 0.199,
+      "forma_p95_pct": 0.581,
+      "pixeles_recortados_3x": 43
+    },
+    {
+      "cuadro": 9,
+      "fase": "vuelta a la altura",
+      "giro": 69.0,
+      "altura": 0,
+      "manchas": [
+        32066,
+        169683,
+        1765
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 37,
+      "por_la_mano": 37,
+      "forma_media_pct": 0.213,
+      "forma_p95_pct": 0.643,
+      "pixeles_recortados_3x": 73
+    },
+    {
+      "cuadro": 10,
+      "fase": "vuelta a la altura",
+      "giro": 74.0,
+      "altura": 0,
+      "manchas": [
+        24825,
+        176437,
+        1540
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 36,
+      "por_la_mano": 36,
+      "forma_media_pct": 0.206,
+      "forma_p95_pct": 0.644,
+      "pixeles_recortados_3x": 90
+    },
+    {
+      "cuadro": 11,
+      "fase": "vuelta a la altura",
+      "giro": 79.0,
+      "altura": 0,
+      "manchas": [
+        18478,
+        182315,
+        1357
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 34,
+      "por_la_mano": 34,
+      "forma_media_pct": 0.246,
+      "forma_p95_pct": 0.834,
+      "pixeles_recortados_3x": 484
+    },
+    {
+      "cuadro": 12,
+      "fase": "vuelta a la altura",
+      "giro": 84.0,
+      "altura": 0,
+      "manchas": [
+        12614,
+        188137,
+        1181
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 42,
+      "por_la_mano": 42,
+      "forma_media_pct": 0.189,
+      "forma_p95_pct": 0.559,
+      "pixeles_recortados_3x": 536
+    },
+    {
+      "cuadro": 13,
+      "fase": "vuelta a la altura",
+      "giro": 89.0,
+      "altura": 0,
+      "manchas": [
+        8692,
+        192545,
+        1031
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 38,
+      "por_la_mano": 37,
+      "forma_media_pct": 0.194,
+      "forma_p95_pct": 0.62,
+      "pixeles_recortados_3x": 442
+    },
+    {
+      "cuadro": 14,
+      "fase": "vuelta a la altura",
+      "giro": 94.0,
+      "altura": 0,
+      "manchas": [
+        5218,
+        195787,
+        889
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 42,
+      "por_la_mano": 42,
+      "forma_media_pct": 0.176,
+      "forma_p95_pct": 0.57,
+      "pixeles_recortados_3x": 355
+    },
+    {
+      "cuadro": 15,
+      "fase": "vuelta a la altura",
+      "giro": 99.0,
+      "altura": 0,
+      "manchas": [
+        2908,
+        198404,
+        750
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 41,
+      "por_la_mano": 39,
+      "forma_media_pct": 0.197,
+      "forma_p95_pct": 0.607,
+      "pixeles_recortados_3x": 51
+    },
+    {
+      "cuadro": 16,
+      "fase": "vuelta a la altura",
+      "giro": 104.0,
+      "altura": 0,
+      "manchas": [
+        1452,
+        200587,
+        661
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 35,
+      "por_la_mano": 35,
+      "forma_media_pct": 0.222,
+      "forma_p95_pct": 0.631,
+      "pixeles_recortados_3x": 277
+    },
+    {
+      "cuadro": 17,
+      "fase": "vuelta a la altura",
+      "giro": 109.0,
+      "altura": 0,
+      "manchas": [
+        914,
+        201902,
+        572
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 41,
+      "por_la_mano": 41,
+      "forma_media_pct": 0.192,
+      "forma_p95_pct": 0.614,
+      "pixeles_recortados_3x": 95
+    },
+    {
+      "cuadro": 18,
+      "fase": "vuelta a la altura",
+      "giro": 114.0,
+      "altura": 0,
+      "manchas": [
+        823,
+        202819,
+        518
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 44,
+      "por_la_mano": 44,
+      "forma_media_pct": 0.186,
+      "forma_p95_pct": 0.519,
+      "pixeles_recortados_3x": 48
+    },
+    {
+      "cuadro": 19,
+      "fase": "vuelta a la altura",
+      "giro": 119.0,
+      "altura": 0,
+      "manchas": [
+        763,
+        205249,
+        491
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.276,
+      "forma_p95_pct": 0.748,
+      "pixeles_recortados_3x": 53
+    },
+    {
+      "cuadro": 20,
+      "fase": "vuelta a la altura",
+      "giro": 124.0,
+      "altura": 0,
+      "manchas": [
+        746,
+        212446,
+        476
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.292,
+      "forma_p95_pct": 0.785,
+      "pixeles_recortados_3x": 47
+    },
+    {
+      "cuadro": 21,
+      "fase": "vuelta a la altura",
+      "giro": 129.0,
+      "altura": 0,
+      "manchas": [
+        750,
+        219443,
+        472
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        354.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.265,
+      "forma_p95_pct": 0.678,
+      "pixeles_recortados_3x": 39
+    },
+    {
+      "cuadro": 22,
+      "fase": "vuelta a la altura",
+      "giro": 134.0,
+      "altura": 0,
+      "manchas": [
+        808,
+        223560,
+        472
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1249.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 29,
+      "por_la_mano": 29,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.595,
+      "pixeles_recortados_3x": 51
+    },
+    {
+      "cuadro": 23,
+      "fase": "vuelta a la altura",
+      "giro": 139.0,
+      "altura": 0,
+      "manchas": [
+        833,
+        227427,
+        511
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        2184.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.252,
+      "forma_p95_pct": 0.661,
+      "pixeles_recortados_3x": 31
+    },
+    {
+      "cuadro": 24,
+      "fase": "vuelta a la altura",
+      "giro": 144.0,
+      "altura": 0,
+      "manchas": [
+        847,
+        230745,
+        593
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3012.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.227,
+      "forma_p95_pct": 0.614,
+      "pixeles_recortados_3x": 53
+    },
+    {
+      "cuadro": 25,
+      "fase": "vuelta a la altura",
+      "giro": 149.0,
+      "altura": 0,
+      "manchas": [
+        845,
+        233790,
+        696
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3731.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.261,
+      "forma_p95_pct": 0.689,
+      "pixeles_recortados_3x": 53
+    },
+    {
+      "cuadro": 26,
+      "fase": "vuelta a la altura",
+      "giro": 154.0,
+      "altura": 0,
+      "manchas": [
+        893,
+        236468,
+        773
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4274.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.614,
+      "pixeles_recortados_3x": 67
+    },
+    {
+      "cuadro": 27,
+      "fase": "vuelta a la altura",
+      "giro": 159.0,
+      "altura": 0,
+      "manchas": [
+        901,
+        238768,
+        856
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4657.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.226,
+      "forma_p95_pct": 0.601,
+      "pixeles_recortados_3x": 54
+    },
+    {
+      "cuadro": 28,
+      "fase": "vuelta a la altura",
+      "giro": 164.0,
+      "altura": 0,
+      "manchas": [
+        916,
+        240889,
+        971
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4912.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.617,
+      "pixeles_recortados_3x": 76
+    },
+    {
+      "cuadro": 29,
+      "fase": "vuelta a la altura",
+      "giro": 169.0,
+      "altura": 0,
+      "manchas": [
+        2323,
+        241827,
+        932
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        5003.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.245,
+      "forma_p95_pct": 0.646,
+      "pixeles_recortados_3x": 108
+    },
+    {
+      "cuadro": 30,
+      "fase": "vuelta a la altura",
+      "giro": 174.0,
+      "altura": 0,
+      "manchas": [
+        4201,
+        241713,
+        827
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4997.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.226,
+      "forma_p95_pct": 0.616,
+      "pixeles_recortados_3x": 137
+    },
+    {
+      "cuadro": 31,
+      "fase": "vuelta a la altura",
+      "giro": 179.0,
+      "altura": 0,
+      "manchas": [
+        6970,
+        240449,
+        734
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4846.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.235,
+      "forma_p95_pct": 0.639,
+      "pixeles_recortados_3x": 164
+    },
+    {
+      "cuadro": 32,
+      "fase": "vuelta a la altura",
+      "giro": 184.0,
+      "altura": 0,
+      "manchas": [
+        11094,
+        237596,
+        661
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4548.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 24,
+      "por_la_mano": 24,
+      "forma_media_pct": 0.242,
+      "forma_p95_pct": 0.637,
+      "pixeles_recortados_3x": 36
+    },
+    {
+      "cuadro": 33,
+      "fase": "vuelta a la altura",
+      "giro": 189.0,
+      "altura": 0,
+      "manchas": [
+        16118,
+        233925,
+        608
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4122.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 24,
+      "por_la_mano": 24,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.621,
+      "pixeles_recortados_3x": 7
+    },
+    {
+      "cuadro": 34,
+      "fase": "vuelta a la altura",
+      "giro": 194.0,
+      "altura": 0,
+      "manchas": [
+        22111,
+        228774,
+        565
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3628.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 22,
+      "por_la_mano": 22,
+      "forma_media_pct": 0.245,
+      "forma_p95_pct": 0.605,
+      "pixeles_recortados_3x": 76
+    },
+    {
+      "cuadro": 35,
+      "fase": "vuelta a la altura",
+      "giro": 199.0,
+      "altura": 0,
+      "manchas": [
+        29132,
+        222352,
+        525
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3025.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 22,
+      "por_la_mano": 22,
+      "forma_media_pct": 0.25,
+      "forma_p95_pct": 0.611,
+      "pixeles_recortados_3x": 84
+    },
+    {
+      "cuadro": 36,
+      "fase": "vuelta a la altura",
+      "giro": 204.0,
+      "altura": 0,
+      "manchas": [
+        37144,
+        214657,
+        499
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        2332.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 22,
+      "por_la_mano": 22,
+      "forma_media_pct": 0.247,
+      "forma_p95_pct": 0.633,
+      "pixeles_recortados_3x": 24
+    },
+    {
+      "cuadro": 37,
+      "fase": "vuelta a la altura",
+      "giro": 209.0,
+      "altura": 0,
+      "manchas": [
+        46149,
+        206096,
+        470
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1580.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 23,
+      "por_la_mano": 23,
+      "forma_media_pct": 0.232,
+      "forma_p95_pct": 0.722,
+      "pixeles_recortados_3x": 88
+    },
+    {
+      "cuadro": 38,
+      "fase": "vuelta a la altura",
+      "giro": 214.0,
+      "altura": 0,
+      "manchas": [
+        56649,
+        195433,
+        447
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        847.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 22,
+      "por_la_mano": 22,
+      "forma_media_pct": 0.269,
+      "forma_p95_pct": 0.608,
+      "pixeles_recortados_3x": 61
+    },
+    {
+      "cuadro": 39,
+      "fase": "vuelta a la altura",
+      "giro": 219.0,
+      "altura": 0,
+      "manchas": [
+        67656,
+        183521,
+        439
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        218.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 29,
+      "por_la_mano": 29,
+      "forma_media_pct": 0.208,
+      "forma_p95_pct": 0.627,
+      "pixeles_recortados_3x": 27
+    },
+    {
+      "cuadro": 40,
+      "fase": "vuelta a la altura",
+      "giro": 224.0,
+      "altura": 0,
+      "manchas": [
+        79058,
+        170690,
+        40
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.676,
+      "pixeles_recortados_3x": 35
+    },
+    {
+      "cuadro": 41,
+      "fase": "vuelta a la altura",
+      "giro": 229.0,
+      "altura": 0,
+      "manchas": [
+        92080,
+        155398,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.218,
+      "forma_p95_pct": 0.69,
+      "pixeles_recortados_3x": 36
+    },
+    {
+      "cuadro": 42,
+      "fase": "vuelta a la altura",
+      "giro": 234.0,
+      "altura": 0,
+      "manchas": [
+        105664,
+        142986,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.65,
+      "pixeles_recortados_3x": 13
+    },
+    {
+      "cuadro": 43,
+      "fase": "vuelta a la altura",
+      "giro": 239.0,
+      "altura": 0,
+      "manchas": [
+        119770,
+        130190,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.233,
+      "forma_p95_pct": 0.664,
+      "pixeles_recortados_3x": 19
+    },
+    {
+      "cuadro": 44,
+      "fase": "vuelta a la altura",
+      "giro": 244.0,
+      "altura": 0,
+      "manchas": [
+        133962,
+        117628,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.233,
+      "forma_p95_pct": 0.664,
+      "pixeles_recortados_3x": 22
+    },
+    {
+      "cuadro": 45,
+      "fase": "vuelta a la altura",
+      "giro": 249.0,
+      "altura": 0,
+      "manchas": [
+        148028,
+        104536,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.662,
+      "pixeles_recortados_3x": 48
+    },
+    {
+      "cuadro": 46,
+      "fase": "vuelta a la altura",
+      "giro": 254.0,
+      "altura": 0,
+      "manchas": [
+        161728,
+        91394,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.668,
+      "pixeles_recortados_3x": 17
+    },
+    {
+      "cuadro": 47,
+      "fase": "vuelta a la altura",
+      "giro": 259.0,
+      "altura": 0,
+      "manchas": [
+        175218,
+        78668,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.221,
+      "forma_p95_pct": 0.696,
+      "pixeles_recortados_3x": 18
+    },
+    {
+      "cuadro": 48,
+      "fase": "vuelta a la altura",
+      "giro": 264.0,
+      "altura": 0,
+      "manchas": [
+        188086,
+        66432,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.239,
+      "forma_p95_pct": 0.828,
+      "pixeles_recortados_3x": 11
+    },
+    {
+      "cuadro": 49,
+      "fase": "vuelta a la altura",
+      "giro": 269.0,
+      "altura": 0,
+      "manchas": [
+        199452,
+        54770,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.825,
+      "pixeles_recortados_3x": 9
+    },
+    {
+      "cuadro": 50,
+      "fase": "vuelta a la altura",
+      "giro": 274.0,
+      "altura": 0,
+      "manchas": [
+        209596,
+        44558,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.235,
+      "forma_p95_pct": 0.775,
+      "pixeles_recortados_3x": 14
+    },
+    {
+      "cuadro": 51,
+      "fase": "vuelta a la altura",
+      "giro": 279.0,
+      "altura": 0,
+      "manchas": [
+        219065,
+        34892,
+        11
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.207,
+      "forma_p95_pct": 0.6,
+      "pixeles_recortados_3x": 7
+    },
+    {
+      "cuadro": 52,
+      "fase": "vuelta a la altura",
+      "giro": 284.0,
+      "altura": 0,
+      "manchas": [
+        227055,
+        26300,
+        353
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.241,
+      "forma_p95_pct": 0.697,
+      "pixeles_recortados_3x": 35
+    },
+    {
+      "cuadro": 53,
+      "fase": "vuelta a la altura",
+      "giro": 289.0,
+      "altura": 0,
+      "manchas": [
+        232828,
+        19204,
+        802
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.216,
+      "forma_p95_pct": 0.626,
+      "pixeles_recortados_3x": 18
+    },
+    {
+      "cuadro": 54,
+      "fase": "vuelta a la altura",
+      "giro": 294.0,
+      "altura": 0,
+      "manchas": [
+        237445,
+        13142,
+        1231
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.217,
+      "forma_p95_pct": 0.662,
+      "pixeles_recortados_3x": 13
+    },
+    {
+      "cuadro": 55,
+      "fase": "vuelta a la altura",
+      "giro": 299.0,
+      "altura": 0,
+      "manchas": [
+        241033,
+        8072,
+        1557
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.664,
+      "pixeles_recortados_3x": 21
+    },
+    {
+      "cuadro": 56,
+      "fase": "vuelta a la altura",
+      "giro": 304.0,
+      "altura": 0,
+      "manchas": [
+        243278,
+        4430,
+        1794
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.219,
+      "forma_p95_pct": 0.664,
+      "pixeles_recortados_3x": 9
+    },
+    {
+      "cuadro": 57,
+      "fase": "vuelta a la altura",
+      "giro": 309.0,
+      "altura": 0,
+      "manchas": [
+        243227,
+        2618,
+        1881
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 27,
+      "por_la_mano": 27,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.67,
+      "pixeles_recortados_3x": 6
+    },
+    {
+      "cuadro": 58,
+      "fase": "vuelta a la altura",
+      "giro": 314.0,
+      "altura": 0,
+      "manchas": [
+        244272,
+        2297,
+        1985
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.208,
+      "forma_p95_pct": 0.554,
+      "pixeles_recortados_3x": 16
+    },
+    {
+      "cuadro": 59,
+      "fase": "vuelta a la altura",
+      "giro": 319.0,
+      "altura": 0,
+      "manchas": [
+        243939,
+        5177,
+        2391
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        30.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 29,
+      "por_la_mano": 29,
+      "forma_media_pct": 0.2,
+      "forma_p95_pct": 0.611,
+      "pixeles_recortados_3x": 37
+    },
+    {
+      "cuadro": 60,
+      "fase": "vuelta a la altura",
+      "giro": 324.0,
+      "altura": 0,
+      "manchas": [
+        240752,
+        9612,
+        2176
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        575.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 23,
+      "por_la_mano": 23,
+      "forma_media_pct": 0.247,
+      "forma_p95_pct": 0.911,
+      "pixeles_recortados_3x": 61
+    },
+    {
+      "cuadro": 61,
+      "fase": "vuelta a la altura",
+      "giro": 329.0,
+      "altura": 0,
+      "manchas": [
+        235813,
+        15141,
+        1864
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1283.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 23,
+      "por_la_mano": 23,
+      "forma_media_pct": 0.232,
+      "forma_p95_pct": 0.732,
+      "pixeles_recortados_3x": 84
+    },
+    {
+      "cuadro": 62,
+      "fase": "vuelta a la altura",
+      "giro": 334.0,
+      "altura": 0,
+      "manchas": [
+        230195,
+        21117,
+        1531
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        2032.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 23,
+      "por_la_mano": 23,
+      "forma_media_pct": 0.236,
+      "forma_p95_pct": 0.729,
+      "pixeles_recortados_3x": 276
+    },
+    {
+      "cuadro": 63,
+      "fase": "vuelta a la altura",
+      "giro": 339.0,
+      "altura": 0,
+      "manchas": [
+        223317,
+        27947,
+        1301
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        2734.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 22,
+      "por_la_mano": 22,
+      "forma_media_pct": 0.256,
+      "forma_p95_pct": 0.754,
+      "pixeles_recortados_3x": 232
+    },
+    {
+      "cuadro": 64,
+      "fase": "vuelta a la altura",
+      "giro": 344.0,
+      "altura": 0,
+      "manchas": [
+        215192,
+        35214,
+        1365
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3403.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 24,
+      "por_la_mano": 24,
+      "forma_media_pct": 0.242,
+      "forma_p95_pct": 0.737,
+      "pixeles_recortados_3x": 39
+    },
+    {
+      "cuadro": 65,
+      "fase": "vuelta a la altura",
+      "giro": 349.0,
+      "altura": 0,
+      "manchas": [
+        205786,
+        43747,
+        1566
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3922.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 24,
+      "por_la_mano": 24,
+      "forma_media_pct": 0.218,
+      "forma_p95_pct": 0.608,
+      "pixeles_recortados_3x": 82
+    },
+    {
+      "cuadro": 66,
+      "fase": "vuelta a la altura",
+      "giro": 354.0,
+      "altura": 0,
+      "manchas": [
+        195622,
+        52768,
+        1822
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4377.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 25,
+      "por_la_mano": 25,
+      "forma_media_pct": 0.184,
+      "forma_p95_pct": 0.521,
+      "pixeles_recortados_3x": 26
+    },
+    {
+      "cuadro": 67,
+      "fase": "vuelta a la altura",
+      "giro": 359.0,
+      "altura": 0,
+      "manchas": [
+        183938,
+        62565,
+        2131
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4706.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 25,
+      "por_la_mano": 25,
+      "forma_media_pct": 0.194,
+      "forma_p95_pct": 0.584,
+      "pixeles_recortados_3x": 96
+    },
+    {
+      "cuadro": 68,
+      "fase": "vuelta a la altura",
+      "giro": 364.0,
+      "altura": 0,
+      "manchas": [
+        172680,
+        72349,
+        2376
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4947.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "iluminado": {
+          "rgb": [
+            129,
+            178,
+            178
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.243,
+      "forma_p95_pct": 0.703,
+      "pixeles_recortados_3x": 108
+    },
+    {
+      "cuadro": 69,
+      "fase": "vuelta a la altura",
+      "giro": 369.0,
+      "altura": 0,
+      "manchas": [
+        160499,
+        82441,
+        2625
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        5039.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.206,
+      "forma_p95_pct": 0.691,
+      "pixeles_recortados_3x": 204
+    },
+    {
+      "cuadro": 70,
+      "fase": "vuelta a la altura",
+      "giro": 374.0,
+      "altura": 0,
+      "manchas": [
+        148604,
+        92209,
+        2925
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4989.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.681,
+      "pixeles_recortados_3x": 132
+    },
+    {
+      "cuadro": 71,
+      "fase": "vuelta a la altura",
+      "giro": 379.0,
+      "altura": 0,
+      "manchas": [
+        135726,
+        102538,
+        3220
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4785.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.242,
+      "forma_p95_pct": 0.731,
+      "pixeles_recortados_3x": 126
+    },
+    {
+      "cuadro": 72,
+      "fase": "regreso a la altura",
+      "giro": 384,
+      "altura": 0,
+      "manchas": [
+        123915,
+        111837,
+        3420
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4453.0
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.226,
+      "forma_p95_pct": 0.712,
+      "pixeles_recortados_3x": 248
+    },
+    {
+      "cuadro": 73,
+      "fase": "subiendo",
+      "giro": 384.0,
+      "altura": 0.3139467592592592,
+      "manchas": [
+        123950,
+        111803,
+        3398
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        4454.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.205,
+      "forma_p95_pct": 0.689,
+      "pixeles_recortados_3x": 235
+    },
+    {
+      "cuadro": 74,
+      "fase": "subiendo",
+      "giro": 389.0,
+      "altura": 1.2199074074074074,
+      "manchas": [
+        111740,
+        121090,
+        3456
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3953.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.689,
+      "pixeles_recortados_3x": 230
+    },
+    {
+      "cuadro": 75,
+      "fase": "subiendo",
+      "giro": 394.0,
+      "altura": 2.6640625,
+      "manchas": [
+        100198,
+        129541,
+        3350
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        3313.5
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.258,
+      "forma_p95_pct": 0.735,
+      "pixeles_recortados_3x": 236
+    },
+    {
+      "cuadro": 76,
+      "fase": "subiendo",
+      "giro": 399.0,
+      "altura": 4.592592592592593,
+      "manchas": [
+        88982,
+        137164,
+        3135
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        2509.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 28,
+      "por_la_mano": 28,
+      "forma_media_pct": 0.217,
+      "forma_p95_pct": 0.655,
+      "pixeles_recortados_3x": 326
+    },
+    {
+      "cuadro": 77,
+      "fase": "subiendo",
+      "giro": 404.0,
+      "altura": 6.951678240740742,
+      "manchas": [
+        78457,
+        143788,
+        2892
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1606.75
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 47,
+      "por_la_mano": 47,
+      "forma_media_pct": 0.169,
+      "forma_p95_pct": 0.554,
+      "pixeles_recortados_3x": 150
+    },
+    {
+      "cuadro": 78,
+      "fase": "subiendo",
+      "giro": 409.0,
+      "altura": 9.6875,
+      "manchas": [
+        72105,
+        153055,
+        2657
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        684.25
+      ],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 49,
+      "por_la_mano": 49,
+      "forma_media_pct": 0.185,
+      "forma_p95_pct": 0.579,
+      "pixeles_recortados_3x": 85
+    },
+    {
+      "cuadro": 79,
+      "fase": "subiendo",
+      "giro": 414.0,
+      "altura": 12.74623842592593,
+      "manchas": [
+        66178,
+        160858,
+        2442
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "forma_media_pct": 0.222,
+      "forma_p95_pct": 0.704,
+      "pixeles_recortados_3x": 95
+    },
+    {
+      "cuadro": 80,
+      "fase": "subiendo",
+      "giro": 419.0,
+      "altura": 16.074074074074073,
+      "manchas": [
+        60639,
+        165863,
+        2275
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.572,
+      "pixeles_recortados_3x": 76
+    },
+    {
+      "cuadro": 81,
+      "fase": "subiendo",
+      "giro": 424.0,
+      "altura": 19.6171875,
+      "manchas": [
+        55815,
+        172442,
+        2157
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.576,
+      "pixeles_recortados_3x": 72
+    },
+    {
+      "cuadro": 82,
+      "fase": "subiendo",
+      "giro": 429.0,
+      "altura": 23.32175925925926,
+      "manchas": [
+        51665,
+        182220,
+        2052
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.535,
+      "pixeles_recortados_3x": 101
+    },
+    {
+      "cuadro": 83,
+      "fase": "subiendo",
+      "giro": 434.0,
+      "altura": 27.13396990740741,
+      "manchas": [
+        48286,
+        190810,
+        1990
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.212,
+      "forma_p95_pct": 0.684,
+      "pixeles_recortados_3x": 75
+    },
+    {
+      "cuadro": 84,
+      "fase": "subiendo",
+      "giro": 439.0,
+      "altura": 31.0,
+      "manchas": [
+        45275,
+        198659,
+        1941
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 38,
+      "por_la_mano": 38,
+      "forma_media_pct": 0.233,
+      "forma_p95_pct": 0.682,
+      "pixeles_recortados_3x": 370
+    },
+    {
+      "cuadro": 85,
+      "fase": "subiendo",
+      "giro": 444.0,
+      "altura": 34.86603009259259,
+      "manchas": [
+        42904,
+        205741,
+        1811
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 47,
+      "por_la_mano": 47,
+      "forma_media_pct": 0.207,
+      "forma_p95_pct": 0.602,
+      "pixeles_recortados_3x": 353
+    },
+    {
+      "cuadro": 86,
+      "fase": "subiendo",
+      "giro": 449.0,
+      "altura": 38.67824074074075,
+      "manchas": [
+        41493,
+        211400,
+        1626
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.172,
+      "forma_p95_pct": 0.485,
+      "pixeles_recortados_3x": 46
+    },
+    {
+      "cuadro": 87,
+      "fase": "subiendo",
+      "giro": 454.0,
+      "altura": 42.3828125,
+      "manchas": [
+        32777,
+        214879,
+        10483
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 0.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 65,
+      "por_la_mano": 65,
+      "forma_media_pct": 0.162,
+      "forma_p95_pct": 0.505,
+      "pixeles_recortados_3x": 373
+    },
+    {
+      "cuadro": 88,
+      "fase": "subiendo",
+      "giro": 459.0,
+      "altura": 45.925925925925924,
+      "manchas": [
+        25165,
+        216522,
+        19787
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 729.75,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 75,
+      "por_la_mano": 74,
+      "forma_media_pct": 0.151,
+      "forma_p95_pct": 0.423,
+      "pixeles_recortados_3x": 100
+    },
+    {
+      "cuadro": 89,
+      "fase": "subiendo",
+      "giro": 464.0,
+      "altura": 49.253761574074076,
+      "manchas": [
+        17784,
+        217164,
+        29550
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 2366.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 69,
+      "por_la_mano": 69,
+      "forma_media_pct": 0.166,
+      "forma_p95_pct": 0.462,
+      "pixeles_recortados_3x": 312
+    },
+    {
+      "cuadro": 90,
+      "fase": "subiendo",
+      "giro": 469.0,
+      "altura": 52.3125,
+      "manchas": [
+        8303,
+        217159,
+        41793
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 4262.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.196,
+      "forma_p95_pct": 0.617,
+      "pixeles_recortados_3x": 262
+    },
+    {
+      "cuadro": 91,
+      "fase": "subiendo",
+      "giro": 474.0,
+      "altura": 55.04832175925925,
+      "manchas": [
+        8345,
+        217161,
+        44094
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 6188.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {
+        "en_sombra": {
+          "rgb": [
+            70,
+            115,
+            123
+          ],
+          "coincide": true
+        }
+      },
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.218,
+      "forma_p95_pct": 0.612,
+      "pixeles_recortados_3x": 138
+    },
+    {
+      "cuadro": 92,
+      "fase": "subiendo",
+      "giro": 479.0,
+      "altura": 57.40740740740741,
+      "manchas": [
+        8253,
+        217166,
+        46118
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        34.5
+      ],
+      "piso_px": 7984.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 45,
+      "por_la_mano": 45,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.737,
+      "pixeles_recortados_3x": 216
+    },
+    {
+      "cuadro": 93,
+      "fase": "subiendo",
+      "giro": 484.0,
+      "altura": 59.3359375,
+      "manchas": [
+        8157,
+        217052,
+        47771
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        119.5
+      ],
+      "piso_px": 9549.0,
+      "fondo_centro_geom_visible": false,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.232,
+      "forma_p95_pct": 0.704,
+      "pixeles_recortados_3x": 226
+    },
+    {
+      "cuadro": 94,
+      "fase": "subiendo",
+      "giro": 489.0,
+      "altura": 60.780092592592595,
+      "manchas": [
+        8100,
+        217179,
+        48963
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        232.25
+      ],
+      "piso_px": 10801.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 65,
+      "por_la_mano": 65,
+      "forma_media_pct": 0.206,
+      "forma_p95_pct": 0.545,
+      "pixeles_recortados_3x": 251
+    },
+    {
+      "cuadro": 95,
+      "fase": "subiendo",
+      "giro": 494.0,
+      "altura": 61.68605324074075,
+      "manchas": [
+        8028,
+        217693,
+        49869
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        374.25
+      ],
+      "piso_px": 11662.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 64,
+      "por_la_mano": 64,
+      "forma_media_pct": 0.196,
+      "forma_p95_pct": 0.485,
+      "pixeles_recortados_3x": 254
+    },
+    {
+      "cuadro": 96,
+      "fase": "subiendo",
+      "giro": 499.0,
+      "altura": 62.0,
+      "manchas": [
+        7965,
+        218870,
+        50286
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        554.25
+      ],
+      "piso_px": 12078.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 59,
+      "forma_media_pct": 0.23,
+      "forma_p95_pct": 0.645,
+      "pixeles_recortados_3x": 53
+    },
+    {
+      "cuadro": 97,
+      "fase": "vuelta desde arriba",
+      "giro": 504.0,
+      "altura": 62,
+      "manchas": [
+        7852,
+        220374,
+        50516
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        761.0
+      ],
+      "piso_px": 12252.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 55,
+      "por_la_mano": 55,
+      "forma_media_pct": 0.225,
+      "forma_p95_pct": 0.63,
+      "pixeles_recortados_3x": 285
+    },
+    {
+      "cuadro": 98,
+      "fase": "vuelta desde arriba",
+      "giro": 509.0,
+      "altura": 62,
+      "manchas": [
+        7810,
+        221617,
+        50803
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        970.25
+      ],
+      "piso_px": 12445.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 60,
+      "por_la_mano": 60,
+      "forma_media_pct": 0.197,
+      "forma_p95_pct": 0.583,
+      "pixeles_recortados_3x": 46
+    },
+    {
+      "cuadro": 99,
+      "fase": "vuelta desde arriba",
+      "giro": 514.0,
+      "altura": 62,
+      "manchas": [
+        7935,
+        222530,
+        51060
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1160.5
+      ],
+      "piso_px": 12648.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 61,
+      "por_la_mano": 61,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.539,
+      "pixeles_recortados_3x": 290
+    },
+    {
+      "cuadro": 100,
+      "fase": "vuelta desde arriba",
+      "giro": 519.0,
+      "altura": 62,
+      "manchas": [
+        8212,
+        223052,
+        51392
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1310.5
+      ],
+      "piso_px": 12864.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 61,
+      "por_la_mano": 61,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.489,
+      "pixeles_recortados_3x": 324
+    },
+    {
+      "cuadro": 101,
+      "fase": "vuelta desde arriba",
+      "giro": 524.0,
+      "altura": 62,
+      "manchas": [
+        8654,
+        223296,
+        51718
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1412.5
+      ],
+      "piso_px": 13094.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.202,
+      "forma_p95_pct": 0.582,
+      "pixeles_recortados_3x": 103
+    },
+    {
+      "cuadro": 102,
+      "fase": "vuelta desde arriba",
+      "giro": 529.0,
+      "altura": 62,
+      "manchas": [
+        9289,
+        223046,
+        52142
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1462.0
+      ],
+      "piso_px": 13332.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 55,
+      "por_la_mano": 55,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.54,
+      "pixeles_recortados_3x": 135
+    },
+    {
+      "cuadro": 103,
+      "fase": "vuelta desde arriba",
+      "giro": 534.0,
+      "altura": 62,
+      "manchas": [
+        17951,
+        222408,
+        44649
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1465.25
+      ],
+      "piso_px": 13577.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 62,
+      "por_la_mano": 62,
+      "forma_media_pct": 0.191,
+      "forma_p95_pct": 0.528,
+      "pixeles_recortados_3x": 71
+    },
+    {
+      "cuadro": 104,
+      "fase": "vuelta desde arriba",
+      "giro": 539.0,
+      "altura": 62,
+      "manchas": [
+        27309,
+        221249,
+        36808
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1411.0
+      ],
+      "piso_px": 13835.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 65,
+      "por_la_mano": 64,
+      "forma_media_pct": 0.187,
+      "forma_p95_pct": 0.595,
+      "pixeles_recortados_3x": 65
+    },
+    {
+      "cuadro": 105,
+      "fase": "vuelta desde arriba",
+      "giro": 544.0,
+      "altura": 62,
+      "manchas": [
+        34655,
+        219353,
+        31525
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1304.0
+      ],
+      "piso_px": 14093.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 58,
+      "forma_media_pct": 0.207,
+      "forma_p95_pct": 0.575,
+      "pixeles_recortados_3x": 52
+    },
+    {
+      "cuadro": 106,
+      "fase": "vuelta desde arriba",
+      "giro": 549.0,
+      "altura": 62,
+      "manchas": [
+        41968,
+        216755,
+        26812
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1146.75
+      ],
+      "piso_px": 14353.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.215,
+      "forma_p95_pct": 0.568,
+      "pixeles_recortados_3x": 94
+    },
+    {
+      "cuadro": 107,
+      "fase": "vuelta desde arriba",
+      "giro": 554.0,
+      "altura": 62,
+      "manchas": [
+        49684,
+        213531,
+        22163
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        952.75
+      ],
+      "piso_px": 14624.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.212,
+      "forma_p95_pct": 0.571,
+      "pixeles_recortados_3x": 264
+    },
+    {
+      "cuadro": 108,
+      "fase": "vuelta desde arriba",
+      "giro": 559.0,
+      "altura": 62,
+      "manchas": [
+        58442,
+        209558,
+        17015
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        746.0
+      ],
+      "piso_px": 14882.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.215,
+      "forma_p95_pct": 0.599,
+      "pixeles_recortados_3x": 65
+    },
+    {
+      "cuadro": 109,
+      "fase": "vuelta desde arriba",
+      "giro": 564.0,
+      "altura": 62,
+      "manchas": [
+        69367,
+        205011,
+        10120
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        550.5
+      ],
+      "piso_px": 15151.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.195,
+      "forma_p95_pct": 0.558,
+      "pixeles_recortados_3x": 158
+    },
+    {
+      "cuadro": 110,
+      "fase": "vuelta desde arriba",
+      "giro": 569.0,
+      "altura": 62,
+      "manchas": [
+        83569,
+        199801,
+        527
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        381.0
+      ],
+      "piso_px": 15399.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 63,
+      "por_la_mano": 63,
+      "forma_media_pct": 0.192,
+      "forma_p95_pct": 0.553,
+      "pixeles_recortados_3x": 379
+    },
+    {
+      "cuadro": 111,
+      "fase": "vuelta desde arriba",
+      "giro": 574.0,
+      "altura": 62,
+      "manchas": [
+        89144,
+        193754,
+        334
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        241.75
+      ],
+      "piso_px": 15649.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 58,
+      "por_la_mano": 58,
+      "forma_media_pct": 0.203,
+      "forma_p95_pct": 0.56,
+      "pixeles_recortados_3x": 278
+    },
+    {
+      "cuadro": 112,
+      "fase": "vuelta desde arriba",
+      "giro": 579.0,
+      "altura": 62,
+      "manchas": [
+        95652,
+        186932,
+        157
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        132.5
+      ],
+      "piso_px": 15891.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.235,
+      "forma_p95_pct": 0.663,
+      "pixeles_recortados_3x": 262
+    },
+    {
+      "cuadro": 113,
+      "fase": "vuelta desde arriba",
+      "giro": 584.0,
+      "altura": 62,
+      "manchas": [
+        102562,
+        179574,
+        30
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        56.5
+      ],
+      "piso_px": 16109.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 58,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.212,
+      "forma_p95_pct": 0.615,
+      "pixeles_recortados_3x": 74
+    },
+    {
+      "cuadro": 114,
+      "fase": "vuelta desde arriba",
+      "giro": 589.0,
+      "altura": 62,
+      "manchas": [
+        109678,
+        172018,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16325.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 71,
+      "por_la_mano": 71,
+      "forma_media_pct": 0.18,
+      "forma_p95_pct": 0.494,
+      "pixeles_recortados_3x": 42
+    },
+    {
+      "cuadro": 115,
+      "fase": "vuelta desde arriba",
+      "giro": 594.0,
+      "altura": 62,
+      "manchas": [
+        117063,
+        164162,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16515.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.24,
+      "forma_p95_pct": 0.675,
+      "pixeles_recortados_3x": 184
+    },
+    {
+      "cuadro": 116,
+      "fase": "vuelta desde arriba",
+      "giro": 599.0,
+      "altura": 62,
+      "manchas": [
+        124608,
+        156214,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16689.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 68,
+      "por_la_mano": 68,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.577,
+      "pixeles_recortados_3x": 197
+    },
+    {
+      "cuadro": 117,
+      "fase": "vuelta desde arriba",
+      "giro": 604.0,
+      "altura": 62,
+      "manchas": [
+        132310,
+        148223,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16842.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.683,
+      "pixeles_recortados_3x": 61
+    },
+    {
+      "cuadro": 118,
+      "fase": "vuelta desde arriba",
+      "giro": 609.0,
+      "altura": 62,
+      "manchas": [
+        140038,
+        140287,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16964.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.608,
+      "pixeles_recortados_3x": 183
+    },
+    {
+      "cuadro": 119,
+      "fase": "vuelta desde arriba",
+      "giro": 614.0,
+      "altura": 62,
+      "manchas": [
+        147655,
+        132472,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17064.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "forma_media_pct": 0.214,
+      "forma_p95_pct": 0.6,
+      "pixeles_recortados_3x": 225
+    },
+    {
+      "cuadro": 120,
+      "fase": "vuelta desde arriba",
+      "giro": 619.0,
+      "altura": 62,
+      "manchas": [
+        155019,
+        124990,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17149.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 54,
+      "por_la_mano": 54,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.585,
+      "pixeles_recortados_3x": 40
+    },
+    {
+      "cuadro": 121,
+      "fase": "vuelta desde arriba",
+      "giro": 624.0,
+      "altura": 62,
+      "manchas": [
+        162048,
+        117805,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17196.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 60,
+      "por_la_mano": 60,
+      "forma_media_pct": 0.175,
+      "forma_p95_pct": 0.542,
+      "pixeles_recortados_3x": 233
+    },
+    {
+      "cuadro": 122,
+      "fase": "vuelta desde arriba",
+      "giro": 629.0,
+      "altura": 62,
+      "manchas": [
+        168749,
+        111018,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17213.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.211,
+      "forma_p95_pct": 0.552,
+      "pixeles_recortados_3x": 54
+    },
+    {
+      "cuadro": 123,
+      "fase": "vuelta desde arriba",
+      "giro": 634.0,
+      "altura": 62,
+      "manchas": [
+        175032,
+        104773,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17205.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.24,
+      "forma_p95_pct": 0.684,
+      "pixeles_recortados_3x": 197
+    },
+    {
+      "cuadro": 124,
+      "fase": "vuelta desde arriba",
+      "giro": 639.0,
+      "altura": 62,
+      "manchas": [
+        180855,
+        99091,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17164.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 65,
+      "por_la_mano": 65,
+      "forma_media_pct": 0.143,
+      "forma_p95_pct": 0.483,
+      "pixeles_recortados_3x": 257
+    },
+    {
+      "cuadro": 125,
+      "fase": "vuelta desde arriba",
+      "giro": 644.0,
+      "altura": 62,
+      "manchas": [
+        186040,
+        94014,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17103.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 59,
+      "forma_media_pct": 0.183,
+      "forma_p95_pct": 0.533,
+      "pixeles_recortados_3x": 383
+    },
+    {
+      "cuadro": 126,
+      "fase": "vuelta desde arriba",
+      "giro": 649.0,
+      "altura": 62,
+      "manchas": [
+        190371,
+        89867,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 17011.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 49,
+      "por_la_mano": 49,
+      "forma_media_pct": 0.227,
+      "forma_p95_pct": 0.672,
+      "pixeles_recortados_3x": 209
+    },
+    {
+      "cuadro": 127,
+      "fase": "vuelta desde arriba",
+      "giro": 654.0,
+      "altura": 62,
+      "manchas": [
+        193958,
+        86464,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16896.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.204,
+      "forma_p95_pct": 0.626,
+      "pixeles_recortados_3x": 243
+    },
+    {
+      "cuadro": 128,
+      "fase": "vuelta desde arriba",
+      "giro": 659.0,
+      "altura": 62,
+      "manchas": [
+        196769,
+        83923,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16752.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.645,
+      "pixeles_recortados_3x": 281
+    },
+    {
+      "cuadro": 129,
+      "fase": "vuelta desde arriba",
+      "giro": 664.0,
+      "altura": 62,
+      "manchas": [
+        198926,
+        82146,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16587.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 69,
+      "por_la_mano": 69,
+      "forma_media_pct": 0.2,
+      "forma_p95_pct": 0.549,
+      "pixeles_recortados_3x": 306
+    },
+    {
+      "cuadro": 130,
+      "fase": "vuelta desde arriba",
+      "giro": 669.0,
+      "altura": 62,
+      "manchas": [
+        200338,
+        81161,
+        0
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 16401.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 64,
+      "por_la_mano": 64,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.58,
+      "pixeles_recortados_3x": 320
+    },
+    {
+      "cuadro": 131,
+      "fase": "vuelta desde arriba",
+      "giro": 674.0,
+      "altura": 62,
+      "manchas": [
+        201240,
+        80700,
+        74
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        35.0
+      ],
+      "piso_px": 16201.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 71,
+      "por_la_mano": 71,
+      "forma_media_pct": 0.194,
+      "forma_p95_pct": 0.517,
+      "pixeles_recortados_3x": 82
+    },
+    {
+      "cuadro": 132,
+      "fase": "vuelta desde arriba",
+      "giro": 679.0,
+      "altura": 62,
+      "manchas": [
+        201281,
+        80965,
+        230
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        98.25
+      ],
+      "piso_px": 15980.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 58,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.605,
+      "pixeles_recortados_3x": 79
+    },
+    {
+      "cuadro": 133,
+      "fase": "vuelta desde arriba",
+      "giro": 684.0,
+      "altura": 62,
+      "manchas": [
+        200529,
+        82079,
+        437
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        193.25
+      ],
+      "piso_px": 15745.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.207,
+      "forma_p95_pct": 0.618,
+      "pixeles_recortados_3x": 186
+    },
+    {
+      "cuadro": 134,
+      "fase": "vuelta desde arriba",
+      "giro": 689.0,
+      "altura": 62,
+      "manchas": [
+        198984,
+        83973,
+        672
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        322.25
+      ],
+      "piso_px": 15505.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 55,
+      "por_la_mano": 55,
+      "forma_media_pct": 0.206,
+      "forma_p95_pct": 0.598,
+      "pixeles_recortados_3x": 27
+    },
+    {
+      "cuadro": 135,
+      "fase": "vuelta desde arriba",
+      "giro": 694.0,
+      "altura": 62,
+      "manchas": [
+        196598,
+        86740,
+        921
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        480.0
+      ],
+      "piso_px": 15248.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.221,
+      "forma_p95_pct": 0.625,
+      "pixeles_recortados_3x": 81
+    },
+    {
+      "cuadro": 136,
+      "fase": "vuelta desde arriba",
+      "giro": 699.0,
+      "altura": 62,
+      "manchas": [
+        193354,
+        90369,
+        1144
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        662.25
+      ],
+      "piso_px": 14991.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.232,
+      "forma_p95_pct": 0.622,
+      "pixeles_recortados_3x": 124
+    },
+    {
+      "cuadro": 137,
+      "fase": "vuelta desde arriba",
+      "giro": 704.0,
+      "altura": 62,
+      "manchas": [
+        189317,
+        94654,
+        1301
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        866.0
+      ],
+      "piso_px": 14725.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.55,
+      "pixeles_recortados_3x": 44
+    },
+    {
+      "cuadro": 138,
+      "fase": "vuelta desde arriba",
+      "giro": 709.0,
+      "altura": 62,
+      "manchas": [
+        184543,
+        99541,
+        1408
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1071.75
+      ],
+      "piso_px": 14464.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.211,
+      "forma_p95_pct": 0.547,
+      "pixeles_recortados_3x": 79
+    },
+    {
+      "cuadro": 139,
+      "fase": "vuelta desde arriba",
+      "giro": 714.0,
+      "altura": 62,
+      "manchas": [
+        179180,
+        104893,
+        1479
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1245.5
+      ],
+      "piso_px": 14200.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 59,
+      "forma_media_pct": 0.197,
+      "forma_p95_pct": 0.558,
+      "pixeles_recortados_3x": 287
+    },
+    {
+      "cuadro": 140,
+      "fase": "vuelta desde arriba",
+      "giro": 719.0,
+      "altura": 62,
+      "manchas": [
+        173324,
+        110628,
+        1510
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1374.25
+      ],
+      "piso_px": 13936.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 58,
+      "forma_media_pct": 0.22,
+      "forma_p95_pct": 0.557,
+      "pixeles_recortados_3x": 103
+    },
+    {
+      "cuadro": 141,
+      "fase": "vuelta desde arriba",
+      "giro": 724.0,
+      "altura": 62,
+      "manchas": [
+        166842,
+        116805,
+        1535
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1450.75
+      ],
+      "piso_px": 13681.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 61,
+      "por_la_mano": 61,
+      "forma_media_pct": 0.196,
+      "forma_p95_pct": 0.561,
+      "pixeles_recortados_3x": 52
+    },
+    {
+      "cuadro": 142,
+      "fase": "vuelta desde arriba",
+      "giro": 729.0,
+      "altura": 62,
+      "manchas": [
+        159898,
+        123252,
+        1540
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1474.5
+      ],
+      "piso_px": 13432.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 60,
+      "por_la_mano": 60,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.572,
+      "pixeles_recortados_3x": 299
+    },
+    {
+      "cuadro": 143,
+      "fase": "vuelta desde arriba",
+      "giro": 734.0,
+      "altura": 62,
+      "manchas": [
+        152682,
+        129772,
+        1569
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1440.5
+      ],
+      "piso_px": 13183.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.209,
+      "forma_p95_pct": 0.584,
+      "pixeles_recortados_3x": 34
+    },
+    {
+      "cuadro": 144,
+      "fase": "vuelta desde arriba",
+      "giro": 739.0,
+      "altura": 62,
+      "manchas": [
+        145141,
+        136348,
+        1598
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1356.0
+      ],
+      "piso_px": 12952.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.573,
+      "pixeles_recortados_3x": 123
+    },
+    {
+      "cuadro": 145,
+      "fase": "vuelta desde arriba",
+      "giro": 744.0,
+      "altura": 62,
+      "manchas": [
+        137616,
+        142762,
+        1635
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1224.75
+      ],
+      "piso_px": 12731.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 60,
+      "por_la_mano": 60,
+      "forma_media_pct": 0.204,
+      "forma_p95_pct": 0.542,
+      "pixeles_recortados_3x": 413
+    },
+    {
+      "cuadro": 146,
+      "fase": "vuelta desde arriba",
+      "giro": 749.0,
+      "altura": 62,
+      "manchas": [
+        130013,
+        149076,
+        1660
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1051.0
+      ],
+      "piso_px": 12526.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.222,
+      "forma_p95_pct": 0.67,
+      "pixeles_recortados_3x": 348
+    },
+    {
+      "cuadro": 147,
+      "fase": "vuelta desde arriba",
+      "giro": 754.0,
+      "altura": 62,
+      "manchas": [
+        122543,
+        155139,
+        1690
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        845.25
+      ],
+      "piso_px": 12327.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 55,
+      "por_la_mano": 54,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.658,
+      "pixeles_recortados_3x": 86
+    },
+    {
+      "cuadro": 148,
+      "fase": "vuelta desde arriba",
+      "giro": 759.0,
+      "altura": 62,
+      "manchas": [
+        115132,
+        160931,
+        1721
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        635.25
+      ],
+      "piso_px": 12149.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.217,
+      "forma_p95_pct": 0.677,
+      "pixeles_recortados_3x": 163
+    },
+    {
+      "cuadro": 149,
+      "fase": "vuelta desde arriba",
+      "giro": 764.0,
+      "altura": 62,
+      "manchas": [
+        108057,
+        166282,
+        1741
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        436.0
+      ],
+      "piso_px": 11976.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 62,
+      "por_la_mano": 62,
+      "forma_media_pct": 0.199,
+      "forma_p95_pct": 0.56,
+      "pixeles_recortados_3x": 116
+    },
+    {
+      "cuadro": 150,
+      "fase": "vuelta desde arriba",
+      "giro": 769.0,
+      "altura": 62,
+      "manchas": [
+        101200,
+        171334,
+        1755
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        260.5
+      ],
+      "piso_px": 11828.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "forma_media_pct": 0.227,
+      "forma_p95_pct": 0.633,
+      "pixeles_recortados_3x": 401
+    },
+    {
+      "cuadro": 151,
+      "fase": "vuelta desde arriba",
+      "giro": 774.0,
+      "altura": 62,
+      "manchas": [
+        95013,
+        175798,
+        1768
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        118.0
+      ],
+      "piso_px": 11691.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 62,
+      "por_la_mano": 62,
+      "forma_media_pct": 0.199,
+      "forma_p95_pct": 0.585,
+      "pixeles_recortados_3x": 365
+    },
+    {
+      "cuadro": 152,
+      "fase": "vuelta desde arriba",
+      "giro": 779.0,
+      "altura": 62,
+      "manchas": [
+        89155,
+        179949,
+        1771
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        22.5
+      ],
+      "piso_px": 11571.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 62,
+      "por_la_mano": 62,
+      "forma_media_pct": 0.2,
+      "forma_p95_pct": 0.523,
+      "pixeles_recortados_3x": 198
+    },
+    {
+      "cuadro": 153,
+      "fase": "vuelta desde arriba",
+      "giro": 784.0,
+      "altura": 62,
+      "manchas": [
+        83486,
+        183858,
+        1762
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11472.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.216,
+      "forma_p95_pct": 0.604,
+      "pixeles_recortados_3x": 81
+    },
+    {
+      "cuadro": 154,
+      "fase": "vuelta desde arriba",
+      "giro": 789.0,
+      "altura": 62,
+      "manchas": [
+        73922,
+        187847,
+        5750
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11386.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 55,
+      "por_la_mano": 55,
+      "forma_media_pct": 0.191,
+      "forma_p95_pct": 0.556,
+      "pixeles_recortados_3x": 339
+    },
+    {
+      "cuadro": 155,
+      "fase": "vuelta desde arriba",
+      "giro": 794.0,
+      "altura": 62,
+      "manchas": [
+        60197,
+        191693,
+        14230
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11320.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.196,
+      "forma_p95_pct": 0.593,
+      "pixeles_recortados_3x": 407
+    },
+    {
+      "cuadro": 156,
+      "fase": "vuelta desde arriba",
+      "giro": 799.0,
+      "altura": 62,
+      "manchas": [
+        50978,
+        195227,
+        18748
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11269.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 59,
+      "forma_media_pct": 0.187,
+      "forma_p95_pct": 0.564,
+      "pixeles_recortados_3x": 300
+    },
+    {
+      "cuadro": 157,
+      "fase": "vuelta desde arriba",
+      "giro": 804.0,
+      "altura": 62,
+      "manchas": [
+        42697,
+        198516,
+        22793
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11239.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "forma_media_pct": 0.214,
+      "forma_p95_pct": 0.655,
+      "pixeles_recortados_3x": 377
+    },
+    {
+      "cuadro": 158,
+      "fase": "vuelta desde arriba",
+      "giro": 809.0,
+      "altura": 62,
+      "manchas": [
+        34760,
+        201398,
+        27163
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11223.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 47,
+      "por_la_mano": 47,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.669,
+      "pixeles_recortados_3x": 180
+    },
+    {
+      "cuadro": 159,
+      "fase": "vuelta desde arriba",
+      "giro": 814.0,
+      "altura": 62,
+      "manchas": [
+        27721,
+        203993,
+        31999
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11230.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 41,
+      "por_la_mano": 41,
+      "forma_media_pct": 0.189,
+      "forma_p95_pct": 0.635,
+      "pixeles_recortados_3x": 403
+    },
+    {
+      "cuadro": 160,
+      "fase": "vuelta desde arriba",
+      "giro": 819.0,
+      "altura": 62,
+      "manchas": [
+        20039,
+        206099,
+        38433
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11257.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 42,
+      "por_la_mano": 42,
+      "forma_media_pct": 0.211,
+      "forma_p95_pct": 0.611,
+      "pixeles_recortados_3x": 391
+    },
+    {
+      "cuadro": 161,
+      "fase": "vuelta desde arriba",
+      "giro": 824.0,
+      "altura": 62,
+      "manchas": [
+        9638,
+        207500,
+        48495
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11296.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 45,
+      "por_la_mano": 45,
+      "forma_media_pct": 0.222,
+      "forma_p95_pct": 0.672,
+      "pixeles_recortados_3x": 308
+    },
+    {
+      "cuadro": 162,
+      "fase": "vuelta desde arriba",
+      "giro": 829.0,
+      "altura": 62,
+      "manchas": [
+        9100,
+        208925,
+        48912
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11357.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 48,
+      "por_la_mano": 48,
+      "forma_media_pct": 0.247,
+      "forma_p95_pct": 0.626,
+      "pixeles_recortados_3x": 277
+    },
+    {
+      "cuadro": 163,
+      "fase": "vuelta desde arriba",
+      "giro": 834.0,
+      "altura": 62,
+      "manchas": [
+        8667,
+        210350,
+        49422
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11437.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 48,
+      "por_la_mano": 48,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.61,
+      "pixeles_recortados_3x": 251
+    },
+    {
+      "cuadro": 164,
+      "fase": "vuelta desde arriba",
+      "giro": 839.0,
+      "altura": 62,
+      "manchas": [
+        8639,
+        211954,
+        49563
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 11527.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.197,
+      "forma_p95_pct": 0.545,
+      "pixeles_recortados_3x": 352
+    },
+    {
+      "cuadro": 165,
+      "fase": "vuelta desde arriba",
+      "giro": 844.0,
+      "altura": 62,
+      "manchas": [
+        8425,
+        213734,
+        49712
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        74.25
+      ],
+      "piso_px": 11641.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "forma_media_pct": 0.247,
+      "forma_p95_pct": 0.719,
+      "pixeles_recortados_3x": 358
+    },
+    {
+      "cuadro": 166,
+      "fase": "vuelta desde arriba",
+      "giro": 849.0,
+      "altura": 62,
+      "manchas": [
+        8239,
+        215488,
+        49884
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        199.0
+      ],
+      "piso_px": 11771.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.213,
+      "forma_p95_pct": 0.57,
+      "pixeles_recortados_3x": 303
+    },
+    {
+      "cuadro": 167,
+      "fase": "vuelta desde arriba",
+      "giro": 854.0,
+      "altura": 62,
+      "manchas": [
+        8060,
+        217244,
+        50080
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        363.5
+      ],
+      "piso_px": 11917.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 64,
+      "por_la_mano": 64,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.504,
+      "pixeles_recortados_3x": 252
+    },
+    {
+      "cuadro": 168,
+      "fase": "vuelta desde arriba",
+      "giro": 859.0,
+      "altura": 62,
+      "manchas": [
+        7965,
+        218870,
+        50286
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        554.25
+      ],
+      "piso_px": 12078.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 59,
+      "forma_media_pct": 0.23,
+      "forma_p95_pct": 0.645,
+      "pixeles_recortados_3x": 53
+    },
+    {
+      "cuadro": 169,
+      "fase": "regreso desde arriba",
+      "giro": 864.0,
+      "altura": 62,
+      "manchas": [
+        7852,
+        220374,
+        50516
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        761.0
+      ],
+      "piso_px": 12252.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 55,
+      "por_la_mano": 55,
+      "forma_media_pct": 0.225,
+      "forma_p95_pct": 0.63,
+      "pixeles_recortados_3x": 285
+    },
+    {
+      "cuadro": 170,
+      "fase": "hasta arriba",
+      "giro": 864.0,
+      "altura": 62.19575,
+      "manchas": [
+        7866,
+        220056,
+        50677
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        747.0
+      ],
+      "piso_px": 12411.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 58,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.197,
+      "forma_p95_pct": 0.574,
+      "pixeles_recortados_3x": 121
+    },
+    {
+      "cuadro": 171,
+      "fase": "hasta arriba",
+      "giro": 868.75,
+      "altura": 62.756,
+      "manchas": [
+        7896,
+        220241,
+        51320
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        903.75
+      ],
+      "piso_px": 13043.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 51,
+      "por_la_mano": 51,
+      "forma_media_pct": 0.218,
+      "forma_p95_pct": 0.621,
+      "pixeles_recortados_3x": 378
+    },
+    {
+      "cuadro": 172,
+      "fase": "hasta arriba",
+      "giro": 873.25,
+      "altura": 63.64025,
+      "manchas": [
+        8106,
+        219418,
+        52172
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        992.0
+      ],
+      "piso_px": 13952.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 58,
+      "por_la_mano": 58,
+      "forma_media_pct": 0.196,
+      "forma_p95_pct": 0.535,
+      "pixeles_recortados_3x": 326
+    },
+    {
+      "cuadro": 173,
+      "fase": "hasta arriba",
+      "giro": 877.5,
+      "altura": 64.808,
+      "manchas": [
+        8463,
+        217591,
+        53228
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        1004.5
+      ],
+      "piso_px": 15098.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 54,
+      "por_la_mano": 53,
+      "forma_media_pct": 0.186,
+      "forma_p95_pct": 0.541,
+      "pixeles_recortados_3x": 173
+    },
+    {
+      "cuadro": 174,
+      "fase": "hasta arriba",
+      "giro": 881.5,
+      "altura": 66.21875,
+      "manchas": [
+        8963,
+        214893,
+        54369
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        946.0
+      ],
+      "piso_px": 16445.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 58,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.572,
+      "pixeles_recortados_3x": 123
+    },
+    {
+      "cuadro": 175,
+      "fase": "hasta arriba",
+      "giro": 885.25,
+      "altura": 67.832,
+      "manchas": [
+        9494,
+        211337,
+        55564
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        828.25
+      ],
+      "piso_px": 17950.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "forma_media_pct": 0.199,
+      "forma_p95_pct": 0.54,
+      "pixeles_recortados_3x": 329
+    },
+    {
+      "cuadro": 176,
+      "fase": "hasta arriba",
+      "giro": 888.75,
+      "altura": 69.60725,
+      "manchas": [
+        10117,
+        207018,
+        56805
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        659.5
+      ],
+      "piso_px": 19575.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.195,
+      "forma_p95_pct": 0.556,
+      "pixeles_recortados_3x": 176
+    },
+    {
+      "cuadro": 177,
+      "fase": "hasta arriba",
+      "giro": 892.0,
+      "altura": 71.504,
+      "manchas": [
+        16981,
+        202217,
+        51615
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        465.75
+      ],
+      "piso_px": 21263.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "forma_media_pct": 0.21,
+      "forma_p95_pct": 0.577,
+      "pixeles_recortados_3x": 159
+    },
+    {
+      "cuadro": 178,
+      "fase": "hasta arriba",
+      "giro": 895.0,
+      "altura": 73.48175,
+      "manchas": [
+        26659,
+        197027,
+        43446
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        263.0
+      ],
+      "piso_px": 22963.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 71,
+      "por_la_mano": 71,
+      "forma_media_pct": 0.174,
+      "forma_p95_pct": 0.476,
+      "pixeles_recortados_3x": 242
+    },
+    {
+      "cuadro": 179,
+      "fase": "hasta arriba",
+      "giro": 897.75,
+      "altura": 75.5,
+      "manchas": [
+        32852,
+        191408,
+        38805
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [
+        92.25
+      ],
+      "piso_px": 24621.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 71,
+      "por_la_mano": 71,
+      "forma_media_pct": 0.178,
+      "forma_p95_pct": 0.49,
+      "pixeles_recortados_3x": 339
+    },
+    {
+      "cuadro": 180,
+      "fase": "hasta arriba",
+      "giro": 900.25,
+      "altura": 77.51825,
+      "manchas": [
+        38700,
+        184840,
+        35194
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 26163.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 71,
+      "por_la_mano": 71,
+      "forma_media_pct": 0.175,
+      "forma_p95_pct": 0.478,
+      "pixeles_recortados_3x": 68
+    },
+    {
+      "cuadro": 181,
+      "fase": "hasta arriba",
+      "giro": 902.5,
+      "altura": 79.49600000000001,
+      "manchas": [
+        44044,
+        178543,
+        31989
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 27534.25,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 46,
+      "por_la_mano": 46,
+      "forma_media_pct": 0.206,
+      "forma_p95_pct": 0.596,
+      "pixeles_recortados_3x": 271
+    },
+    {
+      "cuadro": 182,
+      "fase": "hasta arriba",
+      "giro": 904.5,
+      "altura": 81.39275,
+      "manchas": [
+        49116,
+        173703,
+        28828
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 28632.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 59,
+      "por_la_mano": 59,
+      "forma_media_pct": 0.182,
+      "forma_p95_pct": 0.578,
+      "pixeles_recortados_3x": 358
+    },
+    {
+      "cuadro": 183,
+      "fase": "hasta arriba",
+      "giro": 906.25,
+      "altura": 83.168,
+      "manchas": [
+        53796,
+        171605,
+        26080
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29302.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 58,
+      "por_la_mano": 57,
+      "forma_media_pct": 0.179,
+      "forma_p95_pct": 0.55,
+      "pixeles_recortados_3x": 174
+    },
+    {
+      "cuadro": 184,
+      "fase": "hasta arriba",
+      "giro": 907.75,
+      "altura": 84.78125,
+      "manchas": [
+        58456,
+        169323,
+        23939
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29364.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 72,
+      "por_la_mano": 72,
+      "forma_media_pct": 0.159,
+      "forma_p95_pct": 0.532,
+      "pixeles_recortados_3x": 134
+    },
+    {
+      "cuadro": 185,
+      "fase": "hasta arriba",
+      "giro": 909.0,
+      "altura": 86.19200000000001,
+      "manchas": [
+        62320,
+        167314,
+        22055
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29394.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 49,
+      "por_la_mano": 49,
+      "forma_media_pct": 0.219,
+      "forma_p95_pct": 0.671,
+      "pixeles_recortados_3x": 238
+    },
+    {
+      "cuadro": 186,
+      "fase": "hasta arriba",
+      "giro": 910.0,
+      "altura": 87.35974999999999,
+      "manchas": [
+        65484,
+        165570,
+        20455
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29400.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 48,
+      "por_la_mano": 48,
+      "forma_media_pct": 0.208,
+      "forma_p95_pct": 0.609,
+      "pixeles_recortados_3x": 186
+    },
+    {
+      "cuadro": 187,
+      "fase": "hasta arriba",
+      "giro": 910.75,
+      "altura": 88.244,
+      "manchas": [
+        68042,
+        163985,
+        19217
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29399.75,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 48,
+      "por_la_mano": 48,
+      "forma_media_pct": 0.247,
+      "forma_p95_pct": 0.742,
+      "pixeles_recortados_3x": 176
+    },
+    {
+      "cuadro": 188,
+      "fase": "hasta arriba",
+      "giro": 911.25,
+      "altura": 88.80425,
+      "manchas": [
+        69678,
+        162983,
+        18387
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29397.5,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 48,
+      "por_la_mano": 48,
+      "forma_media_pct": 0.211,
+      "forma_p95_pct": 0.578,
+      "pixeles_recortados_3x": 94
+    },
+    {
+      "cuadro": 189,
+      "fase": "hasta arriba",
+      "giro": 911.5,
+      "altura": 89.0,
+      "manchas": [
+        70256,
+        162621,
+        18096
+      ],
+      "pixeles_muestreados": 900,
+      "desacuerdos": 0,
+      "huecos_area_px": [],
+      "piso_px": 29397.0,
+      "fondo_centro_geom_visible": true,
+      "pared": {},
+      "coincide_linea_catalogo": true,
+      "trazos": 48,
+      "por_la_mano": 48,
+      "forma_media_pct": 0.227,
+      "forma_p95_pct": 0.651,
+      "pixeles_recortados_3x": 186
+    }
+  ]
+}

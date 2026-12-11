@@ -1,0 +1,9 @@
+CPU, validación. 95 trazos de la mano en 60 hexágonos.
+Con 8 → 16 divisiones, mínimo conjunto: 234 → 227.
+Alcanzables: 67 → 94. Limitados: 167 → 140.
+Trazos con mínimo menor: 6. Cambios en pasos cortos de los nuevos alcanzables: {-2: 4, -1: 8, 0: 15}.
+Ejemplo: 1.0718 → 5.2498 px. Pasos cortos del trazo: 11 → 9.
+Reducción del mínimo: APROBADA. Control y enumeración: APROBADAS.
+Juez fijo, época 13: 814 puntuaciones del control reproducidas.
+Criterio conjunto: APROBADO. {'menos_pasos_cortos_en_giros': True, 'menos_exceso_en_hexagono': True, 'sin_mas_subpixel': True, 'sin_mas_exceso_fuera_de_giros': True, 'frenado': True, 'forma': True, 'juez_fijo': True, 'giros_mas_cerca_de_personas': True}
+Examen formal NO EJECUTADO. Revisión externa NO EJECUTADA.

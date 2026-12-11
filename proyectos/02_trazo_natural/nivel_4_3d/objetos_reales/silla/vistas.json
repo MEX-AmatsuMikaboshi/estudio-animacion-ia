@@ -1,0 +1,1685 @@
+{
+  "resumen": {
+    "vistas": 24,
+    "peor_forma_media_pct": 0.19988700838608503,
+    "trazos": 2194,
+    "por_la_mano": 2147,
+    "repasos": 151,
+    "muestras": {
+      "guias": 86408,
+      "tinta": 185590
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    }
+  },
+  "vistas": [
+    {
+      "giro": 25.0,
+      "altura": -20,
+      "trazos": 105,
+      "por_la_mano": 104,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 132.6,
+      "repasos": 7,
+      "lado_px": 288.27905861052545,
+      "forma_media_pct": 0.180019249432125,
+      "forma_p95_pct": 0.5061454252156578,
+      "visibles": {
+        "asiento": 1448,
+        "respaldo": 665,
+        "poste_i": 0,
+        "poste_d": 239,
+        "pata_frente_i": 879,
+        "pata_frente_d": 940,
+        "pata_atras_i": 754,
+        "pata_atras_d": 798
+      },
+      "tinta": {
+        "asiento": 2761,
+        "respaldo": 1249,
+        "poste_d": 497,
+        "pata_frente_i": 1678,
+        "pata_frente_d": 1804,
+        "pata_atras_i": 1407,
+        "pata_atras_d": 1476
+      },
+      "muestras": {
+        "guias": 3933,
+        "tinta": 9146
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_i>asiento": 69,
+          "pata_atras_i>asiento": 62,
+          "pata_frente_d>asiento": 68,
+          "pata_atras_d>asiento": 51,
+          "asiento>respaldo": 433,
+          "poste_i>respaldo": 44,
+          "poste_d>respaldo": 37,
+          "asiento>poste_i": 452,
+          "asiento>poste_d": 239
+        },
+        "tinta": {
+          "pata_frente_i>asiento": 23,
+          "pata_atras_i>asiento": 12,
+          "pata_frente_d>asiento": 14,
+          "pata_atras_d>asiento": 12,
+          "poste_d>respaldo": 26,
+          "asiento>respaldo": 34,
+          "asiento>poste_d": 25,
+          "respaldo>poste_d": 31,
+          "asiento>pata_frente_i": 103,
+          "asiento>pata_frente_d": 143,
+          "asiento>pata_atras_i": 131,
+          "asiento>pata_atras_d": 87
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": -20,
+      "trazos": 99,
+      "por_la_mano": 98,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 150.3,
+      "repasos": 7,
+      "lado_px": 326.84512954301397,
+      "forma_media_pct": 0.18891808146156122,
+      "forma_p95_pct": 0.5809745698524299,
+      "visibles": {
+        "asiento": 1411,
+        "respaldo": 737,
+        "poste_i": 0,
+        "poste_d": 359,
+        "pata_frente_i": 786,
+        "pata_frente_d": 928,
+        "pata_atras_i": 753,
+        "pata_atras_d": 885
+      },
+      "tinta": {
+        "asiento": 2722,
+        "respaldo": 1323,
+        "poste_d": 710,
+        "pata_frente_i": 1476,
+        "pata_frente_d": 1774,
+        "pata_atras_i": 1400,
+        "pata_atras_d": 1621
+      },
+      "muestras": {
+        "guias": 3230,
+        "tinta": 7729
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_i>asiento": 50,
+          "pata_frente_d>asiento": 63,
+          "pata_atras_i>asiento": 62,
+          "pata_atras_d>asiento": 72,
+          "asiento>respaldo": 119,
+          "poste_i>respaldo": 45,
+          "poste_d>respaldo": 50,
+          "asiento>poste_i": 447,
+          "asiento>poste_d": 162
+        },
+        "tinta": {
+          "pata_atras_d>asiento": 9,
+          "pata_frente_d>asiento": 15,
+          "pata_frente_i>asiento": 16,
+          "pata_atras_i>asiento": 5,
+          "asiento>respaldo": 33,
+          "poste_d>respaldo": 38,
+          "respaldo>poste_d": 59,
+          "asiento>poste_d": 29,
+          "asiento>pata_frente_i": 153,
+          "asiento>pata_frente_d": 168,
+          "asiento>pata_atras_i": 149,
+          "asiento>pata_atras_d": 138
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": -20,
+      "trazos": 101,
+      "por_la_mano": 99,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 165.5,
+      "repasos": 7,
+      "lado_px": 359.7713360799201,
+      "forma_media_pct": 0.17437022127031032,
+      "forma_p95_pct": 0.51743888584498,
+      "visibles": {
+        "asiento": 1428,
+        "respaldo": 823,
+        "poste_i": 257,
+        "poste_d": 376,
+        "pata_frente_i": 754,
+        "pata_frente_d": 879,
+        "pata_atras_i": 798,
+        "pata_atras_d": 940
+      },
+      "tinta": {
+        "asiento": 2590,
+        "respaldo": 1557,
+        "poste_i": 505,
+        "poste_d": 782,
+        "pata_frente_i": 1453,
+        "pata_frente_d": 1647,
+        "pata_atras_i": 1513,
+        "pata_atras_d": 1760
+      },
+      "muestras": {
+        "guias": 3176,
+        "tinta": 9029
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_i>asiento": 65,
+          "pata_atras_i>asiento": 51,
+          "pata_atras_d>asiento": 68,
+          "pata_frente_d>asiento": 68,
+          "poste_i>respaldo": 48,
+          "poste_d>respaldo": 60,
+          "asiento>poste_i": 216,
+          "asiento>poste_d": 174
+        },
+        "tinta": {
+          "pata_atras_i>asiento": 17,
+          "pata_atras_d>asiento": 16,
+          "pata_frente_i>asiento": 10,
+          "pata_frente_d>asiento": 21,
+          "poste_i>respaldo": 39,
+          "poste_d>respaldo": 27,
+          "asiento>poste_i": 46,
+          "respaldo>poste_i": 36,
+          "asiento>poste_d": 21,
+          "respaldo>poste_d": 67,
+          "asiento>pata_frente_i": 143,
+          "asiento>pata_frente_d": 144,
+          "asiento>pata_atras_i": 98,
+          "asiento>pata_atras_d": 131
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": -20,
+      "trazos": 116,
+      "por_la_mano": 114,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 163.0,
+      "repasos": 8,
+      "lado_px": 354.4405065248026,
+      "forma_media_pct": 0.16482465773853636,
+      "forma_p95_pct": 0.4874767311922386,
+      "visibles": {
+        "asiento": 1434,
+        "respaldo": 1228,
+        "poste_i": 368,
+        "poste_d": 386,
+        "pata_frente_i": 753,
+        "pata_frente_d": 786,
+        "pata_atras_i": 885,
+        "pata_atras_d": 928
+      },
+      "tinta": {
+        "asiento": 2775,
+        "respaldo": 2498,
+        "poste_i": 729,
+        "poste_d": 767,
+        "pata_frente_i": 1382,
+        "pata_frente_d": 1450,
+        "pata_atras_i": 1673,
+        "pata_atras_d": 1792
+      },
+      "muestras": {
+        "guias": 2512,
+        "tinta": 6982
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_i>asiento": 59,
+          "pata_atras_i>asiento": 73,
+          "pata_frente_d>asiento": 49,
+          "pata_atras_d>asiento": 64,
+          "poste_i>respaldo": 51,
+          "poste_d>respaldo": 42,
+          "asiento>poste_i": 157,
+          "asiento>poste_d": 163
+        },
+        "tinta": {
+          "pata_atras_i>asiento": 17,
+          "pata_frente_d>asiento": 15,
+          "pata_atras_d>asiento": 12,
+          "pata_frente_i>asiento": 15,
+          "poste_i>respaldo": 40,
+          "poste_d>respaldo": 37,
+          "asiento>poste_i": 22,
+          "respaldo>poste_i": 30,
+          "asiento>poste_d": 36,
+          "respaldo>poste_d": 37,
+          "asiento>pata_frente_i": 95,
+          "asiento>pata_frente_d": 114,
+          "asiento>pata_atras_i": 83,
+          "asiento>pata_atras_d": 175
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": -20,
+      "trazos": 115,
+      "por_la_mano": 113,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 164.6,
+      "repasos": 8,
+      "lado_px": 357.8570253771876,
+      "forma_media_pct": 0.16587265098938264,
+      "forma_p95_pct": 0.4979384817499345,
+      "visibles": {
+        "asiento": 1448,
+        "respaldo": 1196,
+        "poste_i": 385,
+        "poste_d": 362,
+        "pata_frente_i": 798,
+        "pata_frente_d": 754,
+        "pata_atras_i": 940,
+        "pata_atras_d": 879
+      },
+      "tinta": {
+        "asiento": 2912,
+        "respaldo": 2462,
+        "poste_i": 694,
+        "poste_d": 652,
+        "pata_frente_i": 1421,
+        "pata_frente_d": 1418,
+        "pata_atras_i": 1787,
+        "pata_atras_d": 1671
+      },
+      "muestras": {
+        "guias": 2635,
+        "tinta": 7366
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_d>asiento": 62,
+          "pata_atras_d>asiento": 69,
+          "pata_frente_i>asiento": 51,
+          "pata_atras_i>asiento": 68,
+          "poste_d>respaldo": 53,
+          "poste_i>respaldo": 44,
+          "asiento>poste_i": 170,
+          "asiento>poste_d": 159
+        },
+        "tinta": {
+          "pata_atras_d>asiento": 13,
+          "pata_frente_d>asiento": 17,
+          "pata_atras_i>asiento": 24,
+          "pata_frente_i>asiento": 14,
+          "poste_i>respaldo": 23,
+          "poste_d>respaldo": 38,
+          "respaldo>poste_i": 27,
+          "asiento>poste_i": 24,
+          "respaldo>poste_d": 31,
+          "asiento>poste_d": 27,
+          "asiento>pata_frente_i": 170,
+          "asiento>pata_frente_d": 131,
+          "asiento>pata_atras_i": 121,
+          "asiento>pata_atras_d": 148
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": -20,
+      "trazos": 102,
+      "por_la_mano": 100,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 164.1,
+      "repasos": 7,
+      "lado_px": 356.78225104534795,
+      "forma_media_pct": 0.18148620166778773,
+      "forma_p95_pct": 0.5496528204380822,
+      "visibles": {
+        "asiento": 1411,
+        "respaldo": 775,
+        "poste_i": 378,
+        "poste_d": 208,
+        "pata_frente_i": 885,
+        "pata_frente_d": 753,
+        "pata_atras_i": 928,
+        "pata_atras_d": 786
+      },
+      "tinta": {
+        "asiento": 2705,
+        "respaldo": 1362,
+        "poste_i": 656,
+        "poste_d": 336,
+        "pata_frente_i": 1561,
+        "pata_frente_d": 1454,
+        "pata_atras_i": 1790,
+        "pata_atras_d": 1635
+      },
+      "muestras": {
+        "guias": 3174,
+        "tinta": 8682
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_d>asiento": 62,
+          "pata_atras_i>asiento": 63,
+          "pata_atras_d>asiento": 50,
+          "pata_frente_i>asiento": 72,
+          "poste_d>respaldo": 47,
+          "poste_i>respaldo": 70,
+          "asiento>poste_i": 167,
+          "asiento>poste_d": 257
+        },
+        "tinta": {
+          "pata_atras_i>asiento": 24,
+          "pata_atras_d>asiento": 16,
+          "pata_frente_d>asiento": 24,
+          "pata_frente_i>asiento": 19,
+          "poste_d>respaldo": 59,
+          "poste_i>respaldo": 33,
+          "respaldo>poste_i": 54,
+          "asiento>poste_i": 22,
+          "respaldo>poste_d": 49,
+          "asiento>poste_d": 41,
+          "asiento>pata_frente_i": 146,
+          "asiento>pata_frente_d": 105,
+          "asiento>pata_atras_i": 148,
+          "asiento>pata_atras_d": 109
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": -20,
+      "trazos": 97,
+      "por_la_mano": 96,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 148.6,
+      "repasos": 7,
+      "lado_px": 322.9638854873454,
+      "forma_media_pct": 0.18019482562342037,
+      "forma_p95_pct": 0.49493227367197185,
+      "visibles": {
+        "asiento": 1428,
+        "respaldo": 750,
+        "poste_i": 353,
+        "poste_d": 0,
+        "pata_frente_i": 940,
+        "pata_frente_d": 798,
+        "pata_atras_i": 879,
+        "pata_atras_d": 754
+      },
+      "tinta": {
+        "asiento": 2715,
+        "respaldo": 1410,
+        "poste_i": 634,
+        "pata_frente_i": 1691,
+        "pata_frente_d": 1641,
+        "pata_atras_i": 1726,
+        "pata_atras_d": 1319
+      },
+      "muestras": {
+        "guias": 3374,
+        "tinta": 7860
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_i>asiento": 68,
+          "pata_frente_d>asiento": 51,
+          "pata_atras_d>asiento": 65,
+          "pata_atras_i>asiento": 68,
+          "asiento>respaldo": 142,
+          "poste_d>respaldo": 45,
+          "poste_i>respaldo": 47,
+          "asiento>poste_i": 166,
+          "asiento>poste_d": 449
+        },
+        "tinta": {
+          "pata_atras_i>asiento": 21,
+          "pata_atras_d>asiento": 13,
+          "pata_frente_i>asiento": 12,
+          "pata_frente_d>asiento": 16,
+          "asiento>respaldo": 26,
+          "poste_i>respaldo": 41,
+          "respaldo>poste_i": 40,
+          "asiento>poste_i": 18,
+          "asiento>pata_frente_i": 126,
+          "asiento>pata_frente_d": 103,
+          "asiento>pata_atras_i": 146,
+          "asiento>pata_atras_d": 135
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": -20,
+      "trazos": 105,
+      "por_la_mano": 104,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        1,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 129.0,
+      "repasos": 7,
+      "lado_px": 280.541960871478,
+      "forma_media_pct": 0.175081664627021,
+      "forma_p95_pct": 0.4892221589579385,
+      "visibles": {
+        "asiento": 1434,
+        "respaldo": 629,
+        "poste_i": 181,
+        "poste_d": 0,
+        "pata_frente_i": 928,
+        "pata_frente_d": 885,
+        "pata_atras_i": 786,
+        "pata_atras_d": 753
+      },
+      "tinta": {
+        "asiento": 2790,
+        "respaldo": 1315,
+        "poste_i": 321,
+        "pata_frente_i": 1671,
+        "pata_frente_d": 1643,
+        "pata_atras_i": 1577,
+        "pata_atras_d": 1508
+      },
+      "muestras": {
+        "guias": 3884,
+        "tinta": 8373
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pata_frente_d>asiento": 73,
+          "pata_atras_d>asiento": 59,
+          "pata_frente_i>asiento": 64,
+          "pata_atras_i>asiento": 49,
+          "asiento>respaldo": 485,
+          "poste_d>respaldo": 43,
+          "poste_i>respaldo": 35,
+          "asiento>poste_i": 292,
+          "asiento>poste_d": 453
+        },
+        "tinta": {
+          "pata_frente_d>asiento": 23,
+          "pata_atras_d>asiento": 20,
+          "pata_frente_i>asiento": 18,
+          "pata_atras_i>asiento": 20,
+          "asiento>respaldo": 16,
+          "poste_i>respaldo": 14,
+          "respaldo>poste_i": 15,
+          "asiento>poste_i": 36,
+          "asiento>pata_frente_i": 156,
+          "asiento>pata_frente_d": 152,
+          "asiento>pata_atras_i": 100,
+          "asiento>pata_atras_d": 101
+        }
+      }
+    },
+    {
+      "giro": 25.0,
+      "altura": 0,
+      "trazos": 100,
+      "por_la_mano": 98,
+      "fuera_de_guia_por_vuelta": [
+        6,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 143.5,
+      "repasos": 7,
+      "lado_px": 311.86026486749887,
+      "forma_media_pct": 0.18624602040909288,
+      "forma_p95_pct": 0.5432387806174113,
+      "visibles": {
+        "asiento": 1087,
+        "respaldo": 1096,
+        "poste_i": 379,
+        "poste_d": 407,
+        "pata_frente_i": 724,
+        "pata_frente_d": 786,
+        "pata_atras_i": 593,
+        "pata_atras_d": 652
+      },
+      "tinta": {
+        "asiento": 2102,
+        "respaldo": 2293,
+        "poste_i": 678,
+        "poste_d": 881,
+        "pata_frente_i": 1277,
+        "pata_frente_d": 1646,
+        "pata_atras_i": 1163,
+        "pata_atras_d": 1258
+      },
+      "muestras": {
+        "guias": 1344,
+        "tinta": 1780
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_i>respaldo": 43,
+          "poste_d>respaldo": 37,
+          "asiento>poste_i": 88,
+          "asiento>poste_d": 90,
+          "asiento>pata_frente_i": 140,
+          "asiento>pata_frente_d": 143,
+          "asiento>pata_atras_i": 139,
+          "asiento>pata_atras_d": 126
+        },
+        "tinta": {
+          "poste_i>respaldo": 9,
+          "poste_d>respaldo": 6,
+          "asiento>poste_i": 37,
+          "respaldo>poste_i": 35,
+          "asiento>poste_d": 20,
+          "respaldo>poste_d": 29,
+          "asiento>pata_frente_i": 12,
+          "asiento>pata_frente_d": 21,
+          "asiento>pata_atras_i": 22,
+          "asiento>pata_atras_d": 7
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": 0,
+      "trazos": 87,
+      "por_la_mano": 85,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 150.2,
+      "repasos": 6,
+      "lado_px": 326.4761342457739,
+      "forma_media_pct": 0.18257870419129146,
+      "forma_p95_pct": 0.5575819449757814,
+      "visibles": {
+        "asiento": 1038,
+        "respaldo": 765,
+        "poste_i": 378,
+        "poste_d": 450,
+        "pata_frente_i": 643,
+        "pata_frente_d": 779,
+        "pata_atras_i": 595,
+        "pata_atras_d": 731
+      },
+      "tinta": {
+        "asiento": 2041,
+        "respaldo": 1542,
+        "poste_i": 681,
+        "poste_d": 850,
+        "pata_frente_i": 1275,
+        "pata_frente_d": 1537,
+        "pata_atras_i": 1174,
+        "pata_atras_d": 1584
+      },
+      "muestras": {
+        "guias": 1352,
+        "tinta": 1863
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_i>respaldo": 40,
+          "poste_d>respaldo": 40,
+          "asiento>poste_i": 83,
+          "asiento>poste_d": 99,
+          "asiento>pata_frente_i": 119,
+          "asiento>pata_frente_d": 136,
+          "asiento>pata_atras_i": 137,
+          "asiento>pata_atras_d": 139
+        },
+        "tinta": {
+          "poste_i>respaldo": 9,
+          "poste_d>respaldo": 18,
+          "asiento>poste_i": 14,
+          "respaldo>poste_i": 71,
+          "asiento>poste_d": 27,
+          "respaldo>poste_d": 69,
+          "asiento>pata_frente_i": 27,
+          "asiento>pata_frente_d": 24,
+          "asiento>pata_atras_i": 28,
+          "asiento>pata_atras_d": 13
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": 0,
+      "trazos": 88,
+      "por_la_mano": 86,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 156.3,
+      "repasos": 6,
+      "lado_px": 339.7282305052413,
+      "forma_media_pct": 0.17234364809380676,
+      "forma_p95_pct": 0.4646175615276994,
+      "visibles": {
+        "asiento": 1071,
+        "respaldo": 755,
+        "poste_i": 403,
+        "poste_d": 481,
+        "pata_frente_i": 592,
+        "pata_frente_d": 724,
+        "pata_atras_i": 655,
+        "pata_atras_d": 787
+      },
+      "tinta": {
+        "asiento": 2037,
+        "respaldo": 1536,
+        "poste_i": 731,
+        "poste_d": 915,
+        "pata_frente_i": 1188,
+        "pata_frente_d": 1428,
+        "pata_atras_i": 1231,
+        "pata_atras_d": 1665
+      },
+      "muestras": {
+        "guias": 1401,
+        "tinta": 1955
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_i>respaldo": 41,
+          "poste_d>respaldo": 42,
+          "asiento>poste_i": 85,
+          "asiento>poste_d": 103,
+          "asiento>pata_frente_i": 140,
+          "asiento>pata_frente_d": 140,
+          "asiento>pata_atras_i": 123,
+          "asiento>pata_atras_d": 142
+        },
+        "tinta": {
+          "poste_d>respaldo": 22,
+          "poste_i>respaldo": 24,
+          "asiento>poste_i": 26,
+          "respaldo>poste_i": 70,
+          "respaldo>poste_d": 73,
+          "asiento>poste_d": 22,
+          "asiento>pata_frente_i": 24,
+          "asiento>pata_frente_d": 40,
+          "asiento>pata_atras_i": 45,
+          "asiento>pata_atras_d": 21
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": 0,
+      "trazos": 95,
+      "por_la_mano": 93,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 155.0,
+      "repasos": 7,
+      "lado_px": 336.93763462981076,
+      "forma_media_pct": 0.16509419378200907,
+      "forma_p95_pct": 0.49365715042150593,
+      "visibles": {
+        "asiento": 1056,
+        "respaldo": 1302,
+        "poste_i": 449,
+        "poste_d": 478,
+        "pata_frente_i": 597,
+        "pata_frente_d": 640,
+        "pata_atras_i": 732,
+        "pata_atras_d": 779
+      },
+      "tinta": {
+        "asiento": 1911,
+        "respaldo": 2598,
+        "poste_i": 807,
+        "poste_d": 958,
+        "pata_frente_i": 1128,
+        "pata_frente_d": 1287,
+        "pata_atras_i": 1424,
+        "pata_atras_d": 1697
+      },
+      "muestras": {
+        "guias": 1402,
+        "tinta": 1920
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_i>respaldo": 50,
+          "poste_d>respaldo": 44,
+          "asiento>poste_i": 103,
+          "asiento>poste_d": 103,
+          "asiento>pata_frente_i": 135,
+          "asiento>pata_frente_d": 122,
+          "asiento>pata_atras_i": 138,
+          "asiento>pata_atras_d": 136
+        },
+        "tinta": {
+          "poste_i>respaldo": 11,
+          "poste_d>respaldo": 10,
+          "asiento>poste_i": 20,
+          "respaldo>poste_i": 35,
+          "asiento>poste_d": 11,
+          "respaldo>poste_d": 18,
+          "asiento>pata_frente_i": 56,
+          "asiento>pata_frente_d": 44,
+          "asiento>pata_atras_i": 34,
+          "asiento>pata_atras_d": 36
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": 0,
+      "trazos": 96,
+      "por_la_mano": 94,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        2,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 155.9,
+      "repasos": 7,
+      "lado_px": 338.9951812417909,
+      "forma_media_pct": 0.1911722287596169,
+      "forma_p95_pct": 0.5675252811696936,
+      "visibles": {
+        "asiento": 1087,
+        "respaldo": 1265,
+        "poste_i": 483,
+        "poste_d": 446,
+        "pata_frente_i": 652,
+        "pata_frente_d": 593,
+        "pata_atras_i": 786,
+        "pata_atras_d": 724
+      },
+      "tinta": {
+        "asiento": 2061,
+        "respaldo": 2475,
+        "poste_i": 974,
+        "poste_d": 937,
+        "pata_frente_i": 1191,
+        "pata_frente_d": 1168,
+        "pata_atras_i": 1486,
+        "pata_atras_d": 1546
+      },
+      "muestras": {
+        "guias": 1452,
+        "tinta": 1951
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_d>respaldo": 51,
+          "poste_i>respaldo": 45,
+          "asiento>poste_i": 107,
+          "asiento>poste_d": 104,
+          "asiento>pata_frente_i": 126,
+          "asiento>pata_frente_d": 139,
+          "asiento>pata_atras_i": 143,
+          "asiento>pata_atras_d": 140
+        },
+        "tinta": {
+          "poste_i>respaldo": 6,
+          "poste_d>respaldo": 13,
+          "respaldo>poste_i": 34,
+          "asiento>poste_i": 17,
+          "asiento>poste_d": 21,
+          "respaldo>poste_d": 48,
+          "asiento>pata_frente_i": 27,
+          "asiento>pata_frente_d": 30,
+          "asiento>pata_atras_i": 10,
+          "asiento>pata_atras_d": 50
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": 0,
+      "trazos": 88,
+      "por_la_mano": 86,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 155.4,
+      "repasos": 6,
+      "lado_px": 337.83304961599987,
+      "forma_media_pct": 0.1776271048046366,
+      "forma_p95_pct": 0.4934863632034736,
+      "visibles": {
+        "asiento": 1038,
+        "respaldo": 678,
+        "poste_i": 477,
+        "poste_d": 397,
+        "pata_frente_i": 731,
+        "pata_frente_d": 595,
+        "pata_atras_i": 779,
+        "pata_atras_d": 643
+      },
+      "tinta": {
+        "asiento": 2113,
+        "respaldo": 1259,
+        "poste_i": 951,
+        "poste_d": 825,
+        "pata_frente_i": 1447,
+        "pata_frente_d": 1116,
+        "pata_atras_i": 1592,
+        "pata_atras_d": 1248
+      },
+      "muestras": {
+        "guias": 1338,
+        "tinta": 1874
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_d>respaldo": 39,
+          "poste_i>respaldo": 42,
+          "asiento>poste_i": 97,
+          "asiento>poste_d": 80,
+          "asiento>pata_frente_i": 139,
+          "asiento>pata_frente_d": 137,
+          "asiento>pata_atras_i": 136,
+          "asiento>pata_atras_d": 119
+        },
+        "tinta": {
+          "poste_d>respaldo": 17,
+          "poste_i>respaldo": 26,
+          "respaldo>poste_i": 83,
+          "asiento>poste_i": 14,
+          "asiento>poste_d": 14,
+          "respaldo>poste_d": 75,
+          "asiento>pata_frente_i": 31,
+          "asiento>pata_frente_d": 28,
+          "asiento>pata_atras_i": 19,
+          "asiento>pata_atras_d": 31
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": 0,
+      "trazos": 92,
+      "por_la_mano": 90,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 149.9,
+      "repasos": 6,
+      "lado_px": 325.77371382416385,
+      "forma_media_pct": 0.19988700838608503,
+      "forma_p95_pct": 0.564504268026646,
+      "visibles": {
+        "asiento": 1071,
+        "respaldo": 817,
+        "poste_i": 445,
+        "poste_d": 377,
+        "pata_frente_i": 787,
+        "pata_frente_d": 655,
+        "pata_atras_i": 724,
+        "pata_atras_d": 592
+      },
+      "tinta": {
+        "asiento": 2069,
+        "respaldo": 1609,
+        "poste_i": 805,
+        "poste_d": 755,
+        "pata_frente_i": 1495,
+        "pata_frente_d": 1339,
+        "pata_atras_i": 1461,
+        "pata_atras_d": 1282
+      },
+      "muestras": {
+        "guias": 1393,
+        "tinta": 1934
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_d>respaldo": 42,
+          "poste_i>respaldo": 40,
+          "asiento>poste_i": 102,
+          "asiento>poste_d": 85,
+          "asiento>pata_frente_i": 142,
+          "asiento>pata_frente_d": 123,
+          "asiento>pata_atras_i": 140,
+          "asiento>pata_atras_d": 140
+        },
+        "tinta": {
+          "poste_d>respaldo": 6,
+          "poste_i>respaldo": 6,
+          "respaldo>poste_i": 67,
+          "asiento>poste_i": 15,
+          "asiento>poste_d": 23,
+          "respaldo>poste_d": 74,
+          "asiento>pata_frente_i": 15,
+          "asiento>pata_frente_d": 44,
+          "asiento>pata_atras_i": 31,
+          "asiento>pata_atras_d": 9
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": 0,
+      "trazos": 100,
+      "por_la_mano": 96,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 4,
+      "escala_mano_px": 142.3,
+      "repasos": 7,
+      "lado_px": 309.2878970684691,
+      "forma_media_pct": 0.17754628743279724,
+      "forma_p95_pct": 0.5292434204876395,
+      "visibles": {
+        "asiento": 1056,
+        "respaldo": 1111,
+        "poste_i": 401,
+        "poste_d": 381,
+        "pata_frente_i": 779,
+        "pata_frente_d": 732,
+        "pata_atras_i": 640,
+        "pata_atras_d": 597
+      },
+      "tinta": {
+        "asiento": 2234,
+        "respaldo": 2275,
+        "poste_i": 764,
+        "poste_d": 745,
+        "pata_frente_i": 1566,
+        "pata_frente_d": 1467,
+        "pata_atras_i": 1257,
+        "pata_atras_d": 1105
+      },
+      "muestras": {
+        "guias": 1295,
+        "tinta": 1803
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_d>respaldo": 42,
+          "poste_i>respaldo": 36,
+          "asiento>poste_i": 87,
+          "asiento>poste_d": 87,
+          "asiento>pata_frente_i": 136,
+          "asiento>pata_frente_d": 138,
+          "asiento>pata_atras_i": 122,
+          "asiento>pata_atras_d": 135
+        },
+        "tinta": {
+          "poste_d>respaldo": 7,
+          "poste_i>respaldo": 11,
+          "respaldo>poste_i": 25,
+          "asiento>poste_i": 25,
+          "asiento>poste_d": 26,
+          "respaldo>poste_d": 31,
+          "asiento>pata_frente_i": 31,
+          "asiento>pata_frente_d": 22,
+          "asiento>pata_atras_i": 37,
+          "asiento>pata_atras_d": 15
+        }
+      }
+    },
+    {
+      "giro": 25.0,
+      "altura": 55,
+      "trazos": 79,
+      "por_la_mano": 72,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        2,
+        0
+      ],
+      "de_un_toque": 7,
+      "escala_mano_px": 169.1,
+      "repasos": 5,
+      "lado_px": 367.66613103727553,
+      "forma_media_pct": 0.16084109366566743,
+      "forma_p95_pct": 0.4520877604662447,
+      "visibles": {
+        "asiento": 1957,
+        "respaldo": 1328,
+        "poste_i": 319,
+        "poste_d": 321,
+        "pata_frente_i": 282,
+        "pata_frente_d": 269,
+        "pata_atras_i": 0,
+        "pata_atras_d": 57
+      },
+      "tinta": {
+        "asiento": 3711,
+        "respaldo": 2599,
+        "poste_i": 547,
+        "poste_d": 583,
+        "pata_frente_i": 509,
+        "pata_frente_d": 552,
+        "pata_atras_d": 93
+      },
+      "muestras": {
+        "guias": 4891,
+        "tinta": 10029
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_i>asiento": 51,
+          "poste_d>asiento": 40,
+          "respaldo>poste_i": 107,
+          "respaldo>poste_d": 109,
+          "asiento>pata_frente_i": 274,
+          "asiento>pata_frente_d": 276,
+          "asiento>pata_atras_i": 554,
+          "poste_i>pata_atras_i": 31,
+          "asiento>pata_atras_d": 499,
+          "poste_d>pata_atras_d": 41
+        },
+        "tinta": {
+          "poste_i>asiento": 36,
+          "poste_d>asiento": 22,
+          "respaldo>poste_i": 100,
+          "asiento>poste_i": 31,
+          "asiento>poste_d": 27,
+          "respaldo>poste_d": 98,
+          "asiento>pata_frente_i": 44,
+          "asiento>pata_frente_d": 33,
+          "asiento>pata_atras_d": 87
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": 55,
+      "trazos": 66,
+      "por_la_mano": 64,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 167.1,
+      "repasos": 4,
+      "lado_px": 363.2698514455881,
+      "forma_media_pct": 0.17361629935744402,
+      "forma_p95_pct": 0.4904698571019408,
+      "visibles": {
+        "asiento": 1756,
+        "respaldo": 1208,
+        "poste_i": 283,
+        "poste_d": 326,
+        "pata_frente_i": 42,
+        "pata_frente_d": 251,
+        "pata_atras_i": 0,
+        "pata_atras_d": 260
+      },
+      "tinta": {
+        "asiento": 3282,
+        "respaldo": 2438,
+        "poste_i": 499,
+        "poste_d": 553,
+        "pata_frente_i": 36,
+        "pata_frente_d": 462,
+        "pata_atras_d": 530
+      },
+      "muestras": {
+        "guias": 5689,
+        "tinta": 10876
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "respaldo>asiento": 233,
+          "poste_i>asiento": 49,
+          "poste_d>asiento": 61,
+          "respaldo>poste_i": 141,
+          "respaldo>poste_d": 109,
+          "asiento>pata_frente_i": 515,
+          "asiento>pata_frente_d": 296,
+          "asiento>pata_atras_i": 554,
+          "poste_i>pata_atras_i": 32,
+          "asiento>pata_atras_d": 296,
+          "poste_d>pata_atras_d": 44
+        },
+        "tinta": {
+          "poste_d>asiento": 5,
+          "poste_i>asiento": 13,
+          "asiento>poste_i": 31,
+          "respaldo>poste_i": 104,
+          "asiento>poste_d": 46,
+          "respaldo>poste_d": 118,
+          "asiento>pata_frente_i": 77,
+          "asiento>pata_frente_d": 29,
+          "asiento>pata_atras_d": 21
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": 55,
+      "trazos": 78,
+      "por_la_mano": 78,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 146.8,
+      "repasos": 5,
+      "lado_px": 319.07903243978217,
+      "forma_media_pct": 0.180341063755809,
+      "forma_p95_pct": 0.4954417834319628,
+      "visibles": {
+        "asiento": 1967,
+        "respaldo": 1242,
+        "poste_i": 248,
+        "poste_d": 315,
+        "pata_frente_i": 0,
+        "pata_frente_d": 255,
+        "pata_atras_i": 130,
+        "pata_atras_d": 256
+      },
+      "tinta": {
+        "asiento": 3868,
+        "respaldo": 2545,
+        "poste_i": 396,
+        "poste_d": 486,
+        "pata_frente_d": 464,
+        "pata_atras_i": 197,
+        "pata_atras_d": 452
+      },
+      "muestras": {
+        "guias": 7056,
+        "tinta": 16263
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "respaldo>asiento": 60,
+          "poste_i>asiento": 37,
+          "respaldo>poste_i": 182,
+          "respaldo>poste_d": 115,
+          "asiento>pata_frente_i": 554,
+          "asiento>pata_frente_d": 301,
+          "asiento>pata_atras_i": 426,
+          "respaldo>pata_atras_i": 54,
+          "poste_i>pata_atras_i": 37,
+          "asiento>pata_atras_d": 289,
+          "poste_d>pata_atras_d": 49
+        },
+        "tinta": {
+          "respaldo>asiento": 14,
+          "poste_i>asiento": 7,
+          "asiento>poste_i": 27,
+          "respaldo>poste_i": 106,
+          "respaldo>poste_d": 116,
+          "asiento>poste_d": 28,
+          "asiento>pata_frente_d": 39,
+          "asiento>pata_atras_i": 66,
+          "asiento>pata_atras_d": 32
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": 55,
+      "trazos": 86,
+      "por_la_mano": 86,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 127.2,
+      "repasos": 6,
+      "lado_px": 276.4926962933894,
+      "forma_media_pct": 0.1805424278111138,
+      "forma_p95_pct": 0.5067579458021816,
+      "visibles": {
+        "asiento": 1918,
+        "respaldo": 1445,
+        "poste_i": 306,
+        "poste_d": 300,
+        "pata_frente_i": 0,
+        "pata_frente_d": 0,
+        "pata_atras_i": 285,
+        "pata_atras_d": 273
+      },
+      "tinta": {
+        "asiento": 3662,
+        "respaldo": 2820,
+        "poste_i": 575,
+        "poste_d": 487,
+        "pata_atras_i": 518,
+        "pata_atras_d": 516
+      },
+      "muestras": {
+        "guias": 7211,
+        "tinta": 15270
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "respaldo>asiento": 104,
+          "poste_i>asiento": 53,
+          "respaldo>poste_i": 130,
+          "respaldo>poste_d": 132,
+          "asiento>pata_frente_i": 554,
+          "respaldo>pata_frente_i": 298,
+          "asiento>pata_frente_d": 557,
+          "respaldo>pata_frente_d": 87,
+          "asiento>pata_atras_i": 271,
+          "poste_i>pata_atras_i": 40,
+          "asiento>pata_atras_d": 274,
+          "poste_d>pata_atras_d": 52
+        },
+        "tinta": {
+          "respaldo>asiento": 3,
+          "poste_i>asiento": 7,
+          "asiento>poste_i": 30,
+          "respaldo>poste_i": 82,
+          "asiento>poste_d": 47,
+          "respaldo>poste_d": 93,
+          "asiento>pata_atras_i": 14,
+          "asiento>pata_atras_d": 18
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": 55,
+      "trazos": 87,
+      "por_la_mano": 86,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 131.5,
+      "repasos": 6,
+      "lado_px": 285.8492881526526,
+      "forma_media_pct": 0.17644381062466985,
+      "forma_p95_pct": 0.5014147225484833,
+      "visibles": {
+        "asiento": 1917,
+        "respaldo": 1428,
+        "poste_i": 306,
+        "poste_d": 304,
+        "pata_frente_i": 57,
+        "pata_frente_d": 0,
+        "pata_atras_i": 269,
+        "pata_atras_d": 282
+      },
+      "tinta": {
+        "asiento": 3786,
+        "respaldo": 2816,
+        "poste_i": 542,
+        "poste_d": 567,
+        "pata_frente_i": 76,
+        "pata_atras_i": 472,
+        "pata_atras_d": 512
+      },
+      "muestras": {
+        "guias": 7349,
+        "tinta": 16295
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "respaldo>asiento": 102,
+          "poste_d>asiento": 58,
+          "respaldo>poste_i": 126,
+          "respaldo>poste_d": 130,
+          "asiento>pata_frente_i": 499,
+          "asiento>pata_frente_d": 554,
+          "respaldo>pata_frente_d": 275,
+          "asiento>pata_atras_i": 276,
+          "poste_i>pata_atras_i": 50,
+          "asiento>pata_atras_d": 274,
+          "poste_d>pata_atras_d": 38
+        },
+        "tinta": {
+          "respaldo>asiento": 2,
+          "poste_d>asiento": 5,
+          "asiento>poste_i": 36,
+          "respaldo>poste_i": 91,
+          "asiento>poste_d": 36,
+          "respaldo>poste_d": 101,
+          "asiento>pata_frente_i": 103,
+          "asiento>pata_atras_i": 29,
+          "asiento>pata_atras_d": 38
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": 55,
+      "trazos": 73,
+      "por_la_mano": 71,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 148.2,
+      "repasos": 5,
+      "lado_px": 322.1930107812756,
+      "forma_media_pct": 0.16324148690905302,
+      "forma_p95_pct": 0.4817559091620482,
+      "visibles": {
+        "asiento": 1979,
+        "respaldo": 1224,
+        "poste_i": 317,
+        "poste_d": 240,
+        "pata_frente_i": 260,
+        "pata_frente_d": 0,
+        "pata_atras_i": 251,
+        "pata_atras_d": 42
+      },
+      "tinta": {
+        "asiento": 3930,
+        "respaldo": 2505,
+        "poste_i": 547,
+        "poste_d": 411,
+        "pata_frente_i": 465,
+        "pata_atras_i": 435,
+        "pata_atras_d": 45
+      },
+      "muestras": {
+        "guias": 6993,
+        "tinta": 15785
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "respaldo>asiento": 52,
+          "poste_d>asiento": 35,
+          "respaldo>poste_i": 114,
+          "respaldo>poste_d": 189,
+          "asiento>pata_frente_i": 296,
+          "asiento>pata_frente_d": 554,
+          "asiento>pata_atras_i": 296,
+          "poste_i>pata_atras_i": 51,
+          "asiento>pata_atras_d": 515,
+          "respaldo>pata_atras_d": 120,
+          "poste_d>pata_atras_d": 38
+        },
+        "tinta": {
+          "poste_d>asiento": 13,
+          "respaldo>asiento": 6,
+          "asiento>poste_i": 32,
+          "respaldo>poste_i": 106,
+          "asiento>poste_d": 22,
+          "respaldo>poste_d": 141,
+          "asiento>pata_frente_i": 42,
+          "asiento>pata_atras_i": 18,
+          "asiento>pata_atras_d": 68
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": 55,
+      "trazos": 68,
+      "por_la_mano": 68,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 170.2,
+      "repasos": 5,
+      "lado_px": 370.02291598606115,
+      "forma_media_pct": 0.1865967900873482,
+      "forma_p95_pct": 0.5214343722541719,
+      "visibles": {
+        "asiento": 1752,
+        "respaldo": 1221,
+        "poste_i": 326,
+        "poste_d": 292,
+        "pata_frente_i": 256,
+        "pata_frente_d": 130,
+        "pata_atras_i": 255,
+        "pata_atras_d": 0
+      },
+      "tinta": {
+        "asiento": 3317,
+        "respaldo": 2431,
+        "poste_i": 563,
+        "poste_d": 558,
+        "pata_frente_i": 461,
+        "pata_frente_d": 208,
+        "pata_atras_i": 447
+      },
+      "muestras": {
+        "guias": 5757,
+        "tinta": 11639
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "respaldo>asiento": 231,
+          "poste_d>asiento": 54,
+          "poste_i>asiento": 65,
+          "respaldo>poste_i": 107,
+          "respaldo>poste_d": 132,
+          "asiento>pata_frente_i": 289,
+          "asiento>pata_frente_d": 426,
+          "asiento>pata_atras_i": 301,
+          "poste_i>pata_atras_i": 42,
+          "asiento>pata_atras_d": 554,
+          "poste_d>pata_atras_d": 31
+        },
+        "tinta": {
+          "poste_i>asiento": 16,
+          "poste_d>asiento": 12,
+          "asiento>poste_i": 36,
+          "respaldo>poste_i": 88,
+          "asiento>poste_d": 47,
+          "respaldo>poste_d": 109,
+          "asiento>pata_frente_i": 43,
+          "asiento>pata_frente_d": 57,
+          "asiento>pata_atras_i": 26
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": 55,
+      "trazos": 71,
+      "por_la_mano": 66,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 5,
+      "escala_mano_px": 165.8,
+      "repasos": 5,
+      "lado_px": 360.3399717455821,
+      "forma_media_pct": 0.1892729372180232,
+      "forma_p95_pct": 0.5588078611158601,
+      "visibles": {
+        "asiento": 1963,
+        "respaldo": 1337,
+        "poste_i": 323,
+        "poste_d": 321,
+        "pata_frente_i": 273,
+        "pata_frente_d": 285,
+        "pata_atras_i": 0,
+        "pata_atras_d": 0
+      },
+      "tinta": {
+        "asiento": 3887,
+        "respaldo": 2651,
+        "poste_i": 578,
+        "poste_d": 539,
+        "pata_frente_i": 512,
+        "pata_frente_d": 588
+      },
+      "muestras": {
+        "guias": 4567,
+        "tinta": 9186
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "poste_i>asiento": 38,
+          "poste_d>asiento": 46,
+          "respaldo>poste_i": 109,
+          "respaldo>poste_d": 104,
+          "asiento>pata_frente_i": 274,
+          "asiento>pata_frente_d": 271,
+          "asiento>pata_atras_i": 557,
+          "poste_i>pata_atras_i": 42,
+          "asiento>pata_atras_d": 554,
+          "poste_d>pata_atras_d": 32
+        },
+        "tinta": {
+          "poste_i>asiento": 21,
+          "poste_d>asiento": 21,
+          "asiento>poste_i": 46,
+          "respaldo>poste_i": 86,
+          "asiento>poste_d": 42,
+          "respaldo>poste_d": 88,
+          "asiento>pata_frente_i": 45,
+          "asiento>pata_frente_d": 16
+        }
+      }
+    }
+  ]
+}

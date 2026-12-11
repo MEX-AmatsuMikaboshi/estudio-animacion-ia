@@ -1,0 +1,260 @@
+{
+  "modelo": "gemma4:12b",
+  "puerto": 11435,
+  "opciones": {
+    "temperature": 0.35,
+    "num_predict": 22,
+    "num_ctx": 2048,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "num_thread": 4
+  },
+  "respuestas": [
+    {
+      "archivo": "caja_1.png",
+      "intento": 1,
+      "semilla": 46010,
+      "opciones": [
+        "madera",
+        "tapizado",
+        "metal",
+        "vidrio"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre madera, tapizado, metal, vidrio. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "vidrio",
+      "lectura": "vidrio",
+      "done_reason": "stop",
+      "total_duration": 38425787600,
+      "load_duration": 30785692900,
+      "eval_count": 3,
+      "esperado": "vidrio",
+      "acierto": true
+    },
+    {
+      "archivo": "caja_2.png",
+      "intento": 1,
+      "semilla": 46011,
+      "opciones": [
+        "madera",
+        "vidrio",
+        "metal",
+        "tapizado"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre madera, vidrio, metal, tapizado. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "madera",
+      "lectura": "madera",
+      "done_reason": "stop",
+      "total_duration": 7294688500,
+      "load_duration": 11262900,
+      "eval_count": 3,
+      "esperado": "madera",
+      "acierto": true
+    },
+    {
+      "archivo": "caja_3.png",
+      "intento": 1,
+      "semilla": 46012,
+      "opciones": [
+        "tapizado",
+        "madera",
+        "vidrio",
+        "metal"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre tapizado, madera, vidrio, metal. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 7356493600,
+      "load_duration": 6310000,
+      "eval_count": 4,
+      "esperado": "tapizado",
+      "acierto": false
+    },
+    {
+      "archivo": "caja_4.png",
+      "intento": 1,
+      "semilla": 46013,
+      "opciones": [
+        "metal",
+        "vidrio",
+        "tapizado",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre metal, vidrio, tapizado, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "vidrio",
+      "lectura": "vidrio",
+      "done_reason": "stop",
+      "total_duration": 7338391300,
+      "load_duration": 5689000,
+      "eval_count": 3,
+      "esperado": "metal",
+      "acierto": false
+    },
+    {
+      "archivo": "caja_1.png",
+      "intento": 2,
+      "semilla": 46020,
+      "opciones": [
+        "madera",
+        "metal",
+        "vidrio",
+        "tapizado"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre madera, metal, vidrio, tapizado. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "vidrio",
+      "lectura": "vidrio",
+      "done_reason": "stop",
+      "total_duration": 7410842800,
+      "load_duration": 5695400,
+      "eval_count": 3,
+      "esperado": "vidrio",
+      "acierto": true
+    },
+    {
+      "archivo": "caja_2.png",
+      "intento": 2,
+      "semilla": 46021,
+      "opciones": [
+        "tapizado",
+        "vidrio",
+        "metal",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre tapizado, vidrio, metal, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "madera",
+      "lectura": "madera",
+      "done_reason": "stop",
+      "total_duration": 7357654700,
+      "load_duration": 6079600,
+      "eval_count": 3,
+      "esperado": "madera",
+      "acierto": true
+    },
+    {
+      "archivo": "caja_3.png",
+      "intento": 2,
+      "semilla": 46022,
+      "opciones": [
+        "madera",
+        "tapizado",
+        "metal",
+        "vidrio"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre madera, tapizado, metal, vidrio. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 7399170600,
+      "load_duration": 6646500,
+      "eval_count": 4,
+      "esperado": "tapizado",
+      "acierto": false
+    },
+    {
+      "archivo": "caja_4.png",
+      "intento": 2,
+      "semilla": 46023,
+      "opciones": [
+        "vidrio",
+        "metal",
+        "tapizado",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre vidrio, metal, tapizado, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "vidrio",
+      "lectura": "vidrio",
+      "done_reason": "stop",
+      "total_duration": 7494378200,
+      "load_duration": 18690900,
+      "eval_count": 3,
+      "esperado": "metal",
+      "acierto": false
+    },
+    {
+      "archivo": "caja_1.png",
+      "intento": 3,
+      "semilla": 46030,
+      "opciones": [
+        "vidrio",
+        "tapizado",
+        "metal",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre vidrio, tapizado, metal, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "vidrio",
+      "lectura": "vidrio",
+      "done_reason": "stop",
+      "total_duration": 7426148500,
+      "load_duration": 6334500,
+      "eval_count": 3,
+      "esperado": "vidrio",
+      "acierto": true
+    },
+    {
+      "archivo": "caja_2.png",
+      "intento": 3,
+      "semilla": 46031,
+      "opciones": [
+        "tapizado",
+        "madera",
+        "metal",
+        "vidrio"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre tapizado, madera, metal, vidrio. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "madera",
+      "lectura": "madera",
+      "done_reason": "stop",
+      "total_duration": 7434625400,
+      "load_duration": 5772700,
+      "eval_count": 3,
+      "esperado": "madera",
+      "acierto": true
+    },
+    {
+      "archivo": "caja_3.png",
+      "intento": 3,
+      "semilla": 46032,
+      "opciones": [
+        "vidrio",
+        "metal",
+        "tapizado",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre vidrio, metal, tapizado, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 7371687900,
+      "load_duration": 7153400,
+      "eval_count": 4,
+      "esperado": "tapizado",
+      "acierto": false
+    },
+    {
+      "archivo": "caja_4.png",
+      "intento": 3,
+      "semilla": 46033,
+      "opciones": [
+        "tapizado",
+        "metal",
+        "madera",
+        "vidrio"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre tapizado, metal, madera, vidrio. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "Dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 7340002200,
+      "load_duration": 5979000,
+      "eval_count": 4,
+      "esperado": "metal",
+      "acierto": false
+    }
+  ],
+  "aciertos": {
+    "vidrio": 3,
+    "madera": 3,
+    "tapizado": 0,
+    "metal": 0
+  }
+}

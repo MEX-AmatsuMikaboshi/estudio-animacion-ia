@@ -1,0 +1,1516 @@
+{
+  "resumen": {
+    "vistas": 24,
+    "peor_forma_media_pct": 0.22540200975775224,
+    "trazos": 1305,
+    "por_la_mano": 1294,
+    "repasos": 85,
+    "muestras": {
+      "guias": 204840,
+      "tinta": 149889
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    }
+  },
+  "vistas": [
+    {
+      "giro": 25.0,
+      "altura": -20,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 165.5,
+      "repasos": 3,
+      "lado_px": 359.7147618201343,
+      "forma_media_pct": 0.19428846958438734,
+      "forma_p95_pct": 0.5113862848319942,
+      "visibles": {
+        "carroceria": 1382,
+        "rueda_frente_i": 552,
+        "rueda_frente_d": 1011,
+        "rueda_atras_i": 419,
+        "rueda_atras_d": 823
+      },
+      "tinta": {
+        "carroceria": 2510,
+        "rueda_frente_i": 835,
+        "rueda_frente_d": 1647,
+        "rueda_atras_i": 810,
+        "rueda_atras_d": 1144
+      },
+      "muestras": {
+        "guias": 8204,
+        "tinta": 6728
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 93,
+          "rueda_atras_i>carroceria": 96,
+          "rueda_frente_d>carroceria": 250,
+          "rueda_atras_d>carroceria": 219,
+          "carroceria>rueda_frente_i": 328,
+          "rueda_frente_i>rueda_frente_i": 232,
+          "carroceria>rueda_frente_d": 209,
+          "rueda_frente_d>rueda_frente_d": 218,
+          "carroceria>rueda_atras_i": 300,
+          "rueda_atras_i>rueda_atras_i": 174,
+          "carroceria>rueda_atras_d": 177,
+          "rueda_atras_d>rueda_atras_d": 183
+        },
+        "tinta": {
+          "rueda_frente_d>carroceria": 44,
+          "rueda_atras_d>carroceria": 35,
+          "rueda_frente_i>carroceria": 20,
+          "rueda_atras_i>carroceria": 24,
+          "carroceria>rueda_frente_i": 16,
+          "carroceria>rueda_frente_d": 19,
+          "carroceria>rueda_atras_i": 37,
+          "carroceria>rueda_atras_d": 22
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": -20,
+      "trazos": 63,
+      "por_la_mano": 62,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 172.8,
+      "repasos": 4,
+      "lado_px": 375.65293746900954,
+      "forma_media_pct": 0.1977696957862839,
+      "forma_p95_pct": 0.5400812150303809,
+      "visibles": {
+        "carroceria": 1510,
+        "rueda_frente_i": 531,
+        "rueda_frente_d": 1205,
+        "rueda_atras_i": 445,
+        "rueda_atras_d": 1045
+      },
+      "tinta": {
+        "carroceria": 3078,
+        "rueda_frente_i": 785,
+        "rueda_frente_d": 2020,
+        "rueda_atras_i": 744,
+        "rueda_atras_d": 1628
+      },
+      "muestras": {
+        "guias": 10169,
+        "tinta": 9219
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 130,
+          "rueda_atras_i>carroceria": 132,
+          "rueda_atras_d>carroceria": 361,
+          "rueda_frente_d>carroceria": 167,
+          "carroceria>rueda_frente_i": 461,
+          "rueda_frente_i>rueda_frente_i": 280,
+          "rueda_frente_d>rueda_frente_i": 114,
+          "carroceria>rueda_frente_d": 247,
+          "rueda_frente_d>rueda_frente_d": 280,
+          "carroceria>rueda_atras_i": 383,
+          "rueda_atras_i>rueda_atras_i": 204,
+          "carroceria>rueda_atras_d": 248,
+          "rueda_atras_d>rueda_atras_d": 272
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 29,
+          "rueda_atras_i>carroceria": 17,
+          "rueda_frente_d>carroceria": 27,
+          "rueda_frente_i>carroceria": 17,
+          "carroceria>rueda_frente_i": 21,
+          "carroceria>rueda_frente_d": 11,
+          "carroceria>rueda_atras_i": 27,
+          "carroceria>rueda_atras_d": 13
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": -20,
+      "trazos": 59,
+      "por_la_mano": 58,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 175.8,
+      "repasos": 4,
+      "lado_px": 382.12226784974075,
+      "forma_media_pct": 0.20077114243687358,
+      "forma_p95_pct": 0.5571581994853408,
+      "visibles": {
+        "carroceria": 1510,
+        "rueda_frente_i": 439,
+        "rueda_frente_d": 1018,
+        "rueda_atras_i": 525,
+        "rueda_atras_d": 1194
+      },
+      "tinta": {
+        "carroceria": 2760,
+        "rueda_frente_i": 606,
+        "rueda_frente_d": 1784,
+        "rueda_atras_i": 878,
+        "rueda_atras_d": 1929
+      },
+      "muestras": {
+        "guias": 10028,
+        "tinta": 9164
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 130,
+          "rueda_atras_i>carroceria": 128,
+          "rueda_frente_d>carroceria": 357,
+          "rueda_atras_d>carroceria": 167,
+          "carroceria>rueda_frente_i": 378,
+          "rueda_frente_i>rueda_frente_i": 201,
+          "carroceria>rueda_frente_d": 231,
+          "rueda_frente_d>rueda_frente_d": 248,
+          "carroceria>rueda_atras_i": 462,
+          "rueda_atras_i>rueda_atras_i": 275,
+          "rueda_atras_d>rueda_atras_i": 62,
+          "carroceria>rueda_atras_d": 247,
+          "rueda_atras_d>rueda_atras_d": 275
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 19,
+          "rueda_atras_i>carroceria": 7,
+          "rueda_frente_d>carroceria": 39,
+          "rueda_frente_i>carroceria": 18,
+          "carroceria>rueda_frente_i": 28,
+          "carroceria>rueda_frente_d": 11,
+          "carroceria>rueda_atras_i": 46,
+          "carroceria>rueda_atras_d": 23
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": -20,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 158.7,
+      "repasos": 4,
+      "lado_px": 344.89142469532055,
+      "forma_media_pct": 0.15345327137227482,
+      "forma_p95_pct": 0.4832718194770446,
+      "visibles": {
+        "carroceria": 1344,
+        "rueda_frente_i": 424,
+        "rueda_frente_d": 801,
+        "rueda_atras_i": 547,
+        "rueda_atras_d": 975
+      },
+      "tinta": {
+        "carroceria": 2713,
+        "rueda_frente_i": 716,
+        "rueda_frente_d": 1212,
+        "rueda_atras_i": 897,
+        "rueda_atras_d": 1473
+      },
+      "muestras": {
+        "guias": 8097,
+        "tinta": 6584
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 89,
+          "rueda_atras_i>carroceria": 87,
+          "rueda_frente_d>carroceria": 197,
+          "rueda_atras_d>carroceria": 272,
+          "carroceria>rueda_frente_i": 284,
+          "rueda_frente_i>rueda_frente_i": 171,
+          "carroceria>rueda_frente_d": 171,
+          "rueda_atras_d>rueda_frente_d": 72,
+          "rueda_frente_d>rueda_frente_d": 176,
+          "carroceria>rueda_atras_i": 283,
+          "rueda_atras_i>rueda_atras_i": 222,
+          "carroceria>rueda_atras_d": 205,
+          "rueda_atras_d>rueda_atras_d": 214
+        },
+        "tinta": {
+          "rueda_atras_i>carroceria": 19,
+          "rueda_frente_d>carroceria": 22,
+          "rueda_atras_d>carroceria": 30,
+          "carroceria>rueda_frente_i": 30,
+          "rueda_atras_d>rueda_frente_d": 2,
+          "carroceria>rueda_frente_d": 9,
+          "carroceria>rueda_atras_i": 20,
+          "carroceria>rueda_atras_d": 14
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": -20,
+      "trazos": 49,
+      "por_la_mano": 49,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 165.5,
+      "repasos": 3,
+      "lado_px": 359.7147618201343,
+      "forma_media_pct": 0.22540200975775224,
+      "forma_p95_pct": 0.5796801610112452,
+      "visibles": {
+        "carroceria": 1382,
+        "rueda_frente_i": 823,
+        "rueda_frente_d": 419,
+        "rueda_atras_i": 1011,
+        "rueda_atras_d": 552
+      },
+      "tinta": {
+        "carroceria": 2677,
+        "rueda_frente_i": 1266,
+        "rueda_frente_d": 654,
+        "rueda_atras_i": 1514,
+        "rueda_atras_d": 826
+      },
+      "muestras": {
+        "guias": 8204,
+        "tinta": 6431
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 219,
+          "rueda_atras_i>carroceria": 250,
+          "rueda_frente_d>carroceria": 96,
+          "rueda_atras_d>carroceria": 93,
+          "carroceria>rueda_frente_i": 177,
+          "rueda_frente_i>rueda_frente_i": 183,
+          "carroceria>rueda_frente_d": 300,
+          "rueda_frente_d>rueda_frente_d": 174,
+          "carroceria>rueda_atras_i": 209,
+          "rueda_atras_i>rueda_atras_i": 218,
+          "carroceria>rueda_atras_d": 328,
+          "rueda_atras_d>rueda_atras_d": 232
+        },
+        "tinta": {
+          "rueda_atras_i>carroceria": 42,
+          "rueda_atras_d>carroceria": 9,
+          "rueda_frente_d>carroceria": 11,
+          "rueda_frente_i>carroceria": 21,
+          "carroceria>rueda_frente_i": 14,
+          "carroceria>rueda_frente_d": 59,
+          "carroceria>rueda_atras_i": 16,
+          "carroceria>rueda_atras_d": 38
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": -20,
+      "trazos": 68,
+      "por_la_mano": 67,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 172.8,
+      "repasos": 5,
+      "lado_px": 375.65293746900954,
+      "forma_media_pct": 0.1931769959254522,
+      "forma_p95_pct": 0.5292263891509824,
+      "visibles": {
+        "carroceria": 1510,
+        "rueda_frente_i": 1045,
+        "rueda_frente_d": 445,
+        "rueda_atras_i": 1205,
+        "rueda_atras_d": 531
+      },
+      "tinta": {
+        "carroceria": 2982,
+        "rueda_frente_i": 1669,
+        "rueda_frente_d": 807,
+        "rueda_atras_i": 1914,
+        "rueda_atras_d": 854
+      },
+      "muestras": {
+        "guias": 10169,
+        "tinta": 9219
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 361,
+          "rueda_atras_i>carroceria": 167,
+          "rueda_frente_d>carroceria": 132,
+          "rueda_atras_d>carroceria": 130,
+          "carroceria>rueda_frente_i": 248,
+          "rueda_frente_i>rueda_frente_i": 272,
+          "carroceria>rueda_frente_d": 383,
+          "rueda_frente_d>rueda_frente_d": 204,
+          "carroceria>rueda_atras_i": 247,
+          "rueda_atras_i>rueda_atras_i": 280,
+          "carroceria>rueda_atras_d": 461,
+          "rueda_atras_i>rueda_atras_d": 114,
+          "rueda_atras_d>rueda_atras_d": 280
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 37,
+          "rueda_frente_d>carroceria": 13,
+          "rueda_atras_i>carroceria": 13,
+          "rueda_atras_d>carroceria": 14,
+          "carroceria>rueda_frente_i": 14,
+          "carroceria>rueda_frente_d": 40,
+          "carroceria>rueda_atras_i": 22,
+          "carroceria>rueda_atras_d": 23
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": -20,
+      "trazos": 63,
+      "por_la_mano": 62,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 175.8,
+      "repasos": 4,
+      "lado_px": 382.12226784974064,
+      "forma_media_pct": 0.19585004000980627,
+      "forma_p95_pct": 0.5098717980559064,
+      "visibles": {
+        "carroceria": 1510,
+        "rueda_frente_i": 1194,
+        "rueda_frente_d": 525,
+        "rueda_atras_i": 1018,
+        "rueda_atras_d": 439
+      },
+      "tinta": {
+        "carroceria": 2834,
+        "rueda_frente_i": 1857,
+        "rueda_frente_d": 912,
+        "rueda_atras_i": 1608,
+        "rueda_atras_d": 767
+      },
+      "muestras": {
+        "guias": 10028,
+        "tinta": 9069
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 167,
+          "rueda_atras_i>carroceria": 357,
+          "rueda_frente_d>carroceria": 128,
+          "rueda_atras_d>carroceria": 130,
+          "carroceria>rueda_frente_i": 247,
+          "rueda_frente_i>rueda_frente_i": 275,
+          "carroceria>rueda_frente_d": 462,
+          "rueda_frente_i>rueda_frente_d": 62,
+          "rueda_frente_d>rueda_frente_d": 275,
+          "carroceria>rueda_atras_i": 231,
+          "rueda_atras_i>rueda_atras_i": 248,
+          "carroceria>rueda_atras_d": 378,
+          "rueda_atras_d>rueda_atras_d": 201
+        },
+        "tinta": {
+          "rueda_atras_i>carroceria": 51,
+          "rueda_frente_i>carroceria": 21,
+          "rueda_atras_d>carroceria": 21,
+          "rueda_frente_d>carroceria": 18,
+          "carroceria>rueda_frente_i": 33,
+          "carroceria>rueda_frente_d": 42,
+          "carroceria>rueda_atras_i": 22,
+          "carroceria>rueda_atras_d": 36
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": -20,
+      "trazos": 56,
+      "por_la_mano": 56,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 158.7,
+      "repasos": 4,
+      "lado_px": 344.8914246953205,
+      "forma_media_pct": 0.1562607317763768,
+      "forma_p95_pct": 0.5013961467003434,
+      "visibles": {
+        "carroceria": 1344,
+        "rueda_frente_i": 975,
+        "rueda_frente_d": 547,
+        "rueda_atras_i": 801,
+        "rueda_atras_d": 424
+      },
+      "tinta": {
+        "carroceria": 2511,
+        "rueda_frente_i": 1582,
+        "rueda_frente_d": 976,
+        "rueda_atras_i": 1241,
+        "rueda_atras_d": 611
+      },
+      "muestras": {
+        "guias": 8097,
+        "tinta": 6755
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 272,
+          "rueda_atras_i>carroceria": 197,
+          "rueda_frente_d>carroceria": 87,
+          "rueda_atras_d>carroceria": 89,
+          "carroceria>rueda_frente_i": 205,
+          "rueda_frente_i>rueda_frente_i": 214,
+          "carroceria>rueda_frente_d": 283,
+          "rueda_frente_d>rueda_frente_d": 222,
+          "carroceria>rueda_atras_i": 171,
+          "rueda_frente_i>rueda_atras_i": 72,
+          "rueda_atras_i>rueda_atras_i": 176,
+          "carroceria>rueda_atras_d": 284,
+          "rueda_atras_d>rueda_atras_d": 171
+        },
+        "tinta": {
+          "rueda_frente_d>carroceria": 11,
+          "rueda_frente_i>carroceria": 62,
+          "rueda_atras_i>carroceria": 27,
+          "rueda_atras_d>carroceria": 6,
+          "carroceria>rueda_frente_i": 10,
+          "carroceria>rueda_frente_d": 26,
+          "carroceria>rueda_atras_i": 19,
+          "rueda_frente_i>rueda_atras_i": 5,
+          "carroceria>rueda_atras_d": 11
+        }
+      }
+    },
+    {
+      "giro": 25.0,
+      "altura": 0,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 164.6,
+      "repasos": 3,
+      "lado_px": 357.86615339768474,
+      "forma_media_pct": 0.2061803499338474,
+      "forma_p95_pct": 0.5475298756048854,
+      "visibles": {
+        "carroceria": 1126,
+        "rueda_frente_i": 527,
+        "rueda_frente_d": 977,
+        "rueda_atras_i": 328,
+        "rueda_atras_d": 760
+      },
+      "tinta": {
+        "carroceria": 2312,
+        "rueda_frente_i": 866,
+        "rueda_frente_d": 1608,
+        "rueda_atras_i": 486,
+        "rueda_atras_d": 1120
+      },
+      "muestras": {
+        "guias": 6712,
+        "tinta": 3303
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_atras_d>carroceria": 119,
+          "rueda_frente_d>carroceria": 117,
+          "carroceria>rueda_frente_i": 392,
+          "rueda_frente_i>rueda_frente_i": 233,
+          "carroceria>rueda_frente_d": 223,
+          "rueda_frente_d>rueda_frente_d": 222,
+          "carroceria>rueda_atras_i": 408,
+          "rueda_atras_i>rueda_atras_i": 174,
+          "carroceria>rueda_atras_d": 186,
+          "rueda_frente_d>rueda_atras_d": 59,
+          "rueda_atras_d>rueda_atras_d": 188
+        },
+        "tinta": {
+          "rueda_frente_d>carroceria": 6,
+          "rueda_atras_d>carroceria": 7,
+          "carroceria>rueda_frente_i": 33,
+          "carroceria>rueda_frente_d": 16,
+          "carroceria>rueda_atras_i": 31,
+          "carroceria>rueda_atras_d": 6,
+          "rueda_frente_d>rueda_atras_d": 30
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": 0,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 172.3,
+      "repasos": 3,
+      "lado_px": 374.61158446561615,
+      "forma_media_pct": 0.18977196196100626,
+      "forma_p95_pct": 0.49734395485188687,
+      "visibles": {
+        "carroceria": 1173,
+        "rueda_frente_i": 274,
+        "rueda_frente_d": 1206,
+        "rueda_atras_i": 315,
+        "rueda_atras_d": 969
+      },
+      "tinta": {
+        "carroceria": 2363,
+        "rueda_frente_i": 374,
+        "rueda_frente_d": 1702,
+        "rueda_atras_i": 477,
+        "rueda_atras_d": 1622
+      },
+      "muestras": {
+        "guias": 9273,
+        "tinta": 5356
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_atras_d>carroceria": 215,
+          "rueda_frente_d>carroceria": 169,
+          "carroceria>rueda_frente_i": 509,
+          "rueda_frente_i>rueda_frente_i": 292,
+          "rueda_frente_d>rueda_frente_i": 415,
+          "carroceria>rueda_frente_d": 268,
+          "rueda_frente_d>rueda_frente_d": 292,
+          "carroceria>rueda_atras_i": 438,
+          "rueda_atras_i>rueda_atras_i": 207,
+          "rueda_atras_d>rueda_atras_i": 67,
+          "carroceria>rueda_atras_d": 249,
+          "rueda_atras_d>rueda_atras_d": 275
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 16,
+          "rueda_frente_d>carroceria": 9,
+          "carroceria>rueda_frente_i": 29,
+          "rueda_frente_d>rueda_frente_i": 8,
+          "carroceria>rueda_frente_d": 5,
+          "carroceria>rueda_atras_i": 27,
+          "rueda_atras_d>rueda_atras_i": 16,
+          "carroceria>rueda_atras_d": 3
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": 0,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 175.3,
+      "repasos": 3,
+      "lado_px": 380.983928262846,
+      "forma_media_pct": 0.17447773291603466,
+      "forma_p95_pct": 0.4885496970464022,
+      "visibles": {
+        "carroceria": 1187,
+        "rueda_frente_i": 352,
+        "rueda_frente_d": 984,
+        "rueda_atras_i": 314,
+        "rueda_atras_d": 1192
+      },
+      "tinta": {
+        "carroceria": 2320,
+        "rueda_frente_i": 591,
+        "rueda_frente_d": 1649,
+        "rueda_atras_i": 440,
+        "rueda_atras_d": 1691
+      },
+      "muestras": {
+        "guias": 8771,
+        "tinta": 4888
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_d>carroceria": 213,
+          "rueda_atras_d>carroceria": 168,
+          "carroceria>rueda_frente_i": 435,
+          "rueda_frente_i>rueda_frente_i": 201,
+          "carroceria>rueda_frente_d": 250,
+          "rueda_frente_d>rueda_frente_d": 268,
+          "carroceria>rueda_atras_i": 516,
+          "rueda_atras_i>rueda_atras_i": 280,
+          "rueda_atras_d>rueda_atras_i": 302,
+          "carroceria>rueda_atras_d": 265,
+          "rueda_atras_d>rueda_atras_d": 280
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 23,
+          "rueda_frente_d>carroceria": 10,
+          "carroceria>rueda_frente_i": 34,
+          "carroceria>rueda_frente_d": 5,
+          "carroceria>rueda_atras_i": 2,
+          "rueda_atras_d>rueda_atras_i": 12,
+          "carroceria>rueda_atras_d": 14
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": 0,
+      "trazos": 49,
+      "por_la_mano": 48,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 157.8,
+      "repasos": 3,
+      "lado_px": 343.13900933987327,
+      "forma_media_pct": 0.20001608290713935,
+      "forma_p95_pct": 0.5622311939880951,
+      "visibles": {
+        "carroceria": 1102,
+        "rueda_frente_i": 327,
+        "rueda_frente_d": 678,
+        "rueda_atras_i": 529,
+        "rueda_atras_d": 953
+      },
+      "tinta": {
+        "carroceria": 2158,
+        "rueda_frente_i": 530,
+        "rueda_frente_d": 1014,
+        "rueda_atras_i": 922,
+        "rueda_atras_d": 1423
+      },
+      "muestras": {
+        "guias": 6871,
+        "tinta": 3727
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_d>carroceria": 103,
+          "rueda_atras_d>carroceria": 109,
+          "carroceria>rueda_frente_i": 407,
+          "rueda_frente_i>rueda_frente_i": 171,
+          "carroceria>rueda_frente_d": 173,
+          "rueda_atras_d>rueda_frente_d": 183,
+          "rueda_frente_d>rueda_frente_d": 174,
+          "carroceria>rueda_atras_i": 359,
+          "rueda_atras_i>rueda_atras_i": 226,
+          "carroceria>rueda_atras_d": 218,
+          "rueda_atras_d>rueda_atras_d": 216
+        },
+        "tinta": {
+          "rueda_frente_d>carroceria": 2,
+          "carroceria>rueda_frente_i": 30,
+          "rueda_atras_d>rueda_frente_d": 12,
+          "carroceria>rueda_frente_d": 6,
+          "carroceria>rueda_atras_i": 21,
+          "carroceria>rueda_atras_d": 9
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": 0,
+      "trazos": 49,
+      "por_la_mano": 48,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 164.6,
+      "repasos": 3,
+      "lado_px": 357.86615339768474,
+      "forma_media_pct": 0.17835407991914934,
+      "forma_p95_pct": 0.49820554296876113,
+      "visibles": {
+        "carroceria": 1126,
+        "rueda_frente_i": 760,
+        "rueda_frente_d": 328,
+        "rueda_atras_i": 977,
+        "rueda_atras_d": 527
+      },
+      "tinta": {
+        "carroceria": 2130,
+        "rueda_frente_i": 1076,
+        "rueda_frente_d": 538,
+        "rueda_atras_i": 1613,
+        "rueda_atras_d": 932
+      },
+      "muestras": {
+        "guias": 6712,
+        "tinta": 3242
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 119,
+          "rueda_atras_i>carroceria": 117,
+          "carroceria>rueda_frente_i": 186,
+          "rueda_frente_i>rueda_frente_i": 188,
+          "rueda_atras_i>rueda_frente_i": 59,
+          "carroceria>rueda_frente_d": 408,
+          "rueda_frente_d>rueda_frente_d": 174,
+          "carroceria>rueda_atras_i": 223,
+          "rueda_atras_i>rueda_atras_i": 222,
+          "carroceria>rueda_atras_d": 392,
+          "rueda_atras_d>rueda_atras_d": 233
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 7,
+          "rueda_atras_i>carroceria": 10,
+          "carroceria>rueda_frente_i": 6,
+          "rueda_atras_i>rueda_frente_i": 19,
+          "carroceria>rueda_frente_d": 52,
+          "carroceria>rueda_atras_i": 15,
+          "carroceria>rueda_atras_d": 13
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": 0,
+      "trazos": 57,
+      "por_la_mano": 57,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 172.3,
+      "repasos": 4,
+      "lado_px": 374.61158446561615,
+      "forma_media_pct": 0.19241374004605105,
+      "forma_p95_pct": 0.5195174696316718,
+      "visibles": {
+        "carroceria": 1173,
+        "rueda_frente_i": 969,
+        "rueda_frente_d": 315,
+        "rueda_atras_i": 1206,
+        "rueda_atras_d": 274
+      },
+      "tinta": {
+        "carroceria": 2439,
+        "rueda_frente_i": 1517,
+        "rueda_frente_d": 509,
+        "rueda_atras_i": 1752,
+        "rueda_atras_d": 406
+      },
+      "muestras": {
+        "guias": 9273,
+        "tinta": 5658
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 215,
+          "rueda_atras_i>carroceria": 169,
+          "carroceria>rueda_frente_i": 249,
+          "rueda_frente_i>rueda_frente_i": 275,
+          "carroceria>rueda_frente_d": 438,
+          "rueda_frente_i>rueda_frente_d": 67,
+          "rueda_frente_d>rueda_frente_d": 207,
+          "carroceria>rueda_atras_i": 268,
+          "rueda_atras_i>rueda_atras_i": 292,
+          "carroceria>rueda_atras_d": 509,
+          "rueda_atras_i>rueda_atras_d": 415,
+          "rueda_atras_d>rueda_atras_d": 292
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 25,
+          "rueda_atras_i>carroceria": 12,
+          "carroceria>rueda_frente_i": 10,
+          "carroceria>rueda_frente_d": 22,
+          "rueda_frente_i>rueda_frente_d": 14,
+          "carroceria>rueda_atras_i": 14,
+          "carroceria>rueda_atras_d": 16,
+          "rueda_atras_i>rueda_atras_d": 13
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": 0,
+      "trazos": 52,
+      "por_la_mano": 52,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 175.3,
+      "repasos": 3,
+      "lado_px": 380.9839282628459,
+      "forma_media_pct": 0.1625934858545362,
+      "forma_p95_pct": 0.4745809470511869,
+      "visibles": {
+        "carroceria": 1187,
+        "rueda_frente_i": 1192,
+        "rueda_frente_d": 314,
+        "rueda_atras_i": 984,
+        "rueda_atras_d": 352
+      },
+      "tinta": {
+        "carroceria": 2212,
+        "rueda_frente_i": 1651,
+        "rueda_frente_d": 487,
+        "rueda_atras_i": 1599,
+        "rueda_atras_d": 542
+      },
+      "muestras": {
+        "guias": 8771,
+        "tinta": 4701
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 168,
+          "rueda_atras_i>carroceria": 213,
+          "carroceria>rueda_frente_i": 265,
+          "rueda_frente_i>rueda_frente_i": 280,
+          "carroceria>rueda_frente_d": 516,
+          "rueda_frente_i>rueda_frente_d": 302,
+          "rueda_frente_d>rueda_frente_d": 280,
+          "carroceria>rueda_atras_i": 250,
+          "rueda_atras_i>rueda_atras_i": 268,
+          "carroceria>rueda_atras_d": 435,
+          "rueda_atras_d>rueda_atras_d": 201
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 18,
+          "rueda_atras_i>carroceria": 30,
+          "carroceria>rueda_frente_i": 13,
+          "carroceria>rueda_frente_d": 3,
+          "rueda_frente_i>rueda_frente_d": 13,
+          "carroceria>rueda_atras_i": 8,
+          "carroceria>rueda_atras_d": 21
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": 0,
+      "trazos": 51,
+      "por_la_mano": 50,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 157.8,
+      "repasos": 3,
+      "lado_px": 343.13900933987327,
+      "forma_media_pct": 0.19256950973523923,
+      "forma_p95_pct": 0.5248326735537793,
+      "visibles": {
+        "carroceria": 1102,
+        "rueda_frente_i": 953,
+        "rueda_frente_d": 529,
+        "rueda_atras_i": 678,
+        "rueda_atras_d": 327
+      },
+      "tinta": {
+        "carroceria": 2324,
+        "rueda_frente_i": 1416,
+        "rueda_frente_d": 886,
+        "rueda_atras_i": 927,
+        "rueda_atras_d": 472
+      },
+      "muestras": {
+        "guias": 6871,
+        "tinta": 3612
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 109,
+          "rueda_atras_i>carroceria": 103,
+          "carroceria>rueda_frente_i": 218,
+          "rueda_frente_i>rueda_frente_i": 216,
+          "carroceria>rueda_frente_d": 359,
+          "rueda_frente_d>rueda_frente_d": 226,
+          "rueda_frente_i>rueda_atras_i": 183,
+          "carroceria>rueda_atras_i": 173,
+          "rueda_atras_i>rueda_atras_i": 174,
+          "carroceria>rueda_atras_d": 407,
+          "rueda_atras_d>rueda_atras_d": 171
+        },
+        "tinta": {
+          "rueda_atras_i>carroceria": 8,
+          "carroceria>rueda_frente_i": 27,
+          "carroceria>rueda_frente_d": 22,
+          "rueda_frente_i>rueda_atras_i": 5,
+          "carroceria>rueda_atras_i": 6,
+          "carroceria>rueda_atras_d": 13
+        }
+      }
+    },
+    {
+      "giro": 25.0,
+      "altura": 55,
+      "trazos": 49,
+      "por_la_mano": 49,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 163.9,
+      "repasos": 3,
+      "lado_px": 356.40729099687303,
+      "forma_media_pct": 0.2227456845194483,
+      "forma_p95_pct": 0.613674005352994,
+      "visibles": {
+        "carroceria": 2268,
+        "rueda_frente_i": 264,
+        "rueda_frente_d": 743,
+        "rueda_atras_i": 200,
+        "rueda_atras_d": 683
+      },
+      "tinta": {
+        "carroceria": 4330,
+        "rueda_frente_i": 429,
+        "rueda_frente_d": 1155,
+        "rueda_atras_i": 310,
+        "rueda_atras_d": 928
+      },
+      "muestras": {
+        "guias": 8325,
+        "tinta": 6724
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_atras_d>carroceria": 140,
+          "rueda_frente_d>carroceria": 130,
+          "carroceria>rueda_frente_i": 609,
+          "rueda_frente_i>rueda_frente_i": 203,
+          "carroceria>rueda_frente_d": 388,
+          "rueda_frente_d>rueda_frente_d": 194,
+          "carroceria>rueda_atras_i": 608,
+          "rueda_atras_i>rueda_atras_i": 180,
+          "carroceria>rueda_atras_d": 349,
+          "rueda_atras_d>rueda_atras_d": 176
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 6,
+          "rueda_frente_d>carroceria": 22,
+          "carroceria>rueda_frente_i": 15,
+          "carroceria>rueda_frente_d": 28,
+          "carroceria>rueda_atras_i": 41,
+          "carroceria>rueda_atras_d": 33
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": 55,
+      "trazos": 55,
+      "por_la_mano": 54,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        2,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 175.6,
+      "repasos": 4,
+      "lado_px": 381.79456628242275,
+      "forma_media_pct": 0.15279782553390617,
+      "forma_p95_pct": 0.4557906056476333,
+      "visibles": {
+        "carroceria": 2337,
+        "rueda_frente_i": 149,
+        "rueda_frente_d": 788,
+        "rueda_atras_i": 143,
+        "rueda_atras_d": 766
+      },
+      "tinta": {
+        "carroceria": 4432,
+        "rueda_frente_i": 223,
+        "rueda_frente_d": 1217,
+        "rueda_atras_i": 213,
+        "rueda_atras_d": 1200
+      },
+      "muestras": {
+        "guias": 8845,
+        "tinta": 6197
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_d>carroceria": 147,
+          "rueda_atras_d>carroceria": 151,
+          "carroceria>rueda_frente_i": 836,
+          "rueda_frente_i>rueda_frente_i": 218,
+          "carroceria>rueda_frente_d": 257,
+          "rueda_frente_d>rueda_frente_d": 216,
+          "carroceria>rueda_atras_i": 773,
+          "rueda_atras_i>rueda_atras_i": 201,
+          "carroceria>rueda_atras_d": 243,
+          "rueda_atras_d>rueda_atras_d": 207
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 17,
+          "rueda_frente_d>carroceria": 23,
+          "carroceria>rueda_frente_i": 9,
+          "carroceria>rueda_frente_d": 22,
+          "carroceria>rueda_atras_i": 11,
+          "carroceria>rueda_atras_d": 26
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": 55,
+      "trazos": 54,
+      "por_la_mano": 53,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 177.3,
+      "repasos": 4,
+      "lado_px": 385.507635921408,
+      "forma_media_pct": 0.19428062838674426,
+      "forma_p95_pct": 0.512580111519106,
+      "visibles": {
+        "carroceria": 2333,
+        "rueda_frente_i": 144,
+        "rueda_frente_d": 759,
+        "rueda_atras_i": 154,
+        "rueda_atras_d": 788
+      },
+      "tinta": {
+        "carroceria": 4409,
+        "rueda_frente_i": 301,
+        "rueda_frente_d": 1288,
+        "rueda_atras_i": 236,
+        "rueda_atras_d": 1118
+      },
+      "muestras": {
+        "guias": 8981,
+        "tinta": 6866
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_d>carroceria": 150,
+          "rueda_atras_d>carroceria": 146,
+          "carroceria>rueda_frente_i": 763,
+          "rueda_frente_i>rueda_frente_i": 197,
+          "carroceria>rueda_frente_d": 244,
+          "rueda_frente_d>rueda_frente_d": 206,
+          "carroceria>rueda_atras_i": 836,
+          "rueda_atras_i>rueda_atras_i": 219,
+          "carroceria>rueda_atras_d": 255,
+          "rueda_atras_d>rueda_atras_d": 214
+        },
+        "tinta": {
+          "rueda_frente_d>carroceria": 16,
+          "rueda_atras_d>carroceria": 15,
+          "carroceria>rueda_frente_i": 8,
+          "carroceria>rueda_frente_d": 17,
+          "carroceria>rueda_atras_i": 10,
+          "carroceria>rueda_atras_d": 16
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": 55,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 160.9,
+      "repasos": 3,
+      "lado_px": 349.7719936988217,
+      "forma_media_pct": 0.18006918015083798,
+      "forma_p95_pct": 0.5432075274560331,
+      "visibles": {
+        "carroceria": 2261,
+        "rueda_frente_i": 215,
+        "rueda_frente_d": 675,
+        "rueda_atras_i": 270,
+        "rueda_atras_d": 734
+      },
+      "tinta": {
+        "carroceria": 4557,
+        "rueda_frente_i": 300,
+        "rueda_frente_d": 897,
+        "rueda_atras_i": 578,
+        "rueda_atras_d": 1058
+      },
+      "muestras": {
+        "guias": 8144,
+        "tinta": 6447
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_d>carroceria": 139,
+          "rueda_atras_d>carroceria": 128,
+          "carroceria>rueda_frente_i": 561,
+          "rueda_frente_i>rueda_frente_i": 179,
+          "carroceria>rueda_frente_d": 368,
+          "rueda_frente_d>rueda_frente_d": 174,
+          "carroceria>rueda_atras_i": 566,
+          "rueda_atras_i>rueda_atras_i": 204,
+          "carroceria>rueda_atras_d": 410,
+          "rueda_atras_d>rueda_atras_d": 192
+        },
+        "tinta": {
+          "rueda_atras_d>carroceria": 16,
+          "rueda_frente_d>carroceria": 5,
+          "carroceria>rueda_frente_i": 16,
+          "carroceria>rueda_frente_d": 19,
+          "carroceria>rueda_atras_i": 20,
+          "carroceria>rueda_atras_d": 17
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": 55,
+      "trazos": 50,
+      "por_la_mano": 50,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 163.9,
+      "repasos": 3,
+      "lado_px": 356.40729099687303,
+      "forma_media_pct": 0.19801309346046647,
+      "forma_p95_pct": 0.5236640825186439,
+      "visibles": {
+        "carroceria": 2268,
+        "rueda_frente_i": 683,
+        "rueda_frente_d": 200,
+        "rueda_atras_i": 743,
+        "rueda_atras_d": 264
+      },
+      "tinta": {
+        "carroceria": 4521,
+        "rueda_frente_i": 929,
+        "rueda_frente_d": 290,
+        "rueda_atras_i": 1002,
+        "rueda_atras_d": 450
+      },
+      "muestras": {
+        "guias": 8325,
+        "tinta": 6835
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 140,
+          "rueda_atras_i>carroceria": 130,
+          "carroceria>rueda_frente_i": 349,
+          "rueda_frente_i>rueda_frente_i": 176,
+          "carroceria>rueda_frente_d": 608,
+          "rueda_frente_d>rueda_frente_d": 180,
+          "carroceria>rueda_atras_i": 388,
+          "rueda_atras_i>rueda_atras_i": 194,
+          "carroceria>rueda_atras_d": 609,
+          "rueda_atras_d>rueda_atras_d": 203
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 23,
+          "rueda_atras_i>carroceria": 25,
+          "carroceria>rueda_frente_i": 12,
+          "carroceria>rueda_frente_d": 16,
+          "carroceria>rueda_atras_i": 13,
+          "carroceria>rueda_atras_d": 15
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": 55,
+      "trazos": 56,
+      "por_la_mano": 55,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 175.6,
+      "repasos": 4,
+      "lado_px": 381.79456628242275,
+      "forma_media_pct": 0.1446614063031787,
+      "forma_p95_pct": 0.429950033659521,
+      "visibles": {
+        "carroceria": 2337,
+        "rueda_frente_i": 766,
+        "rueda_frente_d": 143,
+        "rueda_atras_i": 788,
+        "rueda_atras_d": 149
+      },
+      "tinta": {
+        "carroceria": 4587,
+        "rueda_frente_i": 1054,
+        "rueda_frente_d": 201,
+        "rueda_atras_i": 1152,
+        "rueda_atras_d": 237
+      },
+      "muestras": {
+        "guias": 8845,
+        "tinta": 6078
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 151,
+          "rueda_atras_i>carroceria": 147,
+          "carroceria>rueda_frente_i": 243,
+          "rueda_frente_i>rueda_frente_i": 207,
+          "carroceria>rueda_frente_d": 773,
+          "rueda_frente_d>rueda_frente_d": 201,
+          "carroceria>rueda_atras_i": 257,
+          "rueda_atras_i>rueda_atras_i": 216,
+          "carroceria>rueda_atras_d": 836,
+          "rueda_atras_d>rueda_atras_d": 218
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 20,
+          "rueda_atras_i>carroceria": 38,
+          "carroceria>rueda_frente_i": 42,
+          "carroceria>rueda_frente_d": 31,
+          "carroceria>rueda_atras_i": 16,
+          "carroceria>rueda_atras_d": 14
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": 55,
+      "trazos": 58,
+      "por_la_mano": 57,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 177.3,
+      "repasos": 4,
+      "lado_px": 385.5076359214079,
+      "forma_media_pct": 0.19427550128127236,
+      "forma_p95_pct": 0.4360873683058505,
+      "visibles": {
+        "carroceria": 2333,
+        "rueda_frente_i": 788,
+        "rueda_frente_d": 154,
+        "rueda_atras_i": 759,
+        "rueda_atras_d": 144
+      },
+      "tinta": {
+        "carroceria": 4533,
+        "rueda_frente_i": 1156,
+        "rueda_frente_d": 215,
+        "rueda_atras_i": 1129,
+        "rueda_atras_d": 216
+      },
+      "muestras": {
+        "guias": 8981,
+        "tinta": 6350
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 146,
+          "rueda_atras_i>carroceria": 150,
+          "carroceria>rueda_frente_i": 255,
+          "rueda_frente_i>rueda_frente_i": 214,
+          "carroceria>rueda_frente_d": 836,
+          "rueda_frente_d>rueda_frente_d": 219,
+          "carroceria>rueda_atras_i": 244,
+          "rueda_atras_i>rueda_atras_i": 206,
+          "carroceria>rueda_atras_d": 763,
+          "rueda_atras_d>rueda_atras_d": 197
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 13,
+          "rueda_atras_i>carroceria": 33,
+          "carroceria>rueda_frente_i": 7,
+          "carroceria>rueda_frente_d": 13,
+          "carroceria>rueda_atras_i": 19,
+          "carroceria>rueda_atras_d": 31
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": 55,
+      "trazos": 54,
+      "por_la_mano": 54,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 160.9,
+      "repasos": 4,
+      "lado_px": 349.77199369882163,
+      "forma_media_pct": 0.19450368310523145,
+      "forma_p95_pct": 0.5430188080400086,
+      "visibles": {
+        "carroceria": 2261,
+        "rueda_frente_i": 734,
+        "rueda_frente_d": 270,
+        "rueda_atras_i": 675,
+        "rueda_atras_d": 215
+      },
+      "tinta": {
+        "carroceria": 4729,
+        "rueda_frente_i": 1067,
+        "rueda_frente_d": 438,
+        "rueda_atras_i": 878,
+        "rueda_atras_d": 342
+      },
+      "muestras": {
+        "guias": 8144,
+        "tinta": 6736
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "rueda_frente_i>carroceria": 128,
+          "rueda_atras_i>carroceria": 139,
+          "carroceria>rueda_frente_i": 410,
+          "rueda_frente_i>rueda_frente_i": 192,
+          "carroceria>rueda_frente_d": 566,
+          "rueda_frente_d>rueda_frente_d": 204,
+          "carroceria>rueda_atras_i": 368,
+          "rueda_atras_i>rueda_atras_i": 174,
+          "carroceria>rueda_atras_d": 561,
+          "rueda_atras_d>rueda_atras_d": 179
+        },
+        "tinta": {
+          "rueda_frente_i>carroceria": 27,
+          "rueda_atras_i>carroceria": 12,
+          "carroceria>rueda_frente_i": 14,
+          "carroceria>rueda_frente_d": 26,
+          "carroceria>rueda_atras_i": 18,
+          "carroceria>rueda_atras_d": 12
+        }
+      }
+    }
+  ]
+}

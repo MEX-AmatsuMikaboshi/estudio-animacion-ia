@@ -1,0 +1,65 @@
+{
+  "_como": "python -I -B ../../nivel_2_figuras/cpu.py juez_solidos.py",
+  "_fecha": "2026-12-01 01:50",
+  "normalizacion": "cada trazo, lado mayor = 1; tiempo en ms",
+  "opciones": {
+    "grabar": false,
+    "sin_repetidos": false,
+    "sufijo": "",
+    "cache": "C:\\Users\\USUARIO\\Documents\\Estudio_Animacion_IA\\proyectos\\02_trazo_natural\\nivel_4_3d\\solidos\\trazos_mano_juez.npz",
+    "epocas": 4,
+    "planeador": "v2",
+    "mano": "v14",
+    "pt": "mano_v15_c3.pt",
+    "prob_repaso": 0.85
+  },
+  "entreno": {
+    "humanos": 13756,
+    "mano": 5606
+  },
+  "prueba": {
+    "humanos": 25112,
+    "mano": 1971
+  },
+  "historia": [
+    {
+      "epoca": 1,
+      "perdida": 0.2988494019547518,
+      "exactitud_vigilar": 0.7706611570247934,
+      "minutos": 1.73
+    },
+    {
+      "epoca": 2,
+      "perdida": 0.2060129471041643,
+      "exactitud_vigilar": 0.8915289256198347,
+      "minutos": 3.32
+    },
+    {
+      "epoca": 3,
+      "perdida": 0.15960723774534832,
+      "exactitud_vigilar": 0.9121900826446281,
+      "minutos": 4.93
+    },
+    {
+      "epoca": 4,
+      "perdida": 0.1211783702181054,
+      "exactitud_vigilar": 0.8884297520661157,
+      "minutos": 6.55
+    }
+  ],
+  "acierto_humanos": 0.7967505575023893,
+  "acierto_mano": 0.8873668188736682,
+  "exactitud_equilibrada": 0.8420586881880288,
+  "prob_humano_media": {
+    "humanos": 0.791187047958374,
+    "mano": 0.1534954011440277
+  },
+  "umbral": 0.6,
+  "estado": "FALLIDA",
+  "segundos": 530,
+  "semilla_examen": 1717,
+  "semilla_entrenamiento": 2717,
+  "dibujos_examen": 36,
+  "dibujos_entrenamiento": 108,
+  "mano": "v15 c3"
+}

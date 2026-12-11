@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "taza",
+  "nombre": "Taza hueca",
+  "constructor": "taza_cilindrica_asa_eliptica",
+  "unidad": "mm",
+  "semilla": 2222,
+  "parametros": {
+    "alto": 72,
+    "radio_exterior": 44,
+    "radio_interior": 38,
+    "fondo": 6.4,
+    "asa": {
+      "centro_x": 42,
+      "centro_y": 36.8,
+      "radio_horizontal": 30.4,
+      "radio_vertical": 21.6,
+      "radio_tubo": 4.56
+    }
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [-20, 0, 62],
+    "dibujos_por_segundo": 12
+  }
+}

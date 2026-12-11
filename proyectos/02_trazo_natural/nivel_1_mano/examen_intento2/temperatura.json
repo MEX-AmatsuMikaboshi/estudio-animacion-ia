@@ -1,0 +1,103 @@
+{
+  "n": 480,
+  "persona": {
+    "llamados_humanos": 396,
+    "naturalidad": 95.5,
+    "error_forma": 0.0028,
+    "giro_mediano_rad": [
+      0.06,
+      0.095,
+      0.139
+    ],
+    "autocorrelacion_paso": [
+      0.275,
+      0.596,
+      0.811
+    ],
+    "fraccion_pasos_cortos": [
+      0.008,
+      0.058,
+      0.167
+    ]
+  },
+  "mano_v2_T1.0": {
+    "llamados_humanos": 28,
+    "naturalidad": 92.4,
+    "error_forma": 0.0086,
+    "giro_mediano_rad": [
+      0.105,
+      0.139,
+      0.178
+    ],
+    "autocorrelacion_paso": [
+      0.326,
+      0.578,
+      0.744
+    ],
+    "fraccion_pasos_cortos": [
+      0.047,
+      0.117,
+      0.219
+    ]
+  },
+  "mano_v2_T0.8": {
+    "llamados_humanos": 32,
+    "naturalidad": 91.7,
+    "error_forma": 0.007,
+    "giro_mediano_rad": [
+      0.089,
+      0.124,
+      0.16
+    ],
+    "autocorrelacion_paso": [
+      0.378,
+      0.615,
+      0.795
+    ],
+    "fraccion_pasos_cortos": [
+      0.034,
+      0.094,
+      0.2
+    ]
+  },
+  "mano_v2_T0.65": {
+    "llamados_humanos": 32,
+    "naturalidad": 89.0,
+    "error_forma": 0.0054,
+    "giro_mediano_rad": [
+      0.08,
+      0.116,
+      0.149
+    ],
+    "autocorrelacion_paso": [
+      0.405,
+      0.7,
+      0.838
+    ],
+    "fraccion_pasos_cortos": [
+      0.027,
+      0.083,
+      0.178
+    ]
+  },
+  "mano_v2_T0.5": {
+    "llamados_humanos": 30,
+    "naturalidad": 86.4,
+    "error_forma": 0.0053,
+    "giro_mediano_rad": [
+      0.075,
+      0.111,
+      0.142
+    ],
+    "autocorrelacion_paso": [
+      0.474,
+      0.734,
+      0.866
+    ],
+    "fraccion_pasos_cortos": [
+      0.02,
+      0.071,
+      0.167
+    ]
+  }
+}

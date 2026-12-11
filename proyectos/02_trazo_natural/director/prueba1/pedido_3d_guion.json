@@ -1,0 +1,41 @@
+{
+ "pedido": "lo mismo pero en 3D: un rectángulo en 3D, que tenga arriba un triángulo en 3D, y que arriba en la punta de ese triángulo esté un círculo en 3D, una pelota prácticamente",
+ "modelo": "qwen3:14b-24k",
+ "guion": {
+  "modo": "3d",
+  "piezas": [
+   {
+    "nombre": "base",
+    "figura": "caja",
+    "tam": [
+     1.4,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "nombre": "techo",
+    "figura": "piramide",
+    "alto": 0.9,
+    "sobre": "base"
+   },
+   {
+    "nombre": "bola",
+    "figura": "pelota",
+    "diametro": 0.42,
+    "en_la_punta_de": "techo"
+   }
+  ],
+  "camara": {
+   "vuelta": 35,
+   "altura": 20
+  }
+ },
+ "historial": [
+  {
+   "intento": 1,
+   "respuesta": "{\"modo\": \"3d\", \"piezas\": [{\"nombre\": \"base\", \"figura\": \"caja\", \"tam\": [1.4, 1.0, 1.0]}, {\"nombre\": \"techo\", \"figura\": \"piramide\", \"alto\": 0.9, \"sobre\": \"base\"}, {\"nombre\": \"bola\", \"figura\": \"pelota\", \"diametro\": 0.42, \"en_la_punta_de\": \"techo\"}], \"camara\": {\"vuelta\": 35, \"altura\": 20}}",
+   "avisos": []
+  }
+ ]
+}

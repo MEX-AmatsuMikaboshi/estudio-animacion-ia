@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "mesa_terraza",
+  "nombre": "Mesita de terraza con faldón alto",
+  "constructor": "referencias_estudiadas",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 9102,
+  "parametros": {
+    "ancho_tablero": 644,
+    "fondo_tablero": 644,
+    "alto": 720,
+    "grueso_tablero": 44,
+    "vuelo_tablero": 65,
+    "pata": 57,
+    "adelgaza_pata": 0.77,
+    "alto_faldon": 116,
+    "remetido_faldon": 12,
+    "grueso_faldon": 22
+  },
+  "camara": {
+    "giro_inicial": 24,
+    "alturas_hoja": [
+      8,
+      20,
+      40
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

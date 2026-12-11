@@ -1,0 +1,185 @@
+{
+  "pasos": 216,
+  "dt_s": 0.011111111111111112,
+  "nodos": 1300,
+  "flexion": 0.4,
+  "margen_nodos_mm": 2.6,
+  "cambio_maximo_ultimo_paso_mm": 0.00023117726350468395,
+  "correccion_maxima_de_pose_mm": 4.517980843838003,
+  "suavizado_del_desplazamiento_en_celdas": 0,
+  "fraccion_de_guia_horizontal": 0,
+  "cruces_propios": {
+    "pares_candidatos": 15317,
+    "pares_con_cruce": 0,
+    "indices": []
+  },
+  "estiramiento_p95_pct": 7.732707347738965,
+  "estiramiento_maximo_pct": 50.82101129706322,
+  "parametros": {
+    "titulo": "Felpa de toalla",
+    "flexion": 0.4,
+    "traccion": 0.92,
+    "onda": 2.3,
+    "amplitud": 31,
+    "orilla": 0.71,
+    "pliegues": [
+      [
+        0.2,
+        0.18,
+        0.61
+      ],
+      [
+        0.48,
+        0.1,
+        0.67
+      ],
+      [
+        0.79,
+        0.22,
+        0.63
+      ]
+    ]
+  },
+  "triangulos": 2448,
+  "contactos": {
+    "silla_asiento": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 84.78393388555168
+    },
+    "silla_pata_frente_i": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 348.00370536007404
+    },
+    "silla_poste_trasero_i": {
+      "triangulos_interiores": 0,
+      "candidatos": 12,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.2678462488062223
+    },
+    "silla_larguero_i": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 114.78393388555168
+    },
+    "silla_pata_frente_d": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 348.00370536007404
+    },
+    "silla_poste_trasero_d": {
+      "triangulos_interiores": 0,
+      "candidatos": 13,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.4474743073669742
+    },
+    "silla_larguero_d": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 114.78393388555168
+    },
+    "silla_riel_inferior": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 27.778008245153927
+    },
+    "silla_travesano_superior": {
+      "triangulos_interiores": 0,
+      "candidatos": 112,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.2000000000000455
+    },
+    "silla_barrote_1": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 11.429972427611062
+    },
+    "silla_barrote_2": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 12.85830784895137
+    },
+    "silla_barrote_3": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 16.714820132225412
+    }
+  },
+  "gravedad_efectiva_mm_s2": 2000.0,
+  "fraccion_de_guia_en_profundidad": 0.056,
+  "caida_mm": 361.21606611444815,
+  "amplitud_borde_frontal_mm": 40.44215302260952,
+  "desplazamiento_maximo_mm": 84.25980998865138,
+  "separacion_hilera_superior_mm": 6.232940088106034,
+  "comparaciones": 38591,
+  "desacuerdos": 0,
+  "guias_de_tela": [
+    "borde_tela",
+    "borde_tela",
+    "borde_tela",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_4",
+    "junta_dobladillo",
+    "junta_dobladillo",
+    "junta_dobladillo",
+    "pliegue_0",
+    "pliegue_1",
+    "pliegue_2",
+    "banda",
+    "bucle_0",
+    "bucle_1",
+    "bucle_2",
+    "bucle_3",
+    "bucle_4",
+    "bucle_5",
+    "bucle_6",
+    "bucle_7",
+    "bucle_8",
+    "bucle_9",
+    "bucle_10",
+    "bucle_11",
+    "bucle_12",
+    "bucle_13",
+    "bucle_14",
+    "bucle_15",
+    "bucle_16",
+    "bucle_17",
+    "bucle_18",
+    "bucle_19",
+    "bucle_20",
+    "bucle_21",
+    "bucle_22"
+  ],
+  "tamaño_imagen": [
+    620,
+    620
+  ],
+  "camara": {
+    "ojo_inicio": [
+      1080,
+      1060,
+      -1510
+    ],
+    "ojo_fin": [
+      1080,
+      1060,
+      -1510
+    ],
+    "mira": [
+      0,
+      455,
+      3
+    ],
+    "campo_horizontal_grados": 36,
+    "cuadro": [
+      620,
+      620
+    ],
+    "semilla": 3750
+  }
+}

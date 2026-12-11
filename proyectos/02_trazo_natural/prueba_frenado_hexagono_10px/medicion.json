@@ -1,0 +1,68 @@
+{
+  "particion": "validacion",
+  "dispositivo": "cpu",
+  "franjas_px": [
+    [
+      "entrada",
+      -10,
+      -6
+    ],
+    [
+      "centro",
+      -2,
+      2
+    ],
+    [
+      "salida",
+      6,
+      10
+    ]
+  ],
+  "pares_reconstruidos": 33,
+  "grupos": {
+    "personas": {
+      "giros": 205,
+      "mediana": 0.32734853924337615,
+      "p10": 0.08822999860232204,
+      "p90": 1.0315811320460435,
+      "centro_mas_lento": 182,
+      "debajo_del_p10_humano": 21,
+      "encima_del_p90_humano": 21,
+      "distancia_cdf_a_personas": 0.0
+    },
+    "antes": {
+      "giros": 32,
+      "mediana": 0.6974952963588561,
+      "p10": 0.1452278496919739,
+      "p90": 2.5478916989503,
+      "centro_mas_lento": 20,
+      "debajo_del_p10_humano": 2,
+      "encima_del_p90_humano": 12,
+      "distancia_cdf_a_personas": 0.3725609756097561
+    },
+    "despues": {
+      "giros": 32,
+      "mediana": 0.8562470419279508,
+      "p10": 0.13917654358734116,
+      "p90": 3.3873383653453404,
+      "centro_mas_lento": 17,
+      "debajo_del_p10_humano": 1,
+      "encima_del_p90_humano": 15,
+      "distancia_cdf_a_personas": 0.42423780487804874
+    }
+  },
+  "suben": 27,
+  "bajan": 5,
+  "sin_cambio": 0,
+  "factor_mediano_pareado": 1.1785658561490933,
+  "intervalo_95_factor_pareado_por_dibujo": [
+    1.1474702471545184,
+    1.3028569665681788
+  ],
+  "puntuaciones_reproducidas": 814,
+  "exactitud_balanceada_juez_pct": 54.72374219166143,
+  "exactitud_balanceada_hexagonos_pct": 51.73951828724353,
+  "prueba_de_la_medida": "APROBADA",
+  "examen_formal": "NO EJECUTADO",
+  "revision_externa": "NO EJECUTADA"
+}

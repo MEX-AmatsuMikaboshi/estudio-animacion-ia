@@ -1,0 +1,28 @@
+{
+  "antes": {
+    "alto_mm": 378.0,
+    "alcance_mm": 234.00000000000023,
+    "despeje_mm": 184.0,
+    "diametro_salida_mm": 0.0
+  },
+  "despues": {
+    "alto_mm": 378.0,
+    "alcance_mm": 234.0,
+    "despeje_mm": 184.0,
+    "diametro_salida_mm": 29.999999999999886
+  },
+  "camara_anterior": {
+    "campo_grados": 56,
+    "alto_px": 123.50622645835438,
+    "alcance_horizontal_px": 31.26984254211675,
+    "relacion_proyectada": 3.9496913453275697,
+    "centro_fuera_de_eje_px": 193.66143285556473
+  },
+  "camara_nueva": {
+    "campo_grados": 45,
+    "alto_px": 121.96404048111333,
+    "alcance_horizontal_px": 40.27031166936081,
+    "relacion_proyectada": 3.0286341333163365,
+    "centro_fuera_de_eje_px": 11.142530790140654
+  }
+}

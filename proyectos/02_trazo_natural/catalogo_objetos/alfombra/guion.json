@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "alfombra",
+  "nombre": "Alfombra rectangular con orilla cosida",
+  "constructor": "muebles_sala",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 6103,
+  "parametros": {"ancho": 2400, "fondo": 1700, "espesor": 15},
+  "camara": {"giro_inicial": 24, "alturas_hoja": [-14, 12, 53], "dibujos_por_segundo": 12, "vuelta_alta_unica": true}
+}

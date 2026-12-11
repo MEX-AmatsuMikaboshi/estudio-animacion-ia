@@ -1,0 +1,122 @@
+[vigilante] modo suave: 5 min, pausa 72 �C / sigue 65 �C, alto 78 �C, 120 W, arranca bajo 55 �C
+[vigilante] GPU: libre (1341 MiB ocupados por el escritorio, 65 �C)
+[vigilante] tope de la tarjeta: 120 W
+[vigilante] esper� 70 s a que bajara a 55 �C
+metas puestas en 0 exacto: 228 �ltimos pasos, 2446 primeros, 19633 de en medio (de 12771 trazos)
+datos: 11157 trazos para entrenar, 1614 para vigilar (0 s)
+par�metros de la mano v4: 878025 | tarjeta: Quadro GP100
+contin�o desde el paso 31598 (�poca 362)
+�poca 363: nll -4.702 (prueba -6.193)  levantar 0.0779 (0.0409)  tiempo 1.631 (1.381)  0.1 min
+�poca 364: nll -4.704 (prueba -6.432)  levantar 0.0777 (0.0414)  tiempo 1.631 (1.364)  0.1 min
+�poca 365: nll -4.550 (prueba -6.428)  levantar 0.0776 (0.0411)  tiempo 1.630 (1.358)  0.2 min
+�poca 366: nll -4.696 (prueba -6.258)  levantar 0.0775 (0.0423)  tiempo 1.629 (1.364)  0.2 min
+�poca 367: nll -4.669 (prueba -6.290)  levantar 0.0773 (0.0418)  tiempo 1.625 (1.376)  0.3 min
+�poca 368: nll -4.680 (prueba -6.419)  levantar 0.0772 (0.0410)  tiempo 1.628 (1.360)  0.3 min
+�poca 369: nll -4.729 (prueba -6.525)  levantar 0.0771 (0.0404)  tiempo 1.625 (1.361)  0.4 min
+�poca 370: nll -4.632 (prueba -6.488)  levantar 0.0771 (0.0411)  tiempo 1.625 (1.351)  0.4 min
+�poca 371: nll -4.649 (prueba -6.572)  levantar 0.0770 (0.0404)  tiempo 1.625 (1.355)  0.5 min
+�poca 372: nll -4.617 (prueba -6.477)  levantar 0.0766 (0.0412)  tiempo 1.629 (1.359)  0.5 min
+�poca 373: nll -4.615 (prueba -6.314)  levantar 0.0771 (0.0413)  tiempo 1.624 (1.366)  0.6 min
+�poca 374: nll -4.675 (prueba -5.468)  levantar 0.0765 (0.0408)  tiempo 1.622 (1.388)  0.6 min
+�poca 375: nll -4.604 (prueba -6.274)  levantar 0.0762 (0.0406)  tiempo 1.627 (1.354)  0.7 min
+�poca 376: nll -4.661 (prueba -6.278)  levantar 0.0763 (0.0405)  tiempo 1.622 (1.349)  0.7 min
+�poca 377: nll -4.720 (prueba -6.330)  levantar 0.0760 (0.0396)  tiempo 1.619 (1.357)  0.8 min
+�poca 378: nll -4.620 (prueba -6.567)  levantar 0.0762 (0.0399)  tiempo 1.619 (1.350)  0.8 min
+�poca 379: nll -4.740 (prueba -6.206)  levantar 0.0759 (0.0401)  tiempo 1.614 (1.340)  0.9 min
+�poca 380: nll -4.673 (prueba -6.551)  levantar 0.0759 (0.0412)  tiempo 1.619 (1.349)  0.9 min
+�poca 381: nll -4.648 (prueba -6.317)  levantar 0.0755 (0.0401)  tiempo 1.622 (1.331)  0.9 min
+�poca 382: nll -4.648 (prueba -6.334)  levantar 0.0755 (0.0409)  tiempo 1.614 (1.334)  1.0 min
+�poca 383: nll -4.697 (prueba -5.957)  levantar 0.0754 (0.0410)  tiempo 1.612 (1.335)  1.0 min
+�poca 384: nll -4.736 (prueba -6.567)  levantar 0.0751 (0.0396)  tiempo 1.609 (1.338)  1.1 min
+�poca 385: nll -4.628 (prueba -6.132)  levantar 0.0755 (0.0397)  tiempo 1.610 (1.342)  1.1 min
+�poca 386: nll -4.688 (prueba -6.372)  levantar 0.0750 (0.0406)  tiempo 1.607 (1.333)  1.2 min
+�poca 387: nll -4.708 (prueba -6.470)  levantar 0.0747 (0.0403)  tiempo 1.607 (1.326)  1.2 min
+�poca 388: nll -4.669 (prueba -6.197)  levantar 0.0752 (0.0419)  tiempo 1.612 (1.333)  1.3 min
+�poca 389: nll -4.609 (prueba -6.254)  levantar 0.0749 (0.0399)  tiempo 1.608 (1.327)  1.3 min
+�poca 390: nll -4.690 (prueba -6.568)  levantar 0.0745 (0.0396)  tiempo 1.606 (1.329)  1.3 min
+�poca 391: nll -4.605 (prueba -6.317)  levantar 0.0745 (0.0404)  tiempo 1.608 (1.331)  1.4 min
+�poca 392: nll -4.691 (prueba -6.472)  levantar 0.0744 (0.0400)  tiempo 1.606 (1.336)  1.4 min
+�poca 393: nll -4.709 (prueba -6.447)  levantar 0.0745 (0.0399)  tiempo 1.607 (1.313)  1.5 min
+�poca 394: nll -4.617 (prueba -6.391)  levantar 0.0742 (0.0398)  tiempo 1.603 (1.326)  1.5 min
+�poca 395: nll -4.679 (prueba -6.064)  levantar 0.0743 (0.0400)  tiempo 1.604 (1.315)  1.6 min
+�poca 396: nll -4.698 (prueba -6.452)  levantar 0.0743 (0.0401)  tiempo 1.604 (1.309)  1.6 min
+�poca 397: nll -4.757 (prueba -6.569)  levantar 0.0740 (0.0404)  tiempo 1.599 (1.321)  1.7 min
+�poca 398: nll -4.769 (prueba -6.558)  levantar 0.0738 (0.0404)  tiempo 1.600 (1.316)  1.7 min
+�poca 399: nll -4.695 (prueba -6.381)  levantar 0.0733 (0.0394)  tiempo 1.597 (1.312)  1.8 min
+�poca 400: nll -4.620 (prueba -6.168)  levantar 0.0736 (0.0390)  tiempo 1.599 (1.313)  1.8 min
+�poca 401: nll -4.637 (prueba -6.503)  levantar 0.0733 (0.0399)  tiempo 1.597 (1.313)  1.9 min
+�poca 402: nll -4.702 (prueba -6.191)  levantar 0.0743 (0.0400)  tiempo 1.600 (1.309)  1.9 min
+�poca 403: nll -4.625 (prueba -6.387)  levantar 0.0732 (0.0384)  tiempo 1.596 (1.311)  1.9 min
+�poca 404: nll -4.685 (prueba -6.363)  levantar 0.0739 (0.0391)  tiempo 1.606 (1.310)  2.0 min
+punto de control guardado: paso 35325, cada 120 s
+�poca 405: nll -4.803 (prueba -6.447)  levantar 0.0734 (0.0393)  tiempo 1.594 (1.310)  2.0 min
+�poca 406: nll -4.733 (prueba -6.514)  levantar 0.0728 (0.0385)  tiempo 1.593 (1.298)  2.1 min
+�poca 407: nll -4.784 (prueba -6.116)  levantar 0.0726 (0.0384)  tiempo 1.591 (1.295)  2.1 min
+�poca 408: nll -4.490 (prueba -6.359)  levantar 0.0736 (0.0388)  tiempo 1.598 (1.310)  2.2 min
+�poca 409: nll -4.688 (prueba -6.269)  levantar 0.0729 (0.0390)  tiempo 1.595 (1.296)  2.2 min
+�poca 410: nll -4.673 (prueba -5.906)  levantar 0.0727 (0.0396)  tiempo 1.591 (1.301)  2.3 min
+�poca 411: nll -4.709 (prueba -5.917)  levantar 0.0725 (0.0381)  tiempo 1.589 (1.297)  2.3 min
+�poca 412: nll -4.712 (prueba -6.508)  levantar 0.0723 (0.0381)  tiempo 1.586 (1.298)  2.4 min
+�poca 413: nll -4.587 (prueba -6.206)  levantar 0.0725 (0.0386)  tiempo 1.590 (1.297)  2.4 min
+�poca 414: nll -4.714 (prueba -4.496)  levantar 0.0723 (0.0376)  tiempo 1.588 (1.310)  2.4 min
+�poca 415: nll -4.580 (prueba -5.911)  levantar 0.0723 (0.0388)  tiempo 1.589 (1.294)  2.5 min
+�poca 416: nll -4.698 (prueba -5.807)  levantar 0.0720 (0.0379)  tiempo 1.590 (1.306)  2.5 min
+�poca 417: nll -4.647 (prueba -6.525)  levantar 0.0728 (0.0378)  tiempo 1.588 (1.294)  2.6 min
+�poca 418: nll -4.748 (prueba -6.264)  levantar 0.0725 (0.0377)  tiempo 1.586 (1.294)  2.6 min
+�poca 419: nll -4.730 (prueba -6.393)  levantar 0.0719 (0.0378)  tiempo 1.585 (1.296)  2.6 min
+�poca 420: nll -4.690 (prueba -6.316)  levantar 0.0714 (0.0376)  tiempo 1.583 (1.287)  2.7 min
+�poca 421: nll -4.820 (prueba -6.578)  levantar 0.0715 (0.0376)  tiempo 1.583 (1.283)  2.7 min
+�poca 422: nll -4.661 (prueba -5.884)  levantar 0.0724 (0.0383)  tiempo 1.581 (1.282)  2.8 min
+�poca 423: nll -4.636 (prueba -6.422)  levantar 0.0717 (0.0386)  tiempo 1.582 (1.287)  2.8 min
+�poca 424: nll -4.769 (prueba -6.398)  levantar 0.0711 (0.0377)  tiempo 1.579 (1.286)  2.9 min
+�poca 425: nll -4.798 (prueba -6.559)  levantar 0.0715 (0.0382)  tiempo 1.580 (1.280)  2.9 min
+�poca 426: nll -4.752 (prueba -5.486)  levantar 0.0711 (0.0390)  tiempo 1.581 (1.277)  3.0 min
+�poca 427: nll -4.598 (prueba -6.269)  levantar 0.0720 (0.0401)  tiempo 1.589 (1.317)  3.0 min
+�poca 428: nll -4.624 (prueba -6.362)  levantar 0.0721 (0.0383)  tiempo 1.583 (1.281)  3.0 min
+�poca 429: nll -4.701 (prueba -6.574)  levantar 0.0716 (0.0372)  tiempo 1.579 (1.272)  3.1 min
+�poca 430: nll -4.689 (prueba -6.460)  levantar 0.0704 (0.0374)  tiempo 1.574 (1.280)  3.1 min
+�poca 431: nll -4.755 (prueba -6.508)  levantar 0.0705 (0.0378)  tiempo 1.574 (1.289)  3.2 min
+�poca 432: nll -4.725 (prueba -6.348)  levantar 0.0707 (0.0363)  tiempo 1.580 (1.292)  3.2 min
+�poca 433: nll -4.740 (prueba -6.569)  levantar 0.0703 (0.0376)  tiempo 1.578 (1.267)  3.3 min
+�poca 434: nll -4.808 (prueba -6.444)  levantar 0.0701 (0.0377)  tiempo 1.571 (1.271)  3.3 min
+�poca 435: nll -4.787 (prueba -6.309)  levantar 0.0702 (0.0375)  tiempo 1.572 (1.273)  3.3 min
+�poca 436: nll -4.735 (prueba -6.100)  levantar 0.0701 (0.0377)  tiempo 1.575 (1.274)  3.4 min
+�poca 437: nll -4.773 (prueba -6.618)  levantar 0.0703 (0.0370)  tiempo 1.572 (1.266)  3.4 min
+�poca 438: nll -4.815 (prueba -5.711)  levantar 0.0702 (0.0370)  tiempo 1.567 (1.270)  3.4 min
+�poca 439: nll -4.674 (prueba -6.484)  levantar 0.0706 (0.0372)  tiempo 1.569 (1.261)  3.5 min
+�poca 440: nll -4.702 (prueba -6.602)  levantar 0.0696 (0.0368)  tiempo 1.567 (1.264)  3.5 min
+�poca 441: nll -4.790 (prueba -6.511)  levantar 0.0696 (0.0374)  tiempo 1.569 (1.273)  3.6 min
+�poca 442: nll -4.786 (prueba -6.486)  levantar 0.0696 (0.0370)  tiempo 1.570 (1.262)  3.6 min
+�poca 443: nll -4.798 (prueba -6.445)  levantar 0.0695 (0.0374)  tiempo 1.565 (1.257)  3.6 min
+�poca 444: nll -4.846 (prueba -6.569)  levantar 0.0691 (0.0369)  tiempo 1.564 (1.260)  3.7 min
+�poca 445: nll -4.807 (prueba -6.582)  levantar 0.0694 (0.0366)  tiempo 1.566 (1.256)  3.7 min
+�poca 446: nll -4.753 (prueba -6.564)  levantar 0.0691 (0.0360)  tiempo 1.562 (1.262)  3.7 min
+�poca 447: nll -4.817 (prueba -6.570)  levantar 0.0689 (0.0372)  tiempo 1.562 (1.254)  3.8 min
+�poca 448: nll -4.792 (prueba -6.150)  levantar 0.0690 (0.0366)  tiempo 1.560 (1.250)  3.8 min
+�poca 449: nll -4.721 (prueba -6.553)  levantar 0.0705 (0.0367)  tiempo 1.569 (1.261)  3.9 min
+�poca 450: nll -4.751 (prueba -6.437)  levantar 0.0696 (0.0359)  tiempo 1.566 (1.256)  3.9 min
+�poca 451: nll -4.781 (prueba -6.491)  levantar 0.0692 (0.0362)  tiempo 1.562 (1.260)  4.0 min
+punto de control guardado: paso 39473, cada 120 s
+�poca 452: nll -4.759 (prueba -6.544)  levantar 0.0695 (0.0371)  tiempo 1.570 (1.273)  4.0 min
+�poca 453: nll -4.764 (prueba -6.607)  levantar 0.0691 (0.0364)  tiempo 1.561 (1.254)  4.1 min
+�poca 454: nll -4.725 (prueba -6.537)  levantar 0.0682 (0.0361)  tiempo 1.556 (1.254)  4.1 min
+�poca 455: nll -4.761 (prueba -6.389)  levantar 0.0682 (0.0371)  tiempo 1.558 (1.261)  4.2 min
+�poca 456: nll -4.742 (prueba -6.341)  levantar 0.0685 (0.0358)  tiempo 1.561 (1.261)  4.2 min
+�poca 457: nll -4.812 (prueba -5.999)  levantar 0.0683 (0.0356)  tiempo 1.556 (1.250)  4.2 min
+�poca 458: nll -4.819 (prueba -6.470)  levantar 0.0680 (0.0365)  tiempo 1.555 (1.253)  4.3 min
+�poca 459: nll -4.745 (prueba -6.594)  levantar 0.0682 (0.0359)  tiempo 1.555 (1.247)  4.3 min
+�poca 460: nll -4.801 (prueba -6.525)  levantar 0.0682 (0.0354)  tiempo 1.556 (1.251)  4.4 min
+�poca 461: nll -4.816 (prueba -6.480)  levantar 0.0683 (0.0352)  tiempo 1.553 (1.237)  4.4 min
+�poca 462: nll -4.875 (prueba -6.617)  levantar 0.0676 (0.0360)  tiempo 1.550 (1.249)  4.5 min
+�poca 463: nll -4.821 (prueba -6.524)  levantar 0.0679 (0.0357)  tiempo 1.551 (1.256)  4.5 min
+�poca 464: nll -4.771 (prueba -6.663)  levantar 0.0679 (0.0356)  tiempo 1.556 (1.259)  4.5 min
+�poca 465: nll -4.814 (prueba -6.302)  levantar 0.0678 (0.0357)  tiempo 1.552 (1.258)  4.6 min
+�poca 466: nll -4.700 (prueba -6.542)  levantar 0.0682 (0.0359)  tiempo 1.555 (1.251)  4.6 min
+�poca 467: nll -4.846 (prueba -6.536)  levantar 0.0677 (0.0352)  tiempo 1.552 (1.245)  4.7 min
+�poca 468: nll -4.811 (prueba -6.681)  levantar 0.0675 (0.0356)  tiempo 1.553 (1.253)  4.7 min
+�poca 469: nll -4.862 (prueba -6.593)  levantar 0.0683 (0.0355)  tiempo 1.551 (1.255)  4.7 min
+�poca 470: nll -5.238 (prueba -6.593)  levantar 0.0568 (0.0353)  tiempo 1.483 (1.242)  4.8 min
+punto de control guardado: paso 41056, fin; 28 s en pausa para enfriar
+[vigilante] fin. c�digo=3221226505  temperatura m�xima=71 �C  consumo m�ximo=175 W  duraci�n=293 s  CSV=proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/gpu_entreno_v15_c4.csv
+
+[exited with code 127]

@@ -1,0 +1,6 @@
+# T62 · Fuentes para la caída y la rotura
+
+- Rod Cross, «The bounce of a ball», *American Journal of Physics*, 67(3), 1999, pp. 222–227, doi:10.1119/1.19229. En las pp. 222–223 define la restitución a partir de las velocidades antes y después del choque y explica cómo la deformación permanente puede consumir parte de la energía. Se usa para dibujar arcos de rebote cada vez más bajos. Los coeficientes elegidos para los vasos son decisiones de animación. [Artículo del autor, Universidad de Sídney](https://www.physics.sydney.edu.au/~cross/PUBLICATIONS/BallBounce.pdf#page=1).
+- Jason Wiser, *DGMD S-44 Introduction to 2D Animation*, lección 1b, sección «More Notes» y ejercicio «Crash Boom Bang». Propone que al romperse un objeto las piezas salgan del punto de choque y se asienten con tiempos propios. El ejercicio compara objetos que caen sobre una misma superficie. [Página de la lección del instructor](https://madwomb.com/tutorials/Intro2DAnimation_Harvard.html#:~:text=Shards%20broken%20from%20the%20initial%20object).
+
+[DECISIÓN DE DISEÑO] El vidrio se simplifica en cinco fragmentos de pared y una base. Se mantiene una pausa al final de cada plano. El plástico conserva su forma y rueda. En el metal quedan una abolladura localizada y dos rebotes cortos.

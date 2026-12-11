@@ -1,0 +1,40 @@
+ojo: 27 trazos (23 pasan por la mano); caja 83.5 px
+mano lista (2 s)
+{
+ "ojo_trazos": 27,
+ "por_la_mano": 23,
+ "caja_px": 83.46000000000001,
+ "zona": "ojo_izq",
+ "lambdas": {
+  "1": {
+   "error_pct": 0.348,
+   "error_px": 0.291,
+   "error_max_pct": 0.768,
+   "cubre_guia_pct": 99.9,
+   "duracion_media_ms": 363.1
+  },
+  "0.5": {
+   "error_pct": 0.174,
+   "error_px": 0.145,
+   "error_max_pct": 0.384,
+   "cubre_guia_pct": 99.9,
+   "duracion_media_ms": 363.1
+  },
+  "0.25": {
+   "error_pct": 0.087,
+   "error_px": 0.073,
+   "error_max_pct": 0.192,
+   "cubre_guia_pct": 99.9,
+   "duracion_media_ms": 363.1
+  },
+  "0": {
+   "error_pct": 0.0,
+   "error_px": 0.0,
+   "error_max_pct": 0.0,
+   "cubre_guia_pct": 99.9,
+   "duracion_media_ms": 363.1
+  }
+ },
+ "nota": "error = distancia media de cada punto dibujado a su punto de gu�a m�s cercano"
+}
+listo en 2 s

@@ -1,0 +1,23 @@
+[vigilante] modo suave: 5 min, pausa 72 �C / sigue 65 �C, alto 78 �C, 120 W, arranca bajo 55 �C
+[vigilante] GPU: libre (1276 MiB ocupados por el escritorio, 49 �C)
+mano_v6.pt creada desde mano_v5.pt (paso 55487); final x4 en los �ltimos 6 pasos
+datos: 88004 trazos para entrenar, 4404 para vigilar (2 s)
+par�metros de la mano v4: 878025 | tarjeta: Quadro GP100
+contin�o desde el paso 55487 (�poca 118)
+�poca 119: nll -1.706 (prueba -1.896)  levantar 0.0339 (0.0262)  tiempo 2.559 (2.513)  0.4 min
+�poca 120: nll -1.707 (prueba -1.900)  levantar 0.0337 (0.0259)  tiempo 2.557 (2.513)  0.7 min
+�poca 121: nll -1.710 (prueba -1.902)  levantar 0.0334 (0.0260)  tiempo 2.556 (2.511)  1.1 min
+�poca 122: nll -1.711 (prueba -1.900)  levantar 0.0333 (0.0257)  tiempo 2.555 (2.511)  1.5 min
+�poca 123: nll -1.714 (prueba -1.906)  levantar 0.0332 (0.0258)  tiempo 2.555 (2.512)  1.8 min
+punto de control guardado: paso 59185, cada 120 s
+�poca 124: nll -1.715 (prueba -1.907)  levantar 0.0330 (0.0257)  tiempo 2.554 (2.510)  2.3 min
+�poca 125: nll -1.717 (prueba -1.897)  levantar 0.0329 (0.0259)  tiempo 2.553 (2.512)  2.7 min
+�poca 126: nll -1.717 (prueba -1.897)  levantar 0.0327 (0.0256)  tiempo 2.552 (2.508)  3.1 min
+�poca 127: nll -1.719 (prueba -1.905)  levantar 0.0328 (0.0257)  tiempo 2.552 (2.509)  3.4 min
+�poca 128: nll -1.721 (prueba -1.902)  levantar 0.0326 (0.0262)  tiempo 2.551 (2.510)  3.8 min
+punto de control guardado: paso 62488, cada 120 s
+�poca 129: nll -1.720 (prueba -1.909)  levantar 0.0325 (0.0255)  tiempo 2.551 (2.508)  4.5 min
+[vigilante] DETENIENDO el entrenamiento: tiempo m�ximo
+punto de control guardado: paso 63615, me pidieron parar
+[vigilante] el entrenamiento par� con la se�al suave
+[vigilante] fin. c�digo=5  temperatura m�xima=71 �C  consumo m�ximo=196 W  duraci�n=302 s  CSV=gpu_entreno_v6.csv

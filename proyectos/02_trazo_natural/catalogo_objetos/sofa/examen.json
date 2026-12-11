@@ -1,0 +1,1206 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "sofa",
+    "nombre": "Sofá de tela con cojines sueltos",
+    "constructor": "muebles_sala",
+    "unidad": "mm",
+    "mm_por_unidad": 350,
+    "semilla": 6101,
+    "parametros": {
+      "ancho": 1900,
+      "fondo": 950,
+      "alto": 830,
+      "brazo": 194,
+      "nivel_bastidor": 322
+    },
+    "camara": {
+      "giro_inicial": 24,
+      "alturas_hoja": [
+        -14,
+        12,
+        53
+      ],
+      "dibujos_por_segundo": 12,
+      "vuelta_alta_unica": true
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 17,
+    "vistas_distintas": 32,
+    "muestras": 1798583,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.208,
+    "retorno": {
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 2689,
+    "de_la_mano": 2669,
+    "video": {
+      "cuadros": 29,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "extension_x_y_z_mm": [
+      1900.0,
+      830.0000000000001,
+      950.0
+    ],
+    "apoyo_y_mm": 0.0
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Sofá de tela con cojines sueltos",
+      "n_dibujos": 32,
+      "n_trazos": 2053,
+      "n_rasgos_medidos": 12,
+      "total": 82.8,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 84.8,
+          "ks": 0.152,
+          "n": 1560,
+          "mediana": 0.5038,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.912
+        },
+        "cv_vel": {
+          "nota": 88.4,
+          "ks": 0.116,
+          "n": 1312,
+          "mediana": 0.6345,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.861
+        },
+        "pos_pico": {
+          "nota": 75.9,
+          "ks": 0.241,
+          "n": 1312,
+          "mediana": 0.6364,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.859
+        },
+        "ley_potencia_pendiente": {
+          "nota": 77.9,
+          "ks": 0.221,
+          "n": 489,
+          "mediana": -0.3353,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.779
+        },
+        "resid_isocronia": {
+          "nota": 91.0,
+          "ks": 0.09,
+          "n": 1312,
+          "mediana": -0.2455,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.915
+        },
+        "picos_por_unidad": {
+          "nota": 73.7,
+          "ks": 0.263,
+          "n": 491,
+          "mediana": 5.9984,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.98
+        },
+        "temblor_rms": {
+          "nota": 80.0,
+          "ks": 0.2,
+          "n": 164,
+          "mediana": 0.0035,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.97
+        },
+        "vel_inicio_rel": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 1560,
+          "mediana": 0.2356,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.824
+        },
+        "vel_final_rel": {
+          "nota": 76.1,
+          "ks": 0.239,
+          "n": 1560,
+          "mediana": 0.7368,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.874
+        },
+        "gancho_inicio_grados": {
+          "nota": 87.1,
+          "ks": 0.129,
+          "n": 1560,
+          "mediana": 17.5875,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.888
+        },
+        "gancho_final_grados": {
+          "nota": 86.6,
+          "ks": 0.134,
+          "n": 1560,
+          "mediana": 11.0844,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "pausa_ms": {
+          "nota": 90.5,
+          "ks": 0.095,
+          "n": 2021,
+          "mediana": 1081.702,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.995
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 2053,
+          "tasa": 0.7564539698002922
+        }
+      },
+      "exactitud_equilibrada": 0.8079924640854095
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 8,
+        "sofa_espaldar": 3,
+        "sofa_brazo_0": 1,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 8,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 1,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 54,
+      "muestras": 49538,
+      "forma_media_pct": 0.133,
+      "por_la_mano": 49,
+      "giro": 24,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 8,
+        "sofa_espaldar": 1,
+        "sofa_brazo_0": 1,
+        "sofa_pie_0_0": 4,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 4,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_0": 8,
+        "sofa_pie_1_1": 1,
+        "sofa_asiento_1": 2,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 56,
+      "muestras": 39706,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 56,
+      "giro": 69,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 10,
+        "sofa_espaldar": 6,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 5,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 4,
+        "sofa_brazo_1": 2,
+        "sofa_pie_1_0": 2,
+        "sofa_pie_1_1": 1,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 60,
+      "muestras": 33787,
+      "forma_media_pct": 0.128,
+      "por_la_mano": 59,
+      "giro": 114,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 4,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 1,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 1,
+        "sofa_brazo_1": 2,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 1,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 44,
+      "muestras": 36348,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 44,
+      "giro": 159,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 17,
+        "sofa_espaldar": 8,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 3,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 8,
+        "sofa_respaldo_0": 2,
+        "sofa_brazo_1": 7,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 10
+      },
+      "trazos": 87,
+      "muestras": 37725,
+      "forma_media_pct": 0.104,
+      "por_la_mano": 83,
+      "giro": 204,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 9,
+        "sofa_espaldar": 6,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 2,
+        "sofa_pie_0_0": 4,
+        "sofa_pie_0_1": 1,
+        "sofa_respaldo_0": 2,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 1
+      },
+      "trazos": 51,
+      "muestras": 32984,
+      "forma_media_pct": 0.068,
+      "por_la_mano": 50,
+      "giro": 249,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 4,
+        "sofa_espaldar": 1,
+        "sofa_brazo_0": 2,
+        "sofa_pie_0_0": 2,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 2,
+        "sofa_respaldo_0": 2,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 1,
+        "sofa_asiento_1": 3
+      },
+      "trazos": 39,
+      "muestras": 40382,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 38,
+      "giro": 294,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 4,
+        "sofa_espaldar": 4,
+        "sofa_brazo_0": 1,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 4,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_0": 12,
+        "sofa_pie_1_1": 4,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 3
+      },
+      "trazos": 57,
+      "muestras": 48216,
+      "forma_media_pct": 0.126,
+      "por_la_mano": 50,
+      "giro": 339,
+      "altura": -14
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 7,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 11,
+        "sofa_pie_0_0": 5,
+        "sofa_asiento_0": 7,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 4,
+        "sofa_pie_1_0": 1,
+        "sofa_asiento_1": 8,
+        "sofa_respaldo_1": 6
+      },
+      "trazos": 75,
+      "muestras": 48996,
+      "forma_media_pct": 0.126,
+      "por_la_mano": 75,
+      "giro": 24,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 2,
+        "sofa_pie_0_0": 5,
+        "sofa_asiento_0": 6,
+        "sofa_respaldo_0": 5,
+        "sofa_brazo_1": 6,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 1,
+        "sofa_asiento_1": 3,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 62,
+      "muestras": 44254,
+      "forma_media_pct": 0.197,
+      "por_la_mano": 62,
+      "giro": 69,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 3,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 3,
+        "sofa_respaldo_0": 2,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_0": 1,
+        "sofa_pie_1_1": 3,
+        "sofa_asiento_1": 1,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 47,
+      "muestras": 44118,
+      "forma_media_pct": 0.164,
+      "por_la_mano": 47,
+      "giro": 114,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 3,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 3,
+        "sofa_pie_0_1": 1,
+        "sofa_respaldo_0": 2,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_1": 1,
+        "sofa_asiento_1": 2,
+        "sofa_respaldo_1": 4
+      },
+      "trazos": 43,
+      "muestras": 45141,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 43,
+      "giro": 159,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 6,
+        "sofa_brazo_0": 6,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 2,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 1,
+        "sofa_pie_1_1": 5,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 55,
+      "muestras": 45939,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 55,
+      "giro": 204,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 9,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 5,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 1,
+        "sofa_respaldo_0": 2,
+        "sofa_brazo_1": 2,
+        "sofa_pie_1_1": 5,
+        "sofa_asiento_1": 3,
+        "sofa_respaldo_1": 2
+      },
+      "trazos": 66,
+      "muestras": 40569,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 66,
+      "giro": 249,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 7,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 6,
+        "sofa_pie_0_0": 1,
+        "sofa_pie_0_1": 1,
+        "sofa_asiento_0": 4,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 7,
+        "sofa_pie_1_0": 5,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 6
+      },
+      "trazos": 70,
+      "muestras": 42682,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 70,
+      "giro": 294,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 1,
+        "sofa_pie_0_0": 1,
+        "sofa_asiento_0": 8,
+        "sofa_respaldo_0": 5,
+        "sofa_brazo_1": 3,
+        "sofa_pie_1_0": 1,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 58,
+      "muestras": 47493,
+      "forma_media_pct": 0.184,
+      "por_la_mano": 58,
+      "giro": 339,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 6,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 9,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 2,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 68,
+      "muestras": 76517,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 68,
+      "giro": 24,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 10,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 8,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 5,
+        "sofa_brazo_1": 5,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 9
+      },
+      "trazos": 78,
+      "muestras": 71296,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 78,
+      "giro": 69,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 3,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 5,
+        "sofa_brazo_1": 1,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 7
+      },
+      "trazos": 73,
+      "muestras": 82741,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 73,
+      "giro": 114,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 3,
+        "sofa_espaldar": 3,
+        "sofa_brazo_0": 2,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 2,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 3
+      },
+      "trazos": 54,
+      "muestras": 73437,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 54,
+      "giro": 159,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 7,
+        "sofa_espaldar": 9,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 5,
+        "sofa_asiento_0": 7,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 18,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 3
+      },
+      "trazos": 82,
+      "muestras": 74973,
+      "forma_media_pct": 0.119,
+      "por_la_mano": 82,
+      "giro": 204,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 1,
+        "sofa_asiento_0": 6,
+        "sofa_respaldo_0": 8,
+        "sofa_brazo_1": 9,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 4
+      },
+      "trazos": 79,
+      "muestras": 80868,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 79,
+      "giro": 249,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 3,
+        "sofa_espaldar": 5,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 1,
+        "sofa_asiento_0": 6,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 7,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 6
+      },
+      "trazos": 59,
+      "muestras": 70368,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 59,
+      "giro": 294,
+      "altura": 53
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 7,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 5,
+        "sofa_brazo_0": 1,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 8,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 75,
+      "muestras": 75431,
+      "forma_media_pct": 0.136,
+      "por_la_mano": 75,
+      "giro": 339,
+      "altura": 53
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 6,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 9,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 2,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 68,
+      "muestras": 76517,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 68,
+      "giro": 24.0,
+      "altura": 53,
+      "cuadro": 0,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 4,
+        "sofa_espaldar": 10,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 13,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 1,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 81,
+      "muestras": 78009,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 81,
+      "giro": 46.5,
+      "altura": 53,
+      "cuadro": 1,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 10,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 8,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 5,
+        "sofa_brazo_1": 5,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 9
+      },
+      "trazos": 78,
+      "muestras": 71296,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 78,
+      "giro": 69.0,
+      "altura": 53,
+      "cuadro": 2,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 3,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 3,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 2,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 50,
+      "muestras": 46681,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 50,
+      "giro": 91.5,
+      "altura": 53,
+      "cuadro": 3,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 3,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 5,
+        "sofa_brazo_1": 1,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 7
+      },
+      "trazos": 73,
+      "muestras": 82741,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 73,
+      "giro": 114.0,
+      "altura": 53,
+      "cuadro": 4,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 3,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 2,
+        "sofa_asiento_0": 8,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 3,
+        "sofa_asiento_1": 7,
+        "sofa_respaldo_1": 9
+      },
+      "trazos": 62,
+      "muestras": 76992,
+      "forma_media_pct": 0.173,
+      "por_la_mano": 62,
+      "giro": 136.5,
+      "altura": 53,
+      "cuadro": 5,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 3,
+        "sofa_espaldar": 3,
+        "sofa_brazo_0": 2,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 2,
+        "sofa_asiento_1": 6,
+        "sofa_respaldo_1": 3
+      },
+      "trazos": 54,
+      "muestras": 73437,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 54,
+      "giro": 159.0,
+      "altura": 53,
+      "cuadro": 6,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 4,
+        "sofa_espaldar": 1,
+        "sofa_brazo_0": 8,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 8,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 4
+      },
+      "trazos": 62,
+      "muestras": 52930,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 62,
+      "giro": 181.5,
+      "altura": 53,
+      "cuadro": 7,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 7,
+        "sofa_espaldar": 9,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 5,
+        "sofa_asiento_0": 7,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 18,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 3
+      },
+      "trazos": 82,
+      "muestras": 74973,
+      "forma_media_pct": 0.119,
+      "por_la_mano": 82,
+      "giro": 204.0,
+      "altura": 53,
+      "cuadro": 8,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 9,
+        "sofa_espaldar": 14,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 2,
+        "sofa_asiento_0": 7,
+        "sofa_respaldo_0": 3,
+        "sofa_brazo_1": 14,
+        "sofa_asiento_1": 7,
+        "sofa_respaldo_1": 3
+      },
+      "trazos": 88,
+      "muestras": 78568,
+      "forma_media_pct": 0.125,
+      "por_la_mano": 88,
+      "giro": 226.5,
+      "altura": 53,
+      "cuadro": 9,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 2,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 1,
+        "sofa_asiento_0": 6,
+        "sofa_respaldo_0": 8,
+        "sofa_brazo_1": 9,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 4
+      },
+      "trazos": 79,
+      "muestras": 80868,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 79,
+      "giro": 249.0,
+      "altura": 53,
+      "cuadro": 10,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 2,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 2,
+        "sofa_asiento_0": 6,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 3,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 7
+      },
+      "trazos": 48,
+      "muestras": 49401,
+      "forma_media_pct": 0.208,
+      "por_la_mano": 48,
+      "giro": 271.5,
+      "altura": 53,
+      "cuadro": 11,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 3,
+        "sofa_espaldar": 5,
+        "sofa_apoyo_respaldo": 2,
+        "sofa_brazo_0": 1,
+        "sofa_asiento_0": 6,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 7,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 6
+      },
+      "trazos": 59,
+      "muestras": 70368,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 59,
+      "giro": 294.0,
+      "altura": 53,
+      "cuadro": 12,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 9,
+        "sofa_espaldar": 9,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 10,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 8,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 95,
+      "muestras": 80246,
+      "forma_media_pct": 0.116,
+      "por_la_mano": 95,
+      "giro": 316.5,
+      "altura": 53,
+      "cuadro": 13,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 7,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 5,
+        "sofa_brazo_0": 1,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 8,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 75,
+      "muestras": 75431,
+      "forma_media_pct": 0.136,
+      "por_la_mano": 75,
+      "giro": 339.0,
+      "altura": 53,
+      "cuadro": 14,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 1,
+        "sofa_apoyo_respaldo": 5,
+        "sofa_brazo_0": 6,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 4,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 75,
+      "muestras": 52247,
+      "forma_media_pct": 0.137,
+      "por_la_mano": 74,
+      "giro": 361.5,
+      "altura": 53,
+      "cuadro": 15,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "sofa_bastidor": 1,
+        "sofa_espaldar": 6,
+        "sofa_apoyo_respaldo": 1,
+        "sofa_brazo_0": 9,
+        "sofa_asiento_0": 5,
+        "sofa_respaldo_0": 4,
+        "sofa_brazo_1": 2,
+        "sofa_asiento_1": 5,
+        "sofa_respaldo_1": 5
+      },
+      "trazos": 68,
+      "muestras": 76517,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 68,
+      "giro": 384,
+      "altura": 53,
+      "cuadro": 16,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

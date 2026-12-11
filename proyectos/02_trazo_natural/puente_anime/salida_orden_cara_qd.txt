@@ -1,0 +1,96 @@
+{
+ "fuente": "Google Creative Lab, The Quick, Draw! Dataset (face, raw, recognized), CC BY 4.0",
+ "dibujos": 6000,
+ "trazos_por_dibujo": {
+  "n": 6000,
+  "p10": 4.0,
+  "p25": 5.0,
+  "mediana": 6.0,
+  "p75": 7.0,
+  "p90": 9.0
+ },
+ "spearman_orden_contra_tamano": {
+  "mediana": -0.2,
+  "media": -0.241
+ },
+ "spearman_orden_contra_y": {
+  "mediana": 0.2,
+  "media": 0.139
+ },
+ "spearman_orden_contra_x": {
+  "mediana": 0.1,
+  "media": 0.128
+ },
+ "primer_trazo_es_el_mayor": 0.818,
+ "posicion_del_mayor_0_a_1": {
+  "n": 6000,
+  "p10": 0.0,
+  "p25": 0.0,
+  "mediana": 0.0,
+  "p75": 0.0,
+  "p90": 0.8
+ },
+ "salto_medio": {
+  "real": 0.338,
+  "barajado": 0.39
+ },
+ "pausa_ms_por_salto": {
+  "0-0.05": {
+   "n": 1529,
+   "p10": 29.8,
+   "p25": 127.0,
+   "mediana": 319.0,
+   "p75": 572.0,
+   "p90": 888.6
+  },
+  "0.05-0.15": {
+   "n": 3852,
+   "p10": 151.0,
+   "p25": 242.0,
+   "mediana": 367.0,
+   "p75": 560.2,
+   "p90": 807.9
+  },
+  "0.15-0.3": {
+   "n": 10607,
+   "p10": 200.0,
+   "p25": 290.0,
+   "mediana": 428.0,
+   "p75": 633.0,
+   "p90": 938.0
+  },
+  "0.3-0.6": {
+   "n": 12811,
+   "p10": 236.0,
+   "p25": 338.0,
+   "mediana": 498.0,
+   "p75": 753.0,
+   "p90": 1146.0
+  },
+  "0.6-10": {
+   "n": 3153,
+   "p10": 294.2,
+   "p25": 417.0,
+   "mediana": 619.0,
+   "p75": 912.0,
+   "p90": 1411.6
+  }
+ },
+ "pausa_ms_tras_el_mayor": {
+  "n": 5524,
+  "p10": 266.0,
+  "p25": 359.0,
+  "mediana": 517.0,
+  "p75": 753.0,
+  "p90": 1094.7
+ },
+ "pausa_ms_otras": {
+  "n": 26428,
+  "p10": 192.0,
+  "p25": 292.0,
+  "mediana": 447.0,
+  "p75": 686.0,
+  "p90": 1050.3
+ },
+ "nota": "Spearman por dibujo entre el n�mero de trazo (0, 1, 2�) y el tama�o / y / x; se da la mediana entre dibujos. y crece hacia abajo. Salto = distancia del final de un trazo al inicio del siguiente, en unidades del dibujo. Pausas guardadas por salto para sortearlas en cara.py."
+}

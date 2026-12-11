@@ -1,0 +1,10 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 04:36:57,0,45.0,25.5,737.0,0.0,30.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I proyectos/02_trazo_natural/nivel_2_figuras/hoja_figuras.py --lam 1
+2026-11-28 04:37:38,27,,,,,,,"FALLO nvidia-smi: Command '['nvidia-smi', '--query-gpu=temperature.gpu,power.draw,memory.used,utilization.gpu,fan.speed,clocks.sm', '--format=csv,noheader,nounits']' timed out after 10 seconds"
+2026-11-28 04:37:51,49,45.0,25.49,1068.0,0.0,30.0,405.0,"fin (código 4, veces que pidió enfriar: 0)"
+2026-11-28 04:47:51,0,44.0,25.27,1068.0,0.0,28.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I proyectos/02_trazo_natural/nivel_2_figuras/hoja_figuras.py --lam 1
+2026-11-28 04:48:27,20,,,,,,,"FALLO nvidia-smi: Command '['nvidia-smi', '--query-gpu=temperature.gpu,power.draw,memory.used,utilization.gpu,fan.speed,clocks.sm', '--format=csv,noheader,nounits']' timed out after 10 seconds"
+2026-11-28 04:48:56,63,44.0,25.23,1068.0,0.0,28.0,405.0,"fin (código 4, veces que pidió enfriar: 0)"
+2026-11-28 10:53:46,0,45.0,26.23,1218.0,0.0,29.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I proyectos/02_trazo_natural/nivel_2_figuras/hoja_figuras.py --lam 1
+2026-11-28 10:53:56,10,46.0,36.24,1218.0,0.0,29.0,1303.0,terminó solo (código 0)
+2026-11-28 10:53:56,10,46.0,36.26,1218.0,0.0,29.0,1303.0,"fin (código 0, veces que pidió enfriar: 0)"

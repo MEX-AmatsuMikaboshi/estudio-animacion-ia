@@ -1,0 +1,74 @@
+{
+  "caja_carton": {
+    "antes": {
+      "geometria": {
+        "altura_mm": 235.0,
+        "descenso_mm": 0.0,
+        "piso_mm": 0.0
+      },
+      "comparaciones": 4166,
+      "desacuerdos": 0,
+      "trazos_material": 0
+    },
+    "despues": {
+      "geometria": {
+        "altura_mm": 213,
+        "descenso_mm": 22,
+        "piso_mm": 0.0
+      },
+      "comparaciones": 33573,
+      "desacuerdos": 0,
+      "trazos_material": 7
+    },
+    "pixeles_distintos": 10128,
+    "apoyo": {
+      "muestras": 41,
+      "error_contacto_mm": 5.684341886080802e-14,
+      "margen_libro_mm": 40.08000000000001,
+      "error_piso_mm": 0.0,
+      "altura_sin_carga_mm": 235.0,
+      "altura_con_carga_mm": 213.0,
+      "descenso_mm": 22
+    }
+  },
+  "canasta_mimbre": {
+    "antes": {
+      "geometria": {
+        "profundidad_interior_mm": 157.7
+      },
+      "comparaciones": 6457,
+      "desacuerdos": 0,
+      "trazos_material": 0
+    },
+    "despues": {
+      "geometria": {
+        "profundidad_interior_mm": 157.7
+      },
+      "comparaciones": 16921,
+      "desacuerdos": 0,
+      "trazos_material": 147
+    },
+    "pixeles_distintos": 8465
+  },
+  "bolsa_cuero": {
+    "antes": {
+      "geometria": {
+        "asas": 2,
+        "alto_nominal_cuerpo_mm": 235
+      },
+      "comparaciones": 17658,
+      "desacuerdos": 0,
+      "trazos_material": 0
+    },
+    "despues": {
+      "geometria": {
+        "asas": 2,
+        "alto_nominal_cuerpo_mm": 235
+      },
+      "comparaciones": 20481,
+      "desacuerdos": 0,
+      "trazos_material": 34
+    },
+    "pixeles_distintos": 2070
+  }
+}

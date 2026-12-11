@@ -1,0 +1,271 @@
+{
+  "pesos": {
+    "intervalo_64_16": [
+      0
+    ],
+    "cuadratico_0.25": [
+      0.25
+    ],
+    "cuadratico_1": [
+      1
+    ],
+    "cuadratico_4": [
+      4
+    ],
+    "cuadratico_16": [
+      16
+    ]
+  },
+  "control_reproducido_en_trazos": 814,
+  "franjas_nominales_px": [
+    [
+      0.9,
+      1
+    ],
+    [
+      1,
+      1.1
+    ],
+    [
+      1.9,
+      2
+    ],
+    [
+      2,
+      2.1
+    ]
+  ],
+  "tolerancia_px": 0.0001,
+  "bandas": {
+    "todas": {
+      "personas": {
+        "total": 29405,
+        "en_movimiento": 29273,
+        "cuentas": [
+          1,
+          32,
+          0,
+          25
+        ],
+        "porcentajes_en_movimiento": [
+          0.003416117241143716,
+          0.10931575171659891,
+          0.0,
+          0.08540293102859291
+        ],
+        "de_1_a_menos_de_5_pct": 2.224111545655501
+      },
+      "intervalo_64_16": {
+        "total": 24972,
+        "en_movimiento": 24843,
+        "cuentas": [
+          1,
+          430,
+          19,
+          13
+        ],
+        "porcentajes_en_movimiento": [
+          0.0040252787505534755,
+          1.7308698627379946,
+          0.07648029626051604,
+          0.052328623757195186
+        ],
+        "de_1_a_menos_de_5_pct": 6.419189492231299
+      },
+      "cuadratico_0.25": {
+        "total": 24972,
+        "en_movimiento": 24843,
+        "cuentas": [
+          1,
+          333,
+          23,
+          13
+        ],
+        "porcentajes_en_movimiento": [
+          0.0040252787505534755,
+          1.3404178239343074,
+          0.09258141126272994,
+          0.052328623757195186
+        ],
+        "de_1_a_menos_de_5_pct": 6.419189492231299
+      },
+      "cuadratico_1": {
+        "total": 24972,
+        "en_movimiento": 24843,
+        "cuentas": [
+          1,
+          237,
+          51,
+          24
+        ],
+        "porcentajes_en_movimiento": [
+          0.0040252787505534755,
+          0.9539910638811737,
+          0.20528921627822727,
+          0.09660669001328342
+        ],
+        "de_1_a_menos_de_5_pct": 6.419189492231299
+      },
+      "cuadratico_4": {
+        "total": 24972,
+        "en_movimiento": 24843,
+        "cuentas": [
+          7,
+          107,
+          110,
+          80
+        ],
+        "porcentajes_en_movimiento": [
+          0.02817695125387433,
+          0.4307048263092219,
+          0.44278066256088233,
+          0.32202230004427806
+        ],
+        "de_1_a_menos_de_5_pct": 6.419189492231299
+      },
+      "cuadratico_16": {
+        "total": 24972,
+        "en_movimiento": 24843,
+        "cuentas": [
+          7,
+          84,
+          181,
+          156
+        ],
+        "porcentajes_en_movimiento": [
+          0.02817695125387433,
+          0.33812341504649196,
+          0.7285754538501791,
+          0.6279434850863422
+        ],
+        "de_1_a_menos_de_5_pct": 6.419189492231299
+      }
+    },
+    "hexagon": {
+      "personas": {
+        "total": 5373,
+        "en_movimiento": 5344,
+        "cuentas": [
+          0,
+          11,
+          0,
+          5
+        ],
+        "porcentajes_en_movimiento": [
+          0.0,
+          0.2058383233532934,
+          0.0,
+          0.09356287425149701
+        ],
+        "de_1_a_menos_de_5_pct": 4.2434394193188165
+      },
+      "intervalo_64_16": {
+        "total": 4614,
+        "en_movimiento": 4578,
+        "cuentas": [
+          0,
+          123,
+          5,
+          6
+        ],
+        "porcentajes_en_movimiento": [
+          0.0,
+          2.686762778505898,
+          0.109217999126256,
+          0.1310615989515072
+        ],
+        "de_1_a_menos_de_5_pct": 9.796272214997833
+      },
+      "cuadratico_0.25": {
+        "total": 4614,
+        "en_movimiento": 4578,
+        "cuentas": [
+          0,
+          99,
+          5,
+          6
+        ],
+        "porcentajes_en_movimiento": [
+          0.0,
+          2.162516382699869,
+          0.109217999126256,
+          0.1310615989515072
+        ],
+        "de_1_a_menos_de_5_pct": 9.796272214997833
+      },
+      "cuadratico_1": {
+        "total": 4614,
+        "en_movimiento": 4578,
+        "cuentas": [
+          0,
+          70,
+          12,
+          7
+        ],
+        "porcentajes_en_movimiento": [
+          0.0,
+          1.529051987767584,
+          0.2621231979030144,
+          0.1529051987767584
+        ],
+        "de_1_a_menos_de_5_pct": 9.796272214997833
+      },
+      "cuadratico_4": {
+        "total": 4614,
+        "en_movimiento": 4578,
+        "cuentas": [
+          3,
+          30,
+          28,
+          26
+        ],
+        "porcentajes_en_movimiento": [
+          0.0655307994757536,
+          0.6553079947575361,
+          0.6116207951070336,
+          0.5679335954565312
+        ],
+        "de_1_a_menos_de_5_pct": 9.796272214997833
+      },
+      "cuadratico_16": {
+        "total": 4614,
+        "en_movimiento": 4578,
+        "cuentas": [
+          3,
+          27,
+          53,
+          49
+        ],
+        "porcentajes_en_movimiento": [
+          0.0655307994757536,
+          0.5897771952817824,
+          1.1577107907383137,
+          1.070336391437309
+        ],
+        "de_1_a_menos_de_5_pct": 9.796272214997833
+      }
+    }
+  },
+  "criterios_por_variante": {
+    "cuadratico_0.25": {
+      "mejora_franja_justo_sobre_1_px": true,
+      "conserva_o_mejora_ambas_franjas_de_2_px": false,
+      "mejora_frenado": true
+    },
+    "cuadratico_1": {
+      "mejora_franja_justo_sobre_1_px": true,
+      "conserva_o_mejora_ambas_franjas_de_2_px": false,
+      "mejora_frenado": true
+    },
+    "cuadratico_4": {
+      "mejora_franja_justo_sobre_1_px": true,
+      "conserva_o_mejora_ambas_franjas_de_2_px": false,
+      "mejora_frenado": true
+    },
+    "cuadratico_16": {
+      "mejora_franja_justo_sobre_1_px": true,
+      "conserva_o_mejora_ambas_franjas_de_2_px": false,
+      "mejora_frenado": true
+    }
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "semilla": 1818,
+  "precision_decimales": 4,
+  "archivos_comparados": [
+    "director/habitos_disenadores.json",
+    "director/prueba1/casita_2d.json",
+    "director/prueba1/casita_2d_info.json",
+    "director/prueba1/casita_3d.json",
+    "director/prueba1/casita_3d_info.json",
+    "director/prueba1/pedido_2d_guion.json",
+    "director/prueba1/pedido_2d_info.json",
+    "director/prueba1/pedido_3d_guion.json",
+    "director/prueba1/pedido_3d_info.json",
+    "director/prueba1/pedido_nuevo_corregido.json",
+    "director/prueba1/pedido_nuevo_corregido_info.json",
+    "director/prueba1/pedido_nuevo_guion.json",
+    "director/prueba1/pedido_nuevo_info.json",
+    "director/prueba2/casita_vuelta.json",
+    "director/prueba2/revisar_tapado.json",
+    "director/prueba2/vuelta/vuelta.json",
+    "director/prueba2/vuelta/vuelta_mano_contorno_perfecta.json",
+    "nivel_4_3d/elipse_caja/clave.json",
+    "nivel_4_3d/elipse_caja/desarrollo.json",
+    "nivel_4_3d/elipse_caja/desarrollo_v13.json",
+    "nivel_4_3d/elipse_caja/desarrollo_v13_c1.json",
+    "nivel_4_3d/elipse_caja/desarrollo_v13_pausas_os.json",
+    "nivel_4_3d/elipse_caja/desarrollo_v13_pausas_os_dur_os.json",
+    "nivel_4_3d/elipse_caja/diagnostico_duracion.json",
+    "nivel_4_3d/elipse_caja/diagnostico_juez.json",
+    "nivel_4_3d/elipse_caja/diagnostico_muestreo.json",
+    "nivel_4_3d/elipse_caja/diagnostico_tableta.json",
+    "nivel_4_3d/elipse_caja/diagnostico_temblor.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v13_c2.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v14_c1.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v14_c1_escala0.25.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v14_c1_escala1.4.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v14_c2.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v14_c3.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v14_c4.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v15_c1.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v15_c2_tdt0.6.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v15_c3.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v14_mano_v15_c4.json",
+    "nivel_4_3d/elipse_caja/diagnostico_v15_tiempo_mano_v15_c2.json",
+    "nivel_4_3d/elipse_caja/elipses_sueltas.json",
+    "nivel_4_3d/elipse_caja/elipses_sueltas_v2.json",
+    "nivel_4_3d/elipse_caja/examen.json",
+    "nivel_4_3d/elipse_caja/examen_intento2/apuesta_claude.json",
+    "nivel_4_3d/elipse_caja/examen_intento2/clave.json",
+    "nivel_4_3d/elipse_caja/examen_intento2/examen.json",
+    "nivel_4_3d/elipse_caja/examen_intento3/apuesta_claude.json",
+    "nivel_4_3d/elipse_caja/examen_intento3/clave.json",
+    "nivel_4_3d/elipse_caja/examen_intento3/examen.json",
+    "nivel_4_3d/elipse_caja/examen_intento4/apuesta_claude.json",
+    "nivel_4_3d/elipse_caja/examen_intento4/clave.json",
+    "nivel_4_3d/elipse_caja/examen_intento4/examen.json",
+    "nivel_4_3d/elipse_caja/juez_cpu.json",
+    "nivel_4_3d/elipse_caja/juez_cpu_grabar.json",
+    "nivel_4_3d/elipse_caja/juez_cpu_intento2_grabar.json",
+    "nivel_4_3d/elipse_caja/juez_cpu_intento2_sin_grabar.json",
+    "nivel_4_3d/elipse_caja/juez_cpu_intento3.json",
+    "nivel_4_3d/elipse_caja/juez_cpu_intento4.json",
+    "nivel_4_3d/elipse_caja/juez_cpu_sin_repetidos.json",
+    "nivel_4_3d/elipse_caja/medir_repasos.json",
+    "nivel_4_3d/elipse_caja/medir_tableta.json",
+    "nivel_4_3d/hoja_figuras_3d.json",
+    "nivel_4_3d/pelota/examen/apuesta_claude.json",
+    "nivel_4_3d/pelota/examen/clave.json",
+    "nivel_4_3d/pelota/examen/examen.json",
+    "nivel_4_3d/pelota/examen_intento2/apuesta_codex.json",
+    "nivel_4_3d/pelota/examen_intento2/clave.json",
+    "nivel_4_3d/pelota/examen_intento2/comparacion_visual/apuesta_codex.json",
+    "nivel_4_3d/pelota/examen_intento2/comparacion_visual/clave.json",
+    "nivel_4_3d/pelota/examen_intento2/desarrollo.json",
+    "nivel_4_3d/pelota/examen_intento2/diagnostico.json",
+    "nivel_4_3d/pelota/examen_intento2/examen.json",
+    "nivel_4_3d/pelota/examen_intento2/gif.json",
+    "nivel_4_3d/pelota/examen_intento2/juez_cpu_arcos.json",
+    "nivel_4_3d/pelota/examen_intento2/juez_por_linea.json",
+    "nivel_4_3d/pelota/examen_intento2/uso_de_la_red.json",
+    "nivel_4_3d/pelota/examen_intento2/verificacion.json",
+    "nivel_4_3d/pelota/examen_intento3/medicion.json",
+    "nivel_4_3d/pelota/examen_intento3/medicion_eliptica.json",
+    "nivel_4_3d/pelota/examen_intento3/muestras.json",
+    "nivel_4_3d/pelota/examen_intento3/muestras_elipticas.json",
+    "nivel_4_3d/pelota/gif.json",
+    "nivel_4_3d/pelota/juez_cpu_pelota.json",
+    "nivel_4_3d/pelota/proporcion.json",
+    "nivel_4_3d/prueba_puntos_de_fuga.json",
+    "nivel_4_3d/solidos/apuesta_codex.json",
+    "nivel_4_3d/solidos/clave.json",
+    "nivel_4_3d/solidos/desarrollo.json",
+    "nivel_4_3d/solidos/examen.json",
+    "nivel_4_3d/solidos/giros.json",
+    "nivel_4_3d/solidos/juez_cpu.json",
+    "nivel_4_3d/solidos/verificacion.json"
+  ],
+  "interpretacion": "Coincidencia numérica a cuatro decimales en archivos 3D; no mide la cercanía visual a otros ángulos.",
+  "vistas": {
+    "casita": [
+      {
+        "fila": "arriba",
+        "sector": 1,
+        "vuelta": 9.6548,
+        "altura": 41.3213
+      },
+      {
+        "fila": "arriba",
+        "sector": 2,
+        "vuelta": 70.6219,
+        "altura": 30.7765
+      },
+      {
+        "fila": "arriba",
+        "sector": 3,
+        "vuelta": 120.2988,
+        "altura": 32.0714
+      },
+      {
+        "fila": "arriba",
+        "sector": 4,
+        "vuelta": 153.4006,
+        "altura": 36.3455
+      },
+      {
+        "fila": "arriba",
+        "sector": 5,
+        "vuelta": 217.856,
+        "altura": 42.9932
+      },
+      {
+        "fila": "arriba",
+        "sector": 6,
+        "vuelta": 245.7337,
+        "altura": 41.3288
+      },
+      {
+        "fila": "arriba",
+        "sector": 7,
+        "vuelta": 293.7511,
+        "altura": 44.1093
+      },
+      {
+        "fila": "arriba",
+        "sector": 8,
+        "vuelta": 324.4965,
+        "altura": 40.5185
+      },
+      {
+        "fila": "ojos",
+        "sector": 1,
+        "vuelta": 36.8845,
+        "altura": -3.4968
+      },
+      {
+        "fila": "ojos",
+        "sector": 2,
+        "vuelta": 71.6877,
+        "altura": -1.3428
+      },
+      {
+        "fila": "ojos",
+        "sector": 3,
+        "vuelta": 99.4304,
+        "altura": 3.941
+      },
+      {
+        "fila": "ojos",
+        "sector": 4,
+        "vuelta": 161.0221,
+        "altura": 2.1669
+      },
+      {
+        "fila": "ojos",
+        "sector": 5,
+        "vuelta": 210.2756,
+        "altura": -2.5162
+      },
+      {
+        "fila": "ojos",
+        "sector": 6,
+        "vuelta": 255.5224,
+        "altura": 0.0846
+      },
+      {
+        "fila": "ojos",
+        "sector": 7,
+        "vuelta": 305.3432,
+        "altura": 3.6288
+      },
+      {
+        "fila": "ojos",
+        "sector": 8,
+        "vuelta": 342.3088,
+        "altura": -0.4887
+      },
+      {
+        "fila": "abajo",
+        "sector": 1,
+        "vuelta": 32.9849,
+        "altura": -22.3002
+      },
+      {
+        "fila": "abajo",
+        "sector": 2,
+        "vuelta": 74.7706,
+        "altura": -36.1085
+      },
+      {
+        "fila": "abajo",
+        "sector": 3,
+        "vuelta": 108.0627,
+        "altura": -34.1766
+      },
+      {
+        "fila": "abajo",
+        "sector": 4,
+        "vuelta": 153.4068,
+        "altura": -33.4104
+      },
+      {
+        "fila": "abajo",
+        "sector": 5,
+        "vuelta": 214.376,
+        "altura": -37.8193
+      },
+      {
+        "fila": "abajo",
+        "sector": 6,
+        "vuelta": 246.7478,
+        "altura": -35.8024
+      },
+      {
+        "fila": "abajo",
+        "sector": 7,
+        "vuelta": 292.7444,
+        "altura": -25.4227
+      },
+      {
+        "fila": "abajo",
+        "sector": 8,
+        "vuelta": 338.616,
+        "altura": -29.2148
+      }
+    ],
+    "torre": [
+      {
+        "fila": "arriba",
+        "sector": 1,
+        "vuelta": 22.6404,
+        "altura": 30.3281
+      },
+      {
+        "fila": "arriba",
+        "sector": 2,
+        "vuelta": 71.5832,
+        "altura": 33.5186
+      },
+      {
+        "fila": "arriba",
+        "sector": 3,
+        "vuelta": 114.6601,
+        "altura": 37.8803
+      },
+      {
+        "fila": "arriba",
+        "sector": 4,
+        "vuelta": 141.4009,
+        "altura": 35.2441
+      },
+      {
+        "fila": "arriba",
+        "sector": 5,
+        "vuelta": 218.6902,
+        "altura": 35.1756
+      },
+      {
+        "fila": "arriba",
+        "sector": 6,
+        "vuelta": 238.5333,
+        "altura": 35.4813
+      },
+      {
+        "fila": "arriba",
+        "sector": 7,
+        "vuelta": 306.9547,
+        "altura": 46.5311
+      },
+      {
+        "fila": "arriba",
+        "sector": 8,
+        "vuelta": 353.4259,
+        "altura": 41.9541
+      },
+      {
+        "fila": "ojos",
+        "sector": 1,
+        "vuelta": 26.7268,
+        "altura": -2.2977
+      },
+      {
+        "fila": "ojos",
+        "sector": 2,
+        "vuelta": 57.4155,
+        "altura": -2.4995
+      },
+      {
+        "fila": "ojos",
+        "sector": 3,
+        "vuelta": 120.4552,
+        "altura": 2.947
+      },
+      {
+        "fila": "ojos",
+        "sector": 4,
+        "vuelta": 146.5774,
+        "altura": -3.7291
+      },
+      {
+        "fila": "ojos",
+        "sector": 5,
+        "vuelta": 187.9915,
+        "altura": 0.154
+      },
+      {
+        "fila": "ojos",
+        "sector": 6,
+        "vuelta": 254.41,
+        "altura": 3.7839
+      },
+      {
+        "fila": "ojos",
+        "sector": 7,
+        "vuelta": 304.3613,
+        "altura": 0.4261
+      },
+      {
+        "fila": "ojos",
+        "sector": 8,
+        "vuelta": 338.7352,
+        "altura": 3.5386
+      },
+      {
+        "fila": "abajo",
+        "sector": 1,
+        "vuelta": 32.7807,
+        "altura": -33.0926
+      },
+      {
+        "fila": "abajo",
+        "sector": 2,
+        "vuelta": 61.0274,
+        "altura": -29.9344
+      },
+      {
+        "fila": "abajo",
+        "sector": 3,
+        "vuelta": 100.5394,
+        "altura": -37.2154
+      },
+      {
+        "fila": "abajo",
+        "sector": 4,
+        "vuelta": 152.2381,
+        "altura": -26.1791
+      },
+      {
+        "fila": "abajo",
+        "sector": 5,
+        "vuelta": 216.4596,
+        "altura": -35.3435
+      },
+      {
+        "fila": "abajo",
+        "sector": 6,
+        "vuelta": 236.6687,
+        "altura": -37.2615
+      },
+      {
+        "fila": "abajo",
+        "sector": 7,
+        "vuelta": 307.3556,
+        "altura": -24.6551
+      },
+      {
+        "fila": "abajo",
+        "sector": 8,
+        "vuelta": 328.6096,
+        "altura": -29.4229
+      }
+    ]
+  }
+}

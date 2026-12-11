@@ -1,0 +1,952 @@
+{
+  "plano": {
+    "unidad": "mm",
+    "proposito": "Establecer la cocina y leer dos servicios sobre la mesa",
+    "eje_de_composicion": "Borde largo de la mesa. La cámara se queda del lado delantero de la mesa.",
+    "cuadro": [
+      1920,
+      1080
+    ],
+    "campo_horizontal_grados": 55,
+    "ojo_inicio": [
+      3480,
+      2030,
+      -3810
+    ],
+    "ojo_fin": [
+      3030,
+      1970,
+      -3990
+    ],
+    "mira": [
+      -120,
+      780,
+      125
+    ],
+    "dibujos_por_segundo": 12,
+    "cuadros_por_segundo": 24,
+    "dibujos": 32,
+    "semilla": 3750,
+    "pared_z": 1460,
+    "piso": {
+      "x": [
+        -5000,
+        5000
+      ],
+      "z": [
+        -4500,
+        1460
+      ],
+      "y": 0
+    },
+    "cubierta_y": 910,
+    "mueble_xz": [
+      -835,
+      1080
+    ],
+    "estufa_xz": [
+      325,
+      1060
+    ],
+    "refrigerador_xz": [
+      1200,
+      1060
+    ],
+    "ficus_xz": [
+      -2360,
+      780
+    ],
+    "mesa_xz": [
+      5,
+      -470
+    ],
+    "sillas": [
+      {
+        "xz": [
+          -928,
+          -600
+        ],
+        "giro": -83
+      },
+      {
+        "xz": [
+          977,
+          -385
+        ],
+        "giro": 71
+      }
+    ],
+    "servicios": [
+      {
+        "plato": [
+          -315,
+          -465
+        ],
+        "taza": [
+          -130,
+          -266
+        ],
+        "giro_taza": 24,
+        "cuchara": [
+          -138,
+          -548
+        ],
+        "tenedor": [
+          -491,
+          -548
+        ]
+      },
+      {
+        "plato": [
+          315,
+          -468
+        ],
+        "taza": [
+          530,
+          -755
+        ],
+        "giro_taza": -40,
+        "cuchara": [
+          134,
+          -390
+        ],
+        "tenedor": [
+          515,
+          -380
+        ]
+      }
+    ]
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "64",
+    "pares_identicos": 32,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "contactos": {
+    "criterio_mm": 0.01,
+    "contactos": {
+      "mueble": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 77.5,
+        "puntos_de_apoyo": 4
+      },
+      "fregadero": {
+        "receptor": "encimera",
+        "error_mm": 0.0,
+        "margen_borde_mm": 45.59999999999991,
+        "puntos_de_apoyo": 48
+      },
+      "estufa": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 46.5,
+        "puntos_de_apoyo": 4
+      },
+      "refrigerador": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 33.287500000000136,
+        "puntos_de_apoyo": 16
+      },
+      "ficus": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 597.9200000000001,
+        "puntos_de_apoyo": 720
+      },
+      "mesa": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 1602.5,
+        "puntos_de_apoyo": 16
+      },
+      "silla_1": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 1840.0254443154254,
+        "puntos_de_apoyo": 16
+      },
+      "silla_2": {
+        "receptor": "piso",
+        "error_mm": 0.0,
+        "margen_borde_mm": 1588.3165615808723,
+        "puntos_de_apoyo": 16
+      },
+      "plato_1": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 240.99999999999994,
+        "puntos_de_apoyo": 80
+      },
+      "taza_1": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 141.0102802507333,
+        "puntos_de_apoyo": 97
+      },
+      "cuchara_1": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 354.0,
+        "puntos_de_apoyo": 1
+      },
+      "tenedor_1": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 122.0,
+        "puntos_de_apoyo": 120
+      },
+      "plato_2": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 250.99999999999994,
+        "puntos_de_apoyo": 80
+      },
+      "taza_2": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 40.0118986460044,
+        "puntos_de_apoyo": 97
+      },
+      "cuchara_2": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 352.0,
+        "puntos_de_apoyo": 1
+      },
+      "tenedor_2": {
+        "receptor": "mesa",
+        "error_mm": 0.0,
+        "margen_borde_mm": 108.0,
+        "puntos_de_apoyo": 120
+      }
+    },
+    "holguras_mm": {
+      "mueble/pared": 55.0,
+      "tarja/hueco": 1.9999999999999147,
+      "tarja/cuerpo_del_mueble": 38.97500000000002,
+      "estufa/pared": 46.5,
+      "refrigerador/pared": 33.287500000000136,
+      "ficus/pared": 386.11734918782827,
+      "mesa/pared": 1555.0,
+      "silla_1/pared": 1829.01947962537,
+      "silla_2/pared": 1586.2109905495695,
+      "mueble/estufa": 79.00000000000003,
+      "mueble/refrigerador": 957.175,
+      "mueble/ficus": 555.3801130911131,
+      "mueble/mesa": 833.5,
+      "mueble/silla_1": 1107.51947962537,
+      "mueble/silla_2": 1175.8807594614593,
+      "mueble/plato_1": 1068.5,
+      "mueble/taza_1": 944.5205605014665,
+      "mueble/cuchara_1": 1191.5,
+      "mueble/tenedor_1": 1191.5,
+      "mueble/plato_2": 1116.8425359019955,
+      "mueble/taza_2": 1560.8428949571612,
+      "mueble/cuchara_2": 1062.8387695224521,
+      "mueble/tenedor_2": 1205.5377430839733,
+      "fregadero/estufa": 461.5,
+      "fregadero/refrigerador": 1339.675,
+      "fregadero/ficus": 937.8801130911133,
+      "fregadero/mesa": 895.6,
+      "fregadero/silla_1": 1169.61947962537,
+      "fregadero/silla_2": 1499.9486108154956,
+      "fregadero/plato_1": 1132.6131775676988,
+      "fregadero/taza_1": 1058.562549108687,
+      "fregadero/cuchara_1": 1303.8539833892444,
+      "fregadero/tenedor_1": 1253.6726885435448,
+      "fregadero/plato_2": 1330.9978249418741,
+      "fregadero/taza_2": 1798.6247222566508,
+      "fregadero/cuchara_2": 1264.0686729762747,
+      "fregadero/tenedor_2": 1489.264116938295,
+      "estufa/refrigerador": 116.17500000000007,
+      "estufa/ficus": 2034.3801130911133,
+      "estufa/mesa": 778.0,
+      "estufa/silla_1": 1204.8769255040472,
+      "estufa/silla_2": 809.2109905495695,
+      "estufa/plato_1": 1020.5611201687041,
+      "estufa/taza_1": 889.0205605014665,
+      "estufa/cuchara_1": 1137.6365852063655,
+      "estufa/tenedor_1": 1211.8498256797334,
+      "estufa/plato_2": 1016.0,
+      "estufa/taza_2": 1379.0699380867036,
+      "estufa/cuchara_2": 978.0,
+      "estufa/tenedor_2": 968.0,
+      "refrigerador/ficus": 2912.5551130911135,
+      "refrigerador/mesa": 711.7233930968196,
+      "refrigerador/silla_1": 1751.582679831695,
+      "refrigerador/silla_2": 716.4984905495695,
+      "refrigerador/plato_1": 1360.618908174236,
+      "refrigerador/taza_1": 1182.929482116416,
+      "refrigerador/cuchara_1": 1403.744452627062,
+      "refrigerador/tenedor_1": 1667.004450588315,
+      "refrigerador/plato_2": 995.4767894236661,
+      "refrigerador/taza_2": 1305.5462380403944,
+      "refrigerador/cuchara_2": 1108.537973314965,
+      "refrigerador/tenedor_2": 923.399771648905,
+      "ficus/mesa": 1604.1154661556996,
+      "ficus/silla_1": 1294.4710252589623,
+      "ficus/silla_2": 2833.185810946179,
+      "ficus/plato_1": 1859.735503444448,
+      "ficus/taza_1": 2043.8677122048964,
+      "ficus/cuchara_1": 2174.5524999291692,
+      "ficus/tenedor_1": 1874.8470062688664,
+      "ficus/plato_2": 2434.6789175912086,
+      "ficus/taza_2": 2854.8573268052796,
+      "ficus/cuchara_2": 2358.504280468085,
+      "ficus/tenedor_2": 2722.382904855492,
+      "mesa/silla_1": 23.352892306534045,
+      "mesa/silla_2": 31.85033933257546,
+      "silla_1/silla_2": 1305.2032316391096,
+      "silla_1/plato_1": 193.352892306534,
+      "silla_1/taza_1": 455.41182765181674,
+      "silla_1/cuchara_1": 484.35289230653405,
+      "silla_1/tenedor_1": 139.35289230653405,
+      "silla_1/plato_2": 823.352892306534,
+      "silla_1/taza_2": 1123.3647909525384,
+      "silla_1/cuchara_2": 756.352892306534,
+      "silla_1/tenedor_2": 1145.3528923065342,
+      "silla_2/plato_1": 841.8503393325755,
+      "silla_2/taza_1": 714.4413837356517,
+      "silla_2/cuchara_1": 778.8503393325755,
+      "silla_2/tenedor_1": 1139.8503393325755,
+      "silla_2/plato_2": 211.8503393325754,
+      "silla_2/taza_2": 68.47159067661653,
+      "silla_2/cuchara_2": 506.85033933257546,
+      "silla_2/tenedor_2": 133.85033933257546,
+      "plato_1/taza_1": 4.020560501466548,
+      "plato_1/cuchara_1": 20.99999999999997,
+      "plato_1/tenedor_1": 27.999999999999943,
+      "plato_1/plato_2": 359.99999999999994,
+      "plato_1/taza_2": 666.9671201478277,
+      "plato_1/cuchara_2": 293.0,
+      "plato_1/tenedor_2": 682.0,
+      "taza_1/cuchara_1": 127.02056050146655,
+      "taza_1/tenedor_1": 314.7857462809993,
+      "taza_1/plato_2": 232.69697506901224,
+      "taza_1/taza_2": 648.5621574604725,
+      "taza_1/cuchara_2": 165.59104440307624,
+      "taza_1/tenedor_2": 554.5910444030762,
+      "cuchara_1/tenedor_1": 319.0,
+      "cuchara_1/plato_2": 297.0,
+      "cuchara_1/taza_2": 599.3660196019072,
+      "cuchara_1/cuchara_2": 230.00000000000003,
+      "cuchara_1/tenedor_2": 619.0,
+      "tenedor_1/plato_2": 658.0,
+      "tenedor_1/taza_2": 959.48070135665,
+      "tenedor_1/cuchara_2": 591.0,
+      "tenedor_1/tenedor_2": 980.0,
+      "plato_2/taza_2": 97.78919897310163,
+      "plato_2/cuchara_2": 24.999999999999943,
+      "plato_2/tenedor_2": 52.0,
+      "taza_2/cuchara_2": 387.5348410471058,
+      "taza_2/tenedor_2": 221.06993808670347,
+      "cuchara_2/tenedor_2": 347.0
+    },
+    "apoyos_geometria_v2_mm": {
+      "mueble": 0.0,
+      "estufa": 0.0,
+      "refrigerador": 0.0,
+      "ficus": 0.0,
+      "mesa": 0.0,
+      "silla_1": 0.0,
+      "silla_2": 0.0,
+      "plato_1": 0.0,
+      "taza_1": 0.0,
+      "cuchara_1": 0.0,
+      "tenedor_1": 0.0,
+      "plato_2": 0.0,
+      "taza_2": 0.0,
+      "cuchara_2": 0.0,
+      "tenedor_2": 0.0
+    },
+    "holgura_refrigerador_pared_v2_mm": 33.287500000000136,
+    "llave_mm": {
+      "alto": 378.0,
+      "alcance": 234.0,
+      "despeje": 184.0
+    }
+  },
+  "resumen": {
+    "llave_antes": [
+      3.6557565910499403,
+      4.271921513066646
+    ],
+    "llave_despues": [
+      2.381273719306343,
+      2.6032019750219013
+    ]
+  },
+  "cuadros": [
+    {
+      "dibujo": 1,
+      "llave_antes": {
+        "alto_px": 114.30354775051751,
+        "alcance_horizontal_px": 31.266728214443106,
+        "alto_sobre_alcance": 3.6557565910499403,
+        "base_x_px": 839.7174523361776,
+        "base_y_px": 349.0612372729654
+      },
+      "llave_despues": {
+        "alto_px": 100.34715810075852,
+        "alcance_horizontal_px": 42.14011908298778,
+        "alto_sobre_alcance": 2.381273719306343,
+        "base_x_px": 1036.2097714989277,
+        "base_y_px": 419.4403472723018
+      }
+    },
+    {
+      "dibujo": 2,
+      "llave_antes": {
+        "alto_px": 114.31995838874468,
+        "alcance_horizontal_px": 31.258162955882995,
+        "alto_sobre_alcance": 3.657283332679949,
+        "base_x_px": 839.5839773836847,
+        "base_y_px": 349.04831004070775
+      },
+      "llave_despues": {
+        "alto_px": 100.35435109312994,
+        "alcance_horizontal_px": 42.132738771676486,
+        "alto_sobre_alcance": 2.3818615646365866,
+        "base_x_px": 1036.1185740105786,
+        "base_y_px": 419.43121860506824
+      }
+    },
+    {
+      "dibujo": 3,
+      "llave_antes": {
+        "alto_px": 114.36775618994898,
+        "alcance_horizontal_px": 31.233176157589583,
+        "alto_sobre_alcance": 3.6617395430069926,
+        "base_x_px": 839.1949534520279,
+        "base_y_px": 349.01079021968474
+      },
+      "llave_despues": {
+        "alto_px": 100.37528181295716,
+        "alcance_horizontal_px": 42.11121114459695,
+        "alto_sobre_alcance": 2.383576227914683,
+        "base_x_px": 1035.8527712148366,
+        "base_y_px": 419.4047211787581
+      }
+    },
+    {
+      "dibujo": 4,
+      "llave_antes": {
+        "alto_px": 114.44480054840562,
+        "alcance_horizontal_px": 31.192776380883288,
+        "alto_sobre_alcance": 3.668952040400736,
+        "base_x_px": 838.5670680591506,
+        "base_y_px": 348.9507277374307
+      },
+      "llave_despues": {
+        "alto_px": 100.40895799183863,
+        "alcance_horizontal_px": 42.076411986286416,
+        "alto_sobre_alcance": 2.3863479144696087,
+        "base_x_px": 1035.4237651901608,
+        "base_y_px": 419.3622954832475
+      }
+    },
+    {
+      "dibujo": 5,
+      "llave_antes": {
+        "alto_px": 114.54896181924073,
+        "alcance_horizontal_px": 31.1379134664885,
+        "alto_sobre_alcance": 3.6787616467147535,
+        "base_x_px": 837.7165702607786,
+        "base_y_px": 348.87034215275844
+      },
+      "llave_despues": {
+        "alto_px": 100.45436600118728,
+        "alcance_horizontal_px": 42.029170138511404,
+        "alto_sobre_alcance": 2.390110622458871,
+        "base_x_px": 1034.8426598955286,
+        "base_y_px": 419.305497776429
+      }
+    },
+    {
+      "dibujo": 6,
+      "llave_antes": {
+        "alto_px": 114.6781175785759,
+        "alcance_horizontal_px": 31.06949544388499,
+        "alto_sobre_alcance": 3.691019630032213,
+        "base_x_px": 836.6594041463237,
+        "base_y_px": 348.7719765508813
+      },
+      "llave_despues": {
+        "alto_px": 100.51047683865966,
+        "alcance_horizontal_px": 41.970281542029284,
+        "alto_sobre_alcance": 2.394801110352521,
+        "base_x_px": 1034.1203538164227,
+        "base_y_px": 419.2359678735003
+      }
+    },
+    {
+      "dibujo": 7,
+      "llave_antes": {
+        "alto_px": 114.83014914000285,
+        "alcance_horizontal_px": 30.988404105776,
+        "alto_sobre_alcance": 3.70558447437438,
+        "base_x_px": 835.4113323338975,
+        "base_y_px": 348.65805522681217
+      },
+      "llave_despues": {
+        "alto_px": 100.57625163315493,
+        "alcance_horizontal_px": 41.90052220548171,
+        "alto_sobre_alcance": 2.4003579511473694,
+        "base_x_px": 1033.2676257559872,
+        "base_y_px": 419.1553995234051
+      }
+    },
+    {
+      "dibujo": 8,
+      "llave_antes": {
+        "alto_px": 115.00293838071957,
+        "alcance_horizontal_px": 30.895509342744162,
+        "alto_sobre_alcance": 3.722318900941768,
+        "base_x_px": 833.9880493099118,
+        "base_y_px": 348.53104453624724
+      },
+      "llave_despues": {
+        "alto_px": 100.65064672364952,
+        "alcance_horizontal_px": 41.82066011364839,
+        "alto_sobre_alcance": 2.4067206603178812,
+        "base_x_px": 1032.2952134259713,
+        "base_y_px": 419.06551303775893
+      }
+    },
+    {
+      "dibujo": 9,
+      "llave_antes": {
+        "alto_px": 115.19436491808597,
+        "alcance_horizontal_px": 30.791682306959046,
+        "alto_sobre_alcance": 3.741087082210236,
+        "base_x_px": 832.4052844631738,
+        "base_y_px": 348.3934164598081
+      },
+      "llave_despues": {
+        "alto_px": 100.73261835203903,
+        "alcance_horizontal_px": 41.73146608170805,
+        "alto_sobre_alcance": 2.4138288876506224,
+        "base_x_px": 1031.2138845595216,
+        "base_y_px": 418.9680299315088
+      }
+    },
+    {
+      "dibujo": 10,
+      "llave_antes": {
+        "alto_px": 115.40230366627986,
+        "alcance_horizontal_px": 30.677807449708553,
+        "alto_sobre_alcance": 3.761752004456766,
+        "base_x_px": 830.6788946595459,
+        "base_y_px": 348.2476145793695
+      },
+      "llave_despues": {
+        "alto_px": 100.82112699635604,
+        "alcance_horizontal_px": 41.63372355662614,
+        "alto_sobre_alcance": 2.4216216658889267,
+        "base_x_px": 1030.034500324826,
+        "base_y_px": 418.86464942140367
+      }
+    },
+    {
+      "dibujo": 11,
+      "llave_antes": {
+        "alto_px": 115.62462279269835,
+        "alcance_horizontal_px": 30.554793455647314,
+        "alto_sobre_alcance": 3.7841729468908563,
+        "base_x_px": 828.8249461997191,
+        "base_y_px": 348.09602230473627
+      },
+      "llave_despues": {
+        "alto_px": 100.91514135820694,
+        "alcance_horizontal_px": 41.52823736182984,
+        "alto_sobre_alcance": 2.4300367116221944,
+        "base_x_px": 1028.7680708710159,
+        "base_y_px": 418.75702670743624
+      }
+    },
+    {
+      "dibujo": 12,
+      "llave_antes": {
+        "alto_px": 115.85918208443059,
+        "alcance_horizontal_px": 30.42358307704933,
+        "alto_sobre_alcance": 3.808203057181368,
+        "base_x_px": 826.8597860057665,
+        "base_y_px": 347.9409333153018
+      },
+      "llave_despues": {
+        "alto_px": 101.01364200704938,
+        "alcance_horizontal_px": 41.415841377332185,
+        "alto_sobre_alcance": 2.4390097761562415,
+        "base_x_px": 1027.4258028899715,
+        "base_y_px": 418.6467530331703
+      }
+    },
+    {
+      "dibujo": 13,
+      "llave_antes": {
+        "alto_px": 116.10383172630247,
+        "alcance_horizontal_px": 30.28516185409353,
+        "alto_sobre_alcance": 3.8336870143095885,
+        "base_x_px": 824.8001018964403,
+        "base_y_px": 347.78452429438187
+      },
+      "llave_despues": {
+        "alto_px": 101.11562467403007,
+        "alcance_horizontal_px": 41.297405144663685,
+        "alto_sobre_alcance": 2.4484740462463632,
+        "base_x_px": 1026.019139132536,
+        "base_y_px": 418.53533758276876
+      }
+    },
+    {
+      "dibujo": 14,
+      "llave_antes": {
+        "alto_px": 116.35641148353545,
+        "alcance_horizontal_px": 30.140565692376867,
+        "alto_sobre_alcance": 3.860458780737624,
+        "base_x_px": 822.6629718393942,
+        "base_y_px": 347.6288301331755
+      },
+      "llave_despues": {
+        "alto_px": 101.2201031795372,
+        "alcance_horizontal_px": 41.17383938449757,
+        "alto_sobre_alcance": 2.4583595965949137,
+        "base_x_px": 1024.5597898766234,
+        "base_y_px": 418.4241913250788
+      }
+    },
+    {
+      "dibujo": 15,
+      "llave_antes": {
+        "alto_px": 116.6147502739118,
+        "alcance_horizontal_px": 29.99088725649301,
+        "alto_sobre_alcance": 3.8883394571350927,
+        "base_x_px": 820.4659021118348,
+        "base_y_px": 347.47572186609455
+      },
+      "llave_despues": {
+        "alto_px": 101.32611197140568,
+        "alcance_horizontal_px": 41.0461004147827,
+        "alto_sobre_alcance": 2.4685928979239455,
+        "base_x_px": 1023.0597564079991,
+        "base_y_px": 418.3146129579252
+      }
+    },
+    {
+      "dibujo": 16,
+      "llave_antes": {
+        "alto_px": 116.87666610652741,
+        "alcance_horizontal_px": 29.837281128706877,
+        "alto_sobre_alcance": 3.91713526451573,
+        "base_x_px": 818.2268543591033,
+        "base_y_px": 347.32688766868023
+      },
+      "llave_despues": {
+        "alto_px": 101.43270824488161,
+        "alcance_horizontal_px": 40.9151934584022,
+        "alto_sobre_alcance": 2.479096386236242,
+        "base_x_px": 1021.5313466412442,
+        "base_y_px": 418.20777713850816
+      }
+    },
+    {
+      "dibujo": 17,
+      "llave_antes": {
+        "alto_px": 117.13996635684703,
+        "alcance_horizontal_px": 29.68096767450197,
+        "alto_sobre_alcance": 3.9466356906374873,
+        "base_x_px": 815.9642616115017,
+        "base_y_px": 347.1838173026904
+      },
+      "llave_despues": {
+        "alto_px": 101.5389736109837,
+        "alcance_horizontal_px": 40.78217483179844,
+        "alto_sobre_alcance": 2.4897881005554496,
+        "base_x_px": 1019.987183076693,
+        "base_y_px": 418.10472520836834
+      }
+    },
+    {
+      "dibujo": 18,
+      "llave_antes": {
+        "alto_px": 117.40244834101429,
+        "alcance_horizontal_px": 29.523235552120582,
+        "alto_sobre_alcance": 3.976611849800506,
+        "base_x_px": 813.697033399985,
+        "base_y_px": 347.0477904294661
+      },
+      "llave_despues": {
+        "alto_px": 101.64401527683526,
+        "alcance_horizontal_px": 40.64815300934879,
+        "alto_sobre_alcance": 2.500581397965557,
+        "base_x_px": 1018.44020335626,
+        "base_y_px": 418.00635863384275
+      }
+    },
+    {
+      "dibujo": 19,
+      "llave_antes": {
+        "alto_px": 117.66190014645099,
+        "alcance_horizontal_px": 29.36544280110479,
+        "alto_sobre_alcance": 4.006815117462636,
+        "base_x_px": 811.4445501965653,
+        "base_y_px": 346.91986923191484
+      },
+      "llave_despues": {
+        "alto_px": 101.74696669984428,
+        "alcance_horizontal_px": 40.5142885623045,
+        "alto_sobre_alcance": 2.5113847561058296,
+        "base_x_px": 1016.903653743658,
+        "base_y_px": 417.9134353855967
+      }
+    },
+    {
+      "dibujo": 20,
+      "llave_antes": {
+        "alto_px": 117.91610167098497,
+        "alcance_horizontal_px": 29.209016445219163,
+        "alto_sobre_alcance": 4.036976112911364,
+        "base_x_px": 809.2266474896911,
+        "base_y_px": 346.80089578722004
+      },
+      "llave_despues": {
+        "alto_px": 101.84698767728605,
+        "alcance_horizontal_px": 40.38179297547617,
+        "alto_sobre_alcance": 2.5221016743644253,
+        "base_x_px": 1015.3910759087034,
+        "base_y_px": 417.82656947422527
+      }
+    },
+    {
+      "dibujo": 21,
+      "llave_antes": {
+        "alto_px": 118.16282581938833,
+        "alcance_horizontal_px": 29.055450547912073,
+        "alto_sobre_alcance": 4.066804113897298,
+        "base_x_px": 807.0635898819049,
+        "base_y_px": 346.6914946169735
+      },
+      "llave_despues": {
+        "alto_px": 101.94326383385635,
+        "alcance_horizontal_px": 40.2519263491846,
+        "alto_sobre_alcance": 2.5326306857838485,
+        "base_x_px": 1013.9162874370776,
+        "base_y_px": 417.74623384388065
+      }
+    },
+    {
+      "dibujo": 22,
+      "llave_antes": {
+        "alto_px": 118.399839804674,
+        "alcance_horizontal_px": 28.90630266346966,
+        "alto_sobre_alcance": 4.095986995746149,
+        "base_x_px": 804.9760356595446,
+        "base_y_px": 346.59208080952305
+      },
+      "llave_despues": {
+        "alto_px": 102.0350054720891,
+        "alcance_horizontal_px": 40.125993997932596,
+        "alto_sobre_alcance": 2.5428654920634797,
+        "base_x_px": 1012.4933565118907,
+        "base_y_px": 417.67276680340694
+      }
+    },
+    {
+      "dibujo": 23,
+      "llave_antes": {
+        "alto_px": 118.62490650211453,
+        "alcance_horizontal_px": 28.76318863409699,
+        "alto_sobre_alcance": 4.124191792890862,
+        "base_x_px": 802.9849923248123,
+        "base_y_px": 346.50287406202347
+      },
+      "llave_despues": {
+        "alto_px": 102.12144575412333,
+        "alcance_horizontal_px": 40.00534196040314,
+        "alto_sobre_alcance": 2.5526952339315594,
+        "base_x_px": 1011.1365712176827,
+        "base_y_px": 417.6063821457366
+      }
+    },
+    {
+      "dibujo": 24,
+      "llave_antes": {
+        "alto_px": 118.83578580711992,
+        "alcance_horizontal_px": 28.627775692098453,
+        "alto_sobre_alcance": 4.151065981696921,
+        "base_x_px": 801.1117635920267,
+        "base_y_px": 346.4239189284399
+      },
+      "llave_despues": {
+        "alto_px": 102.20183818811142,
+        "alcance_horizontal_px": 39.89135143740589,
+        "alto_sobre_alcance": 2.562004908469392,
+        "base_x_px": 1009.8604038974852,
+        "base_y_px": 417.54718307256894
+      }
+    },
+    {
+      "dibujo": 25,
+      "llave_antes": {
+        "alto_px": 119.03023595411321,
+        "alcance_horizontal_px": 28.501773836921757,
+        "alto_sobre_alcance": 4.176239578461573,
+        "base_x_px": 799.3778883259173,
+        "base_y_px": 346.355111486213
+      },
+      "llave_despues": {
+        "alto_px": 102.27545339855897,
+        "alcance_horizontal_px": 39.78543217497963,
+        "alto_sobre_alcance": 2.570675943615317,
+        "base_x_px": 1008.679470946325,
+        "base_y_px": 417.49518000389196
+      }
+    },
+    {
+      "dibujo": 26,
+      "llave_antes": {
+        "alto_px": 119.20601476271247,
+        "alcance_horizontal_px": 28.38692546889115,
+        "alto_sobre_alcance": 4.1993281341210675,
+        "base_x_px": 797.8050718352471,
+        "base_y_px": 346.29623255017
+      },
+      "llave_despues": {
+        "alto_px": 102.34157516699395,
+        "alcance_horizontal_px": 39.68901480877639,
+        "alto_sobre_alcance": 2.5785869379746673,
+        "base_x_px": 1007.6084883478931,
+        "base_y_px": 417.4503123117855
+      }
+    },
+    {
+      "dibujo": 27,
+      "llave_antes": {
+        "alto_px": 119.36088078998887,
+        "alcance_horizontal_px": 28.284993274790054,
+        "alto_sobre_alcance": 4.219936686227649,
+        "base_x_px": 796.4151098264622,
+        "base_y_px": 346.2469874690363
+      },
+      "llave_despues": {
+        "alto_px": 102.39949573760623,
+        "alcance_horizontal_px": 39.603542182970386,
+        "alto_sobre_alcance": 2.585614571154149,
+        "base_x_px": 1006.6622231539583,
+        "base_y_px": 417.41247397607174
+      }
+    },
+    {
+      "dibujo": 28,
+      "llave_antes": {
+        "alto_px": 119.49259438342733,
+        "alcance_horizontal_px": 28.197746375012457,
+        "alto_sobre_alcance": 4.237664698243976,
+        "base_x_px": 795.2298051684195,
+        "base_y_px": 346.20705243866064
+      },
+      "llave_despues": {
+        "alto_px": 102.44851039178559,
+        "alcance_horizontal_px": 39.530459652221,
+        "alto_sobre_alcance": 2.5916346860902126,
+        "base_x_px": 1005.8554409684976,
+        "base_y_px": 417.3815431161446
+      }
+    },
+    {
+      "dibujo": 29,
+      "llave_antes": {
+        "alto_px": 119.5989186483888,
+        "alcance_horizontal_px": 28.126944757699675,
+        "alto_sobre_alcance": 4.252111975853649,
+        "base_x_px": 794.2708774221999,
+        "base_y_px": 346.1761271571969
+      },
+      "llave_despues": {
+        "alto_px": 102.48791130589495,
+        "alcance_horizontal_px": 39.471204368792996,
+        "alto_sobre_alcance": 2.5965235402577345,
+        "base_x_px": 1005.2028493318818,
+        "base_y_px": 417.35741530869905
+      }
+    },
+    {
+      "dibujo": 30,
+      "llave_antes": {
+        "alto_px": 119.67762036610759,
+        "alcance_horizontal_px": 28.074322042292465,
+        "alto_sobre_alcance": 4.262885500345107,
+        "base_x_px": 793.5598648546592,
+        "base_y_px": 346.15399353048326
+      },
+      "llave_despues": {
+        "alto_px": 102.51698071809358,
+        "alcance_horizontal_px": 39.427193549053754,
+        "alto_sobre_alcance": 2.6001592172809866,
+        "base_x_px": 1004.7190367076603,
+        "base_y_px": 417.3400405543233
+      }
+    },
+    {
+      "dibujo": 31,
+      "llave_antes": {
+        "alto_px": 119.72647092311354,
+        "alcance_horizontal_px": 28.0415666334236,
+        "alto_sobre_alcance": 4.269607061839687,
+        "base_x_px": 793.1180183893107,
+        "base_y_px": 346.14058000913656
+      },
+      "llave_despues": {
+        "alto_px": 102.5349834426953,
+        "alcance_horizontal_px": 39.39981170466751,
+        "alto_sobre_alcance": 2.6024231844374133,
+        "base_x_px": 1004.418406560073,
+        "base_y_px": 417.32946370560353
+      }
+    },
+    {
+      "dibujo": 32,
+      "llave_antes": {
+        "alto_px": 119.74324733978335,
+        "alcance_horizontal_px": 28.030301346483384,
+        "alto_sobre_alcance": 4.271921513066646,
+        "base_x_px": 792.9661866661409,
+        "base_y_px": 346.13603099966735
+      },
+      "llave_despues": {
+        "alto_px": 102.54115878442303,
+        "alcance_horizontal_px": 39.39039681450777,
+        "alto_sobre_alcance": 2.6032019750219013,
+        "base_x_px": 1004.3151057806747,
+        "base_y_px": 417.32586811322153
+      }
+    }
+  ],
+  "controles_de_visibilidad": [
+    {
+      "comparaciones": 513362,
+      "desacuerdos": 0,
+      "guias_llave_cuello": 4,
+      "dibujo": 1
+    },
+    {
+      "comparaciones": 530930,
+      "desacuerdos": 0,
+      "guias_llave_cuello": 4,
+      "dibujo": 17,
+      "png_identico": true
+    },
+    {
+      "comparaciones": 527095,
+      "desacuerdos": 0,
+      "guias_llave_cuello": 6,
+      "dibujo": 32
+    }
+  ]
+}

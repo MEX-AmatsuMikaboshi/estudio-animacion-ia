@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "botella",
+  "nombre": "Botella con tapa y etiqueta",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "mm_por_unidad": 80,
+  "semilla": 2547,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "cuerpo",
+        "figura": "cilindro",
+        "tam": [
+          99.2,
+          141.6
+        ],
+        "en": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "nombre": "hombros",
+        "figura": "cono",
+        "tam": [
+          99.2,
+          36.0
+        ],
+        "sobre": "cuerpo"
+      },
+      {
+        "nombre": "cuello",
+        "figura": "cilindro",
+        "tam": [
+          33.6,
+          17.6
+        ],
+        "sobre": "hombros"
+      },
+      {
+        "nombre": "tapa",
+        "figura": "cilindro",
+        "tam": [
+          43.2,
+          20.8
+        ],
+        "sobre": "cuello"
+      }
+    ],
+    "diametro_superior": {
+      "hombros": 33.6
+    },
+    "aros_omitidos": {
+      "cuerpo": [
+        "superior"
+      ],
+      "hombros": [
+        "superior"
+      ]
+    },
+    "etiqueta": {
+      "pieza": "cuerpo",
+      "giros": [
+        -138,
+        -42
+      ],
+      "alturas": [
+        44.0,
+        95.2
+      ]
+    }
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      -20,
+      0,
+      55
+    ],
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

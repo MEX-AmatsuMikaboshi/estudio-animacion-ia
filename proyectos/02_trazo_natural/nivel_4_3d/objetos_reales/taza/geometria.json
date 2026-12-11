@@ -1,0 +1,37 @@
+{
+  "partes": {
+    "cuerpo": {
+      "vertices": 386,
+      "triangulos": 768,
+      "aristas": 1152,
+      "aristas_sin_par": 0,
+      "aristas_con_sentido_incorrecto": 0,
+      "volumen": 0.2738690633383012
+    },
+    "asa": {
+      "vertices": 1562,
+      "triangulos": 3120,
+      "aristas": 4680,
+      "aristas_sin_par": 0,
+      "aristas_con_sentido_incorrecto": 0,
+      "volumen": 0.010372654928281032
+    }
+  },
+  "volumen_cuerpo_teorico": 0.27406468911753973,
+  "volumen_cuerpo_error_pct": 0.07137941770916736,
+  "radio_tubo_error": 6.938893903907228e-17,
+  "rayos": {
+    "fondo_a_la_altura": 0.8428571428571429,
+    "fondo_desde_arriba": 0.9999999999999998,
+    "asa_por_delante": 0.9999999999999999,
+    "asa_detras_del_cuerpo": 0.6700104727393956
+  },
+  "pruebas": {
+    "mallas_cerradas_y_orientadas": true,
+    "volumen_cuerpo_error_menor_a_0_2_pct": true,
+    "anclajes_en_pared": true,
+    "radio_tubo_constante": true,
+    "fondo_se_esconde_y_reaparece": true,
+    "asa_se_esconde_y_reaparece": true
+  }
+}

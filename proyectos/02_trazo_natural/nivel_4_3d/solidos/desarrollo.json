@@ -1,0 +1,745 @@
+{
+  "_como": "python -I -B ../../nivel_2_figuras/cpu.py correr.py desarrollo",
+  "dibujos": [
+    {
+      "escena": {
+        "tipo": "cilindro",
+        "altura": "arriba",
+        "elevacion": 29.01571248865958,
+        "distancia": 4.656613848821691,
+        "tam": [
+          1.349298615318636,
+          0.9707298183768303,
+          1.349298615318636
+        ],
+        "giro": [
+          24.59714639994815,
+          -0.7915203500143724,
+          -1.7103482186293895
+        ]
+      },
+      "forma": {
+        "media": 0.004014788439611979,
+        "p95": 0.009257761824194317,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 3,
+            "subtipo": "silueta",
+            "grados": 0.14256835716932414
+          },
+          {
+            "linea": 4,
+            "subtipo": "silueta",
+            "grados": 0.6416215624614381
+          },
+          {
+            "linea": 5,
+            "subtipo": "eje",
+            "grados": 0.2763037019456931
+          }
+        ],
+        "fugas": {
+          "vertical": 0.07259609331835831
+        },
+        "elipses": {
+          "base": {
+            "exacta": 35.75704093436989,
+            "dibujada": 36.14288917037639,
+            "diferencia": 0.38584823600650253
+          },
+          "tapa": {
+            "exacta": 25.377226084182887,
+            "dibujada": 25.295501715635485,
+            "diferencia": 0.08172436854740184
+          }
+        }
+      },
+      "visibilidad": {
+        "puntos_rayo": 921,
+        "desacuerdos": 0,
+        "trazos_ocultos": 1,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.5280754555687038
+      },
+      "trazos": 49,
+      "trazos_red": 49
+    },
+    {
+      "escena": {
+        "tipo": "cilindro",
+        "altura": "media",
+        "elevacion": 13.418683473435715,
+        "distancia": 5.39709278519987,
+        "tam": [
+          1.1973730205243374,
+          1.402289402884965,
+          1.1973730205243374
+        ],
+        "giro": [
+          14.29050347533752,
+          -1.4757545172441644,
+          0.6248751273835804
+        ]
+      },
+      "forma": {
+        "media": 0.0036118325673800957,
+        "p95": 0.011002755785319776,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 3,
+            "subtipo": "silueta",
+            "grados": 0.30121621289357586
+          },
+          {
+            "linea": 4,
+            "subtipo": "silueta",
+            "grados": 0.4707164312751137
+          },
+          {
+            "linea": 5,
+            "subtipo": "eje",
+            "grados": 0.035351219768557485
+          }
+        ],
+        "fugas": {
+          "vertical": 0.04597118428836806
+        },
+        "elipses": {
+          "base": {
+            "exacta": 21.92094383037081,
+            "dibujada": 22.359602267284956,
+            "diferencia": 0.43865843691414597
+          },
+          "tapa": {
+            "exacta": 7.396137372587503,
+            "dibujada": 7.78887384173483,
+            "diferencia": 0.3927364691473274
+          }
+        }
+      },
+      "visibilidad": {
+        "puntos_rayo": 919,
+        "desacuerdos": 0,
+        "trazos_ocultos": 1,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.493065710346161
+      },
+      "trazos": 49,
+      "trazos_red": 49
+    },
+    {
+      "escena": {
+        "tipo": "cilindro",
+        "altura": "abajo",
+        "elevacion": -32.03007738695442,
+        "distancia": 4.314398877584314,
+        "tam": [
+          1.3410249809254575,
+          0.8775830182504936,
+          1.3410249809254575
+        ],
+        "giro": [
+          24.78325644982045,
+          0.6560408222706209,
+          -2.9584405229143904
+        ]
+      },
+      "forma": {
+        "media": 0.0033291539211027623,
+        "p95": 0.00906142907014773,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 3,
+            "subtipo": "silueta",
+            "grados": 0.3722687223977573
+          },
+          {
+            "linea": 4,
+            "subtipo": "silueta",
+            "grados": 0.10097121207712689
+          },
+          {
+            "linea": 5,
+            "subtipo": "eje",
+            "grados": 0.06683216836921475
+          }
+        ],
+        "fugas": {
+          "vertical": 0.12177860107465846
+        },
+        "elipses": {
+          "base": {
+            "exacta": 26.49680513541964,
+            "dibujada": 26.414038849966808,
+            "diferencia": 0.0827662854528306
+          },
+          "tapa": {
+            "exacta": 36.5339838577194,
+            "dibujada": 37.077741017500834,
+            "diferencia": 0.5437571597814355
+          }
+        }
+      },
+      "visibilidad": {
+        "puntos_rayo": 921,
+        "desacuerdos": 0,
+        "trazos_ocultos": 1,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.48297811078837916
+      },
+      "trazos": 60,
+      "trazos_red": 60
+    },
+    {
+      "escena": {
+        "tipo": "cono",
+        "altura": "arriba",
+        "elevacion": 29.21515870849924,
+        "distancia": 4.36411002340038,
+        "tam": [
+          1.1002726411970118,
+          1.2752527121704695,
+          1.1002726411970118
+        ],
+        "giro": [
+          22.58627525290588,
+          2.5186540806495774,
+          1.889545241214945
+        ]
+      },
+      "forma": {
+        "media": 0.0031479323263532127,
+        "p95": 0.009504283601613579,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 2,
+            "subtipo": "silueta",
+            "grados": 0.06749801186318968
+          },
+          {
+            "linea": 3,
+            "subtipo": "silueta",
+            "grados": 0.03600620553541489
+          },
+          {
+            "linea": 4,
+            "subtipo": "eje",
+            "grados": 0.2227463331406625
+          }
+        ],
+        "fugas": {
+          "punta": 0.0883747801073843
+        },
+        "elipses": {
+          "base": {
+            "exacta": 33.68522227500388,
+            "dibujada": 34.20411898272898,
+            "diferencia": 0.5188967077250979
+          }
+        }
+      },
+      "visibilidad": {
+        "puntos_rayo": 459,
+        "desacuerdos": 0,
+        "trazos_ocultos": 1,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.4708452057212521
+      },
+      "trazos": 32,
+      "trazos_red": 31
+    },
+    {
+      "escena": {
+        "tipo": "cono",
+        "altura": "media",
+        "elevacion": 14.18422926614165,
+        "distancia": 4.956306496566535,
+        "tam": [
+          1.032911600034984,
+          1.4965262771780254,
+          1.032911600034984
+        ],
+        "giro": [
+          20.627495537075568,
+          2.946393732248386,
+          0.3946130370453709
+        ]
+      },
+      "forma": {
+        "media": 0.003580075040203087,
+        "p95": 0.011218734265232708,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 2,
+            "subtipo": "silueta",
+            "grados": 0.038098604467904806
+          },
+          {
+            "linea": 3,
+            "subtipo": "silueta",
+            "grados": 0.17077924085687035
+          },
+          {
+            "linea": 4,
+            "subtipo": "eje",
+            "grados": 0.05874004409005894
+          }
+        ],
+        "fugas": {
+          "punta": 0.03937789813035112
+        },
+        "elipses": {
+          "base": {
+            "exacta": 19.78019962543172,
+            "dibujada": 20.395442225671946,
+            "diferencia": 0.6152426002402258
+          }
+        }
+      },
+      "visibilidad": {
+        "puntos_rayo": 459,
+        "desacuerdos": 0,
+        "trazos_ocultos": 1,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.5294124019210967
+      },
+      "trazos": 33,
+      "trazos_red": 33
+    },
+    {
+      "escena": {
+        "tipo": "cono",
+        "altura": "abajo",
+        "elevacion": -26.813823036355913,
+        "distancia": 4.804912360215474,
+        "tam": [
+          1.2291472320821617,
+          1.235955679910341,
+          1.2291472320821617
+        ],
+        "giro": [
+          19.30276646152387,
+          0.7795091810070085,
+          -0.1248550579613723
+        ]
+      },
+      "forma": {
+        "media": 0.003834964085030157,
+        "p95": 0.009236846328555228,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 1,
+            "subtipo": "silueta",
+            "grados": 0.28638615695987824
+          },
+          {
+            "linea": 2,
+            "subtipo": "silueta",
+            "grados": 0.2982153854172793
+          },
+          {
+            "linea": 3,
+            "subtipo": "eje",
+            "grados": 0.1357391925385673
+          }
+        ],
+        "fugas": {
+          "punta": 0.4274043673681247
+        },
+        "elipses": {
+          "base": {
+            "exacta": 20.910194505723897,
+            "dibujada": 20.991771655187446,
+            "diferencia": 0.08157714946354844
+          }
+        }
+      },
+      "visibilidad": {
+        "puntos_rayo": 460,
+        "desacuerdos": 0,
+        "trazos_ocultos": 0,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.0
+      },
+      "trazos": 52,
+      "trazos_red": 52
+    },
+    {
+      "escena": {
+        "tipo": "piramide",
+        "altura": "arriba",
+        "elevacion": 32.027691550123826,
+        "distancia": 4.816088523938886,
+        "tam": [
+          0.8787872441348413,
+          1.5315535193601,
+          0.7515071956121822
+        ],
+        "giro": [
+          19.904451948980487,
+          -1.9718186314375434,
+          -0.941700164755626
+        ]
+      },
+      "forma": {
+        "media": 0.0037010178873101898,
+        "p95": 0.009695250230458221,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 0,
+            "subtipo": "arista",
+            "grados": 0.92798904293459
+          },
+          {
+            "linea": 1,
+            "subtipo": "arista",
+            "grados": 1.086543819666755
+          },
+          {
+            "linea": 2,
+            "subtipo": "arista",
+            "grados": 0.04629892864264207
+          },
+          {
+            "linea": 3,
+            "subtipo": "arista",
+            "grados": 2.218055985932608
+          },
+          {
+            "linea": 4,
+            "subtipo": "arista",
+            "grados": 0.29786327964177417
+          },
+          {
+            "linea": 5,
+            "subtipo": "arista",
+            "grados": 0.003724328808763237
+          },
+          {
+            "linea": 6,
+            "subtipo": "arista",
+            "grados": 0.6488899333950482
+          },
+          {
+            "linea": 7,
+            "subtipo": "arista",
+            "grados": 0.022731493612070608
+          },
+          {
+            "linea": 12,
+            "subtipo": "eje",
+            "grados": 0.14763958791225698
+          }
+        ],
+        "fugas": {
+          "base_ancho": 0.5552991305714159,
+          "base_fondo": 2.5008363035943586,
+          "punta": 0.23866641490287763
+        },
+        "elipses": {}
+      },
+      "visibilidad": {
+        "puntos_rayo": 72,
+        "desacuerdos": 0,
+        "trazos_ocultos": 3,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.49044869092007315
+      },
+      "trazos": 47,
+      "trazos_red": 47
+    },
+    {
+      "escena": {
+        "tipo": "piramide",
+        "altura": "media",
+        "elevacion": 13.11027835514001,
+        "distancia": 4.39637261528588,
+        "tam": [
+          1.2654619314254651,
+          1.2170903004420968,
+          1.3951077463047528
+        ],
+        "giro": [
+          20.61106338794603,
+          0.28827013505226784,
+          0.02663574477479269
+        ]
+      },
+      "forma": {
+        "media": 0.0034606917013534125,
+        "p95": 0.010879082866361404,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 0,
+            "subtipo": "arista",
+            "grados": 0.2604816259749105
+          },
+          {
+            "linea": 1,
+            "subtipo": "arista",
+            "grados": 1.2096804333342672
+          },
+          {
+            "linea": 2,
+            "subtipo": "arista",
+            "grados": 0.20236155665028832
+          },
+          {
+            "linea": 3,
+            "subtipo": "arista",
+            "grados": 1.105713276396557
+          },
+          {
+            "linea": 4,
+            "subtipo": "arista",
+            "grados": 0.15607320736731456
+          },
+          {
+            "linea": 5,
+            "subtipo": "arista",
+            "grados": 0.22401901035462402
+          },
+          {
+            "linea": 6,
+            "subtipo": "arista",
+            "grados": 0.5467881158014647
+          },
+          {
+            "linea": 7,
+            "subtipo": "arista",
+            "grados": 0.44324815295414055
+          },
+          {
+            "linea": 12,
+            "subtipo": "eje",
+            "grados": 0.2560157434933477
+          }
+        ],
+        "fugas": {
+          "base_ancho": 0.5422614852582464,
+          "base_fondo": 1.5722641547733347,
+          "punta": 0.04247708652477191
+        },
+        "elipses": {}
+      },
+      "visibilidad": {
+        "puntos_rayo": 72,
+        "desacuerdos": 0,
+        "trazos_ocultos": 3,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.501901696732266
+      },
+      "trazos": 80,
+      "trazos_red": 80
+    },
+    {
+      "escena": {
+        "tipo": "piramide",
+        "altura": "abajo",
+        "elevacion": -24.719073432763945,
+        "distancia": 4.640137131374628,
+        "tam": [
+          0.8543772033853396,
+          1.0366148431466156,
+          0.7279091632797616
+        ],
+        "giro": [
+          19.570957563948088,
+          -0.7566764822255809,
+          0.8809414487384117
+        ]
+      },
+      "forma": {
+        "media": 0.0033728894709167006,
+        "p95": 0.009677773621438984,
+        "ausentes": []
+      },
+      "perspectiva": {
+        "rectas": [
+          {
+            "linea": 0,
+            "subtipo": "arista",
+            "grados": 0.03335869659379859
+          },
+          {
+            "linea": 1,
+            "subtipo": "arista",
+            "grados": 1.0507097747697203
+          },
+          {
+            "linea": 2,
+            "subtipo": "arista",
+            "grados": 0.11714334517779434
+          },
+          {
+            "linea": 3,
+            "subtipo": "arista",
+            "grados": 0.037053833230743294
+          },
+          {
+            "linea": 4,
+            "subtipo": "arista",
+            "grados": 0.006464161944933267
+          },
+          {
+            "linea": 5,
+            "subtipo": "arista",
+            "grados": 0.07911953773838754
+          },
+          {
+            "linea": 6,
+            "subtipo": "arista",
+            "grados": 0.2780304664578642
+          },
+          {
+            "linea": 7,
+            "subtipo": "arista",
+            "grados": 0.19314975262793155
+          },
+          {
+            "linea": 14,
+            "subtipo": "eje",
+            "grados": 0.098129554062091
+          }
+        ],
+        "fugas": {
+          "base_ancho": 0.08583961823319544,
+          "base_fondo": 0.7547073591209867,
+          "punta": 0.14111946067713904
+        },
+        "elipses": {}
+      },
+      "visibilidad": {
+        "puntos_rayo": 72,
+        "desacuerdos": 0,
+        "trazos_ocultos": 1,
+        "antes_del_contorno": true,
+        "grosor_max_relativo": 0.4739761381134832
+      },
+      "trazos": 64,
+      "trazos_red": 64
+    }
+  ],
+  "perspectiva": {
+    "cilindro": {
+      "rectas": {
+        "media": 0.2675388431508668,
+        "peor": 0.6416215624614381,
+        "dentro": 9,
+        "total": 9,
+        "sin_ajuste": 0
+      },
+      "fugas": {
+        "media": 0.08011529289379495,
+        "peor": 0.12177860107465846,
+        "dentro": 3,
+        "total": 3,
+        "sin_ajuste": 0
+      },
+      "elipses": {
+        "media": 0.32091515930827397,
+        "peor": 0.5437571597814355,
+        "dentro": 6,
+        "total": 6,
+        "sin_ajuste": 0
+      },
+      "pasa": true
+    },
+    "cono": {
+      "rectas": {
+        "media": 0.1460232416522029,
+        "peor": 0.2982153854172793,
+        "dentro": 9,
+        "total": 9,
+        "sin_ajuste": 0
+      },
+      "fugas": {
+        "media": 0.1850523485352867,
+        "peor": 0.4274043673681247,
+        "dentro": 3,
+        "total": 3,
+        "sin_ajuste": 0
+      },
+      "elipses": {
+        "media": 0.4052388191429574,
+        "peor": 0.6152426002402258,
+        "dentro": 3,
+        "total": 3,
+        "sin_ajuste": 0
+      },
+      "pasa": true
+    },
+    "piramide": {
+      "rectas": {
+        "media": 0.4332324683509884,
+        "peor": 2.218055985932608,
+        "dentro": 26,
+        "total": 27,
+        "sin_ajuste": 0
+      },
+      "fugas": {
+        "media": 0.7148301126284807,
+        "peor": 2.5008363035943586,
+        "dentro": 9,
+        "total": 9,
+        "sin_ajuste": 0
+      },
+      "elipses": {
+        "media": null,
+        "peor": null,
+        "dentro": 0,
+        "total": 0,
+        "sin_ajuste": 0
+      },
+      "pasa": true
+    },
+    "todos": {
+      "rectas": {
+        "media": 0.34265189797120693,
+        "peor": 2.218055985932608,
+        "dentro": 44,
+        "total": 45,
+        "sin_ajuste": 0
+      },
+      "fugas": {
+        "media": 0.4819315958629048,
+        "peor": 2.5008363035943586,
+        "dentro": 15,
+        "total": 15,
+        "sin_ajuste": 0
+      },
+      "elipses": {
+        "media": 0.34902304591983513,
+        "peor": 0.6152426002402258,
+        "dentro": 9,
+        "total": 9,
+        "sin_ajuste": 0
+      },
+      "pasa": true
+    }
+  }
+}

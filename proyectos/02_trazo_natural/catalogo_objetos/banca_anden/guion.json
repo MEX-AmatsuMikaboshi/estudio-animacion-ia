@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "banca_anden",
+  "nombre": "Banca de andén",
+  "constructor": "muebles_estacion",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 7202,
+  "parametros": {"ancho": 1800, "alto": 698, "fondo": 578, "alto_asiento": 400},
+  "camara": {"giro_inicial": 28, "alturas_hoja": [4, 20, 36], "dibujos_por_segundo": 12, "vuelta_alta_unica": true}
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1, "id": "cama", "nombre": "Cama con colchón, almohadas y sábana doblada",
+  "constructor": "muebles_recamara", "unidad": "mm", "mm_por_unidad": 350, "semilla": 4311,
+  "parametros": {"ancho": 1679.575, "largo": 2111.375, "alto_cabecera": 1000.125,
+    "ancho_colchon": 1520.825, "largo_colchon": 2019.3, "grosor_colchon": 200,
+    "apoyo_colchon": 370, "almohada": [655, 462, 126]},
+  "camara": {"giro_inicial": 28, "alturas_hoja": [-20, 18, 54], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

@@ -1,0 +1,26 @@
+{
+  "exactitudes_balanceadas_pct": {
+    "sin_filtro": 68.09603685709193,
+    "piso_de_5_px": 72.40917130960598,
+    "piso_de_5_px_con_pausa": 69.47063636072781
+  },
+  "contrastes_de_la_pausa_con_cada_control": {
+    "sin_filtro": {
+      "cambio_en_puntos_porcentuales": 1.3745995036358778,
+      "intervalo_del_95_pct": [
+        -1.9201768410299485,
+        4.812541919771649
+      ]
+    },
+    "piso_de_5_px": {
+      "cambio_en_puntos_porcentuales": -2.9385349488781713,
+      "intervalo_del_95_pct": [
+        -5.247911603125212,
+        -0.5712226536508581
+      ]
+    }
+  },
+  "trazos": 1323,
+  "dibujos": 1000,
+  "replicas": 5000
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "vela",
+  "nombre": "Vela gruesa en un platito de cerámica",
+  "constructor": "muebles_recamara",
+  "unidad": "mm",
+  "mm_por_unidad": 45,
+  "semilla": 5637,
+  "parametros": {
+    "alto_cera": 90,
+    "diametro_cera": 59,
+    "diametro_plato": 120,
+    "alto_plato": 20,
+    "superficie_apoyo": 10,
+    "alto_mecha": 5
+  },
+  "camara": {
+    "giro_inicial": 27,
+    "alturas_hoja": [-14, 14, 35],
+    "dibujos_por_segundo": 12,
+    "paso_vuelta": 10,
+    "vuelta_alta_unica": true
+  }
+}

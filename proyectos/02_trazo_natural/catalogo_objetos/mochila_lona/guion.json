@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "mochila_lona",
+  "nombre": "Mochila de lona",
+  "constructor": "utiles_escolares",
+  "unidad": "mm",
+  "mm_por_unidad": 150,
+  "semilla": 8001,
+  "parametros": {"ancho": 350, "fondo": 120, "alto": 400, "hundimiento": 25},
+  "camara": {"giro_inicial": 221, "alturas_hoja": [4, 17, 39], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

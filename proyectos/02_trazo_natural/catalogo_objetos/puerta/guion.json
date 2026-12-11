@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "id": "puerta",
+  "nombre": "Puerta de interior con hoja abatible",
+  "constructor": "ensamble_catalogo",
+  "unidad": "mm",
+  "mm_por_unidad": 500,
+  "semilla": 3107,
+  "parametros": {
+    "ancho_hoja": 762,
+    "alto_hoja": 2032,
+    "grosor_hoja": 34.925,
+    "ancho_marco": 48,
+    "fondo_marco": 115,
+    "holgura": 4,
+    "holgura_piso": 12,
+    "altura_pomo": 960,
+    "entrada_pomo": 60.325,
+    "radio_pomo": 27,
+    "apertura_grados": 36
+  },
+  "camara": {
+    "giro_inicial": 16,
+    "alturas_hoja": [-20, 7, 54],
+    "dibujos_por_segundo": 12
+  }
+}

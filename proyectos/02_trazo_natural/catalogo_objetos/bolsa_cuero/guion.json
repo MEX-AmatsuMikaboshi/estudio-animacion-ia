@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "bolsa_cuero",
+  "nombre": "Bolsa de cuero con costuras",
+  "constructor": "materiales",
+  "unidad": "mm",
+  "mm_por_unidad": 140,
+  "semilla": 6903,
+  "parametros": {"ancho": 345, "fondo": 155, "alto": 235},
+  "camara": {"giro_inicial": 22, "alturas_hoja": [0, 16, 38], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

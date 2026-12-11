@@ -1,0 +1,29 @@
+{
+ "escenas_identicas": 30,
+ "fuera_de_tolerancia": {
+  "ecuador": [
+   18
+  ],
+  "meridiano": [
+   24
+  ]
+ },
+ "curvas_reintentadas": 59,
+ "arcos_red": 506,
+ "arcos_totales": 523,
+ "desarrollo_red": 96,
+ "desarrollo_total": 98,
+ "juez": 0.844583800804281,
+ "ciegas": {
+  "aciertos": 20,
+  "total": 24,
+  "p_bilateral": 0.0033289499570291065,
+  "estado": "FALLIDA",
+  "alcance": "lectura local de elipses completas"
+ },
+ "aciertos_hoja_adicional": 22,
+ "forma_gif_porcentaje": [
+  0.5454065926216649,
+  1.8049348094687667
+ ]
+}

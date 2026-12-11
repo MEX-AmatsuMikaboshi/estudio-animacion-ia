@@ -1,0 +1,9 @@
+{
+  "version": 1, "id": "fregadero", "nombre": "Fregadero de una tarja con llave de cuello alto",
+  "constructor": "ensamble_catalogo", "unidad": "mm", "mm_por_unidad": 200, "semilla": 3731,
+  "parametros": {
+    "ancho": 635, "fondo": 558.8, "ancho_tarja": 533.4, "fondo_tarja": 400.05,
+    "profundidad": 161.925, "diametro_desague": 88.9, "altura_llave": 378, "alcance_llave": 234
+  },
+  "camara": {"giro_inicial": 205, "alturas_hoja": [-18, 18, 58], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

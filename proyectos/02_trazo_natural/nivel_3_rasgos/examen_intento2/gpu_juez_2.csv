@@ -1,0 +1,6 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 13:00:16,0,55.0,28.17,1272.0,0.0,44.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I proyectos/02_trazo_natural/nivel_3_rasgos/examen_intento2/examen.py entrenar --continuar
+2026-11-28 13:00:46,31,58.0,56.27,5754.0,41.0,43.0,1556.0,freno 0.39
+2026-11-28 13:01:17,62,60.0,69.66,5756.0,52.0,42.0,1556.0,freno 0.20
+2026-11-28 13:01:36,80,61.0,52.95,1272.0,0.0,43.0,1556.0,terminó solo (código 3221226505)
+2026-11-28 13:01:36,80,61.0,52.71,1272.0,0.0,43.0,1556.0,"fin (código 3221226505, veces que pidió enfriar: 0)"

@@ -1,0 +1,12 @@
+personas {'giro_mediano_rad': 0.115, 'quieto_al_final': 0.365, 'duracion_mediana_ms': 752.0, 'naturalidad': 97.5, 'naturalidad_por_medida': {'extremos_vs_centro': np.float64(98.2), 'cv_vel': np.float64(97.0), 'pos_pico': np.float64(98.3), 'ley_potencia_pendiente': np.float64(96.6), 'resid_isocronia': np.float64(97.2), 'picos_por_unidad': np.float64(97.1), 'temblor_rms': np.float64(96.2), 'vel_inicio_rel': np.float64(98.5), 'vel_final_rel': np.float64(98.3), 'gancho_inicio_grados': np.float64(98.3), 'gancho_final_grados': np.float64(97.6), 'pausa_ms': np.float64(96.9)}, 'vel_media_mediana': 1.066, 'juez_t08_la_llama_persona': 0.737}
+v7 {'giro_mediano_rad': 0.165, 'quieto_al_final': 0.393, 'duracion_mediana_ms': 560.5, 'naturalidad': 91.1, 'naturalidad_por_medida': {'extremos_vs_centro': np.float64(91.8), 'cv_vel': np.float64(91.1), 'pos_pico': np.float64(95.9), 'ley_potencia_pendiente': np.float64(89.9), 'resid_isocronia': np.float64(84.2), 'picos_por_unidad': np.float64(92.3), 'temblor_rms': np.float64(77.8), 'vel_inicio_rel': np.float64(92.7), 'vel_final_rel': np.float64(93.2), 'gancho_inicio_grados': np.float64(94.8), 'gancho_final_grados': np.float64(93.0), 'pausa_ms': np.float64(96.9)}, 'vel_media_mediana': 1.312, 'juez_t08_la_llama_persona': 0.253, 'forma_error_medio_pct': 1.91, 'paso': 63713}
+v8 {'giro_mediano_rad': 0.167, 'quieto_al_final': 0.322, 'duracion_mediana_ms': 578.0, 'naturalidad': 92.8, 'naturalidad_por_medida': {'extremos_vs_centro': np.float64(92.3), 'cv_vel': np.float64(93.4), 'pos_pico': np.float64(96.3), 'ley_potencia_pendiente': np.float64(91.9), 'resid_isocronia': np.float64(88.2), 'picos_por_unidad': np.float64(93.5), 'temblor_rms': np.float64(84.4), 'vel_inicio_rel': np.float64(94.4), 'vel_final_rel': np.float64(94.7), 'gancho_inicio_grados': np.float64(95.0), 'gancho_final_grados': np.float64(92.1), 'pausa_ms': np.float64(96.9)}, 'vel_media_mediana': 1.265, 'juez_t08_la_llama_persona': 0.294, 'forma_error_medio_pct': 1.59, 'paso': 80244}
+velocidad media (mediana) por rasgo  persona / v7 / v8:
+  eye    1.014 / 1.270 / 1.234
+  nose   0.951 / 1.200 / 1.311
+  ear    1.003 / 1.677 / 1.424
+  mouth  0.842 / 1.268 / 1.234
+  face   1.363 / 1.186 / 1.087
+  leaf   0.899 / 1.345 / 1.151
+  cup    1.302 / 1.216 / 1.343
+  moon   1.277 / 1.824 / 1.641

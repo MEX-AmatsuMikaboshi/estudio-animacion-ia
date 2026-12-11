@@ -1,0 +1,31 @@
+# T87 · Comprobaciones para el estudio de objetos y fondos de anime
+
+Fecha de consulta: 2026-12-05. Estas comprobaciones corresponden a las secciones 2 y 3 de `derechos_y_metodo.md`.
+
+## 1. CODA y su solicitud sobre Sora 2 · CORREGIDO
+
+**CONFIRMADO.** CODA dice que envió la solicitud a OpenAI el **27 de octubre de 2025**, a petición de empresas miembro, y publicó el aviso el **28 de octubre**. El aviso enumera dos pedidos. El primero es excluir del aprendizaje automático de Sora 2 el contenido de empresas miembro que no hayan dado permiso. El segundo es atender de buena fe las reclamaciones y consultas de las empresas miembro por posibles infracciones de derechos de autor relacionadas con los resultados de Sora 2. [Aviso de CODA en japonés, apartado 要望内容](https://coda-cj.jp/news/2577/) · [Versión inglesa de CODA](https://coda-cj.jp/en/news/817/)
+
+**CORREGIDO.** El PDF de prensa tiene «2024» en el encabezado, aunque su propio cuerpo dice que la solicitud se envió el 27 de octubre de 2025. Los dos avisos web están fechados en 2025 y el seguimiento del propio CODA vuelve a fechar el envío el 27 de octubre de 2025. [PDF de prensa de CODA](https://coda-cj.jp/wp/wp-content/uploads/2025/10/coda_newsrelease_20251028.pdf#page=1) · [Seguimiento de CODA del 1 de abril de 2026](https://coda-cj.jp/news/2720/)
+
+**NO SE ENCONTRÓ.** El aviso público identifica a CODA como remitente. En las fuentes públicas consultadas no aparece una copia de la carta enviada ni una relación de empresas firmantes. Studio Ghibli y Square Enix aparecen en el directorio oficial de miembros. Qué empresas concretas solicitaron o firmaron la carta queda [DATO NO VERIFICADO] [SIN VERIFICAR]. [Aviso de CODA](https://coda-cj.jp/news/2577/) · [Directorio de miembros de CODA](https://www.coda-cj.jp/organization/link1/)
+
+## 2. La utilería de *Ochibi-san* · CORREGIDO
+
+**CONFIRMADO.** El reportaje de CGWORLD, basado en entrevistas con el equipo de Studio Khara, documenta **unos 300 tipos de utilería** realizados en 3D. El equipo hizo listas por categorías, entre ellas artículos de sala, vajilla y objetos de uso diario. El responsable del modelado CGI, 若月薪太郎, dice que hicieron **un poco más grandes** la vajilla y otros objetos de contacto directo, para que funcionaran con las proporciones de los personajes. Procuraron que muebles como los de la casa quedaran lo más cerca posible de su tamaño real. [CGWORLD, 4 de marzo de 2024, secciones プロップからガイドモデルまで繊細に描かれる暮らし y 約300種類におよぶオチビサンたちの小物](https://cgworld.jp/article/306-ochibisan03.html)
+
+**CORREGIDO.** El director Daisuke Onizuka cuenta que, si hubieran reservado el dibujo 2D para los objetos de escasa aparición, buena parte del inventario habría acabado en ese proceso. Decidieron producir en 3D incluso piezas que aparecían en un episodio o en unos dos planos. El reportaje presenta la frecuencia como parte de esa discusión de producción. El aumento exacto de la vajilla **NO SE ENCONTRÓ** en el artículo, que solo lo describe como ligero [DATO NO VERIFICADO] [SIN VERIFICAR]. [CGWORLD, sección 約300種類におよぶオチビサンたちの小物](https://cgworld.jp/article/306-ochibisan03.html)
+
+## 3. Fondos pintados y objetos que empiezan quietos · CORREGIDO
+
+**CORREGIDO.** La investigadora y conservadora Nozomi Itō, del Museo Ghibli, describe una práctica habitual de la animación japonesa. El fondo pintado (BG, 背景) suele construir el volumen mediante áreas de tono y color, mientras la animación dibujada suele conservar la línea. Itō también documenta obras con fondos que aprovechan la línea para integrarse con la animación. En el proceso histórico de cel, el museo documenta que los dibujos de utilería animada se trasladaban a la lámina transparente para el acabado. [Nozomi Itō, informe sobre fondos, §1(a), Museo Ghibli](https://www.ghibli-museum.jp/docs/2019-2020nenpou.pdf#page=42) · [Informe sobre diseño de color, Museo Ghibli](https://www.ghibli-museum.jp/docs/2018_2019zaidannenpou_CompressCandidate2.pdf#page=59)
+
+**CONFIRMADO.** Un objeto que parece parte del fondo desde el principio puede estar preparado desde el primer fotograma en una capa animable (cel, セル). En el primer plano de *Wareware wa Uchūjin*, Kōhei Kadowaki explica que el reloj se veía como parte del fondo hasta que lo tocaban. Ya estaba preparado como cel y el director cuidó que ambos acabados se integraran. El director Katsuhisa Yamada da otro ejemplo en sus memorias de trabajo. La puerta es cel en el plano en que se abre y puede aparecer pintada como fondo en otro plano. Si la diferencia de acabado delata el cambio, propone encuadrar el siguiente plano de modo que la puerta quede fuera de vista. [Kadowaki, testimonio en el Festival Internacional de Cine de Tokio recogido por VIDEO SALON, sección 背景美術と撮影処理](https://videosalon.jp/report/tiff2026_kawajiri_kadowaki/) · [Memorias de Yamada y Kuroda, apartado Color matching](https://doi.org/10.13140/RG.2.2.14807.85922)
+
+**CONFIRMADO.** Un BOOK es una pieza que el departamento de fondos (美術) entrega separada del BG, como un árbol de primer plano que se superpone a la animación. Una capa animable cumple otra función. Shaft mostró también que la utilería como la vajilla puede resolverse en 3D y componerse con la apariencia de un cel. [Glosario profesional de Jet Inoue, entrada ブック／Book](https://www.inouejet.com/camera/) · [Presentación de Shaft en Anitsuku 2022, apartado CGセル](https://www.too.com/dc/report/2209_atsuc2022_shaft/)
+
+**[DECISIÓN DE DISEÑO]** En T88, cuando un borde se vea por el cambio de tono de dos superficies, registrarlo como borde pintado. Comparar el grosor solo donde se pueda distinguir una línea dibujada.
+
+## 4. Convenio de Berna, artículo 5.2 · CONFIRMADO
+
+La traducción oficial de la OMPI confirma que, con sujeción al Convenio, la **extensión de la protección** y los **medios procesales** para que el autor defienda sus derechos se rigen por la «legislación del país en que se reclama la protección». El mismo párrafo dice que el goce y el ejercicio de esos derechos no exigen formalidades y son independientes de la protección en el país de origen. Por ejemplo, si la protección se reclama para México, ese es el ámbito para consultar la ley mexicana junto con el Convenio. [OMPI, WIPO Lex, Convenio de Berna, artículo 5, párrafo 2](https://www.wipo.int/wipolex/es/text/283700)

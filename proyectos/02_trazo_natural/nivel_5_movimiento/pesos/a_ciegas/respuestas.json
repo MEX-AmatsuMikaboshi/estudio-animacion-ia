@@ -1,0 +1,100 @@
+{
+  "modelo": "gemma4:12b",
+  "pregunta": "La imagen muestra hojas de espaciado de tres pelotas del mismo tamaño. Basándote solo en la imagen, ordénalas de más pesada a más ligera. Responde en una línea con las tres posiciones (Izquierda, Centro, Derecha) en el orden que elijas, separadas por >.",
+  "opciones": {
+    "temperature": 0.2,
+    "num_predict": 80,
+    "num_ctx": 2048,
+    "num_batch": 128,
+    "num_gpu": 18,
+    "num_thread": 6
+  },
+  "semilla_base": 29000,
+  "respuestas": [
+    {
+      "archivo": "hoja_01.png",
+      "semilla": 29001,
+      "literal": "No es posible determinar el peso de las pelotas basándose solo en la imagen proporcionada.\n\nLa gráfica muestra la **altura** de las pelotas en función del **tiempo**, lo cual indica su movimiento (rebote), pero no proporciona información sobre la masa o el peso de las pelotas.",
+      "orden_leido": [],
+      "done_reason": "stop",
+      "total_duration": 67379901400,
+      "load_duration": 57781931000,
+      "eval_count": 62,
+      "orden_correcto": [
+        "Centro",
+        "Izquierda",
+        "Derecha"
+      ],
+      "acierto": false
+    },
+    {
+      "archivo": "hoja_02.png",
+      "semilla": 29002,
+      "literal": "Centro > Derecha > Izquierda",
+      "orden_leido": [
+        "Centro",
+        "Derecha",
+        "Izquierda"
+      ],
+      "done_reason": "stop",
+      "total_duration": 4337260700,
+      "load_duration": 8350800,
+      "eval_count": 8,
+      "orden_correcto": [
+        "Centro",
+        "Derecha",
+        "Izquierda"
+      ],
+      "acierto": true
+    },
+    {
+      "archivo": "hoja_03.png",
+      "semilla": 29003,
+      "literal": "No es posible determinar el peso de las pelotas basándose solo en la imagen proporcionada.\n\nLa gráfica muestra la **altura del centro de las pelotas sobre el piso en función del tiempo** (movimiento de rebote), pero no proporciona información sobre la masa o el peso de los objetos. El comportamiento del rebote depende de la altura inicial, la elasticidad del material y la gravedad",
+      "orden_leido": [],
+      "done_reason": "length",
+      "total_duration": 13197859400,
+      "load_duration": 6382000,
+      "eval_count": 80,
+      "orden_correcto": [
+        "Derecha",
+        "Izquierda",
+        "Centro"
+      ],
+      "acierto": false
+    },
+    {
+      "archivo": "hoja_04.png",
+      "semilla": 29004,
+      "literal": "No es posible determinar el peso de las pelotas basándose solo en la imagen proporcionada.\n\nLa gráfica muestra la **altura** de las pelotas a lo largo del **tiempo**, lo cual indica su movimiento (rebote), pero no proporciona información sobre la masa o el peso de los objetos.",
+      "orden_leido": [],
+      "done_reason": "stop",
+      "total_duration": 47273735600,
+      "load_duration": 34001826300,
+      "eval_count": 62,
+      "orden_correcto": [
+        "Izquierda",
+        "Centro",
+        "Derecha"
+      ],
+      "acierto": false
+    },
+    {
+      "archivo": "hoja_05.png",
+      "semilla": 29005,
+      "literal": "No es posible determinar el peso de las pelotas basándose únicamente en la imagen proporcionada.\n\nLa gráfica muestra la **altura del centro de las pelotas sobre el piso en función del tiempo**, lo cual representa el movimiento (rebote) de las pelotas. Aunque el gráfico de la derecha muestra una pérdida de energía más rápida (rebotes más bajos), esto podría deberse a la fric",
+      "orden_leido": [],
+      "done_reason": "length",
+      "total_duration": 45075928600,
+      "load_duration": 33235049000,
+      "eval_count": 80,
+      "orden_correcto": [
+        "Izquierda",
+        "Derecha",
+        "Centro"
+      ],
+      "acierto": false
+    }
+  ],
+  "aciertos": 1
+}

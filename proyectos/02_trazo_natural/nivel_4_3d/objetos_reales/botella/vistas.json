@@ -1,0 +1,1329 @@
+{
+  "resumen": {
+    "vistas": 24,
+    "peor_forma_media_pct": 0.26857788582152364,
+    "trazos": 870,
+    "por_la_mano": 852,
+    "repasos": 54,
+    "muestras": {
+      "guias": 161978,
+      "tinta": 93480
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    }
+  },
+  "vistas": [
+    {
+      "giro": 25.0,
+      "altura": -20,
+      "trazos": 43,
+      "por_la_mano": 43,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 3,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.17943335015703585,
+      "forma_p95_pct": 0.5249267601314285,
+      "visibles": {
+        "cuerpo": 2223,
+        "hombros": 558,
+        "cuello": 330,
+        "tapa": 481
+      },
+      "tinta": {
+        "cuerpo": 3652,
+        "hombros": 787,
+        "cuello": 450,
+        "tapa": 733
+      },
+      "muestras": {
+        "guias": 6350,
+        "tinta": 2921
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>hombros": 340,
+          "hombros>cuello": 191,
+          "cuello>cuello": 143,
+          "hombros>tapa": 55,
+          "cuello>tapa": 139,
+          "tapa>tapa": 168
+        },
+        "tinta": {
+          "hombros>cuerpo": 9,
+          "cuerpo>hombros": 286,
+          "cuello>hombros": 3,
+          "hombros>cuello": 158,
+          "tapa>cuello": 145,
+          "cuello>tapa": 11
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": -20,
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 3,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.21022119728076735,
+      "forma_p95_pct": 0.5410854650716806,
+      "visibles": {
+        "cuerpo": 1842,
+        "hombros": 558,
+        "cuello": 331,
+        "tapa": 481
+      },
+      "tinta": {
+        "cuerpo": 3330,
+        "hombros": 889,
+        "cuello": 401,
+        "tapa": 722
+      },
+      "muestras": {
+        "guias": 6192,
+        "tinta": 2661
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 222,
+          "cuerpo>hombros": 340,
+          "hombros>cuello": 190,
+          "cuello>cuello": 143,
+          "hombros>tapa": 55,
+          "cuello>tapa": 139,
+          "tapa>tapa": 168
+        },
+        "tinta": {
+          "hombros>cuerpo": 5,
+          "cuerpo>hombros": 246,
+          "cuello>hombros": 4,
+          "hombros>cuello": 88,
+          "tapa>cuello": 141,
+          "cuello>tapa": 10
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": -20,
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 3,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.19338498700917325,
+      "forma_p95_pct": 0.5125396792536426,
+      "visibles": {
+        "cuerpo": 1644,
+        "hombros": 558,
+        "cuello": 331,
+        "tapa": 481
+      },
+      "tinta": {
+        "cuerpo": 2983,
+        "hombros": 1004,
+        "cuello": 412,
+        "tapa": 836
+      },
+      "muestras": {
+        "guias": 6189,
+        "tinta": 2995
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 417,
+          "cuerpo>hombros": 340,
+          "hombros>cuello": 190,
+          "cuello>cuello": 143,
+          "hombros>tapa": 55,
+          "cuello>tapa": 139,
+          "tapa>tapa": 168
+        },
+        "tinta": {
+          "hombros>cuerpo": 9,
+          "cuerpo>hombros": 239,
+          "hombros>cuello": 107,
+          "tapa>cuello": 119,
+          "cuello>tapa": 16
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": -20,
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 2,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.18136202545262137,
+      "forma_p95_pct": 0.503868392627799,
+      "visibles": {
+        "cuerpo": 1455,
+        "hombros": 558,
+        "cuello": 330,
+        "tapa": 481
+      },
+      "tinta": {
+        "cuerpo": 2801,
+        "hombros": 917,
+        "cuello": 323,
+        "tapa": 736
+      },
+      "muestras": {
+        "guias": 6308,
+        "tinta": 2688
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 726,
+          "cuerpo>hombros": 340,
+          "hombros>cuello": 191,
+          "cuello>cuello": 143,
+          "hombros>tapa": 55,
+          "cuello>tapa": 139,
+          "tapa>tapa": 168
+        },
+        "tinta": {
+          "hombros>cuerpo": 10,
+          "cuerpo>hombros": 229,
+          "cuello>hombros": 6,
+          "hombros>cuello": 130,
+          "tapa>cuello": 212,
+          "cuello>tapa": 25
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": -20,
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 2,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.1813620254526213,
+      "forma_p95_pct": 0.5038683926277977,
+      "visibles": {
+        "cuerpo": 1455,
+        "hombros": 557,
+        "cuello": 329,
+        "tapa": 480
+      },
+      "tinta": {
+        "cuerpo": 2801,
+        "hombros": 915,
+        "cuello": 322,
+        "tapa": 736
+      },
+      "muestras": {
+        "guias": 6295,
+        "tinta": 2688
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 713,
+          "cuerpo>hombros": 341,
+          "hombros>cuello": 191,
+          "cuello>cuello": 144,
+          "hombros>tapa": 55,
+          "cuello>tapa": 139,
+          "tapa>tapa": 169
+        },
+        "tinta": {
+          "hombros>cuerpo": 10,
+          "cuerpo>hombros": 229,
+          "cuello>hombros": 6,
+          "hombros>cuello": 130,
+          "tapa>cuello": 212,
+          "cuello>tapa": 25
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": -20,
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 3,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.1989540936010284,
+      "forma_p95_pct": 0.5286644925418479,
+      "visibles": {
+        "cuerpo": 1659,
+        "hombros": 557,
+        "cuello": 329,
+        "tapa": 479
+      },
+      "tinta": {
+        "cuerpo": 3096,
+        "hombros": 844,
+        "cuello": 336,
+        "tapa": 737
+      },
+      "muestras": {
+        "guias": 6177,
+        "tinta": 2627
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 389,
+          "cuerpo>hombros": 341,
+          "hombros>cuello": 191,
+          "cuello>cuello": 144,
+          "hombros>tapa": 56,
+          "cuello>tapa": 140,
+          "tapa>tapa": 169
+        },
+        "tinta": {
+          "hombros>cuerpo": 12,
+          "cuerpo>hombros": 254,
+          "cuello>hombros": 4,
+          "hombros>cuello": 154,
+          "tapa>cuello": 143,
+          "cuello>tapa": 15
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": -20,
+      "trazos": 43,
+      "por_la_mano": 43,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 3,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.1911297740097764,
+      "forma_p95_pct": 0.47890031667625726,
+      "visibles": {
+        "cuerpo": 1868,
+        "hombros": 557,
+        "cuello": 329,
+        "tapa": 479
+      },
+      "tinta": {
+        "cuerpo": 3403,
+        "hombros": 804,
+        "cuello": 373,
+        "tapa": 751
+      },
+      "muestras": {
+        "guias": 6204,
+        "tinta": 2501
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 207,
+          "cuerpo>hombros": 341,
+          "hombros>cuello": 191,
+          "cuello>cuello": 144,
+          "hombros>tapa": 56,
+          "cuello>tapa": 140,
+          "tapa>tapa": 169
+        },
+        "tinta": {
+          "hombros>cuerpo": 7,
+          "cuerpo>hombros": 266,
+          "cuello>hombros": 4,
+          "hombros>cuello": 108,
+          "tapa>cuello": 144,
+          "cuello>tapa": 15
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": -20,
+      "trazos": 43,
+      "por_la_mano": 43,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 168.6,
+      "repasos": 3,
+      "lado_px": 366.42642806871174,
+      "forma_media_pct": 0.21905013637653709,
+      "forma_p95_pct": 0.5787908034810751,
+      "visibles": {
+        "cuerpo": 2236,
+        "hombros": 557,
+        "cuello": 329,
+        "tapa": 480
+      },
+      "tinta": {
+        "cuerpo": 3741,
+        "hombros": 812,
+        "cuello": 351,
+        "tapa": 724
+      },
+      "muestras": {
+        "guias": 6363,
+        "tinta": 2674
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>hombros": 341,
+          "hombros>cuello": 191,
+          "cuello>cuello": 144,
+          "hombros>tapa": 55,
+          "cuello>tapa": 139,
+          "tapa>tapa": 169
+        },
+        "tinta": {
+          "hombros>cuerpo": 9,
+          "cuerpo>hombros": 267,
+          "hombros>cuello": 145,
+          "tapa>cuello": 145,
+          "cuello>tapa": 11
+        }
+      }
+    },
+    {
+      "giro": 25.0,
+      "altura": 0,
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.2025342246303227,
+      "forma_p95_pct": 0.5420966445104717,
+      "visibles": {
+        "cuerpo": 1855,
+        "hombros": 580,
+        "cuello": 358,
+        "tapa": 470
+      },
+      "tinta": {
+        "cuerpo": 3011,
+        "hombros": 937,
+        "cuello": 319,
+        "tapa": 755
+      },
+      "muestras": {
+        "guias": 4752,
+        "tinta": 1668
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 323,
+          "cuerpo>hombros": 311,
+          "hombros>cuello": 136,
+          "cuello>cuello": 131,
+          "cuello>tapa": 109,
+          "tapa>tapa": 153
+        },
+        "tinta": {
+          "hombros>cuerpo": 10,
+          "cuerpo>hombros": 45,
+          "cuello>hombros": 1,
+          "hombros>cuello": 196,
+          "tapa>cuello": 201,
+          "cuello>tapa": 33
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": 0,
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.19898261068968698,
+      "forma_p95_pct": 0.5711920597928128,
+      "visibles": {
+        "cuerpo": 1478,
+        "hombros": 580,
+        "cuello": 358,
+        "tapa": 470
+      },
+      "tinta": {
+        "cuerpo": 2567,
+        "hombros": 996,
+        "cuello": 381,
+        "tapa": 659
+      },
+      "muestras": {
+        "guias": 4576,
+        "tinta": 1462
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 526,
+          "cuerpo>hombros": 311,
+          "hombros>cuello": 136,
+          "cuello>cuello": 131,
+          "cuello>tapa": 109,
+          "tapa>tapa": 153
+        },
+        "tinta": {
+          "hombros>cuerpo": 4,
+          "cuerpo>hombros": 18,
+          "cuello>hombros": 2,
+          "hombros>cuello": 162,
+          "tapa>cuello": 161,
+          "cuello>tapa": 29
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": 0,
+      "trazos": 36,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.17880529290965017,
+      "forma_p95_pct": 0.46498612067219286,
+      "visibles": {
+        "cuerpo": 1289,
+        "hombros": 580,
+        "cuello": 358,
+        "tapa": 470
+      },
+      "tinta": {
+        "cuerpo": 2307,
+        "hombros": 1028,
+        "cuello": 342,
+        "tapa": 650
+      },
+      "muestras": {
+        "guias": 4576,
+        "tinta": 1684
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 713,
+          "cuerpo>hombros": 311,
+          "hombros>cuello": 136,
+          "cuello>cuello": 131,
+          "cuello>tapa": 109,
+          "tapa>tapa": 153
+        },
+        "tinta": {
+          "hombros>cuerpo": 3,
+          "cuerpo>hombros": 39,
+          "cuello>hombros": 3,
+          "hombros>cuello": 160,
+          "tapa>cuello": 207,
+          "cuello>tapa": 24
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": 0,
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.18519829569347518,
+      "forma_p95_pct": 0.5099013874820855,
+      "visibles": {
+        "cuerpo": 1112,
+        "hombros": 580,
+        "cuello": 358,
+        "tapa": 470
+      },
+      "tinta": {
+        "cuerpo": 2116,
+        "hombros": 1022,
+        "cuello": 366,
+        "tapa": 673
+      },
+      "muestras": {
+        "guias": 4723,
+        "tinta": 1543
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 1037,
+          "cuerpo>hombros": 311,
+          "hombros>cuello": 136,
+          "cuello>cuello": 131,
+          "cuello>tapa": 109,
+          "tapa>tapa": 153
+        },
+        "tinta": {
+          "hombros>cuerpo": 7,
+          "cuerpo>hombros": 34,
+          "cuello>hombros": 13,
+          "hombros>cuello": 129,
+          "tapa>cuello": 175,
+          "cuello>tapa": 30
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": 0,
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.18519829569347523,
+      "forma_p95_pct": 0.5099013874820855,
+      "visibles": {
+        "cuerpo": 1111,
+        "hombros": 579,
+        "cuello": 356,
+        "tapa": 469
+      },
+      "tinta": {
+        "cuerpo": 2114,
+        "hombros": 1007,
+        "cuello": 366,
+        "tapa": 667
+      },
+      "muestras": {
+        "guias": 4709,
+        "tinta": 1543
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 1024,
+          "cuerpo>hombros": 312,
+          "hombros>cuello": 137,
+          "cuello>cuello": 132,
+          "cuello>tapa": 109,
+          "tapa>tapa": 154
+        },
+        "tinta": {
+          "hombros>cuerpo": 7,
+          "cuerpo>hombros": 34,
+          "cuello>hombros": 13,
+          "hombros>cuello": 129,
+          "tapa>cuello": 175,
+          "cuello>tapa": 30
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": 0,
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.18083721211482262,
+      "forma_p95_pct": 0.548957564509114,
+      "visibles": {
+        "cuerpo": 1303,
+        "hombros": 579,
+        "cuello": 356,
+        "tapa": 468
+      },
+      "tinta": {
+        "cuerpo": 2397,
+        "hombros": 952,
+        "cuello": 386,
+        "tapa": 698
+      },
+      "muestras": {
+        "guias": 4564,
+        "tinta": 1398
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 686,
+          "cuerpo>hombros": 312,
+          "hombros>cuello": 137,
+          "cuello>cuello": 132,
+          "cuello>tapa": 110,
+          "tapa>tapa": 154
+        },
+        "tinta": {
+          "hombros>cuerpo": 6,
+          "cuerpo>hombros": 34,
+          "cuello>hombros": 2,
+          "hombros>cuello": 150,
+          "tapa>cuello": 160,
+          "cuello>tapa": 19
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": 0,
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.1961441221487531,
+      "forma_p95_pct": 0.6307329717091822,
+      "visibles": {
+        "cuerpo": 1502,
+        "hombros": 579,
+        "cuello": 356,
+        "tapa": 468
+      },
+      "tinta": {
+        "cuerpo": 2621,
+        "hombros": 988,
+        "cuello": 435,
+        "tapa": 639
+      },
+      "muestras": {
+        "guias": 4593,
+        "tinta": 1392
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 516,
+          "cuerpo>hombros": 312,
+          "hombros>cuello": 137,
+          "cuello>cuello": 132,
+          "cuello>tapa": 110,
+          "tapa>tapa": 154
+        },
+        "tinta": {
+          "hombros>cuerpo": 7,
+          "cuerpo>hombros": 18,
+          "cuello>hombros": 2,
+          "hombros>cuello": 96,
+          "tapa>cuello": 161,
+          "cuello>tapa": 19
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": 0,
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 176.3,
+      "repasos": 2,
+      "lado_px": 383.2002985905741,
+      "forma_media_pct": 0.20818706330530112,
+      "forma_p95_pct": 0.5190815368034132,
+      "visibles": {
+        "cuerpo": 1872,
+        "hombros": 579,
+        "cuello": 356,
+        "tapa": 469
+      },
+      "tinta": {
+        "cuerpo": 2982,
+        "hombros": 904,
+        "cuello": 313,
+        "tapa": 756
+      },
+      "muestras": {
+        "guias": 4770,
+        "tinta": 1657
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 324,
+          "cuerpo>hombros": 312,
+          "hombros>cuello": 137,
+          "cuello>cuello": 132,
+          "cuello>tapa": 109,
+          "tapa>tapa": 154
+        },
+        "tinta": {
+          "hombros>cuerpo": 5,
+          "cuerpo>hombros": 38,
+          "cuello>hombros": 10,
+          "hombros>cuello": 196,
+          "tapa>cuello": 204,
+          "cuello>tapa": 33
+        }
+      }
+    },
+    {
+      "giro": 25.0,
+      "altura": 55,
+      "trazos": 37,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.96077460040044,
+      "forma_media_pct": 0.22028089184989622,
+      "forma_p95_pct": 0.6450019377505338,
+      "visibles": {
+        "cuerpo": 1401,
+        "hombros": 730,
+        "cuello": 186,
+        "tapa": 771
+      },
+      "tinta": {
+        "cuerpo": 2199,
+        "hombros": 1267,
+        "cuello": 272,
+        "tapa": 1271
+      },
+      "muestras": {
+        "guias": 9046,
+        "tinta": 7484
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 419,
+          "hombros>cuerpo": 116,
+          "cuello>hombros": 115,
+          "tapa>hombros": 148,
+          "tapa>cuello": 625,
+          "cuello>cuello": 185,
+          "tapa>tapa": 229
+        },
+        "tinta": {
+          "hombros>cuerpo": 67,
+          "cuerpo>hombros": 37,
+          "tapa>hombros": 20,
+          "hombros>cuello": 2,
+          "tapa>cuello": 26
+        }
+      }
+    },
+    {
+      "giro": 70.0,
+      "altura": 55,
+      "trazos": 35,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.96077460040044,
+      "forma_media_pct": 0.228454572413695,
+      "forma_p95_pct": 0.6288049086675991,
+      "visibles": {
+        "cuerpo": 1129,
+        "hombros": 730,
+        "cuello": 186,
+        "tapa": 771
+      },
+      "tinta": {
+        "cuerpo": 1854,
+        "hombros": 1191,
+        "cuello": 265,
+        "tapa": 1258
+      },
+      "muestras": {
+        "guias": 9189,
+        "tinta": 7398
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 644,
+          "hombros>cuerpo": 213,
+          "cuello>hombros": 115,
+          "tapa>hombros": 148,
+          "tapa>cuello": 625,
+          "cuello>cuello": 185,
+          "tapa>tapa": 229
+        },
+        "tinta": {
+          "hombros>cuerpo": 67,
+          "cuerpo>hombros": 87,
+          "tapa>hombros": 18,
+          "hombros>cuello": 3,
+          "tapa>cuello": 17
+        }
+      }
+    },
+    {
+      "giro": 115.0,
+      "altura": 55,
+      "trazos": 34,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.96077460040044,
+      "forma_media_pct": 0.20296893207469205,
+      "forma_p95_pct": 0.595542911561187,
+      "visibles": {
+        "cuerpo": 898,
+        "hombros": 730,
+        "cuello": 186,
+        "tapa": 771
+      },
+      "tinta": {
+        "cuerpo": 1607,
+        "hombros": 1193,
+        "cuello": 281,
+        "tapa": 1333
+      },
+      "muestras": {
+        "guias": 9407,
+        "tinta": 7407
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 869,
+          "hombros>cuerpo": 445,
+          "cuello>hombros": 115,
+          "tapa>hombros": 148,
+          "tapa>cuello": 625,
+          "cuello>cuello": 185,
+          "tapa>tapa": 229
+        },
+        "tinta": {
+          "hombros>cuerpo": 67,
+          "cuerpo>hombros": 20,
+          "tapa>hombros": 13,
+          "hombros>cuello": 3,
+          "tapa>cuello": 25
+        }
+      }
+    },
+    {
+      "giro": 160.0,
+      "altura": 55,
+      "trazos": 30,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.96077460040044,
+      "forma_media_pct": 0.24018808912487075,
+      "forma_p95_pct": 0.7629164018321923,
+      "visibles": {
+        "cuerpo": 761,
+        "hombros": 730,
+        "cuello": 186,
+        "tapa": 771
+      },
+      "tinta": {
+        "cuerpo": 1492,
+        "hombros": 1243,
+        "cuello": 287,
+        "tapa": 1225
+      },
+      "muestras": {
+        "guias": 9728,
+        "tinta": 7318
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 1061,
+          "hombros>cuerpo": 697,
+          "cuello>cuerpo": 38,
+          "cuello>hombros": 115,
+          "tapa>hombros": 148,
+          "tapa>cuello": 625,
+          "cuello>cuello": 185,
+          "tapa>tapa": 229
+        },
+        "tinta": {
+          "hombros>cuerpo": 65,
+          "cuerpo>hombros": 43,
+          "tapa>hombros": 8,
+          "hombros>cuello": 3,
+          "tapa>cuello": 17
+        }
+      }
+    },
+    {
+      "giro": 205.0,
+      "altura": 55,
+      "trazos": 30,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.9607746004004,
+      "forma_media_pct": 0.26857788582152364,
+      "forma_p95_pct": 0.6735308323956998,
+      "visibles": {
+        "cuerpo": 760,
+        "hombros": 730,
+        "cuello": 185,
+        "tapa": 770
+      },
+      "tinta": {
+        "cuerpo": 1482,
+        "hombros": 1228,
+        "cuello": 275,
+        "tapa": 1220
+      },
+      "muestras": {
+        "guias": 9710,
+        "tinta": 7364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 1055,
+          "hombros>cuerpo": 664,
+          "cuello>cuerpo": 38,
+          "cuello>hombros": 115,
+          "tapa>hombros": 148,
+          "tapa>cuello": 626,
+          "cuello>cuello": 186,
+          "tapa>tapa": 230
+        },
+        "tinta": {
+          "hombros>cuerpo": 93,
+          "cuerpo>hombros": 69,
+          "tapa>hombros": 14,
+          "hombros>cuello": 2,
+          "tapa>cuello": 39
+        }
+      }
+    },
+    {
+      "giro": 250.0,
+      "altura": 55,
+      "trazos": 34,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.9607746004004,
+      "forma_media_pct": 0.21478449403393365,
+      "forma_p95_pct": 0.5954183151265615,
+      "visibles": {
+        "cuerpo": 922,
+        "hombros": 729,
+        "cuello": 185,
+        "tapa": 770
+      },
+      "tinta": {
+        "cuerpo": 1694,
+        "hombros": 1217,
+        "cuello": 277,
+        "tapa": 1350
+      },
+      "muestras": {
+        "guias": 9372,
+        "tinta": 7525
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 841,
+          "hombros>cuerpo": 419,
+          "cuello>hombros": 116,
+          "tapa>hombros": 149,
+          "tapa>cuello": 626,
+          "cuello>cuello": 186,
+          "tapa>tapa": 230
+        },
+        "tinta": {
+          "hombros>cuerpo": 75,
+          "cuerpo>hombros": 20,
+          "tapa>hombros": 13,
+          "hombros>cuello": 3,
+          "tapa>cuello": 19
+        }
+      }
+    },
+    {
+      "giro": 295.0,
+      "altura": 55,
+      "trazos": 37,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.9607746004004,
+      "forma_media_pct": 0.22663052242065992,
+      "forma_p95_pct": 0.6255974304844605,
+      "visibles": {
+        "cuerpo": 1154,
+        "hombros": 729,
+        "cuello": 185,
+        "tapa": 770
+      },
+      "tinta": {
+        "cuerpo": 1950,
+        "hombros": 1283,
+        "cuello": 264,
+        "tapa": 1271
+      },
+      "muestras": {
+        "guias": 9163,
+        "tinta": 7424
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 621,
+          "hombros>cuerpo": 185,
+          "cuello>hombros": 115,
+          "tapa>hombros": 149,
+          "tapa>cuello": 626,
+          "cuello>cuello": 186,
+          "tapa>tapa": 230
+        },
+        "tinta": {
+          "hombros>cuerpo": 103,
+          "cuerpo>hombros": 37,
+          "tapa>hombros": 20,
+          "hombros>cuello": 2,
+          "tapa>cuello": 16
+        }
+      }
+    },
+    {
+      "giro": 340.0,
+      "altura": 55,
+      "trazos": 37,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 2,
+      "escala_mano_px": 140.7,
+      "repasos": 2,
+      "lado_px": 305.96077460040044,
+      "forma_media_pct": 0.25383906896499014,
+      "forma_p95_pct": 0.7028525849941437,
+      "visibles": {
+        "cuerpo": 1402,
+        "hombros": 730,
+        "cuello": 185,
+        "tapa": 770
+      },
+      "tinta": {
+        "cuerpo": 2207,
+        "hombros": 1183,
+        "cuello": 277,
+        "tapa": 1296
+      },
+      "muestras": {
+        "guias": 9022,
+        "tinta": 7458
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "cuerpo>cuerpo": 420,
+          "hombros>cuerpo": 116,
+          "cuello>hombros": 115,
+          "tapa>hombros": 148,
+          "tapa>cuello": 626,
+          "cuello>cuello": 186,
+          "tapa>tapa": 230
+        },
+        "tinta": {
+          "hombros>cuerpo": 78,
+          "cuerpo>hombros": 72,
+          "tapa>hombros": 13,
+          "hombros>cuello": 3,
+          "tapa>cuello": 19
+        }
+      }
+    }
+  ]
+}

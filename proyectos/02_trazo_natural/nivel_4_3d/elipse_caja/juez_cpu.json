@@ -1,0 +1,43 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/juez_cpu.py",
+ "_fecha": "2026-11-28 16:51",
+ "normalizacion": "cada trazo, lado mayor = 1; tiempo en ms",
+ "entreno": {
+  "humanos": 13756,
+  "mano": 4354
+ },
+ "prueba": {
+  "humanos": 25112,
+  "mano": 1752
+ },
+ "historia": [
+  {
+   "epoca": 1,
+   "perdida": 0.2481809159507975,
+   "exactitud_vigilar": 0.7570403092214246,
+   "minutos": 2.4
+  },
+  {
+   "epoca": 2,
+   "perdida": 0.1797267955262214,
+   "exactitud_vigilar": 0.8205411374930978,
+   "minutos": 4.68
+  },
+  {
+   "epoca": 3,
+   "perdida": 0.14914377476088703,
+   "exactitud_vigilar": 0.8625069022639426,
+   "minutos": 5.2
+  }
+ ],
+ "acierto_humanos": 0.7649729213125199,
+ "acierto_mano": 0.863013698630137,
+ "exactitud_equilibrada": 0.8139933099713285,
+ "prob_humano_media": {
+  "humanos": 0.7226086258888245,
+  "mano": 0.22850611805915833
+ },
+ "umbral": 0.6,
+ "estado": "FALLIDA",
+ "segundos": 437
+}

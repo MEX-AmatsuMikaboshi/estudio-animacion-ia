@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "silla_escolar",
+  "nombre": "Silla escolar",
+  "constructor": "muebles_salon",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 7102,
+  "parametros": {
+    "ancho_asiento": 360,
+    "fondo_asiento": 400,
+    "alto_asiento": 460,
+    "alto": 807,
+    "diametro_tubo": 22.2
+  },
+  "camara": {
+    "giro_inicial": 31,
+    "alturas_hoja": [
+      2,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

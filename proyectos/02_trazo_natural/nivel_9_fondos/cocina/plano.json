@@ -1,0 +1,32 @@
+{
+  "unidad": "mm",
+  "proposito": "Establecer la cocina y leer dos servicios sobre la mesa",
+  "eje_de_composicion": "Borde largo de la mesa. La cámara se queda del lado delantero de la mesa.",
+  "cuadro": [1920, 1080],
+  "campo_horizontal_grados": 59,
+  "ojo_inicio": [1450, 1860, -3640],
+  "ojo_fin": [1050, 1790, -3580],
+  "mira": [30, 685, 130],
+  "dibujos_por_segundo": 12,
+  "cuadros_por_segundo": 24,
+  "dibujos": 32,
+  "semilla": 3750,
+  "pared_z": 1460,
+  "piso": {"x": [-5000, 5000], "z": [-4500, 1460], "y": 0},
+  "cubierta_y": 910,
+  "mueble_xz": [-835, 1080],
+  "estufa_xz": [325, 1060],
+  "refrigerador_xz": [1200, 1060],
+  "ficus_xz": [-1910, 1010],
+  "mesa_xz": [5, -470],
+  "sillas": [
+    {"xz": [-928, -600], "giro": -83},
+    {"xz": [977, -385], "giro": 71}
+  ],
+  "servicios": [
+    {"plato": [-315, -465], "taza": [-130, -266], "giro_taza": 24,
+     "cuchara": [-138, -548], "tenedor": [-491, -548]},
+    {"plato": [315, -468], "taza": [530, -755], "giro_taza": -40,
+     "cuchara": [134, -390], "tenedor": [515, -380]}
+  ]
+}

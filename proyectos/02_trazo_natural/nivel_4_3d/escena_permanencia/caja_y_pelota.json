@@ -1,0 +1,10 @@
+{
+  "nombre": "La pelota detrás de la caja",
+  "modo": "3d",
+  "semilla": 2424,
+  "camara": {"vuelta": 10, "altura": 9, "distancia": 4.4},
+  "piezas": [
+    {"nombre": "caja", "figura": "caja", "tam": [1.46, 1.15, 0.86], "en": [0, 0, 0]},
+    {"nombre": "pelota", "figura": "pelota", "tam": 0.68, "en": [-2.25, 0, 1.55]}
+  ]
+}

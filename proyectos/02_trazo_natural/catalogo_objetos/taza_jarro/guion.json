@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "taza_jarro",
+  "nombre": "Jarro cerámico alto",
+  "constructor": "taza_cilindrica_asa_eliptica",
+  "unidad": "mm",
+  "semilla": 3104,
+  "parametros": {
+    "alto": 120,
+    "radio_exterior": 50,
+    "radio_interior": 44,
+    "fondo": 9,
+    "asa": {
+      "centro_x": 48,
+      "centro_y": 62,
+      "radio_horizontal": 35,
+      "radio_vertical": 39,
+      "radio_tubo": 5.6
+    }
+  },
+  "camara": {
+    "giro_inicial": 26,
+    "alturas_hoja": [
+      -20,
+      0,
+      72
+    ],
+    "dibujos_por_segundo": 12
+  }
+}

@@ -1,0 +1,7 @@
+# T11 · Separación con opciones a los dos lados
+
+[DECISIÓN DE DISEÑO] Repito los doce costes de la prueba anterior sobre los mismos dibujos de validación del nivel 2 y con el mismo juez fijo en CPU. Mantengo para cada punto las 17 opciones originales. Agrego hasta ocho opciones hacia delante y ocho hacia atrás, repartidas hasta 5 px a lo largo del trazo original. Añado solo posiciones que queden fuera del intervalo que se probó antes. Los extremos, el orden, los tiempos, la cantidad de puntos y las pausas se conservan. El desplazamiento en línea recta desde la mezcla sigue limitado a 5 px. [Control anterior](../prueba_coste_gradual/RESULTADO.md).
+
+Elijo la variante con la menor suma de diferencias absolutas respecto a las personas en los dos grupos de pasos cortos, igual que en el control anterior. Comparo el resultado con el coste gradual anterior de 13,30 puntos, el tope de 5 px con penalización de pasos diminutos de 7,48 y el tope de 10 px de 5,00. Compruebo también si bajan los pasos de 4,9 a menos de 5 px y si el frenado sigue igual de cerca de las personas o mejora frente al coste gradual anterior (0,108). Registro la forma, la variación de velocidad, la exactitud balanceada y el AUC del juez. Se excluyen de la nueva hoja mezclada los dibujos rotulados en las hojas previas de separación y coste gradual.
+
+El examen formal conserva su meta. Esta corrida solo diagnostica el reparto de puntos en validación.

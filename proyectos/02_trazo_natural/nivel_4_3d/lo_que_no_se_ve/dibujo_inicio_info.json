@@ -1,0 +1,149 @@
+{
+ "guion": {
+  "modo": "3d",
+  "camara": {
+   "vuelta": 0.0,
+   "altura": 11.0,
+   "distancia": 4.4
+  },
+  "semilla": 2121,
+  "piezas": [
+   {
+    "nombre": "cubo",
+    "figura": "caja",
+    "ancho": 1.0,
+    "alto": 1.0,
+    "fondo": 1.0,
+    "giro": 0.0,
+    "relacion": null,
+    "respecto_a": null,
+    "base": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "calcomanias": [
+   {
+    "pieza": "cubo",
+    "cara": "frente",
+    "centro": [
+     0.0,
+     -0.015
+    ],
+    "tam": [
+     0.65,
+     0.54
+    ],
+    "trazos": [
+     [
+      [
+       -0.238,
+       0.34
+      ],
+      [
+       -0.263,
+       0.3
+      ],
+      [
+       -0.27,
+       0.245
+      ],
+      [
+       -0.264,
+       0.184
+      ],
+      [
+       -0.244,
+       0.15
+      ]
+     ],
+     [
+      [
+       0.205,
+       0.335
+      ],
+      [
+       0.232,
+       0.298
+      ],
+      [
+       0.242,
+       0.248
+      ],
+      [
+       0.242,
+       0.19
+      ],
+      [
+       0.229,
+       0.158
+      ]
+     ],
+     [
+      [
+       -0.38,
+       -0.063
+      ],
+      [
+       -0.326,
+       -0.17
+      ],
+      [
+       -0.235,
+       -0.262
+      ],
+      [
+       -0.117,
+       -0.321
+      ],
+      [
+       0.015,
+       -0.335
+      ],
+      [
+       0.143,
+       -0.312
+      ],
+      [
+       0.251,
+       -0.258
+      ],
+      [
+       0.333,
+       -0.18
+      ],
+      [
+       0.392,
+       -0.064
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "avisos": [],
+ "medidas": {
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "trazos": 70,
+  "por_la_mano": 64,
+  "fuera_de_guia_por_vuelta": [
+   16,
+   8,
+   7,
+   6
+  ],
+  "de_un_toque": 6,
+  "escala_mano_px": 185.4,
+  "forma_media_pct": 0.651,
+  "forma_p95_pct": 2.045,
+  "segundos": 1.5,
+  "tiempo_de_dibujo_s": 154.1
+ },
+ "camara": {
+  "vuelta": 0.0,
+  "altura": 11.0,
+  "distancia": 4.4
+ }
+}

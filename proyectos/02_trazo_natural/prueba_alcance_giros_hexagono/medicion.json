@@ -1,0 +1,50 @@
+{
+  "particion": "validacion",
+  "dispositivo": "cpu",
+  "dibujos_validacion": 600,
+  "hexagonos": {
+    "persona": 60,
+    "mano": 60
+  },
+  "trazos_mano": 95,
+  "puntos_habilitados": 420,
+  "trazos_ampliados": 72,
+  "umbral_px_con_tolerancia": 4.9999,
+  "minimos_por_modo": {
+    "solo_piso_1_px": 205,
+    "solo_piso_5_px_fuera_de_giros": 0,
+    "ambos_pisos": 234,
+    "sin_pisos": 0
+  },
+  "pasos_cortos_control": 234,
+  "pueden_alargarse": 67,
+  "quedan_cortos": 167,
+  "cortos_extra_al_alargar": {
+    "0": 58,
+    "1": 9
+  },
+  "limitados_que_llegan_a_5_px_al_relajar_pisos": {
+    "solo_piso_1_px": 44,
+    "solo_piso_5_px_fuera_de_giros": 139,
+    "sin_pisos": 154
+  },
+  "maximo_de_los_limitados_px": 4.97996568325268,
+  "enumeracion": "APROBADA",
+  "resultado": "DIAGNÓSTICO",
+  "examen_formal": "NO EJECUTADO",
+  "ejemplo": {
+    "desde_punto": 10,
+    "control_px": 1.3114602351040023,
+    "max_px_solo_piso_1_px": 9.767883680033446,
+    "max_px_solo_piso_5_px_fuera_de_giros": 10.178110902118885,
+    "max_px_ambos_pisos": 9.767883680033446,
+    "max_px_sin_pisos": 10.178110902118885,
+    "llega_a_5_px": true,
+    "cortos_extra_si_llega": 0,
+    "dibujo": "m3389",
+    "trazo": 0,
+    "distancia_alternativa_px": 5.305968091142797,
+    "cortos_del_trazo_control": 1,
+    "cortos_del_trazo_alternativa": 1
+  }
+}

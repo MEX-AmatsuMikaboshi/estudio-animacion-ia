@@ -1,0 +1,26 @@
+[vigilante] modo suave: 5 min, pausa 72 �C / sigue 65 �C, alto 78 �C, 120 W, arranca bajo 55 �C
+[vigilante] GPU: libre (1272 MiB ocupados por el escritorio, 47 �C)
+mano_v7.pt creada desde mano_v5.pt (paso 55487); metas quietas sin ruido
+metas puestas en 0 exacto: 35082 �ltimos pasos, 0 primeros, 1 de en medio (de 92408 trazos)
+datos: 88004 trazos para entrenar, 4404 para vigilar (4 s)
+par�metros de la mano v4: 878025 | tarjeta: Quadro GP100
+contin�o desde el paso 55487 (�poca 118)
+�poca 119: nll -1.563 (prueba -1.869)  levantar 0.0175 (0.0093)  tiempo 2.525 (2.446)  0.4 min
+�poca 120: nll -1.589 (prueba -1.881)  levantar 0.0174 (0.0092)  tiempo 2.522 (2.447)  0.8 min
+�poca 121: nll -1.600 (prueba -1.880)  levantar 0.0174 (0.0092)  tiempo 2.522 (2.444)  1.1 min
+�poca 122: nll -1.605 (prueba -1.884)  levantar 0.0174 (0.0092)  tiempo 2.523 (2.445)  1.5 min
+�poca 123: nll -1.608 (prueba -1.889)  levantar 0.0175 (0.0092)  tiempo 2.523 (2.445)  1.9 min
+punto de control guardado: paso 59064, cada 120 s
+�poca 124: nll -1.609 (prueba -1.894)  levantar 0.0175 (0.0091)  tiempo 2.523 (2.442)  2.3 min
+�poca 125: nll -1.611 (prueba -1.876)  levantar 0.0174 (0.0092)  tiempo 2.522 (2.443)  2.7 min
+�poca 126: nll -1.610 (prueba -1.889)  levantar 0.0175 (0.0092)  tiempo 2.522 (2.443)  3.2 min
+�poca 127: nll -1.611 (prueba -1.893)  levantar 0.0174 (0.0092)  tiempo 2.522 (2.442)  3.6 min
+�poca 128: nll -1.610 (prueba -1.847)  levantar 0.0175 (0.0093)  tiempo 2.522 (2.442)  4.0 min
+punto de control guardado: paso 62410, cada 120 s
+�poca 129: nll -1.610 (prueba -1.900)  levantar 0.0175 (0.0091)  tiempo 2.522 (2.440)  4.3 min
+[entrenamiento] la tarjeta est� caliente: pausa para enfriar
+[entrenamiento] sigo despu�s de 16 s de pausa
+[vigilante] DETENIENDO el entrenamiento: tiempo m�ximo
+punto de control guardado: paso 63713, me pidieron parar
+[vigilante] el entrenamiento par� con la se�al suave
+[vigilante] fin. c�digo=5  temperatura m�xima=72 �C  consumo m�ximo=178 W  duraci�n=302 s  CSV=proyectos/02_trazo_natural/nivel_2_figuras/gpu_entreno_v7.csv

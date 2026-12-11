@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "taza_labio_grueso",
+  "nombre": "Taza de labio grueso",
+  "constructor": "referencias_estudiadas",
+  "unidad": "mm",
+  "mm_por_unidad": 32,
+  "semilla": 9104,
+  "parametros": {
+    "alto": 95,
+    "radio_boca": 43.7,
+    "radio_base": 43.7,
+    "pared": 10.8,
+    "grueso_fondo": 12,
+    "redondeo_base": 15,
+    "redondeo_labio_afuera": 4.5,
+    "redondeo_labio_adentro": 4.0,
+    "redondeo_fondo_adentro": 6,
+    "union_arriba": 83,
+    "union_abajo": 22,
+    "control_arriba": [
+      28.0,
+      12.0
+    ],
+    "control_abajo": [
+      24.4,
+      6.0
+    ],
+    "grueso_asa": 12.5,
+    "banda_pareja": 2
+  },
+  "camara": {
+    "giro_inicial": 345,
+    "alturas_hoja": [
+      0,
+      20,
+      45
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

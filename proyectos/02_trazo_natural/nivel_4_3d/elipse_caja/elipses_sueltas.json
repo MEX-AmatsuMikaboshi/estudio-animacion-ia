@@ -1,0 +1,42 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/medir_elipses_sueltas.py",
+ "disenadores_todas": {
+  "tam_cv": {
+   "p25": 0.0665,
+   "p50": 0.1034,
+   "p75": 0.1476
+  },
+  "centro_corrido": {
+   "p25": 0.0297,
+   "p50": 0.0466,
+   "p75": 0.0758
+  },
+  "n": 128
+ },
+ "disenadores_construccion": {
+  "tam_cv": {
+   "p25": 0.053,
+   "p50": 0.0914,
+   "p75": 0.1369
+  },
+  "centro_corrido": {
+   "p25": 0.0209,
+   "p50": 0.0411,
+   "p75": 0.0651
+  },
+  "n": 71
+ },
+ "mano_v13_construccion": {
+  "tam_cv": {
+   "p25": 0.0096,
+   "p50": 0.0166,
+   "p75": 0.0238
+  },
+  "centro_corrido": {
+   "p25": 0.0036,
+   "p50": 0.0053,
+   "p75": 0.0079
+  },
+  "n": 8
+ }
+}

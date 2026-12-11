@@ -1,0 +1,77 @@
+{
+  "modelo": "gemma4:12b",
+  "puerto": 11435,
+  "opciones": {
+    "temperature": 0.35,
+    "num_predict": 22,
+    "num_ctx": 2048,
+    "num_batch": 128,
+    "num_gpu": 0,
+    "num_thread": 4
+  },
+  "respuestas": [
+    {
+      "archivo": "muestra_r2.png",
+      "intento": 1,
+      "semilla": 46013,
+      "opciones": [
+        "metal",
+        "vidrio",
+        "tapizado",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre metal, vidrio, tapizado, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 35612273000,
+      "load_duration": 28278226900,
+      "eval_count": 4,
+      "esperado": "metal",
+      "acierto": false
+    },
+    {
+      "archivo": "muestra_r2.png",
+      "intento": 2,
+      "semilla": 46023,
+      "opciones": [
+        "vidrio",
+        "metal",
+        "tapizado",
+        "madera"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre vidrio, metal, tapizado, madera. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "Dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 7293070300,
+      "load_duration": 6462300,
+      "eval_count": 4,
+      "esperado": "metal",
+      "acierto": false
+    },
+    {
+      "archivo": "muestra_r2.png",
+      "intento": 3,
+      "semilla": 46033,
+      "opciones": [
+        "tapizado",
+        "metal",
+        "madera",
+        "vidrio"
+      ],
+      "pregunta": "Identifica el material de la caja dibujada en esta imagen en blanco y negro. Elige entre tapizado, metal, madera, vidrio. Si es imposible, di dudoso. Escribe una sola palabra en español.",
+      "literal": "Dudoso",
+      "lectura": "dudoso",
+      "done_reason": "stop",
+      "total_duration": 7291072600,
+      "load_duration": 6193100,
+      "eval_count": 4,
+      "esperado": "metal",
+      "acierto": false
+    }
+  ],
+  "aciertos": {
+    "metal": 0
+  }
+}

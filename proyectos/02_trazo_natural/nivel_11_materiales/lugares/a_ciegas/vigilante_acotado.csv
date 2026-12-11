@@ -1,0 +1,34 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-12-03 02:20:49,0,43.0,25.05,1335.0,0.0,27.0,405.0,inicio: powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma4:12b -CapasGpu 18
+2026-12-03 02:21:20,31,43.0,25.06,1606.0,0.0,27.0,405.0,freno 0.50
+2026-12-03 02:21:51,62,44.0,31.98,4767.0,0.0,28.0,1189.0,freno 0.50
+2026-12-03 02:22:03,74,44.0,25.99,1263.0,0.0,28.0,506.0,terminó solo (código 1)
+2026-12-03 02:22:03,74,44.0,26.01,1263.0,0.0,28.0,506.0,"fin (código 1, veces que pidió enfriar: 0)"
+2026-12-03 02:22:42,0,43.0,25.3,1263.0,0.0,28.0,405.0,"inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I -B -X utf8 -c import subprocess,sys; r=subprocess.run(sys.argv[1:]); sys.exit(r.returncode) powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma4:12b -CapasGpu 18"
+2026-12-03 02:23:13,31,43.0,25.03,1263.0,0.0,28.0,405.0,terminó solo (código 1)
+2026-12-03 02:23:13,31,43.0,25.29,1263.0,0.0,28.0,405.0,"fin (código 1, veces que pidió enfriar: 0)"
+2026-12-03 02:23:26,0,43.0,25.29,1263.0,0.0,28.0,405.0,inicio: powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma3:4b -CapasGpu 0
+2026-12-03 02:23:58,31,43.0,25.17,1265.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:24:29,62,43.0,24.9,1265.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:25:00,93,43.0,25.39,1267.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:25:31,124,43.0,25.41,1267.0,0.0,27.0,405.0,freno 0.50
+2026-12-03 02:25:58,151,43.0,25.54,1264.0,0.0,28.0,405.0,terminó solo (código 0)
+2026-12-03 02:25:58,151,43.0,25.28,1264.0,0.0,28.0,405.0,"fin (código 0, veces que pidió enfriar: 0)"
+2026-12-03 02:26:19,0,43.0,25.29,1264.0,0.0,27.0,405.0,inicio: powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma4:12b -CapasGpu 18
+2026-12-03 02:26:44,25,43.0,25.27,1264.0,0.0,28.0,405.0,terminó solo (código 1)
+2026-12-03 02:26:44,25,43.0,25.51,1264.0,0.0,28.0,405.0,"fin (código 1, veces que pidió enfriar: 0)"
+2026-12-03 02:27:05,0,43.0,25.52,1264.0,0.0,28.0,405.0,inicio: powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma3:4b -CapasGpu 0 -Accion repetir
+2026-12-03 02:27:36,31,43.0,25.23,1267.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:27:57,52,43.0,25.04,1264.0,0.0,28.0,405.0,terminó solo (código 0)
+2026-12-03 02:27:57,52,43.0,25.29,1264.0,0.0,28.0,405.0,"fin (código 0, veces que pidió enfriar: 0)"
+2026-12-03 02:28:13,0,43.0,25.29,1264.0,0.0,28.0,405.0,inicio: powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma4:12b -CapasGpu 0
+2026-12-03 02:28:44,31,43.0,25.28,1267.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:29:15,62,44.0,25.17,1265.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:29:46,93,43.0,25.46,1265.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:30:17,124,44.0,25.17,1265.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:30:30,137,43.0,25.28,1263.0,0.0,28.0,405.0,terminó solo (código 0)
+2026-12-03 02:30:30,137,43.0,25.29,1263.0,0.0,28.0,405.0,"fin (código 0, veces que pidió enfriar: 0)"
+2026-12-03 02:30:41,0,43.0,25.29,1263.0,0.0,28.0,405.0,inicio: powershell.exe -NoProfile -File proyectos/02_trazo_natural/nivel_11_materiales/lugares/ciegas_acotado.ps1 -Modelo gemma4:12b -CapasGpu 0 -Accion repetir
+2026-12-03 02:31:12,31,44.0,25.3,1265.0,0.0,28.0,405.0,freno 0.50
+2026-12-03 02:31:43,62,44.0,25.29,1263.0,0.0,28.0,405.0,terminó solo (código 0)
+2026-12-03 02:31:43,62,44.0,25.05,1263.0,0.0,28.0,405.0,"fin (código 0, veces que pidió enfriar: 0)"

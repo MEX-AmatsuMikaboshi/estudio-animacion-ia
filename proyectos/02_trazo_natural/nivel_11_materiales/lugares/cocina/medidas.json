@@ -1,0 +1,959 @@
+{
+  "tela": {
+    "pasos": 216,
+    "dt_s": 0.011111111111111112,
+    "nodos": 1110,
+    "flexion": 0.19,
+    "margen_nodos_mm": 2.5,
+    "cambio_maximo_ultimo_paso_mm": 0.7104391066758463,
+    "correccion_maxima_de_pose_mm": 28.681832494683498,
+    "suavizado_del_desplazamiento_en_celdas": 1.2,
+    "fraccion_de_guia_horizontal": 0,
+    "cruces_propios": {
+      "pares_candidatos": 14912,
+      "pares_con_cruce": 0,
+      "indices": []
+    },
+    "estiramiento_p95_pct": 6.691480676714612,
+    "estiramiento_maximo_pct": 33.99938990642417,
+    "ajuste_max_anclas_mm": 10.068621629625152,
+    "triangulos": 2088,
+    "altura_mm": 334.15134094811805,
+    "contactos": {
+      "mesa_tablero": {
+        "triangulos_interiores": 0,
+        "candidatos": 176,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 2.5
+      },
+      "estufa_carcasa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 750.0190253286404
+      },
+      "estufa_panel_mandos": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 730.0190253286404
+      },
+      "estufa_cubierta_estufa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 753.6101988077367
+      },
+      "estufa_respaldo_estufa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1401.3415910931765
+      },
+      "estufa_horno_puerta": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 730.0190253286404
+      },
+      "estufa_horno_vidrio": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 727.0190253286403
+      },
+      "estufa_horno_tirador": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 706.5190253286404
+      },
+      "estufa_cajon_estufa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 771.6457135343132
+      },
+      "estufa_reloj_estufa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1422.2582025405677
+      },
+      "estufa_quemador_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 864.7934125604725
+      },
+      "estufa_parrilla_0_larguero_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 795.8608990073623
+      },
+      "estufa_parrilla_0_travesano_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 804.9437830491647
+      },
+      "estufa_parrilla_0_larguero_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 795.8608990073623
+      },
+      "estufa_parrilla_0_travesano_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1025.3968318482348
+      },
+      "estufa_parrilla_0_punta_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 916.433109434341
+      },
+      "estufa_parrilla_0_punta_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 916.433109434341
+      },
+      "estufa_parrilla_0_punta_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 959.5572351062566
+      },
+      "estufa_parrilla_0_punta_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 816.706323764784
+      },
+      "estufa_quemador_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 868.7242362283997
+      },
+      "estufa_parrilla_1_larguero_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 795.8608990073623
+      },
+      "estufa_parrilla_1_travesano_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 804.9437830491647
+      },
+      "estufa_parrilla_1_larguero_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 795.8608990073623
+      },
+      "estufa_parrilla_1_travesano_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1025.3968318482348
+      },
+      "estufa_parrilla_1_punta_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 916.433109434341
+      },
+      "estufa_parrilla_1_punta_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 916.433109434341
+      },
+      "estufa_parrilla_1_punta_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 956.5207647765621
+      },
+      "estufa_parrilla_1_punta_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 816.706323764784
+      },
+      "estufa_quemador_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1211.8049288094721
+      },
+      "estufa_parrilla_2_larguero_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1130.3221425062245
+      },
+      "estufa_parrilla_2_travesano_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1139.5001614763182
+      },
+      "estufa_parrilla_2_larguero_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1130.3221425062245
+      },
+      "estufa_parrilla_2_travesano_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1361.6103934574867
+      },
+      "estufa_parrilla_2_punta_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1251.9596185734385
+      },
+      "estufa_parrilla_2_punta_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1251.9596185734385
+      },
+      "estufa_parrilla_2_punta_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1286.2123105956287
+      },
+      "estufa_parrilla_2_punta_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1151.3817713566784
+      },
+      "estufa_quemador_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1201.893757775768
+      },
+      "estufa_parrilla_3_larguero_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1130.3221425062245
+      },
+      "estufa_parrilla_3_travesano_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1139.5001614763182
+      },
+      "estufa_parrilla_3_larguero_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1130.3221425062245
+      },
+      "estufa_parrilla_3_travesano_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1361.6103934574867
+      },
+      "estufa_parrilla_3_punta_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1251.9596185734385
+      },
+      "estufa_parrilla_3_punta_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1251.9596185734385
+      },
+      "estufa_parrilla_3_punta_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1293.8524826725056
+      },
+      "estufa_parrilla_3_punta_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1151.3817713566784
+      },
+      "estufa_perilla_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 726.0531569652109
+      },
+      "estufa_perilla_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 726.0531569652109
+      },
+      "estufa_perilla_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 726.0531569652109
+      },
+      "estufa_perilla_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 726.0531569652109
+      },
+      "ficus_maceta": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1671.04373697418
+      },
+      "ficus_tierra": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1697.841774155355
+      },
+      "ficus_tallo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1769.7546486043495
+      },
+      "ficus_rama": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1796.284283703532
+      },
+      "ficus_peciolo_01": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1785.2904970343093
+      },
+      "ficus_peciolo_02": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1813.1431331657068
+      },
+      "ficus_peciolo_03": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1770.065314497249
+      },
+      "ficus_peciolo_04": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1797.0562817126583
+      },
+      "ficus_peciolo_05": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1762.403567225462
+      },
+      "ficus_peciolo_06": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1792.0226401007214
+      },
+      "ficus_peciolo_07": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1753.8893400512284
+      },
+      "ficus_peciolo_08": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1788.9184310039338
+      },
+      "ficus_peciolo_09": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1869.5562566401193
+      },
+      "ficus_peciolo_10": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1913.7237509323268
+      },
+      "ficus_hoja_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1576.499567799015
+      },
+      "ficus_hoja_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1825.930905918907
+      },
+      "ficus_hoja_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1627.0663396204966
+      },
+      "ficus_hoja_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1846.8136534285434
+      },
+      "ficus_hoja_4": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1568.0658722179082
+      },
+      "ficus_hoja_5": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1786.48817649916
+      },
+      "ficus_hoja_6": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1573.6044431661103
+      },
+      "ficus_hoja_7": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1779.5482870111603
+      },
+      "ficus_hoja_8": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1904.5344207461308
+      },
+      "ficus_hoja_9": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1900.8809348965794
+      },
+      "silla_1_asiento": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 47.98539300447908
+      },
+      "silla_1_pata_frente_i": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 76.83348990757031
+      },
+      "silla_1_poste_trasero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 389.4117941467007
+      },
+      "silla_1_larguero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 12.54013417931094
+      },
+      "silla_1_pata_frente_d": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 100.9071965874
+      },
+      "silla_1_poste_trasero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 347.001262641709
+      },
+      "silla_1_larguero_d": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 102.9071965874
+      },
+      "silla_1_riel_inferior": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 359.38986288912747
+      },
+      "silla_1_travesano_superior": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 361.106471866098
+      },
+      "silla_1_barrote_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 391.4942744178818
+      },
+      "silla_1_barrote_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 379.67294810758244
+      },
+      "silla_1_barrote_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 367.8516217972833
+      },
+      "silla_2_asiento": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 73.36526694285794
+      },
+      "silla_2_pata_frente_i": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 100.82437850544875
+      },
+      "silla_2_poste_trasero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 334.44208340655814
+      },
+      "silla_2_larguero_i": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 102.82437850544875
+      },
+      "silla_2_pata_frente_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 63.921631239870294
+      },
+      "silla_2_poste_trasero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 447.7398011576488
+      },
+      "silla_2_larguero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 90.08617614607999
+      },
+      "silla_2_riel_inferior": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 353.88946964903903
+      },
+      "silla_2_travesano_superior": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 350.24049261536624
+      },
+      "silla_2_barrote_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 371.3765923264091
+      },
+      "silla_2_barrote_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 402.9567033087533
+      },
+      "silla_2_barrote_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 434.53681429109747
+      },
+      "plato_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 96,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.0
+      },
+      "cuchara_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 24,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.04937308484022651
+      },
+      "tenedor_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 12,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.0
+      },
+      "plato_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 96,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.0
+      },
+      "cuchara_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 12,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.11053056588889376
+      },
+      "tenedor_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 24,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.0
+      },
+      "mesa_pata_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 42.5
+      },
+      "mesa_pata_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 25.455148463824003
+      },
+      "mesa_pata_3": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 42.5
+      },
+      "mesa_pata_4": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 23.515685969994593
+      },
+      "mueble_zoclo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 897.8463567963354
+      },
+      "mueble_costado_izq": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1110.041667237757
+      },
+      "mueble_costado_der": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 800.5190253286405
+      },
+      "mueble_trasera": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1406.5190253286405
+      },
+      "mueble_montante_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 862.0703402379862
+      },
+      "mueble_montante_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 804.5190253286404
+      },
+      "mueble_frente_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 853.0114046683881
+      },
+      "mueble_tirador_0": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 909.5156496256051
+      },
+      "mueble_frente_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 784.5190253286404
+      },
+      "mueble_tirador_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 762.8199518869926
+      },
+      "mueble_frente_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 784.5190253286404
+      },
+      "mueble_tirador_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 762.1057964369587
+      },
+      "encimera_izq": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 870.3745125047748
+      },
+      "encimera_der": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 788.890437766016
+      },
+      "encimera_frente": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 788.8904377660159
+      },
+      "encimera_fondo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1273.9403856328338
+      },
+      "taza_1_cuerpo": {
+        "triangulos_interiores": 0,
+        "candidatos": 24,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.0
+      },
+      "taza_1_asa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 19.200000000000045
+      },
+      "taza_2_cuerpo": {
+        "triangulos_interiores": 0,
+        "candidatos": 24,
+        "muestras": 93960,
+        "holgura_muestreada_mm": 0.0
+      },
+      "taza_2_asa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 17.399999999999977
+      },
+      "fregadero_tarja": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 824.1190253286404
+      },
+      "fregadero_llave_base": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1326.6150015247108
+      },
+      "fregadero_llave_cuello": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1119.9661298407627
+      },
+      "fregadero_llave_mando": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1350.213752554396
+      },
+      "fregadero_llave_palanca": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1350.9298638473988
+      },
+      "refrigerador_frigo_lado_izq": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 720.2840303268849
+      },
+      "refrigerador_frigo_lado_der": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1072.1787790209285
+      },
+      "refrigerador_frigo_trasera": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1424.7237373630376
+      },
+      "refrigerador_frigo_base": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 815.7135447824785
+      },
+      "refrigerador_frigo_división": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 822.8358867228928
+      },
+      "refrigerador_frigo_techo": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1138.6110945342343
+      },
+      "refrigerador_entrepaño_vidrio_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 799.04997704862
+      },
+      "refrigerador_entrepaño_vidrio_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 800.9860144215769
+      },
+      "refrigerador_entrepaño_vidrio_3": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1011.5202674190283
+      },
+      "refrigerador_congelador_asa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1058.854535689509
+      },
+      "refrigerador_congelador_asa_alta": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1168.500552713472
+      },
+      "refrigerador_congelador_asa_baja": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1075.3768344127975
+      },
+      "refrigerador_puerta_congelador": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 775.4325383027098
+      },
+      "refrigerador_cajon_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 812.0375553792062
+      },
+      "refrigerador_cajon_1_asa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 833.2085468409474
+      },
+      "refrigerador_cajon_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 926.2171760365464
+      },
+      "refrigerador_cajon_2_asa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 976.2449105536537
+      },
+      "refrigerador_luz_lente": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1493.8590699576794
+      },
+      "refrigerador_enfriador_asa": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 963.581023848558
+      },
+      "refrigerador_enfriador_asa_alta": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1005.9293277492106
+      },
+      "refrigerador_enfriador_asa_baja": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 976.259426656654
+      },
+      "refrigerador_puerta_enfriador": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 657.8352634596148
+      },
+      "refrigerador_anaquel_1_base": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 764.7422991971862
+      },
+      "refrigerador_anaquel_1_labio": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 798.170147989582
+      },
+      "refrigerador_anaquel_1_izquierda": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 758.5277108429676
+      },
+      "refrigerador_anaquel_1_derecha": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1065.4321708024306
+      },
+      "refrigerador_anaquel_2_base": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 725.4929429678866
+      },
+      "refrigerador_anaquel_2_labio": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 773.2603010972975
+      },
+      "refrigerador_anaquel_2_izquierda": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 729.9208991556296
+      },
+      "refrigerador_anaquel_2_derecha": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1045.2587916340478
+      },
+      "refrigerador_anaquel_3_base": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 782.0692107175717
+      },
+      "refrigerador_anaquel_3_labio": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 829.2404556636654
+      },
+      "refrigerador_anaquel_3_izquierda": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 788.6222220305252
+      },
+      "refrigerador_anaquel_3_derecha": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 1040.9533415662715
+      },
+      "refrigerador_botella_1": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 809.6162566232842
+      },
+      "refrigerador_botella_2": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 843.6342745042344
+      },
+      "refrigerador_carton": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 868.8311059732179
+      }
+    },
+    "caida_bajo_tablero_mm": 331.65134094811805,
+    "apoyos_sobre_mantel": {
+      "puntos": 596,
+      "error_max_mm": 1.1368683772161603e-13
+    },
+    "holgura_sobre_piso_mm": 418.34865905188195,
+    "grifo_geometria_igual": true
+  },
+  "plano": {
+    "unidad": "mm",
+    "proposito": "Establecer la cocina y leer dos servicios sobre la mesa",
+    "eje_de_composicion": "Borde largo de la mesa. La cámara se queda del lado delantero de la mesa.",
+    "cuadro": [
+      1920,
+      1080
+    ],
+    "campo_horizontal_grados": 55,
+    "ojo_inicio": [
+      3244.1166795340873,
+      1998.548890604545,
+      -3904.353328186365
+    ],
+    "ojo_fin": [
+      3030,
+      1970,
+      -3990
+    ],
+    "mira": [
+      -120,
+      780,
+      125
+    ],
+    "dibujos_por_segundo": 12,
+    "cuadros_por_segundo": 24,
+    "dibujos": 32,
+    "semilla": 3750,
+    "pared_z": 1460,
+    "piso": {
+      "x": [
+        -5000,
+        5000
+      ],
+      "z": [
+        -4500,
+        1460
+      ],
+      "y": 0
+    },
+    "cubierta_y": 910,
+    "mueble_xz": [
+      -835,
+      1080
+    ],
+    "estufa_xz": [
+      325,
+      1060
+    ],
+    "refrigerador_xz": [
+      1200,
+      1060
+    ],
+    "ficus_xz": [
+      -2360,
+      780
+    ],
+    "mesa_xz": [
+      5,
+      -470
+    ],
+    "sillas": [
+      {
+        "xz": [
+          -928,
+          -600
+        ],
+        "giro": -83
+      },
+      {
+        "xz": [
+          977,
+          -385
+        ],
+        "giro": 71
+      }
+    ],
+    "servicios": [
+      {
+        "plato": [
+          -315,
+          -465
+        ],
+        "taza": [
+          -130,
+          -266
+        ],
+        "giro_taza": 24,
+        "cuchara": [
+          -138,
+          -548
+        ],
+        "tenedor": [
+          -491,
+          -548
+        ]
+      },
+      {
+        "plato": [
+          315,
+          -468
+        ],
+        "taza": [
+          530,
+          -755
+        ],
+        "giro_taza": -40,
+        "cuchara": [
+          134,
+          -390
+        ],
+        "tenedor": [
+          515,
+          -380
+        ]
+      }
+    ]
+  },
+  "visibilidad": 589240,
+  "desacuerdos": 0,
+  "nuevos_trazos": [
+    [
+      "mesa_pata_1",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_1",
+      "veta_material_1"
+    ],
+    [
+      "mesa_pata_1",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_1",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_2",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_2",
+      "veta_material_1"
+    ],
+    [
+      "mesa_pata_2",
+      "veta_material_1"
+    ],
+    [
+      "mesa_pata_2",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_3",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_3",
+      "veta_material_1"
+    ],
+    [
+      "mesa_pata_3",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_4",
+      "veta_material_0"
+    ],
+    [
+      "mesa_pata_4",
+      "veta_material_1"
+    ],
+    [
+      "mesa_pata_4",
+      "veta_material_0"
+    ],
+    [
+      "fregadero_llave_cuello",
+      "brillo_metal_curvo_0"
+    ],
+    [
+      "fregadero_llave_cuello",
+      "brillo_metal_curvo_1"
+    ],
+    [
+      "fregadero_llave_cuello",
+      "brillo_metal_curvo_2"
+    ],
+    [
+      "refrigerador_congelador_asa",
+      "brillo_metal_jaladera"
+    ],
+    [
+      "refrigerador_congelador_asa",
+      "brillo_metal_respiro"
+    ],
+    [
+      "refrigerador_enfriador_asa",
+      "brillo_metal_jaladera"
+    ],
+    [
+      "refrigerador_enfriador_asa",
+      "brillo_metal_respiro"
+    ]
+  ],
+  "trazos_de_tela": 21
+}

@@ -1,0 +1,316 @@
+{
+  "algodon": {
+    "pasos": 216,
+    "dt_s": 0.011111111111111112,
+    "nodos": 1300,
+    "flexion": 0.3,
+    "margen_nodos_mm": 2.6,
+    "cambio_maximo_ultimo_paso_mm": 0.00045485867492330094,
+    "correccion_maxima_de_pose_mm": 4.309939637073029,
+    "suavizado_del_desplazamiento_en_celdas": 0,
+    "fraccion_de_guia_horizontal": 0,
+    "cruces_propios": {
+      "pares_candidatos": 15368,
+      "pares_con_cruce": 0,
+      "indices": []
+    },
+    "estiramiento_p95_pct": 8.633126793775613,
+    "estiramiento_maximo_pct": 50.33438484070856,
+    "parametros": {
+      "titulo": "Algodón de sábana",
+      "flexion": 0.3,
+      "traccion": 0.9,
+      "onda": 2.8,
+      "amplitud": 19,
+      "orilla": 0.15,
+      "pliegues": [
+        [
+          0.18,
+          0.12,
+          0.63
+        ],
+        [
+          0.44,
+          0.2,
+          0.72
+        ],
+        [
+          0.73,
+          0.28,
+          0.82
+        ]
+      ]
+    },
+    "triangulos": 2448,
+    "contactos": {
+      "silla_asiento": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 80.13734857479875
+      },
+      "silla_pata_frente_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 361.8103238864579
+      },
+      "silla_poste_trasero_i": {
+        "triangulos_interiores": 0,
+        "candidatos": 12,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 1.2777305626423185
+      },
+      "silla_larguero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 110.13734857479875
+      },
+      "silla_pata_frente_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 361.8103238864579
+      },
+      "silla_poste_trasero_d": {
+        "triangulos_interiores": 0,
+        "candidatos": 13,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 1.2333755642654296
+      },
+      "silla_larguero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 110.13734857479875
+      },
+      "silla_riel_inferior": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 19.570842636578845
+      },
+      "silla_travesano_superior": {
+        "triangulos_interiores": 0,
+        "candidatos": 116,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 1.1999999999999318
+      },
+      "silla_barrote_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 11.577503998393126
+      },
+      "silla_barrote_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 11.286698699922365
+      },
+      "silla_barrote_3": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 16.977686230644416
+      }
+    },
+    "gravedad_efectiva_mm_s2": 2000.0,
+    "fraccion_de_guia_en_profundidad": 0.056,
+    "caida_mm": 365.8626514252011,
+    "amplitud_borde_frontal_mm": 24.631780040660743,
+    "desplazamiento_maximo_mm": 87.16354133865714,
+    "separacion_hilera_superior_mm": 6.232940088106034,
+    "comparaciones": 38090,
+    "desacuerdos": 0,
+    "lineas": {
+      "arruga_": {
+        "guias_visibles": 7,
+        "menor_mm": 65.89625162448357,
+        "mayor_mm": 90.99306251386379
+      }
+    },
+    "cambio_px": [
+      280,
+      83,
+      406,
+      257
+    ],
+    "camara": {
+      "ojo_inicio": [
+        1080,
+        1060,
+        -1510
+      ],
+      "ojo_fin": [
+        1080,
+        1060,
+        -1510
+      ],
+      "mira": [
+        0,
+        455,
+        3
+      ],
+      "campo_horizontal_grados": 36,
+      "cuadro": [
+        620,
+        620
+      ],
+      "semilla": 3750
+    }
+  },
+  "saten": {
+    "pasos": 216,
+    "dt_s": 0.011111111111111112,
+    "nodos": 1300,
+    "flexion": 0.08,
+    "margen_nodos_mm": 2.6,
+    "cambio_maximo_ultimo_paso_mm": 0.00042041239707313007,
+    "correccion_maxima_de_pose_mm": 3.385076869589033,
+    "suavizado_del_desplazamiento_en_celdas": 0,
+    "fraccion_de_guia_horizontal": 0,
+    "cruces_propios": {
+      "pares_candidatos": 15222,
+      "pares_con_cruce": 0,
+      "indices": []
+    },
+    "estiramiento_p95_pct": 12.542160081544672,
+    "estiramiento_maximo_pct": 53.42748687652372,
+    "parametros": {
+      "titulo": "Satén de seda",
+      "flexion": 0.08,
+      "traccion": 0.86,
+      "onda": 3.7,
+      "amplitud": 33,
+      "orilla": 0.0,
+      "pliegues": [
+        [
+          0.15,
+          0.11,
+          0.75
+        ],
+        [
+          0.35,
+          0.15,
+          0.93
+        ],
+        [
+          0.63,
+          0.04,
+          0.88
+        ],
+        [
+          0.81,
+          0.33,
+          0.9
+        ]
+      ]
+    },
+    "triangulos": 2448,
+    "contactos": {
+      "silla_asiento": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 73.96247921884316
+      },
+      "silla_pata_frente_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 339.32743667366697
+      },
+      "silla_poste_trasero_i": {
+        "triangulos_interiores": 0,
+        "candidatos": 7,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 1.1999999999999318
+      },
+      "silla_larguero_i": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 103.96247921884316
+      },
+      "silla_pata_frente_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 339.32743667366697
+      },
+      "silla_poste_trasero_d": {
+        "triangulos_interiores": 0,
+        "candidatos": 12,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 1.3712440963744257
+      },
+      "silla_larguero_d": {
+        "triangulos_interiores": 0,
+        "cota_por_cajas_mm": 103.96247921884316
+      },
+      "silla_riel_inferior": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 21.845781421118744
+      },
+      "silla_travesano_superior": {
+        "triangulos_interiores": 0,
+        "candidatos": 114,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 1.1999999999999318
+      },
+      "silla_barrote_1": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 12.552491935272798
+      },
+      "silla_barrote_2": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 12.894353040585543
+      },
+      "silla_barrote_3": {
+        "triangulos_interiores": 0,
+        "candidatos": 0,
+        "muestras": 110160,
+        "holgura_muestreada_mm": 13.52988232649557
+      }
+    },
+    "gravedad_efectiva_mm_s2": 2000.0,
+    "fraccion_de_guia_en_profundidad": 0.056,
+    "caida_mm": 372.0375207811567,
+    "amplitud_borde_frontal_mm": 45.753955514564666,
+    "desplazamiento_maximo_mm": 80.94371087185998,
+    "separacion_hilera_superior_mm": 6.232940088106034,
+    "comparaciones": 36084,
+    "desacuerdos": 0,
+    "lineas": {
+      "pliegue_largo_": {
+        "guias_visibles": 3,
+        "menor_mm": 307.6468278468859,
+        "mayor_mm": 327.28610826679613
+      },
+      "corte_brillo_": {
+        "guias_visibles": 6,
+        "menor_mm": 87.79710145742679,
+        "mayor_mm": 109.68340918545523
+      }
+    },
+    "cambio_px": [
+      294,
+      77,
+      397,
+      249
+    ],
+    "camara": {
+      "ojo_inicio": [
+        1080,
+        1060,
+        -1510
+      ],
+      "ojo_fin": [
+        1080,
+        1060,
+        -1510
+      ],
+      "mira": [
+        0,
+        455,
+        3
+      ],
+      "campo_horizontal_grados": 36,
+      "cuadro": [
+        620,
+        620
+      ],
+      "semilla": 3750
+    }
+  }
+}

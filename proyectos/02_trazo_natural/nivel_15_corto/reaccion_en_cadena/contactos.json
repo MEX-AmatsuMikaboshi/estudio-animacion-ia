@@ -1,0 +1,40 @@
+{
+  "instantes": 2271,
+  "contactos": {
+    "balón_silla": {
+      "tiempo_s": 4.0,
+      "distancia_mm": 2.7000623958883807e-13,
+      "menor_mm": 2.7000623958883807e-13
+    },
+    "silla_vaso": {
+      "tiempo_s": 4.5,
+      "distancia_mm": 0.0,
+      "menor_mm": 0.0
+    },
+    "vaso_refrigerador": {
+      "tiempo_s": 11.5,
+      "distancia_mm": 0.0,
+      "menor_mm": 0.0
+    }
+  },
+  "deslizamiento_silla_mm": 170.0,
+  "retroceso_balon_mm": 84.0,
+  "retroceso_vaso_mm": 19.0,
+  "vaso_rebote_mm": 30.592149305555544,
+  "menor_separacion_fondo_mm": 16.324262868944743,
+  "menor_apoyo_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "punto_silla_vaso_mm": [
+    -11.5,
+    115.0,
+    -73.79092554148347
+  ],
+  "punto_vaso_refrigerador_mm": [
+    812.175,
+    46.36308251688273,
+    -240.99242456610426
+  ]
+}

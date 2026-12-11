@@ -1,0 +1,147 @@
+{
+  "duracion_s": 17.333333333333332,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "416",
+    "pares_identicos": 208,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "cortes": [
+    {
+      "toma": "Salón",
+      "original": "nivel_9_fondos/salon/salon.png",
+      "inicio_s": 0.0,
+      "cuadros": 42,
+      "primer_origen": 0,
+      "fin_origen_exclusivo": 42,
+      "error_gris_extremos_0_255": [
+        0.055474175347222224,
+        0.055474175347222224
+      ]
+    },
+    {
+      "toma": "Borrador",
+      "original": "nivel_14_efectos/gis/borrador_gis.mp4",
+      "inicio_s": 1.75,
+      "cuadros": 62,
+      "primer_origen": 0,
+      "fin_origen_exclusivo": 62,
+      "error_gris_extremos_0_255": [
+        0.009629991319444444,
+        0.010715060763888888
+      ]
+    },
+    {
+      "toma": "Estación",
+      "original": "nivel_10_escenas/estacion/estacion.mp4",
+      "inicio_s": 4.333333333333333,
+      "cuadros": 106,
+      "primer_origen": 18,
+      "fin_origen_exclusivo": 124,
+      "error_gris_extremos_0_255": [
+        0.037353515625,
+        0.038275824652777776
+      ]
+    },
+    {
+      "toma": "Tiendita",
+      "original": "nivel_10_escenas/tiendita/lata.mp4",
+      "inicio_s": 8.75,
+      "cuadros": 88,
+      "primer_origen": 0,
+      "fin_origen_exclusivo": 88,
+      "error_gris_extremos_0_255": [
+        0.03664822048611111,
+        0.012885199652777778
+      ]
+    },
+    {
+      "toma": "Tendedero",
+      "original": "nivel_12_peso_en_movimiento/tendedero/tendedero.mp4",
+      "inicio_s": 12.416666666666666,
+      "cuadros": 118,
+      "primer_origen": 12,
+      "fin_origen_exclusivo": 130,
+      "error_gris_extremos_0_255": [
+        0.022677951388888888,
+        0.022677951388888888
+      ]
+    }
+  ],
+  "bytes_original": 55136452,
+  "bytes_ligero": 28607385,
+  "video_ligero": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "416",
+    "pares_identicos": 208,
+    "croma_min": 128,
+    "croma_max": 128,
+    "cortes": [
+      {
+        "toma": "Salón",
+        "original": "nivel_9_fondos/salon/salon.png",
+        "inicio_s": 0.0,
+        "cuadros": 42,
+        "primer_origen": 0,
+        "fin_origen_exclusivo": 42,
+        "error_gris_extremos_0_255": [
+          0.2022026909722222,
+          0.2022026909722222
+        ]
+      },
+      {
+        "toma": "Borrador",
+        "original": "nivel_14_efectos/gis/borrador_gis.mp4",
+        "inicio_s": 1.75,
+        "cuadros": 62,
+        "primer_origen": 0,
+        "fin_origen_exclusivo": 62,
+        "error_gris_extremos_0_255": [
+          0.04600694444444445,
+          0.048285590277777776
+        ]
+      },
+      {
+        "toma": "Estación",
+        "original": "nivel_10_escenas/estacion/estacion.mp4",
+        "inicio_s": 4.333333333333333,
+        "cuadros": 106,
+        "primer_origen": 18,
+        "fin_origen_exclusivo": 124,
+        "error_gris_extremos_0_255": [
+          0.18079969618055555,
+          0.1819390190972222
+        ]
+      },
+      {
+        "toma": "Tiendita",
+        "original": "nivel_10_escenas/tiendita/lata.mp4",
+        "inicio_s": 8.75,
+        "cuadros": 88,
+        "primer_origen": 0,
+        "fin_origen_exclusivo": 88,
+        "error_gris_extremos_0_255": [
+          0.18660481770833334,
+          0.06854926215277778
+        ]
+      },
+      {
+        "toma": "Tendedero",
+        "original": "nivel_12_peso_en_movimiento/tendedero/tendedero.mp4",
+        "inicio_s": 12.416666666666666,
+        "cuadros": 118,
+        "primer_origen": 12,
+        "fin_origen_exclusivo": 130,
+        "error_gris_extremos_0_255": [
+          0.11979166666666667,
+          0.11979166666666667
+        ]
+      }
+    ]
+  }
+}

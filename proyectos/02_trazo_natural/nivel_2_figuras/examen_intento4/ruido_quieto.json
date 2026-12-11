@@ -1,0 +1,11 @@
+{
+ "n_trazos": 60000,
+ "a_crudo_termina_quieto": 0.3788,
+ "b_meta_ultimo_paso_menor_0.5px": 0.1916,
+ "b_meta_ultimo_paso_menor_0.05px": 0.0028,
+ "c_sim_quieto_al_final_con_ruido": 0.1822,
+ "c_sim_quieto_al_final_sin_ruido_en_quietos": 0.3919,
+ "d_pasos_de_en_medio_sin_moverse_crudo": 0.0,
+ "d_pasos_de_en_medio_meta_menor_0.05px": 0.0,
+ "nota": "[MEDIDO] con este script sobre datos_mano_v5.npz (parte entreno, muestra al azar, semilla 4040)"
+}

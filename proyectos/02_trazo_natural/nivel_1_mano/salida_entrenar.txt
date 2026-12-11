@@ -1,0 +1,106 @@
+﻿[vigilante] aviso: procesos ya muertos que el controlador aún no suelta (no cuentan): 4728, C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe, [N/A]
+[vigilante] GPU: libre (1041 MiB ocupados por el escritorio, 45 °C)
+datos: 48000 trazos para entrenar, 2402 para vigilar (1 s)
+parámetros de la mano: 725369 | tarjeta: Quadro GP100
+época 1: nll 0.336 (prueba -0.345)  levantar 0.1201 (prueba 0.0439)  0.1 min
+época 2: nll -0.320 (prueba -0.921)  levantar 0.0567 (prueba 0.0311)  0.3 min
+época 3: nll -0.529 (prueba -1.120)  levantar 0.0420 (prueba 0.0217)  0.4 min
+época 4: nll -0.688 (prueba -1.164)  levantar 0.0358 (prueba 0.0191)  0.5 min
+época 5: nll -0.774 (prueba -1.317)  levantar 0.0331 (prueba 0.0174)  0.7 min
+época 6: nll -0.848 (prueba -1.390)  levantar 0.0309 (prueba 0.0163)  0.9 min
+época 7: nll -0.942 (prueba -1.456)  levantar 0.0295 (prueba 0.0156)  1.1 min
+época 8: nll -0.978 (prueba -1.430)  levantar 0.0293 (prueba 0.0155)  1.2 min
+época 9: nll -1.031 (prueba -1.504)  levantar 0.0280 (prueba 0.0146)  1.4 min
+época 10: nll -1.085 (prueba -1.412)  levantar 0.0272 (prueba 0.0144)  1.6 min
+época 11: nll -1.101 (prueba -1.535)  levantar 0.0267 (prueba 0.0139)  1.8 min
+época 12: nll -1.139 (prueba -1.588)  levantar 0.0265 (prueba 0.0140)  2.0 min
+punto de control guardado: paso 4615, cada 120 s
+época 13: nll -1.160 (prueba -1.609)  levantar 0.0258 (prueba 0.0136)  2.1 min
+época 14: nll -1.186 (prueba -1.634)  levantar 0.0257 (prueba 0.0134)  2.3 min
+época 15: nll -1.221 (prueba -1.649)  levantar 0.0253 (prueba 0.0132)  2.4 min
+época 16: nll -1.236 (prueba -1.672)  levantar 0.0253 (prueba 0.0134)  2.6 min
+época 17: nll -1.251 (prueba -1.676)  levantar 0.0249 (prueba 0.0130)  2.7 min
+época 18: nll -1.264 (prueba -1.647)  levantar 0.0248 (prueba 0.0128)  2.9 min
+época 19: nll -1.278 (prueba -1.705)  levantar 0.0247 (prueba 0.0128)  3.1 min
+época 20: nll -1.291 (prueba -1.716)  levantar 0.0245 (prueba 0.0128)  3.2 min
+época 21: nll -1.301 (prueba -1.709)  levantar 0.0243 (prueba 0.0126)  3.4 min
+época 22: nll -1.312 (prueba -1.730)  levantar 0.0241 (prueba 0.0124)  3.6 min
+época 23: nll -1.318 (prueba -1.730)  levantar 0.0241 (prueba 0.0124)  3.7 min
+época 24: nll -1.324 (prueba -1.745)  levantar 0.0239 (prueba 0.0124)  3.9 min
+época 25: nll -1.327 (prueba -1.741)  levantar 0.0238 (prueba 0.0123)  4.0 min
+punto de control guardado: paso 9381, cada 120 s
+época 26: nll -1.332 (prueba -1.747)  levantar 0.0238 (prueba 0.0123)  4.2 min
+época 27: nll -1.336 (prueba -1.752)  levantar 0.0236 (prueba 0.0124)  4.3 min
+época 28: nll -1.341 (prueba -1.758)  levantar 0.0237 (prueba 0.0122)  4.4 min
+época 29: nll -1.348 (prueba -1.762)  levantar 0.0235 (prueba 0.0121)  4.5 min
+época 30: nll -1.352 (prueba -1.770)  levantar 0.0235 (prueba 0.0121)  4.6 min
+época 31: nll -1.356 (prueba -1.775)  levantar 0.0234 (prueba 0.0120)  4.8 min
+época 32: nll -1.359 (prueba -1.771)  levantar 0.0233 (prueba 0.0121)  5.0 min
+época 33: nll -1.362 (prueba -1.764)  levantar 0.0233 (prueba 0.0119)  5.1 min
+época 34: nll -1.366 (prueba -1.777)  levantar 0.0231 (prueba 0.0120)  5.3 min
+época 35: nll -1.370 (prueba -1.779)  levantar 0.0231 (prueba 0.0119)  5.5 min
+época 36: nll -1.372 (prueba -1.794)  levantar 0.0231 (prueba 0.0119)  5.6 min
+época 37: nll -1.376 (prueba -1.792)  levantar 0.0231 (prueba 0.0118)  5.8 min
+época 38: nll -1.380 (prueba -1.788)  levantar 0.0230 (prueba 0.0118)  6.0 min
+punto de control guardado: paso 14277, cada 120 s
+época 39: nll -1.382 (prueba -1.782)  levantar 0.0230 (prueba 0.0118)  6.2 min
+época 40: nll -1.385 (prueba -1.799)  levantar 0.0229 (prueba 0.0117)  6.4 min
+época 41: nll -1.388 (prueba -1.805)  levantar 0.0229 (prueba 0.0116)  6.5 min
+época 42: nll -1.392 (prueba -1.805)  levantar 0.0228 (prueba 0.0116)  6.7 min
+época 43: nll -1.395 (prueba -1.789)  levantar 0.0227 (prueba 0.0116)  6.9 min
+época 44: nll -1.395 (prueba -1.806)  levantar 0.0227 (prueba 0.0116)  7.1 min
+época 45: nll -1.400 (prueba -1.801)  levantar 0.0226 (prueba 0.0116)  7.2 min
+época 46: nll -1.405 (prueba -1.815)  levantar 0.0226 (prueba 0.0115)  7.3 min
+época 47: nll -1.408 (prueba -1.809)  levantar 0.0225 (prueba 0.0115)  7.5 min
+época 48: nll -1.410 (prueba -1.799)  levantar 0.0224 (prueba 0.0114)  7.6 min
+época 49: nll -1.411 (prueba -1.818)  levantar 0.0225 (prueba 0.0114)  7.8 min
+época 50: nll -1.415 (prueba -1.819)  levantar 0.0222 (prueba 0.0114)  7.9 min
+punto de control guardado: paso 18909, cada 120 s
+época 51: nll -1.419 (prueba -1.820)  levantar 0.0223 (prueba 0.0114)  8.1 min
+época 52: nll -1.418 (prueba -1.819)  levantar 0.0223 (prueba 0.0114)  8.3 min
+época 53: nll -1.423 (prueba -1.831)  levantar 0.0222 (prueba 0.0113)  8.5 min
+época 54: nll -1.425 (prueba -1.827)  levantar 0.0222 (prueba 0.0113)  8.6 min
+época 55: nll -1.428 (prueba -1.831)  levantar 0.0221 (prueba 0.0113)  8.8 min
+época 56: nll -1.428 (prueba -1.832)  levantar 0.0220 (prueba 0.0113)  8.9 min
+época 57: nll -1.429 (prueba -1.826)  levantar 0.0220 (prueba 0.0112)  9.1 min
+época 58: nll -1.433 (prueba -1.842)  levantar 0.0221 (prueba 0.0112)  9.3 min
+época 59: nll -1.434 (prueba -1.831)  levantar 0.0219 (prueba 0.0112)  9.4 min
+época 60: nll -1.435 (prueba -1.843)  levantar 0.0219 (prueba 0.0112)  9.6 min
+época 61: nll -1.439 (prueba -1.843)  levantar 0.0218 (prueba 0.0111)  9.8 min
+época 62: nll -1.441 (prueba -1.845)  levantar 0.0217 (prueba 0.0111)  9.9 min
+punto de control guardado: paso 23491, cada 120 s
+época 63: nll -1.443 (prueba -1.838)  levantar 0.0218 (prueba 0.0111)  10.1 min
+época 64: nll -1.442 (prueba -1.848)  levantar 0.0216 (prueba 0.0112)  10.2 min
+época 65: nll -1.448 (prueba -1.849)  levantar 0.0215 (prueba 0.0111)  10.4 min
+época 66: nll -1.449 (prueba -1.852)  levantar 0.0216 (prueba 0.0110)  10.6 min
+época 67: nll -1.451 (prueba -1.849)  levantar 0.0216 (prueba 0.0110)  10.8 min
+época 68: nll -1.451 (prueba -1.846)  levantar 0.0215 (prueba 0.0109)  10.9 min
+época 69: nll -1.455 (prueba -1.855)  levantar 0.0213 (prueba 0.0112)  11.1 min
+época 70: nll -1.456 (prueba -1.849)  levantar 0.0214 (prueba 0.0110)  11.3 min
+época 71: nll -1.457 (prueba -1.858)  levantar 0.0212 (prueba 0.0110)  11.5 min
+época 72: nll -1.460 (prueba -1.857)  levantar 0.0213 (prueba 0.0109)  11.7 min
+época 73: nll -1.462 (prueba -1.841)  levantar 0.0213 (prueba 0.0111)  11.8 min
+punto de control guardado: paso 27696, cada 120 s
+época 74: nll -1.462 (prueba -1.863)  levantar 0.0212 (prueba 0.0109)  12.0 min
+época 75: nll -1.463 (prueba -1.861)  levantar 0.0212 (prueba 0.0109)  12.2 min
+época 76: nll -1.467 (prueba -1.867)  levantar 0.0211 (prueba 0.0109)  12.4 min
+época 77: nll -1.468 (prueba -1.851)  levantar 0.0211 (prueba 0.0109)  12.6 min
+época 78: nll -1.472 (prueba -1.856)  levantar 0.0212 (prueba 0.0110)  12.8 min
+época 79: nll -1.471 (prueba -1.870)  levantar 0.0211 (prueba 0.0109)  13.0 min
+época 80: nll -1.474 (prueba -1.870)  levantar 0.0210 (prueba 0.0107)  13.1 min
+época 81: nll -1.477 (prueba -1.875)  levantar 0.0209 (prueba 0.0108)  13.3 min
+época 82: nll -1.475 (prueba -1.858)  levantar 0.0210 (prueba 0.0107)  13.4 min
+época 83: nll -1.478 (prueba -1.878)  levantar 0.0209 (prueba 0.0107)  13.6 min
+época 84: nll -1.480 (prueba -1.873)  levantar 0.0209 (prueba 0.0108)  13.7 min
+época 85: nll -1.480 (prueba -1.880)  levantar 0.0208 (prueba 0.0106)  13.9 min
+época 86: nll -1.481 (prueba -1.864)  levantar 0.0208 (prueba 0.0106)  14.0 min
+punto de control guardado: paso 32306, cada 120 s
+época 87: nll -1.483 (prueba -1.881)  levantar 0.0207 (prueba 0.0107)  14.1 min
+época 88: nll -1.487 (prueba -1.879)  levantar 0.0206 (prueba 0.0106)  14.3 min
+época 89: nll -1.486 (prueba -1.882)  levantar 0.0206 (prueba 0.0106)  14.5 min
+época 90: nll -1.488 (prueba -1.878)  levantar 0.0208 (prueba 0.0106)  14.6 min
+época 91: nll -1.490 (prueba -1.881)  levantar 0.0206 (prueba 0.0107)  14.8 min
+época 92: nll -1.489 (prueba -1.885)  levantar 0.0206 (prueba 0.0105)  15.0 min
+época 93: nll -1.578 (prueba -1.885)  levantar 0.0145 (prueba 0.0106)  15.0 min
+punto de control guardado: paso 34540, fin; 0 s en pausa para enfriar
+[vigilante] fin. código=3221226505  temperatura máxima=78 °C  consumo máximo=198 W  duración=922 s  CSV=proyectos/02_trazo_natural/nivel_1_mano/gpu_entreno.csv

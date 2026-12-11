@@ -1,0 +1,31 @@
+{
+  "humano": {
+    "trazos": 3,
+    "hueco_mediano_pct_diagonal": 3.608583754942242,
+    "error_radial_mediano_pct_radio": 1.0257917702001562
+  },
+  "mano": {
+    "trazos": 9,
+    "hueco_mediano_pct_diagonal": 0.0,
+    "error_radial_mediano_pct_radio": 0.18238772522583643
+  },
+  "grupos": {
+    "plato_accion": 3,
+    "taza_accion_cuerpo": 6
+  },
+  "personas": [
+    "Professional5",
+    "Professional6"
+  ],
+  "objetos": [
+    "mixer",
+    "vacuum_cleaner",
+    "waffle_iron"
+  ],
+  "dibujos": [
+    0,
+    15,
+    22
+  ],
+  "fuente": "https://repo-sam.inria.fr/d3/OpenSketch/"
+}

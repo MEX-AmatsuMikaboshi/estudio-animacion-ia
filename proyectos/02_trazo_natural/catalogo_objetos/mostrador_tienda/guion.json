@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "mostrador_tienda",
+  "nombre": "Mostrador de tienda",
+  "constructor": "muebles_tiendita",
+  "unidad": "mm",
+  "mm_por_unidad": 300,
+  "semilla": 7403,
+  "parametros": {
+    "ancho": 1050,
+    "alto": 970,
+    "fondo": 630
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      5,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

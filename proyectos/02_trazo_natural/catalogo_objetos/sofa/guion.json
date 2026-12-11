@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "sofa",
+  "nombre": "Sofá de tela con cojines sueltos",
+  "constructor": "muebles_sala",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 6101,
+  "parametros": {"ancho": 1900, "fondo": 950, "alto": 830, "brazo": 194, "nivel_bastidor": 322},
+  "camara": {"giro_inicial": 24, "alturas_hoja": [-14, 12, 53], "dibujos_por_segundo": 12, "vuelta_alta_unica": true}
+}

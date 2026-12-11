@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "bote_basura",
+  "nombre": "Bote exterior redondo con tapa y dos asas",
+  "constructor": "mobiliario_calle",
+  "unidad": "mm",
+  "mm_por_unidad": 160,
+  "semilla": 4446,
+  "parametros": {
+    "alto": 581.7,
+    "diametro_boca": 492.8,
+    "diametro_base": 395,
+    "diametro_tapa": 504.7,
+    "alto_tapa": 40.6,
+    "ancho_con_asas": 571.5
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [-21, 12, 52],
+    "dibujos_por_segundo": 12,
+    "paso_vuelta": 10
+  }
+}

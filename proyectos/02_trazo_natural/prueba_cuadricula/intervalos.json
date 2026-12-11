@@ -1,0 +1,192 @@
+{
+  "particion": "validacion",
+  "epoca_juez_fijo": 13,
+  "juez": {
+    "piso_con_pausa": {
+      "exactitud_balanceada_pct": 68.195244782335,
+      "persona_identificada_pct": 58.41121495327103,
+      "mano_identificada_pct": 77.97927461139896,
+      "auc_persona_vs_mano": 0.7681589126586914,
+      "cambio_en_puntos_vs_referencia": 27.33160621761658,
+      "intervalo_del_95_pct_por_dibujos_de_mano": [
+        24.129244402985073,
+        30.287601867236326
+      ]
+    },
+    "mezcla_25_pct": {
+      "exactitud_balanceada_pct": 54.335141155391995,
+      "persona_identificada_pct": 58.41121495327103,
+      "mano_identificada_pct": 50.259067357512954,
+      "auc_persona_vs_mano": 0.5494527816772461,
+      "cambio_en_puntos_vs_referencia": 13.471502590673575,
+      "intervalo_del_95_pct_por_dibujos_de_mano": [
+        10.565067308025055,
+        16.370958281789868
+      ]
+    },
+    "mezcla_50_pct": {
+      "exactitud_balanceada_pct": 44.749648927412714,
+      "persona_identificada_pct": 58.41121495327103,
+      "mano_identificada_pct": 31.088082901554404,
+      "auc_persona_vs_mano": 0.39078012108802795,
+      "cambio_en_puntos_vs_referencia": 3.8860103626943006,
+      "intervalo_del_95_pct_por_dibujos_de_mano": [
+        1.918158567774936,
+        6.041131105398458
+      ]
+    },
+    "mezcla_75_pct": {
+      "exactitud_balanceada_pct": 42.80664374606557,
+      "persona_identificada_pct": 58.41121495327103,
+      "mano_identificada_pct": 27.202072538860104,
+      "auc_persona_vs_mano": 0.3175996243953705,
+      "cambio_en_puntos_vs_referencia": 1.9430051813471503,
+      "intervalo_del_95_pct_por_dibujos_de_mano": [
+        0.977425365563326,
+        3.0303030303030303
+      ]
+    },
+    "parejo_en_tiempo": {
+      "exactitud_balanceada_pct": 40.86363856471842,
+      "persona_identificada_pct": 58.41121495327103,
+      "mano_identificada_pct": 23.316062176165804,
+      "auc_persona_vs_mano": 0.2906820476055145,
+      "cambio_en_puntos_vs_referencia": 0.0,
+      "intervalo_del_95_pct_por_dibujos_de_mano": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "medidas_independientes": {
+    "piso_con_pausa": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 0.7888835495755246,
+      "pasos_mediana_px": 10.049875740119843,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.7638617424781928,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04180661182678869,
+        "temblor_rms": 0.15715854872481383,
+        "vel_inicio_rel": 0.10322680253203653,
+        "vel_final_rel": 0.068099428747877,
+        "gancho_inicio_grados": 0.17017755133549473,
+        "gancho_final_grados": 0.10753126447429362,
+        "picos_por_unidad": 0.11156508909317886,
+        "ley_potencia_pendiente": 0.10091861819122783
+      }
+    },
+    "mezcla_25_pct": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 14.384110203427838,
+      "pasos_mediana_px": 9.935513767598971,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.7441272338201554,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04151482228775416,
+        "temblor_rms": 0.1383568461881715,
+        "vel_inicio_rel": 0.0990643816581751,
+        "vel_final_rel": 0.06475220009263538,
+        "gancho_inicio_grados": 0.17841593330245475,
+        "gancho_final_grados": 0.10336884360043219,
+        "picos_por_unidad": 0.11014640789921681,
+        "ley_potencia_pendiente": 0.12261180834088059
+      }
+    },
+    "mezcla_50_pct": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 18.42063110683966,
+      "pasos_mediana_px": 9.475262570356985,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.7414346946558916,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04668632624553781,
+        "temblor_rms": 0.13094257371365808,
+        "vel_inicio_rel": 0.10322680253203653,
+        "vel_final_rel": 0.06837115948741701,
+        "gancho_inicio_grados": 0.16918326385672378,
+        "gancho_final_grados": 0.11278060830631453,
+        "picos_por_unidad": 0.10733741913517181,
+        "ley_potencia_pendiente": 0.1744080734894553
+      }
+    },
+    "mezcla_75_pct": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 20.87938491110043,
+      "pasos_mediana_px": 9.051663542865505,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.747993315989891,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04576129132391743,
+        "temblor_rms": 0.12785329351594416,
+        "vel_inicio_rel": 0.10114559209510576,
+        "vel_final_rel": 0.06837115948741701,
+        "gancho_inicio_grados": 0.1626679018063918,
+        "gancho_final_grados": 0.11214451134784609,
+        "picos_por_unidad": 0.10676994665758699,
+        "ley_potencia_pendiente": 0.20213912968473707
+      }
+    },
+    "parejo_en_tiempo": {
+      "trazos": 386,
+      "puntos": 25358,
+      "puntos_mediana": 64.5,
+      "pasos_de_1_a_menos_de_5_pct": 22.36905333974051,
+      "pasos_mediana_px": 8.690026190034429,
+      "trazos_de_menos_de_3_puntos": 0,
+      "ultimo_punto_quieto_pct": 33.41968911917099,
+      "forma_error_medio_pct": 0.7568517940219931,
+      "distancia_ks_a_personas_de_validacion": {
+        "cv_vel": 0.04386776346422483,
+        "temblor_rms": 0.1263086534170872,
+        "vel_inicio_rel": 0.10377026401111622,
+        "vel_final_rel": 0.07334877257989803,
+        "gancho_inicio_grados": 0.16755287941948427,
+        "gancho_final_grados": 0.09784776902887127,
+        "picos_por_unidad": 0.10733741913517181,
+        "ley_potencia_pendiente": 0.2371803165566912
+      }
+    }
+  },
+  "pasos": {
+    "piso_con_pausa": {
+      "total": 24972,
+      "quietos": 129,
+      "mayores_de_0_menores_de_1_px": 0
+    },
+    "mezcla_25_pct": {
+      "total": 24972,
+      "quietos": 129,
+      "mayores_de_0_menores_de_1_px": 1161
+    },
+    "mezcla_50_pct": {
+      "total": 24972,
+      "quietos": 129,
+      "mayores_de_0_menores_de_1_px": 2232
+    },
+    "mezcla_75_pct": {
+      "total": 24972,
+      "quietos": 129,
+      "mayores_de_0_menores_de_1_px": 2871
+    },
+    "parejo_en_tiempo": {
+      "total": 24972,
+      "quietos": 129,
+      "mayores_de_0_menores_de_1_px": 3377
+    }
+  },
+  "candidata_exploratoria": "mezcla_25_pct",
+  "version_hoja": "mezcla_25_pct"
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "estuche_lapices",
+  "nombre": "Estuche de lápices",
+  "constructor": "utiles_escolares",
+  "unidad": "mm",
+  "mm_por_unidad": 90,
+  "semilla": 8004,
+  "parametros": {"ancho": 205, "fondo": 75, "alto": 60},
+  "camara": {"giro_inicial": 204, "alturas_hoja": [4, 19, 42], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

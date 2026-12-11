@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "botella_vidrio",
+  "nombre": "Botella de vidrio",
+  "constructor": "muebles_tiendita",
+  "unidad": "mm",
+  "mm_por_unidad": 45,
+  "semilla": 7405,
+  "parametros": {
+    "ancho": 60,
+    "alto": 215.6,
+    "fondo": 60
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      5,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

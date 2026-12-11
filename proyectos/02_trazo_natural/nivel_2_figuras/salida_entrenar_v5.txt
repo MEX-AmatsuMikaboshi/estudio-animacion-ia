@@ -1,0 +1,41 @@
+[vigilante] aviso: procesos ya muertos que el controlador a�n no suelta (no cuentan): 23216, C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe, [N/A]
+[vigilante] GPU: libre (1218 MiB ocupados por el escritorio, 44 �C)
+mano_v5.pt creada desde mano_v4.pt (paso 32229); tasa de aprendizaje 3e-4
+datos: 88004 trazos para entrenar, 4404 para vigilar (2 s)
+par�metros de la mano v4: 878025 | tarjeta: Quadro GP100
+contin�o desde el paso 32229 (�poca 86)
+�poca 87: nll -1.434 (prueba -1.764)  levantar 0.0201 (0.0102)  tiempo 2.580 (2.493)  0.4 min
+�poca 88: nll -1.450 (prueba -1.762)  levantar 0.0197 (0.0102)  tiempo 2.571 (2.490)  0.7 min
+�poca 89: nll -1.460 (prueba -1.785)  levantar 0.0195 (0.0102)  tiempo 2.565 (2.485)  1.0 min
+�poca 90: nll -1.468 (prueba -1.791)  levantar 0.0192 (0.0100)  tiempo 2.562 (2.481)  1.4 min
+�poca 91: nll -1.478 (prueba -1.793)  levantar 0.0191 (0.0098)  tiempo 2.559 (2.478)  1.7 min
+punto de control guardado: paso 36209, cada 120 s
+�poca 92: nll -1.485 (prueba -1.801)  levantar 0.0189 (0.0097)  tiempo 2.556 (2.474)  2.1 min
+�poca 93: nll -1.491 (prueba -1.798)  levantar 0.0187 (0.0097)  tiempo 2.553 (2.473)  2.5 min
+�poca 94: nll -1.495 (prueba -1.806)  levantar 0.0186 (0.0096)  tiempo 2.550 (2.469)  2.8 min
+�poca 95: nll -1.502 (prueba -1.810)  levantar 0.0185 (0.0097)  tiempo 2.549 (2.470)  3.1 min
+�poca 96: nll -1.507 (prueba -1.815)  levantar 0.0184 (0.0099)  tiempo 2.546 (2.468)  3.5 min
+�poca 97: nll -1.510 (prueba -1.820)  levantar 0.0182 (0.0095)  tiempo 2.545 (2.466)  3.8 min
+punto de control guardado: paso 40239, cada 120 s
+�poca 98: nll -1.513 (prueba -1.822)  levantar 0.0182 (0.0095)  tiempo 2.543 (2.464)  4.1 min
+�poca 99: nll -1.515 (prueba -1.826)  levantar 0.0181 (0.0095)  tiempo 2.542 (2.464)  4.5 min
+�poca 100: nll -1.518 (prueba -1.826)  levantar 0.0182 (0.0095)  tiempo 2.541 (2.464)  4.8 min
+�poca 101: nll -1.519 (prueba -1.825)  levantar 0.0180 (0.0096)  tiempo 2.540 (2.461)  5.2 min
+�poca 102: nll -1.521 (prueba -1.830)  levantar 0.0179 (0.0094)  tiempo 2.539 (2.460)  5.6 min
+�poca 103: nll -1.522 (prueba -1.829)  levantar 0.0180 (0.0094)  tiempo 2.539 (2.458)  5.9 min
+punto de control guardado: paso 44116, cada 120 s
+�poca 104: nll -1.524 (prueba -1.825)  levantar 0.0179 (0.0093)  tiempo 2.538 (2.459)  6.3 min
+�poca 105: nll -1.525 (prueba -1.825)  levantar 0.0178 (0.0095)  tiempo 2.537 (2.459)  6.6 min
+�poca 106: nll -1.527 (prueba -1.829)  levantar 0.0178 (0.0093)  tiempo 2.536 (2.457)  7.0 min
+�poca 107: nll -1.529 (prueba -1.835)  levantar 0.0178 (0.0093)  tiempo 2.535 (2.456)  7.2 min
+�poca 108: nll -1.530 (prueba -1.831)  levantar 0.0177 (0.0093)  tiempo 2.534 (2.456)  7.5 min
+�poca 109: nll -1.532 (prueba -1.827)  levantar 0.0178 (0.0094)  tiempo 2.533 (2.455)  7.8 min
+punto de control guardado: paso 48702, cada 120 s
+�poca 110: nll -1.532 (prueba -1.839)  levantar 0.0178 (0.0093)  tiempo 2.532 (2.454)  8.0 min
+�poca 111: nll -1.534 (prueba -1.839)  levantar 0.0176 (0.0093)  tiempo 2.531 (2.453)  8.3 min
+�poca 112: nll -1.536 (prueba -1.836)  levantar 0.0176 (0.0096)  tiempo 2.530 (2.453)  8.5 min
+�poca 113: nll -1.537 (prueba -1.842)  levantar 0.0176 (0.0093)  tiempo 2.530 (2.452)  8.8 min
+[entrenamiento] la tarjeta est� caliente: pausa para enfriar
+[entrenamiento] sigo despu�s de 6 s de pausa
+�poca 114: nll -1.537 (prueba -1.840)  levantar 0.0176 (0.0092)  tiempo 2.530 (2.452)  9.2 min
+�poca 115: nll -1.540 (prueba -1.847)  levantar 0.0174 (0.0092)  tiempo 2.529 (2.451)  9.4 min

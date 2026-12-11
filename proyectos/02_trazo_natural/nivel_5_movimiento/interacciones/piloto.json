@@ -1,0 +1,698 @@
+{
+  "fisica": {
+    "instantes": 1054,
+    "comparaciones_segmentos": 607104,
+    "penetraciones": 0,
+    "comprobaciones_contacto": 7110,
+    "hueco_maximo_cm": 9.457712391025552e-15,
+    "fallos_contacto": 0,
+    "fallos_en_aire": 0,
+    "primer_contacto_s": 0.5992500000000001,
+    "ultimo_contacto_s": 3.00475,
+    "margen_borde_cm": 1.3309446812404007,
+    "error_angular_grados": 0.00234644947266868,
+    "error_largo_pct": 0.003091040305924775,
+    "angulo_maximo_grados": 64.87463552638184,
+    "retraso_minimo_pct": [
+      61.2747905141408,
+      61.27479051414081
+    ],
+    "dibujos_con_flexion_en_aire": [
+      {
+        "cuadro": 74,
+        "tiempo_s": 3.0833333333333335,
+        "angulo_grados": 60.71652150691893
+      },
+      {
+        "cuadro": 76,
+        "tiempo_s": 3.1666666666666665,
+        "angulo_grados": 50.149571200577476
+      },
+      {
+        "cuadro": 78,
+        "tiempo_s": 3.25,
+        "angulo_grados": 36.034872235428175
+      },
+      {
+        "cuadro": 80,
+        "tiempo_s": 3.3333333333333335,
+        "angulo_grados": 21.233512239541877
+      },
+      {
+        "cuadro": 82,
+        "tiempo_s": 3.4166666666666665,
+        "angulo_grados": 8.606578840989453
+      },
+      {
+        "cuadro": 84,
+        "tiempo_s": 3.5,
+        "angulo_grados": 1.0151596678415729
+      }
+    ],
+    "angulo_final_grados": 0.0,
+    "desvio_final_cm": 0.0,
+    "estados": {
+      "contacto": true,
+      "curvatura": true,
+      "recuperacion": true
+    }
+  },
+  "dibujos": [
+    {
+      "cuadro": 2,
+      "tiempo_s": 0.08333333333333333,
+      "fase": "Suspendido",
+      "centro_de_cerdas_px": [
+        571,
+        260
+      ],
+      "tinta": {
+        "trazos": 42,
+        "por_la_mano": 23,
+        "fuera_de_guia_por_vuelta": [
+          27,
+          25,
+          23,
+          22
+        ],
+        "de_un_toque": 19,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 3
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.15962951630262737,
+          "p95_px": 2.948700474988802
+        },
+        "cerdas": {
+          "media_pct": 0.2493406632753159,
+          "p95_px": 2.9630877840567016
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 525,
+        "tinta": 1803
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7816,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cuerpo": 12,
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 7,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 7,
+          "cuerpo>cerda_05": 7,
+          "cuerpo>cerda_06": 22,
+          "cuerpo>cerda_07": 22,
+          "cuerpo>cerda_08": 22,
+          "cuerpo>cerda_09": 23,
+          "cuerpo>cerda_10": 21,
+          "cuerpo>cerda_11": 19
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 1,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 4,
+          "cuerpo>cerda_05": 42,
+          "cuerpo>cerda_06": 12,
+          "cuerpo>cerda_07": 10,
+          "cuerpo>cerda_08": 28,
+          "cuerpo>cerda_09": 8,
+          "cuerpo>cerda_11": 8
+        }
+      },
+      "lado_proyectado_px": 613.0766286451639
+    },
+    {
+      "cuadro": 16,
+      "tiempo_s": 0.6666666666666666,
+      "fase": "Bajada",
+      "centro_de_cerdas_px": [
+        559,
+        307
+      ],
+      "tinta": {
+        "trazos": 43,
+        "por_la_mano": 28,
+        "fuera_de_guia_por_vuelta": [
+          26,
+          21,
+          19,
+          18
+        ],
+        "de_un_toque": 15,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 3
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.17602608026450745,
+          "p95_px": 2.503694747222124
+        },
+        "cerdas": {
+          "media_pct": 0.21865221364626086,
+          "p95_px": 2.4997727355315438
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 2176,
+        "tinta": 9621
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7794,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cuerpo": 3,
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 8,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 7,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 25,
+          "cuerpo>cerda_07": 26,
+          "cuerpo>cerda_08": 26,
+          "cuerpo>cerda_09": 27,
+          "cuerpo>cerda_10": 25,
+          "cuerpo>cerda_11": 23
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 2,
+          "piso>cerda_00": 44,
+          "piso>cerda_02": 6,
+          "piso>cerda_03": 18,
+          "cuerpo>cerda_04": 4,
+          "cuerpo>cerda_06": 13,
+          "cuerpo>cerda_07": 10,
+          "cuerpo>cerda_08": 27,
+          "piso>cerda_08": 3,
+          "cuerpo>cerda_09": 36,
+          "cuerpo>cerda_10": 2,
+          "piso>cerda_10": 9,
+          "piso>cerda_11": 9
+        }
+      },
+      "lado_proyectado_px": 608.4579701440402
+    },
+    {
+      "cuadro": 34,
+      "tiempo_s": 1.4166666666666667,
+      "fase": "Ida",
+      "centro_de_cerdas_px": [
+        682,
+        321
+      ],
+      "tinta": {
+        "trazos": 43,
+        "por_la_mano": 26,
+        "fuera_de_guia_por_vuelta": [
+          26,
+          22,
+          21,
+          17
+        ],
+        "de_un_toque": 17,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 0
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.1139706331203962,
+          "p95_px": 2.083393034110949
+        },
+        "cerdas": {
+          "media_pct": 0.14589749226421475,
+          "p95_px": 2.0909321547754587
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 3328,
+        "tinta": 15689
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7880,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cuerpo": 44,
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 8,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 8,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 26,
+          "cuerpo>cerda_07": 28,
+          "cuerpo>cerda_08": 27,
+          "cuerpo>cerda_09": 28,
+          "cuerpo>cerda_10": 26,
+          "cuerpo>cerda_11": 26
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 3,
+          "cuerpo>cerda_03": 9,
+          "piso>cerda_04": 45,
+          "cuerpo>cerda_05": 2,
+          "cuerpo>cerda_06": 14,
+          "cuerpo>cerda_07": 8,
+          "piso>cerda_07": 1,
+          "cuerpo>cerda_08": 20,
+          "piso>cerda_08": 5,
+          "cuerpo>cerda_09": 5,
+          "cuerpo>cerda_10": 6,
+          "cuerpo>cerda_11": 4
+        }
+      },
+      "lado_proyectado_px": 629.6776712021137
+    },
+    {
+      "cuadro": 46,
+      "tiempo_s": 1.9166666666666667,
+      "fase": "Ida",
+      "centro_de_cerdas_px": [
+        787,
+        326
+      ],
+      "tinta": {
+        "trazos": 42,
+        "por_la_mano": 28,
+        "fuera_de_guia_por_vuelta": [
+          26,
+          22,
+          19,
+          18
+        ],
+        "de_un_toque": 14,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 4
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.10937980009039423,
+          "p95_px": 2.1161051583502464
+        },
+        "cerdas": {
+          "media_pct": 0.13690073328409402,
+          "p95_px": 2.1759806321573665
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 3490,
+        "tinta": 17522
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7920,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 8,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 8,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 26,
+          "cuerpo>cerda_07": 28,
+          "cuerpo>cerda_08": 27,
+          "cuerpo>cerda_09": 28,
+          "cuerpo>cerda_10": 27,
+          "cuerpo>cerda_11": 27
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 2,
+          "piso>cerda_00": 5,
+          "cuerpo>cerda_02": 3,
+          "cuerpo>cerda_03": 8,
+          "piso>cerda_03": 4,
+          "cuerpo>cerda_04": 2,
+          "piso>cerda_04": 31,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 10,
+          "piso>cerda_06": 14,
+          "cuerpo>cerda_08": 20,
+          "piso>cerda_08": 20,
+          "cuerpo>cerda_09": 4,
+          "cuerpo>cerda_10": 1,
+          "piso>cerda_10": 1,
+          "cuerpo>cerda_11": 1
+        }
+      },
+      "lado_proyectado_px": 649.0394093839823
+    },
+    {
+      "cuadro": 52,
+      "tiempo_s": 2.1666666666666665,
+      "fase": "Cambio de sentido",
+      "centro_de_cerdas_px": [
+        789,
+        326
+      ],
+      "tinta": {
+        "trazos": 42,
+        "por_la_mano": 28,
+        "fuera_de_guia_por_vuelta": [
+          26,
+          22,
+          19,
+          18
+        ],
+        "de_un_toque": 14,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 4
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.141461159293375,
+          "p95_px": 2.338300088196644
+        },
+        "cerdas": {
+          "media_pct": 0.1735189330048102,
+          "p95_px": 2.3376416243647182
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 3410,
+        "tinta": 17384
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7910,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 8,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 8,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 27,
+          "cuerpo>cerda_07": 28,
+          "cuerpo>cerda_08": 27,
+          "cuerpo>cerda_09": 29,
+          "cuerpo>cerda_10": 27,
+          "cuerpo>cerda_11": 26
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 6,
+          "piso>cerda_00": 1,
+          "piso>cerda_01": 12,
+          "cuerpo>cerda_02": 55,
+          "piso>cerda_02": 2,
+          "cuerpo>cerda_03": 35,
+          "cuerpo>cerda_04": 50,
+          "cuerpo>cerda_06": 30,
+          "cuerpo>cerda_07": 17,
+          "piso>cerda_07": 27,
+          "cuerpo>cerda_08": 22,
+          "piso>cerda_08": 11,
+          "cuerpo>cerda_09": 9,
+          "cuerpo>cerda_10": 11,
+          "cuerpo>cerda_11": 2
+        }
+      },
+      "lado_proyectado_px": 643.1442680231377
+    },
+    {
+      "cuadro": 62,
+      "tiempo_s": 2.5833333333333335,
+      "fase": "Vuelta",
+      "centro_de_cerdas_px": [
+        663,
+        320
+      ],
+      "tinta": {
+        "trazos": 43,
+        "por_la_mano": 28,
+        "fuera_de_guia_por_vuelta": [
+          25,
+          20,
+          19,
+          18
+        ],
+        "de_un_toque": 15,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 3
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.1343807700991614,
+          "p95_px": 2.1649274868561506
+        },
+        "cerdas": {
+          "media_pct": 0.16861945210309714,
+          "p95_px": 2.148845446175587
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 3112,
+        "tinta": 15589
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7829,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cuerpo": 2,
+          "cuerpo>cerda_00": 7,
+          "cuerpo>cerda_01": 8,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 8,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 27,
+          "cuerpo>cerda_07": 28,
+          "cuerpo>cerda_08": 27,
+          "cuerpo>cerda_09": 28,
+          "cuerpo>cerda_10": 26,
+          "cuerpo>cerda_11": 24
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 1,
+          "cuerpo>cerda_03": 60,
+          "cuerpo>cerda_05": 49,
+          "cuerpo>cerda_06": 39,
+          "piso>cerda_07": 14,
+          "cuerpo>cerda_08": 45,
+          "cuerpo>cerda_09": 15,
+          "piso>cerda_09": 2,
+          "cuerpo>cerda_10": 11,
+          "cuerpo>cerda_11": 16,
+          "piso>cerda_11": 7
+        }
+      },
+      "lado_proyectado_px": 620.3006987875162
+    },
+    {
+      "cuadro": 80,
+      "tiempo_s": 3.3333333333333335,
+      "fase": "Despegue",
+      "centro_de_cerdas_px": [
+        576,
+        287
+      ],
+      "tinta": {
+        "trazos": 48,
+        "por_la_mano": 34,
+        "fuera_de_guia_por_vuelta": [
+          25,
+          19,
+          17,
+          16
+        ],
+        "de_un_toque": 14,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 5,
+        "cortos_rescatados": 5,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 2
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.13991582689547302,
+          "p95_px": 2.632648917558354
+        },
+        "cerdas": {
+          "media_pct": 0.20821140611404979,
+          "p95_px": 2.8091245492743226
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 1297,
+        "tinta": 5176
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7839,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cuerpo": 64,
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 8,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 7,
+          "cuerpo>cerda_05": 8,
+          "cuerpo>cerda_06": 24,
+          "cuerpo>cerda_07": 25,
+          "cuerpo>cerda_08": 24,
+          "cuerpo>cerda_09": 25,
+          "cuerpo>cerda_10": 23,
+          "cuerpo>cerda_11": 21
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 1,
+          "cuerpo>cerda_01": 15,
+          "cuerpo>cerda_02": 4,
+          "cuerpo>cerda_03": 11,
+          "cuerpo>cerda_05": 34,
+          "cuerpo>cerda_06": 34,
+          "cuerpo>cerda_07": 26,
+          "cuerpo>cerda_08": 5,
+          "cuerpo>cerda_10": 29
+        }
+      },
+      "lado_proyectado_px": 610.5280562154849
+    },
+    {
+      "cuadro": 92,
+      "tiempo_s": 3.8333333333333335,
+      "fase": "Reposo",
+      "centro_de_cerdas_px": [
+        571,
+        260
+      ],
+      "tinta": {
+        "trazos": 42,
+        "por_la_mano": 23,
+        "fuera_de_guia_por_vuelta": [
+          27,
+          25,
+          23,
+          22
+        ],
+        "de_un_toque": 19,
+        "escala_mano_px": 505.2,
+        "cortos_intentados": 2,
+        "cortos_rescatados": 2,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 3
+      },
+      "forma": {
+        "cepillo": {
+          "media_pct": 0.15962951630262737,
+          "p95_px": 2.948700474988802
+        },
+        "cerdas": {
+          "media_pct": 0.2493406632753159,
+          "p95_px": 2.9630877840567016
+        }
+      },
+      "cerdas_pintadas": 12,
+      "visibilidad": {
+        "guias": 525,
+        "tinta": 1803
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "empates": {
+        "guias": 7816,
+        "tinta": 0
+      },
+      "ocultas": {
+        "guias": {
+          "cuerpo>cuerpo": 12,
+          "cuerpo>cerda_00": 6,
+          "cuerpo>cerda_01": 7,
+          "cuerpo>cerda_02": 7,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 7,
+          "cuerpo>cerda_05": 7,
+          "cuerpo>cerda_06": 22,
+          "cuerpo>cerda_07": 22,
+          "cuerpo>cerda_08": 22,
+          "cuerpo>cerda_09": 23,
+          "cuerpo>cerda_10": 21,
+          "cuerpo>cerda_11": 19
+        },
+        "tinta": {
+          "cuerpo>cerda_00": 1,
+          "cuerpo>cerda_03": 8,
+          "cuerpo>cerda_04": 4,
+          "cuerpo>cerda_05": 42,
+          "cuerpo>cerda_06": 12,
+          "cuerpo>cerda_07": 10,
+          "cuerpo>cerda_08": 28,
+          "cuerpo>cerda_09": 8,
+          "cuerpo>cerda_11": 8
+        }
+      },
+      "lado_proyectado_px": 613.0766286451639
+    }
+  ]
+}

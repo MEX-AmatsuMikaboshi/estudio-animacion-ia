@@ -1,0 +1,2902 @@
+{
+  "contactos": {
+    "apoyos_mm": {
+      "cama": 0.0,
+      "buro": 0.0,
+      "lampara_buro": 0.0,
+      "ropero": 0.0,
+      "celular": 0.0,
+      "silla": 0.0
+    },
+    "distancias_entre_objetos_mm": {
+      "cama/buro": 78.18749999999974,
+      "cama/lampara_buro": 129.91249999999982,
+      "cama/ropero": 669.6874999999998,
+      "cama/celular": 277.0648593487016,
+      "cama/silla": 1137.6479769497428,
+      "buro/ropero": 191.45000000000005,
+      "buro/silla": 699.6534274127314,
+      "lampara_buro/ropero": 311.17499999999995,
+      "lampara_buro/celular": 24.49863442409196,
+      "lampara_buro/silla": 954.4415881334362,
+      "ropero/celular": 288.32735934870186,
+      "ropero/silla": 237.6047284622847,
+      "celular/silla": 842.1102177907804
+    },
+    "holgura_paredes_mm": {
+      "cama": 39.31250000000023,
+      "buro": 85.28750000000014,
+      "lampara_buro": 130.70000000000005,
+      "ropero": 55.76250000000027,
+      "celular": 383.7986344240919,
+      "silla": 910.5772929451861
+    },
+    "borde_del_buro_mm": {
+      "lampara_buro": 45.41249999999991,
+      "celular": 24.51113442409178
+    },
+    "ensambles": {
+      "cama": {
+        "apoyos_mm": {
+          "colchon/base": 5.684341886080802e-14,
+          "sabana/colchon": 0.0,
+          "almohada_1/colchon": 0.0,
+          "almohada_2/colchon": 0.0,
+          "pata_1/piso": 0.0,
+          "pata_2/piso": 0.0,
+          "pata_3/piso": 0.0,
+          "pata_4/piso": 0.0
+        },
+        "hueco_sabana_almohada_mm": 152.75499999999988
+      },
+      "buro": {
+        "apertura_mm": 78,
+        "holguras_recorrido_mm": {
+          "lateral": 6.0,
+          "arriba": 6.000000000000057,
+          "abajo": 6.0,
+          "posterior": 17.999999999999957,
+          "solape_guia": 363.42500000000007
+        },
+        "apoyo_mm": 0.0
+      },
+      "lampara_buro": {
+        "altura_mm": 558.8,
+        "base_mm": 152.4,
+        "pantalla_mm": 228.6,
+        "apoyo_mm": 0.0
+      },
+      "ropero": {
+        "aperturas_grados": [
+          0,
+          14
+        ],
+        "holgura_entre_hojas_mm": 13.149020541382924,
+        "holgura_carcasa_mm": 2.0,
+        "apoyo_mm": 0.0
+      }
+    }
+  },
+  "cuadro": {
+    "comparaciones": 164274,
+    "desacuerdos": 0,
+    "guias": {
+      "cama_base": 9,
+      "cama_cabecera": 2,
+      "cama_pata_1": 5,
+      "cama_pata_2": 1,
+      "cama_pata_4": 2,
+      "cama_colchon": 14,
+      "cama_sabana": 7,
+      "cama_almohada_1": 1,
+      "cama_almohada_2": 3,
+      "buro_costado_0": 11,
+      "buro_costado_1": 2,
+      "buro_cubierta": 9,
+      "buro_trasera": 1,
+      "buro_repisa": 5,
+      "buro_travesaño": 1,
+      "buro_cajon_frente": 8,
+      "buro_cajon_tirador": 4,
+      "buro_cajon_fondo": 4,
+      "buro_cajon_lado_0": 1,
+      "buro_cajon_lado_1": 5,
+      "buro_cajon_trasera": 1,
+      "buro_cajon_interior_frente": 1,
+      "lampara_base": 3,
+      "lampara_soporte": 1,
+      "lampara_pantalla": 4,
+      "lampara_varilla_1": 1,
+      "ropero_costado_0": 1,
+      "ropero_costado_1": 1,
+      "ropero_dorso": 1,
+      "ropero_tapa": 3,
+      "ropero_piso": 2,
+      "ropero_entrepaño": 2,
+      "ropero_barra": 2,
+      "ropero_puerta_0": 1,
+      "ropero_tirador_0": 1,
+      "ropero_puerta_1": 6,
+      "ropero_tirador_1": 1,
+      "celular_cuerpo": 3,
+      "silla_asiento": 8,
+      "silla_pata_frente_i": 10,
+      "silla_poste_trasero_i": 10,
+      "silla_larguero_i": 2,
+      "silla_pata_frente_d": 10,
+      "silla_poste_trasero_d": 13,
+      "silla_riel_inferior": 8,
+      "silla_travesano_superior": 6,
+      "silla_barrote_1": 2,
+      "silla_barrote_2": 2,
+      "silla_barrote_3": 3,
+      "cuarto_juntas_y_ventana": 68
+    },
+    "trazos": [
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.9271021199694923,
+        "grosor_max_px": 2.489066411989114,
+        "pixeles_tinta": 1914,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.8960727014816526,
+        "grosor_max_px": 0.9333263018070715,
+        "pixeles_tinta": 22,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 0.8961023479563011,
+        "grosor_max_px": 0.9332836300639445,
+        "pixeles_tinta": 22,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 0.8962629639825914,
+        "grosor_max_px": 0.9334771506606364,
+        "pixeles_tinta": 22,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 0.8603570081687604,
+        "grosor_max_px": 0.8933895199166376,
+        "pixeles_tinta": 74,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 2.2247800498935657,
+        "grosor_max_px": 2.2405721571799875,
+        "pixeles_tinta": 39,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 2.4610656252289926,
+        "grosor_max_px": 3.031004908756851,
+        "pixeles_tinta": 1080,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 2.5502436426631006,
+        "grosor_max_px": 2.564497111585262,
+        "pixeles_tinta": 40,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_base",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 2.5549025422085436,
+        "grosor_max_px": 2.564200426800153,
+        "pixeles_tinta": 40,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_cabecera",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.9518864737170221,
+        "grosor_max_px": 2.7274014163864506,
+        "pixeles_tinta": 2031,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_cabecera",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.638954876834563,
+        "grosor_max_px": 2.6430772672939975,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.7922727508715578,
+        "grosor_max_px": 2.3951869264289245,
+        "pixeles_tinta": 327,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_1",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.9034014736042901,
+        "grosor_max_px": 2.429867172986547,
+        "pixeles_tinta": 213,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_1",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 2.4381302104790668,
+        "grosor_max_px": 2.4525205491226023,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_1",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 2.4382046458192996,
+        "grosor_max_px": 2.4525946582932616,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_1",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 2.367786601916051,
+        "grosor_max_px": 2.3818324533580726,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_2",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8023647822201522,
+        "grosor_max_px": 2.411810028072783,
+        "pixeles_tinta": 620,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_4",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.0294009101815456,
+        "grosor_max_px": 2.0038386521350504,
+        "pixeles_tinta": 154,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_pata_4",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.6802638442462645,
+        "grosor_max_px": 2.628065366596823,
+        "pixeles_tinta": 50,
+        "puntas_relativas": [
+          0.2647483608689588,
+          0.2973761070231464
+        ]
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.1272653082440502,
+        "grosor_max_px": 3.0496975064368046,
+        "pixeles_tinta": 1417,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.0930009131372234,
+        "grosor_max_px": 1.1472137685835857,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.0931104239546081,
+        "grosor_max_px": 1.1473282294299123,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.0929710888896453,
+        "grosor_max_px": 1.1475425593426372,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.0640515997262374,
+        "grosor_max_px": 1.095541957659347,
+        "pixeles_tinta": 30,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.607452181171283,
+        "grosor_max_px": 1.667050334979667,
+        "pixeles_tinta": 63,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 2.6213831772127896,
+        "grosor_max_px": 3.613206758035788,
+        "pixeles_tinta": 292,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 3.04012105312131,
+        "grosor_max_px": 3.0576135057901954,
+        "pixeles_tinta": 48,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 2.965273133013469,
+        "grosor_max_px": 3.6661664293917076,
+        "pixeles_tinta": 1080,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 3.0492578824104193,
+        "grosor_max_px": 3.057900234010543,
+        "pixeles_tinta": 48,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_8",
+        "detalle": false,
+        "grosor_min_px": 3.0496993805624557,
+        "grosor_max_px": 3.0751206050406754,
+        "pixeles_tinta": 48,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_9",
+        "detalle": false,
+        "grosor_min_px": 3.7446193770196863,
+        "grosor_max_px": 3.7481152704718,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_10",
+        "detalle": false,
+        "grosor_min_px": 3.672964410804467,
+        "grosor_max_px": 3.7478493808021285,
+        "pixeles_tinta": 62,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_colchon",
+        "guia": "contorno_11",
+        "detalle": false,
+        "grosor_min_px": 3.6177239131357037,
+        "grosor_max_px": 3.6413619831847464,
+        "pixeles_tinta": 36,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.0815067735251753,
+        "grosor_max_px": 3.5858330346728544,
+        "pixeles_tinta": 4167,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.1840946099604155,
+        "grosor_max_px": 1.3326298575338131,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.1840692189011828,
+        "grosor_max_px": 1.3326011822718111,
+        "pixeles_tinta": 25,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.1843743864678073,
+        "grosor_max_px": 1.3328428687230016,
+        "pixeles_tinta": 25,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "junta_doblez_sabana",
+        "detalle": true,
+        "grosor_min_px": 0.2760782081246238,
+        "grosor_max_px": 1.1880281974491067,
+        "pixeles_tinta": 941,
+        "puntas_relativas": [
+          0.24938023827231853,
+          0.3074620969223563
+        ]
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "junta_pliegue_-1",
+        "detalle": true,
+        "grosor_min_px": 0.27332606740864046,
+        "grosor_max_px": 0.9867487379220835,
+        "pixeles_tinta": 97,
+        "puntas_relativas": [
+          0.27825581458683274,
+          0.2834783171953885
+        ]
+      },
+      {
+        "pieza": "cama_sabana",
+        "guia": "junta_pliegue_1",
+        "detalle": true,
+        "grosor_min_px": 0.3202159066635458,
+        "grosor_max_px": 1.1702599293573073,
+        "pixeles_tinta": 217,
+        "puntas_relativas": [
+          0.2883439876525829,
+          0.27715995881223987
+        ]
+      },
+      {
+        "pieza": "cama_almohada_1",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.149245716596986,
+        "grosor_max_px": 3.222642556803458,
+        "pixeles_tinta": 1188,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_almohada_2",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.1441169465226593,
+        "grosor_max_px": 3.4666412740795196,
+        "pixeles_tinta": 1438,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_almohada_2",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 3.018804709363378,
+        "grosor_max_px": 3.0866963356585537,
+        "pixeles_tinta": 49,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cama_almohada_2",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 3.02492318811309,
+        "grosor_max_px": 3.0414870460124317,
+        "pixeles_tinta": 24,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8780613758616638,
+        "grosor_max_px": 0.9193626270026786,
+        "pixeles_tinta": 24,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.2591536372762313,
+        "grosor_max_px": 2.4470818859742396,
+        "pixeles_tinta": 263,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.8535476972491945,
+        "grosor_max_px": 0.8544472002434413,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 0.8535476972491945,
+        "grosor_max_px": 0.8544472002434413,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 0.8535476972491945,
+        "grosor_max_px": 0.8544472002434413,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 0.8535476972491945,
+        "grosor_max_px": 0.880448813699122,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 2.422984667067103,
+        "grosor_max_px": 2.470206734843958,
+        "pixeles_tinta": 33,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 2.5344450564216268,
+        "grosor_max_px": 2.816529581823568,
+        "pixeles_tinta": 114,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 2.422984667067103,
+        "grosor_max_px": 2.470206734843958,
+        "pixeles_tinta": 33,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "contorno_8",
+        "detalle": false,
+        "grosor_min_px": 2.422984667067103,
+        "grosor_max_px": 2.470206734843958,
+        "pixeles_tinta": 33,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.6742295706524927,
+        "grosor_max_px": 2.5337514288575322,
+        "pixeles_tinta": 32,
+        "puntas_relativas": [
+          0.3183458937111973,
+          0.3515966805027659
+        ]
+      },
+      {
+        "pieza": "buro_costado_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8644589458710802,
+        "grosor_max_px": 3.094230884549948,
+        "pixeles_tinta": 1065,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_costado_1",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.674229570652493,
+        "grosor_max_px": 2.558903179602795,
+        "pixeles_tinta": 33,
+        "puntas_relativas": [
+          0.3098577937165971,
+          0.3422220102436782
+        ]
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.1276340266397666,
+        "grosor_max_px": 3.0015962937385154,
+        "pixeles_tinta": 779,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.5050392222667353,
+        "grosor_max_px": 1.7119976667605805,
+        "pixeles_tinta": 82,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.9890805116605209,
+        "grosor_max_px": 1.1085140180386566,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 0.9890805116605209,
+        "grosor_max_px": 1.1085140180386566,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 0.9890805116605209,
+        "grosor_max_px": 1.1085140180386566,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 0.9509473514297355,
+        "grosor_max_px": 1.5393620831495674,
+        "pixeles_tinta": 147,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 1.4755033112151916,
+        "grosor_max_px": 1.48412199770515,
+        "pixeles_tinta": 20,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 1.4755033112151916,
+        "grosor_max_px": 1.48412199770515,
+        "pixeles_tinta": 20,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cubierta",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.4755033112151916,
+        "grosor_max_px": 1.48412199770515,
+        "pixeles_tinta": 20,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_trasera",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.606767547492832,
+        "grosor_max_px": 1.6655102248723341,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_repisa",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.7582591579211682,
+        "grosor_max_px": 1.9990215704704581,
+        "pixeles_tinta": 404,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_repisa",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.1871673768937467,
+        "grosor_max_px": 1.6232950597272768,
+        "pixeles_tinta": 212,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_repisa",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.161098111277377,
+        "grosor_max_px": 1.172988556683717,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_repisa",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.161098111277377,
+        "grosor_max_px": 1.172988556683717,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_repisa",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.161098111277377,
+        "grosor_max_px": 1.172988556683717,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_travesaño",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.9801931773091865,
+        "grosor_max_px": 2.004184362674701,
+        "pixeles_tinta": 13,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.7529533156741389,
+        "grosor_max_px": 2.0282889663550194,
+        "pixeles_tinta": 457,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.737589723379015,
+        "grosor_max_px": 0.7822919784754137,
+        "pixeles_tinta": 7,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 0.737589723379015,
+        "grosor_max_px": 0.7822919784754137,
+        "pixeles_tinta": 7,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 0.737589723379015,
+        "grosor_max_px": 0.7822919784754137,
+        "pixeles_tinta": 7,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 0.7944704388913897,
+        "grosor_max_px": 2.353446763423882,
+        "pixeles_tinta": 498,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 2.029389268468359,
+        "grosor_max_px": 2.07910518229089,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 2.029389268468359,
+        "grosor_max_px": 2.07910518229089,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_frente",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 2.029389268468359,
+        "grosor_max_px": 2.07910518229089,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_tirador",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.999316563928656,
+        "grosor_max_px": 2.039377785419293,
+        "pixeles_tinta": 24,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_tirador",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.9673271164170407,
+        "grosor_max_px": 2.190530599798585,
+        "pixeles_tinta": 197,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_tirador",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.999316563928656,
+        "grosor_max_px": 2.039377785419293,
+        "pixeles_tinta": 24,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_tirador",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.999316563928656,
+        "grosor_max_px": 2.039377785419293,
+        "pixeles_tinta": 24,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_fondo",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.9054835575957554,
+        "grosor_max_px": 1.926058785803518,
+        "pixeles_tinta": 13,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_fondo",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.917999870385817,
+        "grosor_max_px": 1.9928556304464915,
+        "pixeles_tinta": 22,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_fondo",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.9054835575957554,
+        "grosor_max_px": 1.926058785803518,
+        "pixeles_tinta": 13,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_fondo",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.9054835575957554,
+        "grosor_max_px": 1.926058785803518,
+        "pixeles_tinta": 13,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_lado_0",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.7029884879884885,
+        "grosor_max_px": 0.8190064881274345,
+        "pixeles_tinta": 28,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_lado_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.8593297477813062,
+        "grosor_max_px": 1.9131073426188874,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_lado_1",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.9578382759898938,
+        "grosor_max_px": 2.0774487211156885,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_lado_1",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.6895765290493899,
+        "grosor_max_px": 0.7971703333786189,
+        "pixeles_tinta": 28,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_lado_1",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.8593297477813062,
+        "grosor_max_px": 1.9131073426188874,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_lado_1",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.8593297477813062,
+        "grosor_max_px": 1.9131073426188874,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_trasera",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.2870427530468505,
+        "grosor_max_px": 1.399385497042013,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "buro_cajon_interior_frente",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.12923221225284,
+        "grosor_max_px": 1.715397349291263,
+        "pixeles_tinta": 153,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "lampara_base",
+        "guia": "silueta_0",
+        "detalle": false,
+        "grosor_min_px": 0.9676482081115307,
+        "grosor_max_px": 2.2167990684657553,
+        "pixeles_tinta": 203,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "lampara_base",
+        "guia": "aro_base",
+        "detalle": true,
+        "grosor_min_px": 0.23554341226537276,
+        "grosor_max_px": 0.9619476980947474,
+        "pixeles_tinta": 94,
+        "puntas_relativas": [
+          0.26293845186111126,
+          0.33681179738576184
+        ]
+      },
+      {
+        "pieza": "lampara_base",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.687373916515895,
+        "grosor_max_px": 2.695629896081743,
+        "pixeles_tinta": 68,
+        "puntas_relativas": [
+          0.26538062055980544,
+          0.3127528963277661
+        ]
+      },
+      {
+        "pieza": "lampara_soporte",
+        "guia": "silueta_0",
+        "detalle": false,
+        "grosor_min_px": 1.1862342132485386,
+        "grosor_max_px": 2.2050929038640144,
+        "pixeles_tinta": 430,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "lampara_pantalla",
+        "guia": "silueta_0",
+        "detalle": false,
+        "grosor_min_px": 0.9994195589645214,
+        "grosor_max_px": 2.274298604900998,
+        "pixeles_tinta": 698,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "lampara_pantalla",
+        "guia": "silueta_1",
+        "detalle": false,
+        "grosor_min_px": 0.9740332203431527,
+        "grosor_max_px": 1.4431627821898279,
+        "pixeles_tinta": 131,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "lampara_pantalla",
+        "guia": "aro_inferior",
+        "detalle": true,
+        "grosor_min_px": 0.24985708004425783,
+        "grosor_max_px": 1.0192207325297273,
+        "pixeles_tinta": 184,
+        "puntas_relativas": [
+          0.26036319497578164,
+          0.32974289827405845
+        ]
+      },
+      {
+        "pieza": "lampara_pantalla",
+        "guia": "aro_superior",
+        "detalle": true,
+        "grosor_min_px": 0.6648329038785399,
+        "grosor_max_px": 0.8263663715795116,
+        "pixeles_tinta": 165,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "lampara_varilla_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.7106821686742923,
+        "grosor_max_px": 1.4382548340373995,
+        "pixeles_tinta": 13,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_costado_0",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8263225824027214,
+        "grosor_max_px": 2.1323920237817973,
+        "pixeles_tinta": 897,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_costado_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.5051855085634689,
+        "grosor_max_px": 2.153690374336527,
+        "pixeles_tinta": 39,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_dorso",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.9378635537400507,
+        "grosor_max_px": 2.1597368672519632,
+        "pixeles_tinta": 364,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_tapa",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.824877351908116,
+        "grosor_max_px": 2.2617137432075305,
+        "pixeles_tinta": 409,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_tapa",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.797489606204153,
+        "grosor_max_px": 2.0650496746032148,
+        "pixeles_tinta": 18,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_tapa",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.2240435522136646,
+        "grosor_max_px": 2.2363738379082228,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_piso",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.8488349288135015,
+        "grosor_max_px": 1.871483626410018,
+        "pixeles_tinta": 20,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_piso",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.1676816547196642,
+        "grosor_max_px": 2.1812223562786808,
+        "pixeles_tinta": 22,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_entrepaño",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.8423940901878393,
+        "grosor_max_px": 1.856054829777451,
+        "pixeles_tinta": 20,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_entrepaño",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.170111312549461,
+        "grosor_max_px": 2.1892464785092147,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_barra",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.6194524376774104,
+        "grosor_max_px": 1.639963758933715,
+        "pixeles_tinta": 20,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_barra",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.397066624451594,
+        "grosor_max_px": 2.4166699654362764,
+        "pixeles_tinta": 25,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_0",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.0375925021499914,
+        "grosor_max_px": 2.954935435054106,
+        "pixeles_tinta": 4634,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_tirador_0",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8370273473132993,
+        "grosor_max_px": 2.3259766550897196,
+        "pixeles_tinta": 214,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_1",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 2.14114770829054,
+        "grosor_max_px": 2.716332947364251,
+        "pixeles_tinta": 1320,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_1",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 2.1261944520338396,
+        "grosor_max_px": 2.822286049428852,
+        "pixeles_tinta": 247,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_1",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 0.9071215392490248,
+        "grosor_max_px": 2.15718796947413,
+        "pixeles_tinta": 2242,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_1",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 2.1416654929724053,
+        "grosor_max_px": 2.151131091171339,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_1",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 2.1416654929724053,
+        "grosor_max_px": 2.151131091171339,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_puerta_1",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 2.1416654929724053,
+        "grosor_max_px": 2.151131091171339,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "ropero_tirador_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.0126450576026673,
+        "grosor_max_px": 2.1593781158552687,
+        "pixeles_tinta": 210,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "celular_cuerpo",
+        "guia": "silueta_0",
+        "detalle": false,
+        "grosor_min_px": 1.1083377794365563,
+        "grosor_max_px": 2.0792930235285327,
+        "pixeles_tinta": 172,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "celular_cuerpo",
+        "guia": "pantalla",
+        "detalle": true,
+        "grosor_min_px": 0.6450416295182401,
+        "grosor_max_px": 0.8474101871720401,
+        "pixeles_tinta": 128,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "celular_cuerpo",
+        "guia": "camara_frontal",
+        "detalle": true,
+        "grosor_min_px": 0.7743342890471285,
+        "grosor_max_px": 0.7816806428091341,
+        "pixeles_tinta": 12,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.6872228400294538,
+        "grosor_max_px": 2.723204765476837,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.9764395208140968,
+        "grosor_max_px": 2.762344476607585,
+        "pixeles_tinta": 65,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 2.6872228400294538,
+        "grosor_max_px": 2.723204765476837,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 2.6872228400294538,
+        "grosor_max_px": 2.723204765476837,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.8857745832759152,
+        "grosor_max_px": 1.923842865518704,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 1.8857745832759152,
+        "grosor_max_px": 1.923842865518704,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 1.8857745832759152,
+        "grosor_max_px": 1.923842865518704,
+        "pixeles_tinta": 26,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_asiento",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.2259696436604781,
+        "grosor_max_px": 2.7504496287966225,
+        "pixeles_tinta": 1660,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.1256445529369357,
+        "grosor_max_px": 2.8122898789467596,
+        "pixeles_tinta": 95,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 2.087585492804886,
+        "grosor_max_px": 2.097616036299598,
+        "pixeles_tinta": 25,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 2.087585492804886,
+        "grosor_max_px": 2.097616036299598,
+        "pixeles_tinta": 25,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 2.087585492804886,
+        "grosor_max_px": 2.097616036299598,
+        "pixeles_tinta": 25,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.2150960915707154,
+        "grosor_max_px": 2.110408954922866,
+        "pixeles_tinta": 450,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_8",
+        "detalle": false,
+        "grosor_min_px": 2.738826607250719,
+        "grosor_max_px": 2.763881523540567,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_9",
+        "detalle": false,
+        "grosor_min_px": 1.9197858816836304,
+        "grosor_max_px": 2.813069089621959,
+        "pixeles_tinta": 506,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_10",
+        "detalle": false,
+        "grosor_min_px": 2.738826607250719,
+        "grosor_max_px": 2.763881523540567,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "contorno_11",
+        "detalle": false,
+        "grosor_min_px": 2.738826607250719,
+        "grosor_max_px": 2.763881523540567,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7088778596598262,
+        "grosor_max_px": 2.7239144209121595,
+        "pixeles_tinta": 40,
+        "puntas_relativas": [
+          0.2633498846038862,
+          0.29667889423130284
+        ]
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.139188924121458,
+        "grosor_max_px": 2.8039969565876164,
+        "pixeles_tinta": 94,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 2.1033965948947437,
+        "grosor_max_px": 2.111189801412051,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 2.1033965948947437,
+        "grosor_max_px": 2.111189801412051,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 2.1033965948947437,
+        "grosor_max_px": 2.111189801412051,
+        "pixeles_tinta": 29,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.211860153535574,
+        "grosor_max_px": 2.334012192398962,
+        "pixeles_tinta": 1477,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 2.4290712452591086,
+        "grosor_max_px": 2.8439801659852235,
+        "pixeles_tinta": 440,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 2.733179253215958,
+        "grosor_max_px": 2.7558845046820606,
+        "pixeles_tinta": 33,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 2.733179253215958,
+        "grosor_max_px": 2.7558845046820606,
+        "pixeles_tinta": 33,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 2.733179253215958,
+        "grosor_max_px": 2.7558845046820606,
+        "pixeles_tinta": 33,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7097123637672179,
+        "grosor_max_px": 2.7447317185257747,
+        "pixeles_tinta": 43,
+        "puntas_relativas": [
+          0.26621806701407014,
+          0.2993293561780326
+        ]
+      },
+      {
+        "pieza": "silla_larguero_i",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.5095623885835228,
+        "grosor_max_px": 1.8251452846609455,
+        "pixeles_tinta": 16,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_larguero_i",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.8342677682826494,
+        "grosor_max_px": 1.9145587436911884,
+        "pixeles_tinta": 259,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.1262772527835345,
+        "grosor_max_px": 2.8126410649347715,
+        "pixeles_tinta": 100,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 2.087585492804886,
+        "grosor_max_px": 2.0944839919154883,
+        "pixeles_tinta": 32,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 2.087585492804886,
+        "grosor_max_px": 2.0944839919154883,
+        "pixeles_tinta": 32,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 2.087585492804886,
+        "grosor_max_px": 2.0944839919154883,
+        "pixeles_tinta": 32,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.286783245880491,
+        "grosor_max_px": 2.1243260094354133,
+        "pixeles_tinta": 416,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_8",
+        "detalle": false,
+        "grosor_min_px": 2.738826607250719,
+        "grosor_max_px": 2.7638815235405674,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_9",
+        "detalle": false,
+        "grosor_min_px": 1.910428097067515,
+        "grosor_max_px": 2.813018425303704,
+        "pixeles_tinta": 500,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_10",
+        "detalle": false,
+        "grosor_min_px": 2.738826607250719,
+        "grosor_max_px": 2.7638815235405674,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "contorno_11",
+        "detalle": false,
+        "grosor_min_px": 2.738826607250719,
+        "grosor_max_px": 2.7638815235405674,
+        "pixeles_tinta": 35,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7134290764133007,
+        "grosor_max_px": 2.666130357480316,
+        "pixeles_tinta": 64,
+        "puntas_relativas": [
+          0.281309322090223,
+          0.3148895514539518
+        ]
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 2.733179253215958,
+        "grosor_max_px": 2.7558845046820597,
+        "pixeles_tinta": 31,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 2.628504122122942,
+        "grosor_max_px": 2.8260609152730822,
+        "pixeles_tinta": 221,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.8539182749010175,
+        "grosor_max_px": 2.3619887079027166,
+        "pixeles_tinta": 518,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 2.733179253215958,
+        "grosor_max_px": 2.7558845046820597,
+        "pixeles_tinta": 31,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 2.733179253215958,
+        "grosor_max_px": 2.7558845046820597,
+        "pixeles_tinta": 31,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 1.8494026254087408,
+        "grosor_max_px": 1.8566034051052598,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_5",
+        "detalle": false,
+        "grosor_min_px": 1.8494026254087408,
+        "grosor_max_px": 1.8566034051052598,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_6",
+        "detalle": false,
+        "grosor_min_px": 1.8494026254087408,
+        "grosor_max_px": 1.8566034051052598,
+        "pixeles_tinta": 21,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.2345671904575022,
+        "grosor_max_px": 1.9089428904991865,
+        "pixeles_tinta": 70,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.2973014012789816,
+        "grosor_max_px": 1.6020920549637507,
+        "pixeles_tinta": 295,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 1.6769610362452145,
+        "grosor_max_px": 1.7334289886179033,
+        "pixeles_tinta": 57,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "contorno_7",
+        "detalle": false,
+        "grosor_min_px": 2.162715121158309,
+        "grosor_max_px": 2.8346055009794076,
+        "pixeles_tinta": 63,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7114422510016961,
+        "grosor_max_px": 2.7125765348321558,
+        "pixeles_tinta": 50,
+        "puntas_relativas": [
+          0.2729336753852351,
+          0.30613404294182267
+        ]
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.4402769531411677,
+        "grosor_max_px": 2.41875103649856,
+        "pixeles_tinta": 337,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8243765797390415,
+        "grosor_max_px": 0.8673469689210366,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.0453516500184359,
+        "grosor_max_px": 1.197535597747534,
+        "pixeles_tinta": 42,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.3596383505667533,
+        "grosor_max_px": 1.5076601114210564,
+        "pixeles_tinta": 49,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.691272811918188,
+        "grosor_max_px": 1.7883638592627444,
+        "pixeles_tinta": 39,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.7286708586653248,
+        "grosor_max_px": 1.7573853008433142,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.7286708586653248,
+        "grosor_max_px": 1.7573853008433142,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_riel_inferior",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.7286708586653248,
+        "grosor_max_px": 1.7573853008433142,
+        "pixeles_tinta": 11,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_travesano_superior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.4438594103769962,
+        "grosor_max_px": 2.3941178783127697,
+        "pixeles_tinta": 425,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_travesano_superior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.8267579954444811,
+        "grosor_max_px": 1.6542932470474823,
+        "pixeles_tinta": 277,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_travesano_superior",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.728456680524557,
+        "grosor_max_px": 1.7439884502098093,
+        "pixeles_tinta": 16,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_travesano_superior",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.7083500895518218,
+        "grosor_max_px": 1.728299316647588,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_travesano_superior",
+        "guia": "contorno_2",
+        "detalle": false,
+        "grosor_min_px": 1.7083500895518218,
+        "grosor_max_px": 1.728299316647588,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_travesano_superior",
+        "guia": "contorno_3",
+        "detalle": false,
+        "grosor_min_px": 1.7083500895518218,
+        "grosor_max_px": 1.728299316647588,
+        "pixeles_tinta": 17,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_barrote_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 0.9390786427015113,
+        "grosor_max_px": 1.6280648523257129,
+        "pixeles_tinta": 294,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_barrote_1",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.578224504200339,
+        "grosor_max_px": 2.2016715162894567,
+        "pixeles_tinta": 348,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_barrote_2",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 1.5531976846964233,
+        "grosor_max_px": 2.2501411973708323,
+        "pixeles_tinta": 347,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_barrote_2",
+        "guia": "contorno_1",
+        "detalle": false,
+        "grosor_min_px": 0.9425382839206062,
+        "grosor_max_px": 1.6116595278438597,
+        "pixeles_tinta": 291,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_barrote_3",
+        "guia": "contorno_0",
+        "detalle": false,
+        "grosor_min_px": 1.5490435037074655,
+        "grosor_max_px": 2.2161158107416083,
+        "pixeles_tinta": 342,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "silla_barrote_3",
+        "guia": "contorno_4",
+        "detalle": false,
+        "grosor_min_px": 0.9657371027940137,
+        "grosor_max_px": 1.6389902476777833,
+        "pixeles_tinta": 289,
+        "puntas_relativas": null
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_0",
+        "detalle": true,
+        "grosor_min_px": 0.17332168653271032,
+        "grosor_max_px": 0.6178702542773609,
+        "pixeles_tinta": 554,
+        "puntas_relativas": [
+          0.2782242540018836,
+          0.28215492080691795
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_1",
+        "detalle": true,
+        "grosor_min_px": 0.17245304913639242,
+        "grosor_max_px": 0.6147750918691803,
+        "pixeles_tinta": 543,
+        "puntas_relativas": [
+          0.2782765303430184,
+          0.28209291723186203
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_3",
+        "detalle": true,
+        "grosor_min_px": 0.18397717557331397,
+        "grosor_max_px": 0.6575743832112323,
+        "pixeles_tinta": 37,
+        "puntas_relativas": [
+          0.2798653892699143,
+          0.28018438683762326
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_3",
+        "detalle": true,
+        "grosor_min_px": 0.18623146975562005,
+        "grosor_max_px": 0.6660754806877065,
+        "pixeles_tinta": 75,
+        "puntas_relativas": [
+          0.27974245259672675,
+          0.2803330733531076
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_3",
+        "detalle": true,
+        "grosor_min_px": 0.1904779308897314,
+        "grosor_max_px": 0.6867684734649305,
+        "pixeles_tinta": 445,
+        "puntas_relativas": [
+          0.2784068681999615,
+          0.2815102302003741
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_4",
+        "detalle": true,
+        "grosor_min_px": 0.1854053743964533,
+        "grosor_max_px": 0.6631224481549869,
+        "pixeles_tinta": 81,
+        "puntas_relativas": [
+          0.2797420277041948,
+          0.2803336184976932
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_4",
+        "detalle": true,
+        "grosor_min_px": 0.18901260439980933,
+        "grosor_max_px": 0.6836635574559149,
+        "pixeles_tinta": 580,
+        "puntas_relativas": [
+          0.2779433454538303,
+          0.2819408926677302
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_6",
+        "detalle": true,
+        "grosor_min_px": 0.15472069437230437,
+        "grosor_max_px": 0.6179967351864362,
+        "pixeles_tinta": 1101,
+        "puntas_relativas": [
+          0.29755031528131004,
+          0.2641192167864088
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_7",
+        "detalle": true,
+        "grosor_min_px": 0.1737033956625433,
+        "grosor_max_px": 0.6192916034802772,
+        "pixeles_tinta": 611,
+        "puntas_relativas": [
+          0.278206715072957,
+          0.28222687693748505
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_7",
+        "detalle": true,
+        "grosor_min_px": 0.1740789600263574,
+        "grosor_max_px": 0.6218994639937572,
+        "pixeles_tinta": 17,
+        "puntas_relativas": [
+          0.28186923617943843,
+          0.28201232208015775
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_11",
+        "detalle": true,
+        "grosor_min_px": 0.1722578387762028,
+        "grosor_max_px": 0.6173477390757411,
+        "pixeles_tinta": 155,
+        "puntas_relativas": [
+          0.2793577363454771,
+          0.28073592024211386
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_13",
+        "detalle": true,
+        "grosor_min_px": 0.17407696713670126,
+        "grosor_max_px": 0.6206984295174314,
+        "pixeles_tinta": 671,
+        "puntas_relativas": [
+          0.2782038144021795,
+          0.2822482154635607
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_13",
+        "detalle": true,
+        "grosor_min_px": 0.17426884327541609,
+        "grosor_max_px": 0.6244608496276328,
+        "pixeles_tinta": 178,
+        "puntas_relativas": [
+          0.2793962568004119,
+          0.2807292990144648
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_17",
+        "detalle": true,
+        "grosor_min_px": 0.17415335628217518,
+        "grosor_max_px": 0.6234036346889006,
+        "pixeles_tinta": 108,
+        "puntas_relativas": [
+          0.27959112267309716,
+          0.2805066156617256
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_19",
+        "detalle": true,
+        "grosor_min_px": 0.17603513577645857,
+        "grosor_max_px": 0.6274913709712316,
+        "pixeles_tinta": 787,
+        "puntas_relativas": [
+          0.2773178079523263,
+          0.2839292492951625
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_22",
+        "detalle": true,
+        "grosor_min_px": 0.1724475520718227,
+        "grosor_max_px": 0.6182548036860962,
+        "pixeles_tinta": 203,
+        "puntas_relativas": [
+          0.2792714486975578,
+          0.2807826169364844
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_25",
+        "detalle": true,
+        "grosor_min_px": 0.176973824499202,
+        "grosor_max_px": 0.6308122764164266,
+        "pixeles_tinta": 679,
+        "puntas_relativas": [
+          0.27708951213837263,
+          0.28462312255391586
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_28",
+        "detalle": true,
+        "grosor_min_px": 0.17406350012011132,
+        "grosor_max_px": 0.6240347786056928,
+        "pixeles_tinta": 213,
+        "puntas_relativas": [
+          0.27929272949341144,
+          0.28078998262915705
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_31",
+        "detalle": true,
+        "grosor_min_px": 0.17789766751404576,
+        "grosor_max_px": 0.6340831692901737,
+        "pixeles_tinta": 582,
+        "puntas_relativas": [
+          0.2769192536038535,
+          0.2853476680401728
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_35",
+        "detalle": true,
+        "grosor_min_px": 0.17590705335298923,
+        "grosor_max_px": 0.6306085120951818,
+        "pixeles_tinta": 201,
+        "puntas_relativas": [
+          0.27928663152565825,
+          0.2807681606979926
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_37",
+        "detalle": true,
+        "grosor_min_px": 0.1788312156669248,
+        "grosor_max_px": 0.6373832637644229,
+        "pixeles_tinta": 522,
+        "puntas_relativas": [
+          0.2769490855709827,
+          0.28546018656977196
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_41",
+        "detalle": true,
+        "grosor_min_px": 0.17752300140127789,
+        "grosor_max_px": 0.6363791877682561,
+        "pixeles_tinta": 212,
+        "puntas_relativas": [
+          0.2792934115834181,
+          0.2807614904002297
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_43",
+        "detalle": true,
+        "grosor_min_px": 0.1792526512531583,
+        "grosor_max_px": 0.6389672353042586,
+        "pixeles_tinta": 376,
+        "puntas_relativas": [
+          0.27730586550065967,
+          0.2845186376266681
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_43",
+        "detalle": true,
+        "grosor_min_px": 0.17983524051612015,
+        "grosor_max_px": 0.6548150037187325,
+        "pixeles_tinta": 596,
+        "puntas_relativas": [
+          0.2772411653147305,
+          0.2837077934630228
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_47",
+        "detalle": true,
+        "grosor_min_px": 0.1800069796770276,
+        "grosor_max_px": 0.6430274698488386,
+        "pixeles_tinta": 18,
+        "puntas_relativas": [
+          0.2799619945752046,
+          0.2800632470964684
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_48",
+        "detalle": true,
+        "grosor_min_px": 0.18297762748691832,
+        "grosor_max_px": 0.647585912218777,
+        "pixeles_tinta": 12,
+        "puntas_relativas": [
+          0.3062329249223921,
+          0.30632216483878816
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_49",
+        "detalle": true,
+        "grosor_min_px": 0.18354774863725926,
+        "grosor_max_px": 0.6534258762919308,
+        "pixeles_tinta": 841,
+        "puntas_relativas": [
+          0.27617308031982113,
+          0.28815163086886614
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_52",
+        "detalle": true,
+        "grosor_min_px": 0.17779603009819428,
+        "grosor_max_px": 0.6373669699781966,
+        "pixeles_tinta": 62,
+        "puntas_relativas": [
+          0.279297076006972,
+          0.2807629196318426
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_53",
+        "detalle": true,
+        "grosor_min_px": 0.18075489749785512,
+        "grosor_max_px": 0.6479150749819422,
+        "pixeles_tinta": 212,
+        "puntas_relativas": [
+          0.27931402923047716,
+          0.2807559652469193
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_54",
+        "detalle": true,
+        "grosor_min_px": 0.18371376489751592,
+        "grosor_max_px": 0.6567564210808036,
+        "pixeles_tinta": 51,
+        "puntas_relativas": [
+          0.27983030102199186,
+          0.2802363966473264
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_55",
+        "detalle": true,
+        "grosor_min_px": 0.18498897127715913,
+        "grosor_max_px": 0.6583592778438238,
+        "pixeles_tinta": 869,
+        "puntas_relativas": [
+          0.27612678463707757,
+          0.28838333956747336
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_59",
+        "detalle": true,
+        "grosor_min_px": 0.1796395833310722,
+        "grosor_max_px": 0.6439798170099753,
+        "pixeles_tinta": 253,
+        "puntas_relativas": [
+          0.27931171272137634,
+          0.2807625891396333
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_60",
+        "detalle": true,
+        "grosor_min_px": 0.18259845073073305,
+        "grosor_max_px": 0.6545413439619727,
+        "pixeles_tinta": 212,
+        "puntas_relativas": [
+          0.279329363139146,
+          0.2807568194202691
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_61",
+        "detalle": true,
+        "grosor_min_px": 0.18583801423347301,
+        "grosor_max_px": 0.6613691706759821,
+        "pixeles_tinta": 801,
+        "puntas_relativas": [
+          0.2762703165486829,
+          0.2878922221731447
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_65",
+        "detalle": true,
+        "grosor_min_px": 0.1812555313793608,
+        "grosor_max_px": 0.6497428228121751,
+        "pixeles_tinta": 247,
+        "puntas_relativas": [
+          0.2793127339420436,
+          0.28075068061429853
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_66",
+        "detalle": true,
+        "grosor_min_px": 0.18421439877902165,
+        "grosor_max_px": 0.6603026398982861,
+        "pixeles_tinta": 208,
+        "puntas_relativas": [
+          0.2793359594654041,
+          0.2807509273636409
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_67",
+        "detalle": true,
+        "grosor_min_px": 0.18634242207732485,
+        "grosor_max_px": 0.663286843655742,
+        "pixeles_tinta": 567,
+        "puntas_relativas": [
+          0.27652419225077907,
+          0.28699302465341037
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_71",
+        "detalle": true,
+        "grosor_min_px": 0.18287147942764945,
+        "grosor_max_px": 0.6555057473559062,
+        "pixeles_tinta": 260,
+        "puntas_relativas": [
+          0.2793194562401339,
+          0.28074473076509143
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_73",
+        "detalle": true,
+        "grosor_min_px": 0.18713099106417952,
+        "grosor_max_px": 0.6661632828793118,
+        "pixeles_tinta": 532,
+        "puntas_relativas": [
+          0.27667892218791856,
+          0.2864397497671437
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_77",
+        "detalle": true,
+        "grosor_min_px": 0.18448742747593805,
+        "grosor_max_px": 0.6612685811416297,
+        "pixeles_tinta": 249,
+        "puntas_relativas": [
+          0.27933187659889464,
+          0.2807447297909848
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_79",
+        "detalle": true,
+        "grosor_min_px": 0.18828430699099294,
+        "grosor_max_px": 0.6702663652911959,
+        "pixeles_tinta": 507,
+        "puntas_relativas": [
+          0.2767260985177991,
+          0.28633879437733245
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_84",
+        "detalle": true,
+        "grosor_min_px": 0.18633098070881599,
+        "grosor_max_px": 0.6668906673800712,
+        "pixeles_tinta": 150,
+        "puntas_relativas": [
+          0.27959223912739184,
+          0.28044949117323
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_84",
+        "detalle": true,
+        "grosor_min_px": 0.18722602616274403,
+        "grosor_max_px": 0.6625867394671008,
+        "pixeles_tinta": 16,
+        "puntas_relativas": [
+          0.3062482529289654,
+          0.3063105524387067
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_85",
+        "detalle": true,
+        "grosor_min_px": 0.18876068131189314,
+        "grosor_max_px": 0.672208001264082,
+        "pixeles_tinta": 436,
+        "puntas_relativas": [
+          0.27701704490570517,
+          0.28546811572290864
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_85",
+        "detalle": true,
+        "grosor_min_px": 0.1904694450629267,
+        "grosor_max_px": 0.6741781589012292,
+        "pixeles_tinta": 13,
+        "puntas_relativas": [
+          0.3061994397489331,
+          0.3063479270691043
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_89",
+        "detalle": true,
+        "grosor_min_px": 0.18498806135744375,
+        "grosor_max_px": 0.6632157005198801,
+        "pixeles_tinta": 18,
+        "puntas_relativas": [
+          0.27928551891777115,
+          0.28069431465863626
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_90",
+        "detalle": true,
+        "grosor_min_px": 0.1879469287571046,
+        "grosor_max_px": 0.6731918573840835,
+        "pixeles_tinta": 195,
+        "puntas_relativas": [
+          0.2794703616198294,
+          0.2806030429653408
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_91",
+        "detalle": true,
+        "grosor_min_px": 0.19149494316561144,
+        "grosor_max_px": 0.6815344965466986,
+        "pixeles_tinta": 615,
+        "puntas_relativas": [
+          0.2767835353623719,
+          0.2855750062525838
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_95",
+        "detalle": true,
+        "grosor_min_px": 0.1866040094057324,
+        "grosor_max_px": 0.6689757220175968,
+        "pixeles_tinta": 313,
+        "puntas_relativas": [
+          0.2792874818792138,
+          0.2806840875871207
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_96",
+        "detalle": true,
+        "grosor_min_px": 0.1896600781069058,
+        "grosor_max_px": 0.679485014520088,
+        "pixeles_tinta": 210,
+        "puntas_relativas": [
+          0.27942023842609875,
+          0.280651789607505
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_101",
+        "detalle": true,
+        "grosor_min_px": 0.188219957454021,
+        "grosor_max_px": 0.6733371825156782,
+        "pixeles_tinta": 91,
+        "puntas_relativas": [
+          0.27966068305381075,
+          0.280391224714923
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_102",
+        "detalle": true,
+        "grosor_min_px": 0.19117882485368187,
+        "grosor_max_px": 0.6851550074271177,
+        "pixeles_tinta": 198,
+        "puntas_relativas": [
+          0.2793595151594597,
+          0.28072305236839673
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_121",
+        "detalle": true,
+        "grosor_min_px": 0.16831230327589175,
+        "grosor_max_px": 0.6172728416473693,
+        "pixeles_tinta": 868,
+        "puntas_relativas": [
+          0.2757636594824841,
+          0.2838447164386988
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_122",
+        "detalle": true,
+        "grosor_min_px": 0.16572938542295065,
+        "grosor_max_px": 0.6149850503036427,
+        "pixeles_tinta": 589,
+        "puntas_relativas": [
+          0.28636518815113443,
+          0.2739429308529429
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_123",
+        "detalle": true,
+        "grosor_min_px": 0.16079711366619817,
+        "grosor_max_px": 0.5904928191049291,
+        "pixeles_tinta": 916,
+        "puntas_relativas": [
+          0.2840338595317726,
+          0.2755807286657243
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_124",
+        "detalle": true,
+        "grosor_min_px": 0.16079711366619817,
+        "grosor_max_px": 0.5970271072036486,
+        "pixeles_tinta": 535,
+        "puntas_relativas": [
+          0.2737017565119134,
+          0.28649378088222155
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_125",
+        "detalle": true,
+        "grosor_min_px": 0.16811960450102076,
+        "grosor_max_px": 0.6157725745113896,
+        "pixeles_tinta": 832,
+        "puntas_relativas": [
+          0.2759679448624889,
+          0.2836922648802222
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_126",
+        "detalle": true,
+        "grosor_min_px": 0.16592208419782165,
+        "grosor_max_px": 0.613491723434647,
+        "pixeles_tinta": 529,
+        "puntas_relativas": [
+          0.2858189871326669,
+          0.2744024947317795
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_127",
+        "detalle": true,
+        "grosor_min_px": 0.1612164303325956,
+        "grosor_max_px": 0.5911733003891003,
+        "pixeles_tinta": 820,
+        "puntas_relativas": [
+          0.2838512198439712,
+          0.2758010220884066
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_128",
+        "detalle": true,
+        "grosor_min_px": 0.1612164303325956,
+        "grosor_max_px": 0.5963591578472447,
+        "pixeles_tinta": 478,
+        "puntas_relativas": [
+          0.2742080221717485,
+          0.28594941683931324
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_129",
+        "detalle": true,
+        "grosor_min_px": 0.16353259848863816,
+        "grosor_max_px": 0.6047939144500767,
+        "pixeles_tinta": 509,
+        "puntas_relativas": [
+          0.28589706954808314,
+          0.2743173569410128
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_130",
+        "detalle": true,
+        "grosor_min_px": 0.1636059160417791,
+        "grosor_max_px": 0.6050555931011558,
+        "pixeles_tinta": 513,
+        "puntas_relativas": [
+          0.2858946360221552,
+          0.27432000112235944
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_131",
+        "detalle": true,
+        "grosor_min_px": 0.16494029108939487,
+        "grosor_max_px": 0.5924493014059127,
+        "pixeles_tinta": 151,
+        "puntas_relativas": [
+          0.2812501759715541,
+          0.2789499197241308
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_132",
+        "detalle": true,
+        "grosor_min_px": 0.1648266423908141,
+        "grosor_max_px": 0.5913609370578241,
+        "pixeles_tinta": 115,
+        "puntas_relativas": [
+          0.28097599119067806,
+          0.2791809905500757
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_133",
+        "detalle": true,
+        "grosor_min_px": 0.16738976388751184,
+        "grosor_max_px": 0.6012331811690259,
+        "pixeles_tinta": 150,
+        "puntas_relativas": [
+          0.28120900692680434,
+          0.2789424716503551
+        ]
+      },
+      {
+        "pieza": "cuarto_juntas_y_ventana",
+        "guia": "junta_134",
+        "detalle": true,
+        "grosor_min_px": 0.16727611518893104,
+        "grosor_max_px": 0.600025045817176,
+        "pixeles_tinta": 132,
+        "puntas_relativas": [
+          0.2809578227543718,
+          0.2791890557341749
+        ]
+      }
+    ],
+    "grupos_entintados": {
+      "cama": 9,
+      "buro": 13,
+      "lampara_buro": 4,
+      "ropero": 11,
+      "celular": 1,
+      "silla": 11
+    },
+    "trazos_de_contacto": [
+      {
+        "pieza": "cama_pata_4",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.6802638442462645,
+        "grosor_max_px": 2.628065366596823,
+        "pixeles_tinta": 50,
+        "puntas_relativas": [
+          0.2647483608689588,
+          0.2973761070231464
+        ]
+      },
+      {
+        "pieza": "buro_costado_0",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.6742295706524927,
+        "grosor_max_px": 2.5337514288575322,
+        "pixeles_tinta": 32,
+        "puntas_relativas": [
+          0.3183458937111973,
+          0.3515966805027659
+        ]
+      },
+      {
+        "pieza": "buro_costado_1",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.674229570652493,
+        "grosor_max_px": 2.558903179602795,
+        "pixeles_tinta": 33,
+        "puntas_relativas": [
+          0.3098577937165971,
+          0.3422220102436782
+        ]
+      },
+      {
+        "pieza": "lampara_base",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.687373916515895,
+        "grosor_max_px": 2.695629896081743,
+        "pixeles_tinta": 68,
+        "puntas_relativas": [
+          0.26538062055980544,
+          0.3127528963277661
+        ]
+      },
+      {
+        "pieza": "silla_pata_frente_i",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7088778596598262,
+        "grosor_max_px": 2.7239144209121595,
+        "pixeles_tinta": 40,
+        "puntas_relativas": [
+          0.2633498846038862,
+          0.29667889423130284
+        ]
+      },
+      {
+        "pieza": "silla_poste_trasero_i",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7097123637672179,
+        "grosor_max_px": 2.7447317185257747,
+        "pixeles_tinta": 43,
+        "puntas_relativas": [
+          0.26621806701407014,
+          0.2993293561780326
+        ]
+      },
+      {
+        "pieza": "silla_pata_frente_d",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7134290764133007,
+        "grosor_max_px": 2.666130357480316,
+        "pixeles_tinta": 64,
+        "puntas_relativas": [
+          0.281309322090223,
+          0.3148895514539518
+        ]
+      },
+      {
+        "pieza": "silla_poste_trasero_d",
+        "guia": "junta_apoyo",
+        "detalle": true,
+        "grosor_min_px": 0.7114422510016961,
+        "grosor_max_px": 2.7125765348321558,
+        "pixeles_tinta": 50,
+        "puntas_relativas": [
+          0.2729336753852351,
+          0.30613404294182267
+        ]
+      }
+    ]
+  }
+}

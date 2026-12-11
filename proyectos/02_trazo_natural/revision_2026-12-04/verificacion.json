@@ -1,0 +1,413 @@
+{
+  "laminas_grises": {
+    "01_cortos.png": [
+      1760,
+      1068
+    ],
+    "02_linea.png": [
+      1760,
+      997
+    ],
+    "03_lugares.png": [
+      1760,
+      1447
+    ],
+    "04_materiales.png": [
+      1760,
+      1227
+    ],
+    "05_movimiento.png": [
+      1760,
+      2127
+    ],
+    "06_viento_y_lluvia.png": [
+      1760,
+      1730
+    ]
+  },
+  "enlaces": 128,
+  "destinos": 124,
+  "png": {
+    "01_cortos.png": [
+      1760,
+      1068
+    ],
+    "02_linea.png": [
+      1760,
+      997
+    ],
+    "03_lugares.png": [
+      1760,
+      1447
+    ],
+    "04_materiales.png": [
+      1760,
+      1227
+    ],
+    "05_movimiento.png": [
+      1760,
+      2127
+    ],
+    "06_viento_y_lluvia.png": [
+      1760,
+      1730
+    ],
+    "../nivel_15_corto/reaccion_en_cadena/guion_grafico.png": [
+      1880,
+      891
+    ],
+    "../nivel_15_corto/reaccion_en_cadena/tira_pasillo.png": [
+      1900,
+      233
+    ],
+    "../nivel_15_corto/reaccion_en_cadena/tira_golpe.png": [
+      2218,
+      233
+    ],
+    "../nivel_15_corto/reaccion_en_cadena/tira_vuelco.png": [
+      1900,
+      233
+    ],
+    "../nivel_15_corto/reaccion_en_cadena/tira_rueda.png": [
+      2218,
+      233
+    ],
+    "../nivel_15_corto/reaccion_en_cadena/tira_silencio.png": [
+      2218,
+      233
+    ],
+    "../nivel_15_corto/regreso_de_la_escuela/guion_grafico.png": [
+      1376,
+      760
+    ],
+    "../nivel_8_linea_limpia/sombras/antes_y_despues.png": [
+      1740,
+      1600
+    ],
+    "../nivel_8_linea_limpia/contra_humanos/antes_y_despues.png": [
+      1462,
+      1535
+    ],
+    "../nivel_8_linea_limpia/contra_humanos/esquinas/antes_y_despues.png": [
+      1722,
+      2081
+    ],
+    "../nivel_9_fondos/salon/salon.png": [
+      1920,
+      1080
+    ],
+    "../nivel_14_efectos/gis/tira.png": [
+      1956,
+      612
+    ],
+    "../nivel_10_escenas/estacion/anden.png": [
+      1920,
+      1080
+    ],
+    "../nivel_10_escenas/estacion/tira.png": [
+      1956,
+      612
+    ],
+    "../nivel_10_escenas/tiendita/tiendita.png": [
+      1920,
+      1080
+    ],
+    "../nivel_10_escenas/tiendita/vidrio.png": [
+      880,
+      590
+    ],
+    "../nivel_10_escenas/tiendita/tira.png": [
+      1956,
+      612
+    ],
+    "../nivel_11_materiales/muestrario_3/antes_y_despues.png": [
+      1420,
+      1521
+    ],
+    "../catalogo_objetos/lamina_escolar.png": [
+      1280,
+      1060
+    ],
+    "../nivel_12_peso_en_movimiento/tendedero/tendedero.png": [
+      1920,
+      1080
+    ],
+    "../nivel_12_peso_en_movimiento/tendedero/tira.png": [
+      1956,
+      612
+    ],
+    "../nivel_12_peso_en_movimiento/pupitre/pupitre.png": [
+      1920,
+      1080
+    ],
+    "../nivel_12_peso_en_movimiento/pupitre/tira.png": [
+      1956,
+      612
+    ],
+    "../escalon_3_organico/regadera/regadera.png": [
+      1920,
+      1080
+    ],
+    "../escalon_3_organico/regadera/tira.png": [
+      1956,
+      612
+    ],
+    "../escalon_3_organico/arboles_viento/arboles_viento.png": [
+      1920,
+      1080
+    ],
+    "../escalon_3_organico/arboles_viento/tira.png": [
+      1956,
+      612
+    ],
+    "../nivel_13_interacciones/lluvia_materiales/lluvia_materiales.png": [
+      1920,
+      1080
+    ],
+    "../nivel_13_interacciones/lluvia_materiales/tira.png": [
+      1920,
+      884
+    ],
+    "../catalogo_objetos/caja_carton/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/canasta_mimbre/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/bolsa_cuero/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/pupitre/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/silla_escolar/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/pizarron/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/borrador_gis/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/expendedora_bebidas/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/banca_anden/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/letrero_anden/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/anaquel_metal/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/refrigerador_bebidas/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/mostrador_tienda/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/lata_bebida/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/botella_vidrio/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/caja_producto/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/mochila_lona/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/botella_agua_pet/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/lonchera/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../catalogo_objetos/estuche_lapices/hoja_vistas.png": [
+      1888,
+      780
+    ],
+    "../../../investigacion/14_trazo_natural/perro/construccion_perro.png": [
+      1840,
+      1010
+    ]
+  },
+  "mp4": {
+    "../nivel_15_corto/reaccion_en_cadena/reaccion_en_cadena.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 15.75
+    },
+    "../nivel_15_corto/regreso_de_la_escuela/regreso_de_la_escuela_ligero.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 17.333333
+    },
+    "../nivel_15_corto/regreso_de_la_escuela/regreso_de_la_escuela.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 17.333333
+    },
+    "../nivel_14_efectos/gis/borrador_gis.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 3.083333
+    },
+    "../nivel_10_escenas/estacion/estacion.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 5.583333
+    },
+    "../nivel_10_escenas/tiendita/lata.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 3.75
+    },
+    "../nivel_12_peso_en_movimiento/tendedero/tendedero.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 5.416667
+    },
+    "../nivel_12_peso_en_movimiento/pupitre/pupitre.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 5.666667
+    },
+    "../escalon_3_organico/regadera/regadera.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 5.333333
+    },
+    "../escalon_3_organico/arboles_viento/arboles_viento.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 4.083333
+    },
+    "../nivel_13_interacciones/lluvia_materiales/lluvia_materiales.mp4": {
+      "ancho": 1920,
+      "alto": 1080,
+      "duracion_s": 5.0
+    },
+    "../catalogo_objetos/caja_carton/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166667
+    },
+    "../catalogo_objetos/canasta_mimbre/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166016
+    },
+    "../catalogo_objetos/bolsa_cuero/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166667
+    },
+    "../catalogo_objetos/pupitre/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/silla_escolar/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/pizarron/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/borrador_gis/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/expendedora_bebidas/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/banca_anden/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/letrero_anden/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/anaquel_metal/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/refrigerador_bebidas/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/mostrador_tienda/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/lata_bebida/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/botella_vidrio/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416016
+    },
+    "../catalogo_objetos/caja_producto/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 2.416667
+    },
+    "../catalogo_objetos/mochila_lona/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166667
+    },
+    "../catalogo_objetos/botella_agua_pet/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166667
+    },
+    "../catalogo_objetos/lonchera/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166667
+    },
+    "../catalogo_objetos/estuche_lapices/vuelta.mp4": {
+      "ancho": 480,
+      "alto": 480,
+      "duracion_s": 9.166667
+    }
+  }
+}

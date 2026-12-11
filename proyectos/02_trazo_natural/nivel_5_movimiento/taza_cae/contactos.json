@@ -1,0 +1,80 @@
+{
+  "estados": {
+    "sin_cruces": "APROBADA",
+    "en_borde": "APROBADA",
+    "no_cruza_piso": "APROBADA",
+    "primer_contacto": "APROBADA",
+    "un_rebote": "APROBADA",
+    "apoyada_de_lado": "APROBADA",
+    "vuelo": "APROBADA",
+    "taza_rigida": "APROBADA",
+    "rodamiento": "APROBADA"
+  },
+  "poses_examinadas": 4018,
+  "paso_max_s": 0.0008333333333334636,
+  "triangulos_por_pose": 3888,
+  "cajas": {
+    "tablero": {
+      "candidatos": 19296,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "pata_1": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "pata_2": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "pata_3": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "pata_4": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "tapa_inferior": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "paginas": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "tapa_superior": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    },
+    "lomo": {
+      "candidatos": 0,
+      "dentro": 0,
+      "primer_cruce_s": null
+    }
+  },
+  "margen_u": 1e-06,
+  "piso_min_u": -4.718447854656915e-16,
+  "error_contacto_borde_u": 2.220446049250313e-16,
+  "altura_primer_golpe_u": -4.718447854656915e-16,
+  "altura_max_rebote_u": 0.07074102296278881,
+  "error_anclas_u": 2.7755575615628914e-16,
+  "error_ortogonalidad": 6.661338147750939e-16,
+  "error_avance_rueda_u": 5.551115123125783e-17,
+  "referencia": {
+    "instante_independiente_s": 1.8227327935084465,
+    "diferencia_calculo_s": 3.10509395973213e-11,
+    "cuadro": 44,
+    "diferencia_video_s": 0.010600539824886734,
+    "error_max_diametros": 2.9061568464882114e-09,
+    "rapidez_al_golpe_u_s": 7.789168527505957,
+    "rapidez_de_rebote_u_s": 1.6070049284791115
+  }
+}

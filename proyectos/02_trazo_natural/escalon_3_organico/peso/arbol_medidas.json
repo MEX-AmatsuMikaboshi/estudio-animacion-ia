@@ -1,0 +1,101 @@
+{
+  "instantes": 193,
+  "ramas_y_raices": {
+    "tronco": {
+      "flexion_max_mm": 41.35655963600403,
+      "pico_derecha_s": 1.125,
+      "desplazamiento_punta_mm": 41.35655963600403
+    },
+    "rama izquierda": {
+      "flexion_max_mm": 119.11602548950061,
+      "pico_derecha_s": 1.7916666666666665,
+      "desplazamiento_punta_mm": 116.35340657978088
+    },
+    "rama derecha": {
+      "flexion_max_mm": 96.27630287081554,
+      "pico_derecha_s": 1.7291666666666665,
+      "desplazamiento_punta_mm": 94.6967700378607
+    },
+    "rama frontal": {
+      "flexion_max_mm": 99.05124544340568,
+      "pico_derecha_s": 1.75,
+      "desplazamiento_punta_mm": 97.12924156402347
+    },
+    "rama trasera": {
+      "flexion_max_mm": 117.7999654232662,
+      "pico_derecha_s": 1.7708333333333333,
+      "desplazamiento_punta_mm": 114.48663800939907
+    },
+    "horqueta izquierda": {
+      "flexion_max_mm": 144.4572385859688,
+      "pico_derecha_s": 1.8541666666666665,
+      "desplazamiento_punta_mm": 177.18957488721443
+    },
+    "horqueta derecha": {
+      "flexion_max_mm": 138.73513208456433,
+      "pico_derecha_s": 1.875,
+      "desplazamiento_punta_mm": 155.4360959445693
+    },
+    "raíz izquierda": {
+      "flexion_max_mm": 0.2566319775622605,
+      "pico_derecha_s": 1.9791666666666665,
+      "desplazamiento_punta_mm": 0.0
+    },
+    "raíz derecha": {
+      "flexion_max_mm": 0.15512761259234287,
+      "pico_derecha_s": 1.9583333333333333,
+      "desplazamiento_punta_mm": 0.0
+    },
+    "raíz delantera": {
+      "flexion_max_mm": 0.022730109659620246,
+      "pico_derecha_s": 1.9583333333333333,
+      "desplazamiento_punta_mm": 0.0
+    }
+  },
+  "hueco_max_px": 0.0,
+  "raiz_base_mm": 0.0,
+  "jacobiano_min_muestreado": 0.259951982433948,
+  "copas": {
+    "copa alta": {
+      "max_mm": 77.69120472540277,
+      "pico_derecha_s": 1.3958333333333333
+    },
+    "copa izquierda": {
+      "max_mm": 135.00028974151158,
+      "pico_derecha_s": 1.7916666666666665
+    },
+    "copa derecha": {
+      "max_mm": 113.51292792193047,
+      "pico_derecha_s": 1.7291666666666665
+    },
+    "copa frontal": {
+      "max_mm": 120.52292940961851,
+      "pico_derecha_s": 1.7291666666666665
+    },
+    "copa trasera": {
+      "max_mm": 168.7570161982811,
+      "pico_derecha_s": 1.75
+    },
+    "copa lateral alta": {
+      "max_mm": 197.8440099784517,
+      "pico_derecha_s": 1.7708333333333333
+    },
+    "copa lateral baja": {
+      "max_mm": 180.7413742306403,
+      "pico_derecha_s": 1.8125
+    }
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "98",
+    "pares_identicos": 49,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "mano": {
+    "trazos": 6165,
+    "por_la_mano": 6089
+  }
+}

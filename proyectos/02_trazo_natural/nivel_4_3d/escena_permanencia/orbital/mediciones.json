@@ -1,0 +1,9172 @@
+{
+  "resumen": {
+    "ocultos_geometria": [
+      [
+        25,
+        42
+      ],
+      [
+        86,
+        89
+      ]
+    ],
+    "ocultos_tinta": [
+      [
+        25,
+        42
+      ],
+      [
+        86,
+        89
+      ]
+    ],
+    "reaparece": [
+      43,
+      90
+    ],
+    "paso_escena": 0.046875,
+    "salto_max_px": 14.694574505939269,
+    "cuadros_caja_tapa_pelota": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "cuadros_pelota_tapa_caja": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "muestras": {
+      "guias": 128562,
+      "tinta": 413904
+    },
+    "desacuerdos": {
+      "guias": 0,
+      "tinta": 0
+    },
+    "cuadros": 97,
+    "trazos": 3247,
+    "de_la_mano": 3244,
+    "repasos": 193,
+    "max_repasos_pct": 8.0,
+    "peor_forma_media_pct": 0.273,
+    "formatos": {
+      "mp4_cuadros": 97,
+      "gif_cuadros": 97,
+      "gif_ms": 8080,
+      "dibujos_por_segundo": 12,
+      "lado_px": 480
+    }
+  },
+  "cuadros": [
+    {
+      "cuadro": 0,
+      "giro": 10.0,
+      "altura": 9.0,
+      "x": -2.25,
+      "centro": [
+        -2.25,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        109.41264226412488,
+        242.81269102833082
+      ],
+      "giro_pelota": -0.0,
+      "centro_relativo_x_px": -121.29596836851081,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(4, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 185,
+          "visibles": 185
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 92.2,
+      "forma_media_pct": 0.182,
+      "forma_p95_pct": 0.555,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 2064,
+        "pelota": 528
+      },
+      "muestras": {
+        "guias": 1044,
+        "tinta": 4204
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 1,
+      "giro": 10.008782015787562,
+      "altura": 9.007493768664888,
+      "x": -2.203125,
+      "centro": [
+        -2.203125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        112.25957375765702,
+        242.88146159680272
+      ],
+      "giro_pelota": -7.899234307869804,
+      "centro_relativo_x_px": -118.4409870533415,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 185,
+          "visibles": 185
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 90.9,
+      "forma_media_pct": 0.202,
+      "forma_p95_pct": 0.671,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 2035,
+        "pelota": 520
+      },
+      "muestras": {
+        "guias": 1043,
+        "tinta": 4160
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 2,
+      "giro": 10.035173308847357,
+      "altura": 9.029942985191663,
+      "x": -2.15625,
+      "centro": [
+        -2.15625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        115.13794956713224,
+        242.92459681501325
+      ],
+      "giro_pelota": -15.798468615739608,
+      "centro_relativo_x_px": -115.53842192323779,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 185,
+          "visibles": 185
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.5,
+      "forma_media_pct": 0.197,
+      "forma_p95_pct": 0.594,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2159,
+        "pelota": 557
+      },
+      "muestras": {
+        "guias": 1044,
+        "tinta": 4498
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 3,
+      "giro": 10.079241747725055,
+      "altura": 9.067251518588693,
+      "x": -2.109375,
+      "centro": [
+        -2.109375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        118.04674998945545,
+        242.94290020658724
+      ],
+      "giro_pelota": -23.697702923609416,
+      "centro_relativo_x_px": -112.58923545014123,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 185,
+          "visibles": 185
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 88.2,
+      "forma_media_pct": 0.177,
+      "forma_p95_pct": 0.478,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2166,
+        "pelota": 568
+      },
+      "muestras": {
+        "guias": 1044,
+        "tinta": 4522
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 4,
+      "giro": 10.141055200966324,
+      "altura": 9.11925960798826,
+      "x": -2.0625,
+      "centro": [
+        -2.0625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        120.98499826017306,
+        242.9372206176374
+      ],
+      "giro_pelota": -31.596937231479217,
+      "centro_relativo_x_px": -109.59435063727472,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 86.8,
+      "forma_media_pct": 0.173,
+      "forma_p95_pct": 0.608,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2129,
+        "pelota": 563
+      },
+      "muestras": {
+        "guias": 1043,
+        "tinta": 4389
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 5,
+      "giro": 10.220681537116834,
+      "altura": 9.18574454676713,
+      "x": -2.015625,
+      "centro": [
+        -2.015625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        123.95175939399986,
+        242.90845570151126
+      ],
+      "giro_pelota": -39.49617153934903,
+      "centro_relativo_x_px": -106.55465228363799,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 85.4,
+      "forma_media_pct": 0.176,
+      "forma_p95_pct": 0.505,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2165,
+        "pelota": 560
+      },
+      "muestras": {
+        "guias": 1042,
+        "tinta": 4479
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 6,
+      "giro": 10.31818862472225,
+      "altura": 9.266421636210497,
+      "x": -1.96875,
+      "centro": [
+        -1.96875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        126.94613886781221,
+        242.85755561491217
+      ],
+      "giro_pelota": -47.39540584721883,
+      "centro_relativo_x_px": -103.47098843248031,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 21,
+          "visibles": 21
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 84.0,
+      "forma_media_pct": 0.188,
+      "forma_p95_pct": 0.532,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2149,
+        "pelota": 562
+      },
+      "muestras": {
+        "guias": 1043,
+        "tinta": 4385
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 7,
+      "giro": 10.433644332328242,
+      "altura": 9.36094540463559,
+      "x": -1.921875,
+      "centro": [
+        -1.921875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        129.9672811388156,
+        242.78552682523605
+      ],
+      "giro_pelota": -55.294640155088636,
+      "centro_relativo_x_px": -100.34417201151922,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 21,
+          "visibles": 21
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 181,
+          "visibles": 181
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 82.6,
+      "forma_media_pct": 0.22,
+      "forma_p95_pct": 0.702,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2201,
+        "pelota": 530
+      },
+      "muestras": {
+        "guias": 1043,
+        "tinta": 4497
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 8,
+      "giro": 10.56711652848048,
+      "altura": 9.468911086754465,
+      "x": -1.875,
+      "centro": [
+        -1.875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        133.014367990483,
+        242.69343592607763
+      ],
+      "giro_pelota": -63.19387446295843,
+      "centro_relativo_x_px": -97.17498267272913,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 21,
+          "visibles": 21
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 29,
+          "visibles": 29
+        },
+        "(0, 4)": {
+          "muestras": 181,
+          "visibles": 181
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 81.2,
+      "forma_media_pct": 0.219,
+      "forma_p95_pct": 0.683,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2168,
+        "pelota": 561
+      },
+      "muestras": {
+        "guias": 1044,
+        "tinta": 4532
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 9,
+      "giro": 10.718673081724628,
+      "altura": 9.589856356941091,
+      "x": -1.828125,
+      "centro": [
+        -1.828125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        136.08661669881366,
+        242.58241335645667
+      ],
+      "giro_pelota": -71.09310877082825,
+      "centro_relativo_x_px": -93.96416883952304,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 22,
+          "visibles": 22
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 29,
+          "visibles": 29
+        },
+        "(0, 4)": {
+          "muestras": 181,
+          "visibles": 181
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 79.7,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.611,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2193,
+        "pelota": 536
+      },
+      "muestras": {
+        "guias": 1045,
+        "tinta": 4540
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 10,
+      "giro": 10.888381860606357,
+      "altura": 9.723263308980677,
+      "x": -1.78125,
+      "centro": [
+        -1.78125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        139.18327801149044,
+        242.45365691940353
+      ],
+      "giro_pelota": -78.99234307869806,
+      "centro_relativo_x_px": -90.7124499690851,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 32,
+          "visibles": 32
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 22,
+          "visibles": 22
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 29,
+          "visibles": 29
+        },
+        "(0, 4)": {
+          "muestras": 181,
+          "visibles": 181
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 78.3,
+      "forma_media_pct": 0.216,
+      "forma_p95_pct": 0.584,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2166,
+        "pelota": 605
+      },
+      "muestras": {
+        "guias": 1046,
+        "tinta": 4427
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 11,
+      "giro": 11.076310733671335,
+      "altura": 9.868560673823579,
+      "x": -1.734375,
+      "centro": [
+        -1.734375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        142.30363393265867,
+        242.30843499711656
+      ],
+      "giro_pelota": -86.89157738656785,
+      "centro_relativo_x_px": -87.42051903744425,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 32,
+          "visibles": 32
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 23,
+          "visibles": 23
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 4)": {
+          "muestras": 181,
+          "visibles": 181
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.8,
+      "forma_media_pct": 0.188,
+      "forma_p95_pct": 0.54,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2220,
+        "pelota": 553
+      },
+      "muestras": {
+        "guias": 1048,
+        "tinta": 4563
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 12,
+      "giro": 11.28252756946523,
+      "altura": 10.025126265847083,
+      "x": -1.6875,
+      "centro": [
+        -1.6875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        145.4469953063146,
+        242.14808936292434
+      ],
+      "giro_pelota": -94.79081169443766,
+      "centro_relativo_x_px": -84.0890452546034,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 33,
+          "visibles": 33
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 23,
+          "visibles": 23
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 4)": {
+          "muestras": 181,
+          "visibles": 181
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 75.3,
+      "forma_media_pct": 0.185,
+      "forma_p95_pct": 0.548,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2213,
+        "pelota": 558
+      },
+      "muestras": {
+        "guias": 1048,
+        "tinta": 4583
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {
+          "caja>pelota": 17
+        }
+      }
+    },
+    {
+      "cuadro": 13,
+      "giro": 11.50710023653371,
+      "altura": 10.192289647149758,
+      "x": -1.640625,
+      "centro": [
+        -1.640625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        148.61269919171588,
+        241.97403749470678
+      ],
+      "giro_pelota": -102.69004600230747,
+      "centro_relativo_x_px": -80.7186770166191,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 33,
+          "visibles": 33
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 24,
+          "visibles": 24
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(0, 4)": {
+          "muestras": 180,
+          "visibles": 180
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 184,
+          "visibles": 184
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 638
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 73.8,
+      "forma_media_pct": 0.236,
+      "forma_p95_pct": 0.78,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2148,
+        "pelota": 451
+      },
+      "muestras": {
+        "guias": 1145,
+        "tinta": 4663
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 83
+        },
+        "tinta": {
+          "caja>pelota": 33
+        }
+      }
+    },
+    {
+      "cuadro": 14,
+      "giro": 11.750096603422444,
+      "altura": 10.369334998469476,
+      "x": -1.59375,
+      "centro": [
+        -1.59375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        151.80010602481218,
+        241.78777430017442
+      ],
+      "giro_pelota": -110.58928031017727,
+      "centro_relativo_x_px": -77.31004510096028,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 34,
+          "visibles": 34
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 24,
+          "visibles": 24
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(0, 4)": {
+          "muestras": 180,
+          "visibles": 180
+        },
+        "(3, 7)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(2, 6)": {
+          "muestras": 183,
+          "visibles": 183
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 563
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 72.3,
+      "forma_media_pct": 0.256,
+      "forma_p95_pct": 0.802,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2158,
+        "pelota": 426
+      },
+      "muestras": {
+        "guias": 1213,
+        "tinta": 4537
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 158
+        },
+        "tinta": {
+          "caja>pelota": 26
+        }
+      }
+    },
+    {
+      "cuadro": 15,
+      "giro": 12.011584538677102,
+      "altura": 10.555504184431392,
+      "x": -1.546875,
+      "centro": [
+        -1.546875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        155.0085965604606,
+        241.59087317138744
+      ],
+      "giro_pelota": -118.48851461804708,
+      "centro_relativo_x_px": -73.86376611074019,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 34,
+          "visibles": 34
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 25,
+          "visibles": 25
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 32,
+          "visibles": 32
+        },
+        "(0, 4)": {
+          "muestras": 180,
+          "visibles": 180
+        },
+        "(3, 7)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(2, 6)": {
+          "muestras": 183,
+          "visibles": 183
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 511
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 70.7,
+      "forma_media_pct": 0.271,
+      "forma_p95_pct": 1.111,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2105,
+        "pelota": 496
+      },
+      "muestras": {
+        "guias": 1265,
+        "tinta": 4430
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 210
+        },
+        "tinta": {
+          "caja>pelota": 26
+        }
+      }
+    },
+    {
+      "cuadro": 16,
+      "giro": 12.291631910843346,
+      "altura": 10.75,
+      "x": -1.5,
+      "centro": [
+        -1.5,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        158.23756859113678,
+        241.3849862940071
+      ],
+      "giro_pelota": -126.38774892591687,
+      "centro_relativo_x_px": -70.38044617251563,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 35,
+          "visibles": 35
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 25,
+          "visibles": 25
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 33,
+          "visibles": 33
+        },
+        "(0, 4)": {
+          "muestras": 180,
+          "visibles": 180
+        },
+        "(3, 7)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(2, 6)": {
+          "muestras": 183,
+          "visibles": 183
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 466
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 69.2,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.629,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2181,
+        "pelota": 404
+      },
+      "muestras": {
+        "guias": 1311,
+        "tinta": 4508
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 255
+        },
+        "tinta": {
+          "caja>pelota": 16
+        }
+      }
+    },
+    {
+      "cuadro": 17,
+      "giro": 12.590306588466852,
+      "altura": 10.951989584233495,
+      "x": -1.453125,
+      "centro": [
+        -1.453125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        161.4864334389814,
+        241.17184414589013
+      ],
+      "giro_pelota": -134.28698323378669,
+      "centro_relativo_x_px": -66.86068489127427,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 35,
+          "visibles": 35
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 26,
+          "visibles": 26
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 33,
+          "visibles": 33
+        },
+        "(0, 4)": {
+          "muestras": 179,
+          "visibles": 179
+        },
+        "(3, 7)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(2, 6)": {
+          "muestras": 183,
+          "visibles": 183
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 425
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 67.6,
+      "forma_media_pct": 0.195,
+      "forma_p95_pct": 0.643,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2209,
+        "pelota": 375
+      },
+      "muestras": {
+        "guias": 1353,
+        "tinta": 4644
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 296
+        },
+        "tinta": {
+          "caja>pelota": 14
+        }
+      }
+    },
+    {
+      "cuadro": 18,
+      "giro": 12.907676440093283,
+      "altura": 11.160607986722185,
+      "x": -1.40625,
+      "centro": [
+        -1.40625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        164.7546122193115,
+        240.9532541296272
+      ],
+      "giro_pelota": -142.1862175416565,
+      "centro_relativo_x_px": -63.305079565006594,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 36,
+          "visibles": 36
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 34,
+          "visibles": 34
+        },
+        "(0, 4)": {
+          "muestras": 179,
+          "visibles": 179
+        },
+        "(3, 7)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(2, 6)": {
+          "muestras": 182,
+          "visibles": 182
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 385
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 159
+        }
+      },
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 66.0,
+      "forma_media_pct": 0.195,
+      "forma_p95_pct": 0.538,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2181,
+        "pelota": 327
+      },
+      "muestras": {
+        "guias": 1400,
+        "tinta": 4672
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 336,
+          "caja>marca": 2
+        },
+        "tinta": {
+          "caja>pelota": 29
+        }
+      }
+    },
+    {
+      "cuadro": 19,
+      "giro": 13.24380933426831,
+      "altura": 11.374961871438934,
+      "x": -1.359375,
+      "centro": [
+        -1.359375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        168.0415318751643,
+        240.7310982943432
+      ],
+      "giro_pelota": -150.0854518495263,
+      "centro_relativo_x_px": -59.71422965989055,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 37,
+          "visibles": 37
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 34,
+          "visibles": 34
+        },
+        "(0, 4)": {
+          "muestras": 179,
+          "visibles": 179
+        },
+        "(3, 7)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(2, 6)": {
+          "muestras": 182,
+          "visibles": 182
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 347
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 148
+        }
+      },
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 64.4,
+      "forma_media_pct": 0.217,
+      "forma_p95_pct": 0.667,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2238,
+        "pelota": 311
+      },
+      "muestras": {
+        "guias": 1452,
+        "tinta": 4658
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 374,
+          "caja>marca": 13
+        },
+        "tinta": {
+          "caja>pelota": 36
+        }
+      }
+    },
+    {
+      "cuadro": 20,
+      "giro": 13.598773139537599,
+      "altura": 11.594133342141177,
+      "x": -1.3125,
+      "centro": [
+        -1.3125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        171.34662098399548,
+        240.50733011336808
+      ],
+      "giro_pelota": -157.9846861573961,
+      "centro_relativo_x_px": -56.08874154563543,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 38,
+          "visibles": 38
+        },
+        "(0, 2)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 29,
+          "visibles": 29
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 35,
+          "visibles": 35
+        },
+        "(0, 4)": {
+          "muestras": 178,
+          "visibles": 178
+        },
+        "(3, 7)": {
+          "muestras": 170,
+          "visibles": 170
+        },
+        "(2, 6)": {
+          "muestras": 182,
+          "visibles": 182
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 307
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 134
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 62.8,
+      "forma_media_pct": 0.195,
+      "forma_p95_pct": 0.547,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2207,
+        "pelota": 281
+      },
+      "muestras": {
+        "guias": 1507,
+        "tinta": 4663
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 414,
+          "caja>marca": 27
+        },
+        "tinta": {
+          "caja>pelota": 26
+        }
+      }
+    },
+    {
+      "cuadro": 21,
+      "giro": 13.972635724446821,
+      "altura": 11.81718387294355,
+      "x": -1.265625,
+      "centro": [
+        -1.265625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        174.66930533928144,
+        240.28397029609613
+      ],
+      "giro_pelota": -165.8839204652659,
+      "centro_relativo_x_px": -52.4292334889731,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 38,
+          "visibles": 38
+        },
+        "(0, 2)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 29,
+          "visibles": 29
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 36,
+          "visibles": 36
+        },
+        "(0, 4)": {
+          "muestras": 178,
+          "visibles": 178
+        },
+        "(3, 7)": {
+          "muestras": 170,
+          "visibles": 170
+        },
+        "(2, 6)": {
+          "muestras": 182,
+          "visibles": 182
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 265
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 114
+        }
+      },
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 61.2,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.565,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2208,
+        "pelota": 227
+      },
+      "muestras": {
+        "guias": 1572,
+        "tinta": 4693
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 456,
+          "caja>marca": 47
+        },
+        "tinta": {
+          "caja>pelota": 48
+        }
+      }
+    },
+    {
+      "cuadro": 22,
+      "giro": 14.365464957541642,
+      "altura": 12.043158327229818,
+      "x": -1.21875,
+      "centro": [
+        -1.21875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        178.00900331143683,
+        240.06310162431774
+      ],
+      "giro_pelota": -173.7831547731357,
+      "centro_relativo_x_px": -48.736340901688095,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 39,
+          "visibles": 39
+        },
+        "(0, 2)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 37,
+          "visibles": 37
+        },
+        "(0, 4)": {
+          "muestras": 178,
+          "visibles": 178
+        },
+        "(3, 7)": {
+          "muestras": 170,
+          "visibles": 170
+        },
+        "(2, 6)": {
+          "muestras": 181,
+          "visibles": 181
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 219
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 59.6,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.656,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2238,
+        "pelota": 137
+      },
+      "muestras": {
+        "guias": 1728,
+        "tinta": 4714
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 502,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 19
+        }
+      }
+    },
+    {
+      "cuadro": 23,
+      "giro": 14.777328707367731,
+      "altura": 12.271089047694499,
+      "x": -1.171875,
+      "centro": [
+        -1.171875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        181.36512099409418,
+        239.84686281537793
+      ],
+      "giro_pelota": -181.6823890810055,
+      "centro_relativo_x_px": -45.0107218379942,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 40,
+          "visibles": 40
+        },
+        "(0, 2)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 37,
+          "visibles": 37
+        },
+        "(0, 4)": {
+          "muestras": 177,
+          "visibles": 177
+        },
+        "(3, 7)": {
+          "muestras": 170,
+          "visibles": 170
+        },
+        "(2, 6)": {
+          "muestras": 181,
+          "visibles": 181
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 164
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.9,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.609,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2192,
+        "pelota": 97
+      },
+      "muestras": {
+        "guias": 1785,
+        "tinta": 4621
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 557,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 19
+        }
+      }
+    },
+    {
+      "cuadro": 24,
+      "giro": 15.208294842470757,
+      "altura": 12.5,
+      "x": -1.125,
+      "centro": [
+        -1.125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        184.73704714335025,
+        239.63744142653672
+      ],
+      "giro_pelota": -189.58162338887533,
+      "centro_relativo_x_px": -41.25306273454359,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 41,
+          "visibles": 41
+        },
+        "(0, 2)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 32,
+          "visibles": 32
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 38,
+          "visibles": 38
+        },
+        "(0, 4)": {
+          "muestras": 177,
+          "visibles": 177
+        },
+        "(3, 7)": {
+          "muestras": 169,
+          "visibles": 169
+        },
+        "(2, 6)": {
+          "muestras": 180,
+          "visibles": 180
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 84
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.3,
+      "forma_media_pct": 0.193,
+      "forma_p95_pct": 0.558,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2233,
+        "pelota": 40
+      },
+      "muestras": {
+        "guias": 1873,
+        "tinta": 4634
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 637,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 40
+        }
+      }
+    },
+    {
+      "cuadro": 25,
+      "giro": 15.658431231396385,
+      "altura": 12.728910952305501,
+      "x": -1.078125,
+      "centro": [
+        -1.078125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        188.12414791899124,
+        239.4370658267333
+      ],
+      "giro_pelota": -197.48085769674512,
+      "centro_relativo_x_px": -37.46408438496283,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 42,
+          "visibles": 42
+        },
+        "(0, 2)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 33,
+          "visibles": 33
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 39,
+          "visibles": 39
+        },
+        "(0, 4)": {
+          "muestras": 176,
+          "visibles": 176
+        },
+        "(3, 7)": {
+          "muestras": 169,
+          "visibles": 169
+        },
+        "(2, 6)": {
+          "muestras": 180,
+          "visibles": 180
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.0,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.739,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2198
+      },
+      "muestras": {
+        "guias": 1942,
+        "tinta": 4609
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 26,
+      "giro": 16.12780574269029,
+      "altura": 12.956841672770178,
+      "x": -1.03125,
+      "centro": [
+        -1.03125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        191.52576143791265,
+        239.2479962734607
+      ],
+      "giro_pelota": -205.38009200461494,
+      "centro_relativo_x_px": -33.64454813959509,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 42,
+          "visibles": 42
+        },
+        "(0, 2)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 34,
+          "visibles": 34
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 40,
+          "visibles": 40
+        },
+        "(0, 4)": {
+          "muestras": 176,
+          "visibles": 176
+        },
+        "(3, 7)": {
+          "muestras": 169,
+          "visibles": 169
+        },
+        "(2, 6)": {
+          "muestras": 179,
+          "visibles": 179
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.1,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.561,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2180
+      },
+      "muestras": {
+        "guias": 1943,
+        "tinta": 4575
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 27,
+      "giro": 16.616486244898134,
+      "altura": 13.182816127056448,
+      "x": -0.984375,
+      "centro": [
+        -0.984375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        194.9411921508746,
+        239.07251514351248
+      ],
+      "giro_pelota": -213.27932631248473,
+      "centro_relativo_x_px": -29.79526232015951,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 43,
+          "visibles": 43
+        },
+        "(0, 2)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 35,
+          "visibles": 35
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 41,
+          "visibles": 41
+        },
+        "(0, 4)": {
+          "muestras": 175,
+          "visibles": 175
+        },
+        "(3, 7)": {
+          "muestras": 168,
+          "visibles": 168
+        },
+        "(2, 6)": {
+          "muestras": 179,
+          "visibles": 179
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.2,
+      "forma_media_pct": 0.214,
+      "forma_p95_pct": 0.632,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2206
+      },
+      "muestras": {
+        "guias": 1942,
+        "tinta": 4626
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 28,
+      "giro": 17.124540606565585,
+      "altura": 13.405866657858823,
+      "x": -0.9375,
+      "centro": [
+        -0.9375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        198.36970505432103,
+        238.91291637686896
+      ],
+      "giro_pelota": -221.17856062035455,
+      "centro_relativo_x_px": -25.91708883837373,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 44,
+          "visibles": 44
+        },
+        "(0, 2)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 36,
+          "visibles": 36
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 42,
+          "visibles": 42
+        },
+        "(0, 4)": {
+          "muestras": 175,
+          "visibles": 175
+        },
+        "(3, 7)": {
+          "muestras": 168,
+          "visibles": 168
+        },
+        "(2, 6)": {
+          "muestras": 178,
+          "visibles": 178
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.3,
+      "forma_media_pct": 0.232,
+      "forma_p95_pct": 0.643,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2214
+      },
+      "muestras": {
+        "guias": 1943,
+        "tinta": 4554
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 29,
+      "giro": 17.652036696238316,
+      "altura": 13.625038128561066,
+      "x": -0.890625,
+      "centro": [
+        -0.890625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        201.810519749185,
+        238.77149420285366
+      ],
+      "giro_pelota": -229.07779492822436,
+      "centro_relativo_x_px": -22.010950007271788,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 45,
+          "visibles": 45
+        },
+        "(0, 2)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 37,
+          "visibles": 37
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 43,
+          "visibles": 43
+        },
+        "(0, 4)": {
+          "muestras": 174,
+          "visibles": 174
+        },
+        "(3, 7)": {
+          "muestras": 167,
+          "visibles": 167
+        },
+        "(2, 6)": {
+          "muestras": 178,
+          "visibles": 178
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.4,
+      "forma_media_pct": 0.202,
+      "forma_p95_pct": 0.637,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2235
+      },
+      "muestras": {
+        "guias": 1944,
+        "tinta": 4631
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 30,
+      "giro": 18.199042382461993,
+      "altura": 13.839392013277815,
+      "x": -0.84375,
+      "centro": [
+        -0.84375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        205.2628043583424,
+        238.65053122683742
+      ],
+      "giro_pelota": -236.97702923609415,
+      "centro_relativo_x_px": -18.077835534047097,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 46,
+          "visibles": 46
+        },
+        "(0, 2)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 38,
+          "visibles": 38
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 44,
+          "visibles": 44
+        },
+        "(0, 4)": {
+          "muestras": 173,
+          "visibles": 173
+        },
+        "(3, 7)": {
+          "muestras": 167,
+          "visibles": 167
+        },
+        "(2, 6)": {
+          "muestras": 177,
+          "visibles": 177
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.5,
+      "forma_media_pct": 0.206,
+      "forma_p95_pct": 0.656,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2241
+      },
+      "muestras": {
+        "guias": 1945,
+        "tinta": 4614
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 31,
+      "giro": 18.765625533782284,
+      "altura": 14.048010415766505,
+      "x": -0.796875,
+      "centro": [
+        -0.796875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        208.7256693136302,
+        238.5522859641414
+      ],
+      "giro_pelota": -244.87626354396394,
+      "centro_relativo_x_px": -14.118809683785429,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 47,
+          "visibles": 47
+        },
+        "(0, 2)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 39,
+          "visibles": 39
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 45,
+          "visibles": 45
+        },
+        "(0, 4)": {
+          "muestras": 173,
+          "visibles": 173
+        },
+        "(3, 7)": {
+          "muestras": 166,
+          "visibles": 166
+        },
+        "(2, 6)": {
+          "muestras": 176,
+          "visibles": 176
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.7,
+      "forma_media_pct": 0.166,
+      "forma_p95_pct": 0.592,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2236
+      },
+      "muestras": {
+        "guias": 1946,
+        "tinta": 4640
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 32,
+      "giro": 19.35185401874486,
+      "altura": 14.25,
+      "x": -0.75,
+      "centro": [
+        -0.75,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        212.1981610220687,
+        238.47897991534958
+      ],
+      "giro_pelota": -252.77549785183373,
+      "centro_relativo_x_px": -10.135018604469622,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 48,
+          "visibles": 48
+        },
+        "(0, 2)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 41,
+          "visibles": 41
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 46,
+          "visibles": 46
+        },
+        "(0, 4)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(3, 7)": {
+          "muestras": 166,
+          "visibles": 166
+        },
+        "(2, 6)": {
+          "muestras": 176,
+          "visibles": 176
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.8,
+      "forma_media_pct": 0.192,
+      "forma_p95_pct": 0.558,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2277
+      },
+      "muestras": {
+        "guias": 1948,
+        "tinta": 4654
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 33,
+      "giro": 19.95779570589538,
+      "altura": 14.444495815568608,
+      "x": -0.703125,
+      "centro": [
+        -0.703125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        215.67925541911225,
+        238.43278428395854
+      ],
+      "giro_pelota": -260.6747321597035,
+      "centro_relativo_x_px": -6.1276978051409685,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 49,
+          "visibles": 49
+        },
+        "(0, 2)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 42,
+          "visibles": 42
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 47,
+          "visibles": 47
+        },
+        "(0, 4)": {
+          "muestras": 171,
+          "visibles": 171
+        },
+        "(3, 7)": {
+          "muestras": 165,
+          "visibles": 165
+        },
+        "(2, 6)": {
+          "muestras": 175,
+          "visibles": 175
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.9,
+      "forma_media_pct": 0.217,
+      "forma_p95_pct": 0.621,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2229
+      },
+      "muestras": {
+        "guias": 1948,
+        "tinta": 4593
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 34,
+      "giro": 20.583518463779523,
+      "altura": 14.630665001530522,
+      "x": -0.65625,
+      "centro": [
+        -0.65625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        219.1678514143832,
+        238.41580644315582
+      ],
+      "giro_pelota": -268.57396646757337,
+      "centro_relativo_x_px": -2.09817978110803,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 50,
+          "visibles": 50
+        },
+        "(0, 2)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 43,
+          "visibles": 43
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 48,
+          "visibles": 48
+        },
+        "(0, 4)": {
+          "muestras": 170,
+          "visibles": 170
+        },
+        "(3, 7)": {
+          "muestras": 164,
+          "visibles": 164
+        },
+        "(2, 6)": {
+          "muestras": 174,
+          "visibles": 174
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.0,
+      "forma_media_pct": 0.191,
+      "forma_p95_pct": 0.538,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2263
+      },
+      "muestras": {
+        "guias": 1947,
+        "tinta": 4662
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 35,
+      "giro": 21.229090160942953,
+      "altura": 14.80771035285024,
+      "x": -0.609375,
+      "centro": [
+        -0.609375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        222.66276423244037,
+        238.43007626352625
+      ],
+      "giro_pelota": -276.47320077544316,
+      "centro_relativo_x_px": 1.952098217417273,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 51,
+          "visibles": 51
+        },
+        "(0, 2)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 44,
+          "visibles": 44
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 49,
+          "visibles": 49
+        },
+        "(0, 4)": {
+          "muestras": 170,
+          "visibles": 170
+        },
+        "(3, 7)": {
+          "muestras": 164,
+          "visibles": 164
+        },
+        "(2, 6)": {
+          "muestras": 173,
+          "visibles": 173
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.1,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.579,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2239
+      },
+      "muestras": {
+        "guias": 1949,
+        "tinta": 4662
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 36,
+      "giro": 21.894578665931338,
+      "altura": 14.974873734152915,
+      "x": -0.5625,
+      "centro": [
+        -0.5625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        226.16271864771772,
+        238.47753241764582
+      ],
+      "giro_pelota": -284.372435083313,
+      "centro_relativo_x_px": 6.021586273926971,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 52,
+          "visibles": 52
+        },
+        "(0, 2)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 45,
+          "visibles": 45
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 50,
+          "visibles": 50
+        },
+        "(0, 4)": {
+          "muestras": 169,
+          "visibles": 169
+        },
+        "(3, 7)": {
+          "muestras": 163,
+          "visibles": 163
+        },
+        "(2, 6)": {
+          "muestras": 172,
+          "visibles": 172
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.1,
+      "forma_media_pct": 0.187,
+      "forma_p95_pct": 0.514,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2264
+      },
+      "muestras": {
+        "guias": 1948,
+        "tinta": 4670
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 37,
+      "giro": 22.580051847290342,
+      "altura": 15.13143932617642,
+      "x": -0.515625,
+      "centro": [
+        -0.515625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        229.66634210888836,
+        238.56000878085217
+      ],
+      "giro_pelota": -292.2716693911828,
+      "centro_relativo_x_px": 10.108613748769898,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 53,
+          "visibles": 53
+        },
+        "(0, 2)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 46,
+          "visibles": 46
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 51,
+          "visibles": 51
+        },
+        "(0, 4)": {
+          "muestras": 168,
+          "visibles": 168
+        },
+        "(3, 7)": {
+          "muestras": 162,
+          "visibles": 162
+        },
+        "(2, 6)": {
+          "muestras": 171,
+          "visibles": 171
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.2,
+      "forma_media_pct": 0.193,
+      "forma_p95_pct": 0.525,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2250
+      },
+      "muestras": {
+        "guias": 1948,
+        "tinta": 4638
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 38,
+      "giro": 23.285577573565647,
+      "altura": 15.276736691019323,
+      "x": -0.46875,
+      "centro": [
+        -0.46875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        233.1721577436307,
+        238.67922104999715
+      ],
+      "giro_pelota": -300.1709036990526,
+      "centro_relativo_x_px": 14.211381070430377,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 54,
+          "visibles": 54
+        },
+        "(0, 2)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 48,
+          "visibles": 48
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 52,
+          "visibles": 52
+        },
+        "(0, 4)": {
+          "muestras": 167,
+          "visibles": 167
+        },
+        "(3, 7)": {
+          "muestras": 162,
+          "visibles": 162
+        },
+        "(2, 6)": {
+          "muestras": 170,
+          "visibles": 170
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.3,
+      "forma_media_pct": 0.218,
+      "forma_p95_pct": 0.557,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2265
+      },
+      "muestras": {
+        "guias": 1950,
+        "tinta": 4708
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 39,
+      "giro": 24.011223713302908,
+      "altura": 15.410143643058909,
+      "x": -0.421875,
+      "centro": [
+        -0.421875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        236.67857723017582,
+        238.83675370371452
+      ],
+      "giro_pelota": -308.0701380069224,
+      "centro_relativo_x_px": 18.327951364510028,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 55,
+          "visibles": 55
+        },
+        "(0, 2)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 49,
+          "visibles": 49
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 53,
+          "visibles": 53
+        },
+        "(0, 4)": {
+          "muestras": 166,
+          "visibles": 166
+        },
+        "(3, 7)": {
+          "muestras": 161,
+          "visibles": 161
+        },
+        "(2, 6)": {
+          "muestras": 169,
+          "visibles": 169
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.3,
+      "forma_media_pct": 0.208,
+      "forma_p95_pct": 0.665,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2226
+      },
+      "muestras": {
+        "guias": 1950,
+        "tinta": 4584
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 40,
+      "giro": 24.757058135047796,
+      "altura": 15.531088913245535,
+      "x": -0.375,
+      "centro": [
+        -0.375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        240.18389351719844,
+        239.03404742869517
+      ],
+      "giro_pelota": -315.9693723147922,
+      "centro_relativo_x_px": 22.456241905800482,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 57,
+          "visibles": 57
+        },
+        "(0, 2)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 50,
+          "visibles": 50
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 54,
+          "visibles": 54
+        },
+        "(0, 4)": {
+          "muestras": 165,
+          "visibles": 165
+        },
+        "(3, 7)": {
+          "muestras": 160,
+          "visibles": 160
+        },
+        "(2, 6)": {
+          "muestras": 168,
+          "visibles": 168
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.4,
+      "forma_media_pct": 0.24,
+      "forma_p95_pct": 0.715,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2260
+      },
+      "muestras": {
+        "guias": 1950,
+        "tinta": 4598
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 41,
+      "giro": 25.726763415816308,
+      "altura": 15.63905459536441,
+      "x": -0.328125,
+      "centro": [
+        -0.328125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        243.88810804864374,
+        239.27600440122168
+      ],
+      "giro_pelota": -323.868606622662,
+      "centro_relativo_x_px": 26.96410183251308,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 58,
+          "visibles": 58
+        },
+        "(0, 2)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 52,
+          "visibles": 52
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 55,
+          "visibles": 55
+        },
+        "(0, 4)": {
+          "muestras": 163,
+          "visibles": 163
+        },
+        "(3, 7)": {
+          "muestras": 159,
+          "visibles": 159
+        },
+        "(2, 6)": {
+          "muestras": 166,
+          "visibles": 166
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.4,
+      "forma_media_pct": 0.247,
+      "forma_p95_pct": 0.741,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2246
+      },
+      "muestras": {
+        "guias": 1949,
+        "tinta": 4630
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 42,
+      "giro": 27.524605499346826,
+      "altura": 15.733578363789505,
+      "x": -0.28125,
+      "centro": [
+        -0.28125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        248.36005186559348,
+        239.5975059581907
+      ],
+      "giro_pelota": -331.7678409305318,
+      "centro_relativo_x_px": 32.90612681909025,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 60,
+          "visibles": 60
+        },
+        "(0, 2)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 55,
+          "visibles": 55
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 58,
+          "visibles": 58
+        },
+        "(0, 4)": {
+          "muestras": 160,
+          "visibles": 160
+        },
+        "(3, 7)": {
+          "muestras": 156,
+          "visibles": 156
+        },
+        "(2, 6)": {
+          "muestras": 163,
+          "visibles": 163
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.5,
+      "forma_media_pct": 0.191,
+      "forma_p95_pct": 0.556,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2244
+      },
+      "muestras": {
+        "guias": 1948,
+        "tinta": 4633
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 43,
+      "giro": 30.13768989293784,
+      "altura": 15.81425545323287,
+      "x": -0.234375,
+      "centro": [
+        -0.234375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        253.5194606581141,
+        240.05034315147176
+      ],
+      "giro_pelota": -339.6670752384016,
+      "centro_relativo_x_px": 40.15229290855524,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 64,
+          "visibles": 64
+        },
+        "(0, 2)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 59,
+          "visibles": 59
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 61,
+          "visibles": 61
+        },
+        "(0, 4)": {
+          "muestras": 156,
+          "visibles": 156
+        },
+        "(3, 7)": {
+          "muestras": 152,
+          "visibles": 152
+        },
+        "(2, 6)": {
+          "muestras": 159,
+          "visibles": 159
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 49
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 35,
+      "por_la_mano": 35,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 57.5,
+      "forma_media_pct": 0.212,
+      "forma_p95_pct": 0.611,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2293,
+        "pelota": 19
+      },
+      "muestras": {
+        "guias": 1918,
+        "tinta": 4743
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 672,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 32
+        }
+      }
+    },
+    {
+      "cuadro": 44,
+      "giro": 33.50702297460366,
+      "altura": 15.880740392011738,
+      "x": -0.1875,
+      "centro": [
+        -0.1875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        259.2222318502862,
+        240.68851378365264
+      ],
+      "giro_pelota": -347.5663095462714,
+      "centro_relativo_x_px": 48.4511504177363,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 68,
+          "visibles": 68
+        },
+        "(0, 2)": {
+          "muestras": 134,
+          "visibles": 134
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 64,
+          "visibles": 64
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 66,
+          "visibles": 66
+        },
+        "(0, 4)": {
+          "muestras": 150,
+          "visibles": 150
+        },
+        "(3, 7)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(2, 6)": {
+          "muestras": 152,
+          "visibles": 152
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 215
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 61.1,
+      "forma_media_pct": 0.19,
+      "forma_p95_pct": 0.525,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2255,
+        "pelota": 141
+      },
+      "muestras": {
+        "guias": 1731,
+        "tinta": 4635
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 506,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 21
+        }
+      }
+    },
+    {
+      "cuadro": 45,
+      "giro": 37.57361112235857,
+      "altura": 15.932748481411306,
+      "x": -0.140625,
+      "centro": [
+        -0.140625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        265.2993738572706,
+        241.56443741559696
+      ],
+      "giro_pelota": -355.4655438541412,
+      "centro_relativo_x_px": 57.50680660705376,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 72,
+          "visibles": 72
+        },
+        "(0, 2)": {
+          "muestras": 133,
+          "visibles": 133
+        },
+        "(4, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(6, 7)": {
+          "muestras": 71,
+          "visibles": 71
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 72,
+          "visibles": 72
+        },
+        "(0, 4)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(3, 7)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 6)": {
+          "muestras": 143,
+          "visibles": 143
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 322
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        4,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 64.8,
+      "forma_media_pct": 0.213,
+      "forma_p95_pct": 0.573,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2193,
+        "pelota": 202
+      },
+      "muestras": {
+        "guias": 1613,
+        "tinta": 4493
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 399,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 14
+        }
+      }
+    },
+    {
+      "cuadro": 46,
+      "giro": 42.27846071421685,
+      "altura": 15.970057014808337,
+      "x": -0.09375,
+      "centro": [
+        -0.09375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        271.55164954348305,
+        242.72497080313525
+      ],
+      "giro_pelota": -363.364778162011,
+      "centro_relativo_x_px": 66.97418882734718,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 77,
+          "visibles": 77
+        },
+        "(0, 2)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(4, 6)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(6, 7)": {
+          "muestras": 77,
+          "visibles": 77
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 78,
+          "visibles": 78
+        },
+        "(0, 4)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(3, 7)": {
+          "muestras": 131,
+          "visibles": 131
+        },
+        "(2, 6)": {
+          "muestras": 132,
+          "visibles": 132
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 432
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 68.5,
+      "forma_media_pct": 0.224,
+      "forma_p95_pct": 0.633,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2173,
+        "pelota": 292
+      },
+      "muestras": {
+        "guias": 1491,
+        "tinta": 4461
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 289,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 21
+        }
+      }
+    },
+    {
+      "cuadro": 47,
+      "giro": 47.562578128192825,
+      "altura": 15.992506231335113,
+      "x": -0.046875,
+      "centro": [
+        -0.046875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        277.7472059501011,
+        244.20729295168346
+      ],
+      "giro_pelota": -371.26401246988087,
+      "centro_relativo_x_px": 76.45919653908163,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 82,
+          "visibles": 82
+        },
+        "(0, 2)": {
+          "muestras": 131,
+          "visibles": 131
+        },
+        "(4, 6)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(6, 7)": {
+          "muestras": 84,
+          "visibles": 84
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 84,
+          "visibles": 84
+        },
+        "(0, 4)": {
+          "muestras": 120,
+          "visibles": 120
+        },
+        "(3, 7)": {
+          "muestras": 120,
+          "visibles": 120
+        },
+        "(2, 6)": {
+          "muestras": 119,
+          "visibles": 119
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 572
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 72.0,
+      "forma_media_pct": 0.221,
+      "forma_p95_pct": 0.737,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2029,
+        "pelota": 461
+      },
+      "muestras": {
+        "guias": 1171,
+        "tinta": 4150
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 149
+        },
+        "tinta": {
+          "caja>pelota": 30
+        }
+      }
+    },
+    {
+      "cuadro": 48,
+      "giro": 53.36696974230078,
+      "altura": 16.0,
+      "x": 0.0,
+      "centro": [
+        0.0,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        283.62273064493866,
+        246.03476551117964
+      ],
+      "giro_pelota": -379.16324677775066,
+      "centro_relativo_x_px": 85.52478456561505,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 87,
+          "visibles": 87
+        },
+        "(0, 2)": {
+          "muestras": 130,
+          "visibles": 130
+        },
+        "(4, 6)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(6, 7)": {
+          "muestras": 91,
+          "visibles": 91
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 90,
+          "visibles": 90
+        },
+        "(0, 4)": {
+          "muestras": 107,
+          "visibles": 107
+        },
+        "(3, 7)": {
+          "muestras": 107,
+          "visibles": 107
+        },
+        "(2, 6)": {
+          "muestras": 104,
+          "visibles": 104
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 74.8,
+      "forma_media_pct": 0.273,
+      "forma_p95_pct": 0.755,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2026,
+        "pelota": 557
+      },
+      "muestras": {
+        "guias": 994,
+        "tinta": 4196
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 49,
+      "giro": 59.63264193455497,
+      "altura": 15.992506231335113,
+      "x": 0.046875,
+      "centro": [
+        0.046875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        288.88863038730483,
+        248.21296290141584
+      ],
+      "giro_pelota": -387.06248108562045,
+      "centro_relativo_x_px": 93.70349499233225,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 91,
+          "visibles": 91
+        },
+        "(0, 2)": {
+          "muestras": 129,
+          "visibles": 129
+        },
+        "(4, 6)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(6, 7)": {
+          "muestras": 98,
+          "visibles": 98
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(0, 4)": {
+          "muestras": 93,
+          "visibles": 93
+        },
+        "(3, 7)": {
+          "muestras": 93,
+          "visibles": 93
+        },
+        "(2, 6)": {
+          "muestras": 88,
+          "visibles": 88
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 77.0,
+      "forma_media_pct": 0.248,
+      "forma_p95_pct": 0.615,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1961,
+        "pelota": 584
+      },
+      "muestras": {
+        "guias": 965,
+        "tinta": 3948
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 50,
+      "giro": 66.30060108296973,
+      "altura": 15.970057014808337,
+      "x": 0.09375,
+      "centro": [
+        0.09375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        293.2386629965239,
+        250.7261667198572
+      ],
+      "giro_pelota": -394.96171539349024,
+      "centro_relativo_x_px": 100.51639244844759,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 94,
+          "visibles": 94
+        },
+        "(0, 2)": {
+          "muestras": 127,
+          "visibles": 127
+        },
+        "(4, 6)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(6, 7)": {
+          "muestras": 103,
+          "visibles": 103
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 101,
+          "visibles": 101
+        },
+        "(0, 4)": {
+          "muestras": 78,
+          "visibles": 78
+        },
+        "(3, 7)": {
+          "muestras": 77,
+          "visibles": 77
+        },
+        "(2, 6)": {
+          "muestras": 71,
+          "visibles": 71
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 148
+        }
+      },
+      "trazos": 34,
+      "por_la_mano": 34,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 78.1,
+      "forma_media_pct": 0.194,
+      "forma_p95_pct": 0.584,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1887,
+        "pelota": 579
+      },
+      "muestras": {
+        "guias": 927,
+        "tinta": 3899
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 51,
+      "giro": 73.31185356555943,
+      "altura": 15.932748481411307,
+      "x": 0.140625,
+      "centro": [
+        0.140625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        296.3642902233479,
+        253.53472908124274
+      ],
+      "giro_pelota": -402.86094970136,
+      "centro_relativo_x_px": 105.49776134563257,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(0, 2)": {
+          "muestras": 126,
+          "visibles": 126
+        },
+        "(4, 6)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(6, 7)": {
+          "muestras": 107,
+          "visibles": 107
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 104,
+          "visibles": 104
+        },
+        "(0, 4)": {
+          "muestras": 65,
+          "visibles": 65
+        },
+        "(3, 7)": {
+          "muestras": 61,
+          "visibles": 61
+        },
+        "(2, 6)": {
+          "muestras": 55,
+          "visibles": 55
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 132
+        }
+      },
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 78.0,
+      "forma_media_pct": 0.209,
+      "forma_p95_pct": 0.617,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1820,
+        "pelota": 537
+      },
+      "muestras": {
+        "guias": 889,
+        "tinta": 3771
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 52,
+      "giro": 80.60740576033818,
+      "altura": 15.88074039201174,
+      "x": 0.1875,
+      "centro": [
+        0.1875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        297.97366407099275,
+        256.57381459069006
+      ],
+      "giro_pelota": -410.7601840092299,
+      "centro_relativo_x_px": 108.22428928291123,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 97,
+          "visibles": 97
+        },
+        "(0, 2)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(4, 6)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(6, 7)": {
+          "muestras": 108,
+          "visibles": 108
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 106,
+          "visibles": 106
+        },
+        "(0, 4)": {
+          "muestras": 56,
+          "visibles": 56
+        },
+        "(3, 7)": {
+          "muestras": 47,
+          "visibles": 47
+        },
+        "(2, 6)": {
+          "muestras": 44,
+          "visibles": 44
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 115
+        }
+      },
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.6,
+      "forma_media_pct": 0.177,
+      "forma_p95_pct": 0.614,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1804,
+        "pelota": 563
+      },
+      "muestras": {
+        "guias": 856,
+        "tinta": 3658
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 53,
+      "giro": 88.1282640453204,
+      "altura": 15.814255453232871,
+      "x": 0.234375,
+      "centro": [
+        0.234375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        297.81452898952136,
+        259.75409587430767
+      ],
+      "giro_pelota": -418.65941831709966,
+      "centro_relativo_x_px": 108.34677111077613,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 97,
+          "visibles": 97
+        },
+        "(4, 6)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(6, 7)": {
+          "muestras": 108,
+          "visibles": 108
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 105,
+          "visibles": 105
+        },
+        "(3, 7)": {
+          "muestras": 41,
+          "visibles": 41
+        },
+        "(2, 6)": {
+          "muestras": 42,
+          "visibles": 42
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 98
+        }
+      },
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.5,
+      "forma_media_pct": 0.219,
+      "forma_p95_pct": 0.647,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1423,
+        "pelota": 535
+      },
+      "muestras": {
+        "guias": 665,
+        "tinta": 2923
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 54,
+      "giro": 95.81543479852046,
+      "altura": 15.733578363789505,
+      "x": 0.28125,
+      "centro": [
+        0.28125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        295.6993962013489,
+        262.964948300663
+      ],
+      "giro_pelota": -426.55865262496945,
+      "centro_relativo_x_px": 105.62161654481034,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 123,
+          "visibles": 123
+        },
+        "(2, 3)": {
+          "muestras": 95,
+          "visibles": 95
+        },
+        "(4, 6)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(6, 7)": {
+          "muestras": 106,
+          "visibles": 106
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 103,
+          "visibles": 103
+        },
+        "(1, 5)": {
+          "muestras": 57,
+          "visibles": 57
+        },
+        "(3, 7)": {
+          "muestras": 46,
+          "visibles": 46
+        },
+        "(2, 6)": {
+          "muestras": 51,
+          "visibles": 51
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 81
+        }
+      },
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 78.2,
+      "forma_media_pct": 0.228,
+      "forma_p95_pct": 0.63,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1674,
+        "pelota": 613
+      },
+      "muestras": {
+        "guias": 852,
+        "tinta": 3413
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 55,
+      "giro": 103.60992439795245,
+      "altura": 15.63905459536441,
+      "x": 0.328125,
+      "centro": [
+        0.328125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        291.53022617138487,
+        266.08050314104014
+      ],
+      "giro_pelota": -434.45788693283924,
+      "centro_relativo_x_px": 99.9386885166393,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 122,
+          "visibles": 122
+        },
+        "(2, 3)": {
+          "muestras": 92,
+          "visibles": 92
+        },
+        "(4, 6)": {
+          "muestras": 133,
+          "visibles": 133
+        },
+        "(6, 7)": {
+          "muestras": 102,
+          "visibles": 102
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 99,
+          "visibles": 99
+        },
+        "(1, 5)": {
+          "muestras": 67,
+          "visibles": 67
+        },
+        "(3, 7)": {
+          "muestras": 59,
+          "visibles": 59
+        },
+        "(2, 6)": {
+          "muestras": 66,
+          "visibles": 66
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 65
+        }
+      },
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 78.3,
+      "forma_media_pct": 0.251,
+      "forma_p95_pct": 0.649,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1757,
+        "pelota": 601
+      },
+      "muestras": {
+        "guias": 875,
+        "tinta": 3599
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 56,
+      "giro": 111.4527392216308,
+      "altura": 15.531088913245537,
+      "x": 0.375,
+      "centro": [
+        0.375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        285.31881405401975,
+        268.96853224106735
+      ],
+      "giro_pelota": -442.3571212407091,
+      "centro_relativo_x_px": 91.34142283482453,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 122,
+          "visibles": 122
+        },
+        "(2, 3)": {
+          "muestras": 88,
+          "visibles": 88
+        },
+        "(4, 6)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(6, 7)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(5, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(4, 5)": {
+          "muestras": 94,
+          "visibles": 94
+        },
+        "(1, 5)": {
+          "muestras": 81,
+          "visibles": 81
+        },
+        "(3, 7)": {
+          "muestras": 76,
+          "visibles": 76
+        },
+        "(2, 6)": {
+          "muestras": 82,
+          "visibles": 82
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 47
+        }
+      },
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 76.4,
+      "forma_media_pct": 0.211,
+      "forma_p95_pct": 0.668,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1842,
+        "pelota": 518
+      },
+      "muestras": {
+        "guias": 906,
+        "tinta": 3720
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 57,
+      "giro": 119.28488564756984,
+      "altura": 15.410143643058909,
+      "x": 0.421875,
+      "centro": [
+        0.421875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        277.1985401834936,
+        271.50156772333463
+      ],
+      "giro_pelota": -450.2563555485789,
+      "centro_relativo_x_px": 80.03510593008468,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 122,
+          "visibles": 122
+        },
+        "(2, 3)": {
+          "muestras": 82,
+          "visibles": 82
+        },
+        "(4, 6)": {
+          "muestras": 130,
+          "visibles": 130
+        },
+        "(6, 7)": {
+          "muestras": 88,
+          "visibles": 88
+        },
+        "(5, 7)": {
+          "muestras": 134,
+          "visibles": 134
+        },
+        "(4, 5)": {
+          "muestras": 86,
+          "visibles": 86
+        },
+        "(1, 5)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(3, 7)": {
+          "muestras": 93,
+          "visibles": 93
+        },
+        "(2, 6)": {
+          "muestras": 97,
+          "visibles": 97
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 29
+        }
+      },
+      "trazos": 30,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 72.9,
+      "forma_media_pct": 0.193,
+      "forma_p95_pct": 0.567,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1873,
+        "pelota": 513
+      },
+      "muestras": {
+        "guias": 928,
+        "tinta": 3809
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 58,
+      "giro": 127.0473700537838,
+      "altura": 15.276736691019323,
+      "x": 0.46875,
+      "centro": [
+        0.46875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        267.423586829059,
+        273.5690157161928
+      ],
+      "giro_pelota": -458.1555898564487,
+      "centro_relativo_x_px": 66.3799915605093,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 123,
+          "visibles": 106
+        },
+        "(2, 3)": {
+          "muestras": 76,
+          "visibles": 76
+        },
+        "(4, 6)": {
+          "muestras": 128,
+          "visibles": 128
+        },
+        "(6, 7)": {
+          "muestras": 79,
+          "visibles": 79
+        },
+        "(5, 7)": {
+          "muestras": 133,
+          "visibles": 133
+        },
+        "(4, 5)": {
+          "muestras": 78,
+          "visibles": 78
+        },
+        "(1, 5)": {
+          "muestras": 110,
+          "visibles": 91
+        },
+        "(3, 7)": {
+          "muestras": 109,
+          "visibles": 109
+        },
+        "(2, 6)": {
+          "muestras": 111,
+          "visibles": 111
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 9
+        }
+      },
+      "trazos": 31,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 67.7,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.634,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1891,
+        "pelota": 532
+      },
+      "muestras": {
+        "guias": 1235,
+        "tinta": 4159
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 36
+        },
+        "tinta": {
+          "pelota>caja": 11
+        }
+      }
+    },
+    {
+      "cuadro": 59,
+      "giro": 134.68119881828687,
+      "altura": 15.131439326176421,
+      "x": 0.515625,
+      "centro": [
+        0.515625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        256.3534044489672,
+        275.0885019872513
+      ],
+      "giro_pelota": -466.05482416431846,
+      "centro_relativo_x_px": 50.86784123777625,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 123,
+          "visibles": 99
+        },
+        "(2, 3)": {
+          "muestras": 69,
+          "visibles": 69
+        },
+        "(4, 6)": {
+          "muestras": 127,
+          "visibles": 127
+        },
+        "(6, 7)": {
+          "muestras": 69,
+          "visibles": 69
+        },
+        "(5, 7)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(4, 5)": {
+          "muestras": 69,
+          "visibles": 69
+        },
+        "(1, 5)": {
+          "muestras": 124,
+          "visibles": 72
+        },
+        "(3, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(2, 6)": {
+          "muestras": 123,
+          "visibles": 123
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 39,
+      "por_la_mano": 39,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 61.2,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.603,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1841,
+        "pelota": 573
+      },
+      "muestras": {
+        "guias": 1360,
+        "tinta": 4199
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 76
+        },
+        "tinta": {
+          "pelota>caja": 14
+        }
+      }
+    },
+    {
+      "cuadro": 60,
+      "giro": 142.12737831909362,
+      "altura": 14.974873734152915,
+      "x": 0.5625,
+      "centro": [
+        0.5625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        244.42297346383202,
+        276.0145186731812
+      ],
+      "giro_pelota": -473.9540584721883,
+      "centro_relativo_x_px": 34.08330979537891,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 124,
+          "visibles": 119
+        },
+        "(2, 3)": {
+          "muestras": 61,
+          "visibles": 61
+        },
+        "(4, 6)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(6, 7)": {
+          "muestras": 59,
+          "visibles": 59
+        },
+        "(5, 7)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(4, 5)": {
+          "muestras": 60,
+          "visibles": 60
+        },
+        "(1, 5)": {
+          "muestras": 135,
+          "visibles": 53
+        },
+        "(3, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(2, 6)": {
+          "muestras": 134,
+          "visibles": 134
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 38,
+      "por_la_mano": 38,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.6,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.614,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1848,
+        "pelota": 602
+      },
+      "muestras": {
+        "guias": 1430,
+        "tinta": 4402
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 87
+        },
+        "tinta": {
+          "pelota>caja": 16
+        }
+      }
+    },
+    {
+      "cuadro": 61,
+      "giro": 149.32691493421805,
+      "altura": 14.807710352850242,
+      "x": 0.609375,
+      "centro": [
+        0.609375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        232.10256529476763,
+        276.3427776114794
+      ],
+      "giro_pelota": -481.85329278005815,
+      "centro_relativo_x_px": 16.65470973572721,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(2, 3)": {
+          "muestras": 53,
+          "visibles": 53
+        },
+        "(4, 6)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(6, 7)": {
+          "muestras": 49,
+          "visibles": 49
+        },
+        "(5, 7)": {
+          "muestras": 131,
+          "visibles": 131
+        },
+        "(4, 5)": {
+          "muestras": 51,
+          "visibles": 51
+        },
+        "(1, 5)": {
+          "muestras": 145,
+          "visibles": 61
+        },
+        "(3, 7)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(2, 6)": {
+          "muestras": 142,
+          "visibles": 142
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 52,
+      "por_la_mano": 52,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.8,
+      "forma_media_pct": 0.186,
+      "forma_p95_pct": 0.546,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 1976,
+        "pelota": 638
+      },
+      "muestras": {
+        "guias": 1480,
+        "tinta": 4916
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 84
+        },
+        "tinta": {
+          "pelota>caja": 11
+        }
+      }
+    },
+    {
+      "cuadro": 62,
+      "giro": 156.2208150416746,
+      "altura": 14.630665001530524,
+      "x": 0.65625,
+      "centro": [
+        0.65625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        219.85324064819957,
+        276.109491710948
+      ],
+      "giro_pelota": -489.7525270879279,
+      "centro_relativo_x_px": -0.7988986242741305,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(2, 3)": {
+          "muestras": 45,
+          "visibles": 45
+        },
+        "(4, 6)": {
+          "muestras": 123,
+          "visibles": 123
+        },
+        "(6, 7)": {
+          "muestras": 39,
+          "visibles": 39
+        },
+        "(5, 7)": {
+          "muestras": 130,
+          "visibles": 130
+        },
+        "(4, 5)": {
+          "muestras": 42,
+          "visibles": 42
+        },
+        "(1, 5)": {
+          "muestras": 152,
+          "visibles": 68
+        },
+        "(3, 7)": {
+          "muestras": 155,
+          "visibles": 155
+        },
+        "(2, 6)": {
+          "muestras": 148,
+          "visibles": 148
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 45,
+      "por_la_mano": 45,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.5,
+      "forma_media_pct": 0.225,
+      "forma_p95_pct": 0.627,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 1984,
+        "pelota": 605
+      },
+      "muestras": {
+        "guias": 1447,
+        "tinta": 4705
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 84
+        },
+        "tinta": {
+          "pelota>caja": 11
+        }
+      }
+    },
+    {
+      "cuadro": 63,
+      "giro": 162.75008501947764,
+      "altura": 14.444495815568608,
+      "x": 0.703125,
+      "centro": [
+        0.703125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        208.08532154373037,
+        275.3858735909092
+      ],
+      "giro_pelota": -497.65176139579773,
+      "centro_relativo_x_px": -17.71649956047861,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(2, 3)": {
+          "muestras": 37,
+          "visibles": 37
+        },
+        "(4, 6)": {
+          "muestras": 122,
+          "visibles": 122
+        },
+        "(6, 7)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(5, 7)": {
+          "muestras": 129,
+          "visibles": 104
+        },
+        "(4, 5)": {
+          "muestras": 35,
+          "visibles": 25
+        },
+        "(1, 5)": {
+          "muestras": 158,
+          "visibles": 80
+        },
+        "(3, 7)": {
+          "muestras": 161,
+          "visibles": 161
+        },
+        "(2, 6)": {
+          "muestras": 152,
+          "visibles": 152
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 45,
+      "por_la_mano": 45,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 53.8,
+      "forma_media_pct": 0.187,
+      "forma_p95_pct": 0.526,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 1837,
+        "pelota": 600
+      },
+      "muestras": {
+        "guias": 1422,
+        "tinta": 4572
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 113
+        },
+        "tinta": {
+          "pelota>caja": 19
+        }
+      }
+    },
+    {
+      "cuadro": 64,
+      "giro": 168.95066890832885,
+      "altura": 14.25,
+      "x": 0.75,
+      "centro": [
+        0.75,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        197.01284410938905,
+        274.2488725458842
+      ],
+      "giro_pelota": -505.55099570366747,
+      "centro_relativo_x_px": -33.824287689818135,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 126,
+          "visibles": 126
+        },
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(4, 6)": {
+          "muestras": 121,
+          "visibles": 113
+        },
+        "(6, 7)": {
+          "muestras": 24,
+          "visibles": 24
+        },
+        "(5, 7)": {
+          "muestras": 129,
+          "visibles": 87
+        },
+        "(4, 5)": {
+          "muestras": 30,
+          "visibles": 0
+        },
+        "(1, 5)": {
+          "muestras": 162,
+          "visibles": 104
+        },
+        "(3, 7)": {
+          "muestras": 165,
+          "visibles": 165
+        },
+        "(2, 6)": {
+          "muestras": 155,
+          "visibles": 155
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 42,
+      "por_la_mano": 42,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 52.9,
+      "forma_media_pct": 0.188,
+      "forma_p95_pct": 0.545,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 1765,
+        "pelota": 586
+      },
+      "muestras": {
+        "guias": 1318,
+        "tinta": 4234
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 138
+        },
+        "tinta": {
+          "pelota>caja": 21
+        }
+      }
+    },
+    {
+      "cuadro": 65,
+      "giro": 175.12862962515987,
+      "altura": 14.048010415766507,
+      "x": 0.796875,
+      "centro": [
+        0.796875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        186.49237359152292,
+        272.70316674534405
+      ],
+      "giro_pelota": -513.4502300115373,
+      "centro_relativo_x_px": -49.45113739705954,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 127,
+          "visibles": 127
+        },
+        "(2, 3)": {
+          "muestras": 23,
+          "visibles": 23
+        },
+        "(4, 6)": {
+          "muestras": 121,
+          "visibles": 102
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 128,
+          "visibles": 84
+        },
+        "(4, 5)": {
+          "muestras": 27,
+          "visibles": 0
+        },
+        "(1, 5)": {
+          "muestras": 164,
+          "visibles": 127
+        },
+        "(3, 7)": {
+          "muestras": 167,
+          "visibles": 167
+        },
+        "(2, 6)": {
+          "muestras": 157,
+          "visibles": 157
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 58.2,
+      "forma_media_pct": 0.167,
+      "forma_p95_pct": 0.505,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 1791,
+        "pelota": 612
+      },
+      "muestras": {
+        "guias": 1219,
+        "tinta": 4032
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 127
+        },
+        "tinta": {
+          "pelota>caja": 13
+        }
+      }
+    },
+    {
+      "cuadro": 66,
+      "giro": 181.31278719685687,
+      "altura": 13.839392013277816,
+      "x": 0.84375,
+      "centro": [
+        0.84375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        176.73593144363736,
+        270.7875903837856
+      ],
+      "giro_pelota": -521.349464319407,
+      "centro_relativo_x_px": -64.35822581101161,
+      "caja": {
+        "(1, 3)": {
+          "muestras": 128,
+          "visibles": 128
+        },
+        "(2, 3)": {
+          "muestras": 19,
+          "visibles": 19
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 127,
+          "visibles": 90
+        },
+        "(1, 5)": {
+          "muestras": 164,
+          "visibles": 147
+        },
+        "(3, 7)": {
+          "muestras": 168,
+          "visibles": 168
+        },
+        "(2, 6)": {
+          "muestras": 157,
+          "visibles": 157
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 63.8,
+      "forma_media_pct": 0.212,
+      "forma_p95_pct": 0.574,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1542,
+        "pelota": 572
+      },
+      "muestras": {
+        "guias": 906,
+        "tinta": 3451
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "pelota>caja": 54
+        },
+        "tinta": {
+          "pelota>caja": 17
+        }
+      }
+    },
+    {
+      "cuadro": 67,
+      "giro": 187.50319826618977,
+      "altura": 13.625038128561066,
+      "x": 0.890625,
+      "centro": [
+        0.890625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        167.9701150721182,
+        268.555205498082
+      ],
+      "giro_pelota": -529.2486986272769,
+      "centro_relativo_x_px": -78.26867263013315,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(1, 3)": {
+          "muestras": 128,
+          "visibles": 128
+        },
+        "(2, 3)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(0, 2)": {
+          "muestras": 121,
+          "visibles": 121
+        },
+        "(6, 7)": {
+          "muestras": 25,
+          "visibles": 25
+        },
+        "(5, 7)": {
+          "muestras": 127,
+          "visibles": 127
+        },
+        "(1, 5)": {
+          "muestras": 163,
+          "visibles": 163
+        },
+        "(3, 7)": {
+          "muestras": 166,
+          "visibles": 166
+        },
+        "(2, 6)": {
+          "muestras": 156,
+          "visibles": 156
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 70.6,
+      "forma_media_pct": 0.186,
+      "forma_p95_pct": 0.589,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1895,
+        "pelota": 582
+      },
+      "muestras": {
+        "guias": 933,
+        "tinta": 3880
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {
+          "pelota>caja": 14
+        }
+      }
+    },
+    {
+      "cuadro": 68,
+      "giro": 193.6999194759287,
+      "altura": 13.405866657858825,
+      "x": 0.9375,
+      "centro": [
+        0.9375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        160.39263499250427,
+        266.0660906624733
+      ],
+      "giro_pelota": -537.1479329351467,
+      "centro_relativo_x_px": -90.93426910496643,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 31,
+          "visibles": 31
+        },
+        "(1, 3)": {
+          "muestras": 129,
+          "visibles": 129
+        },
+        "(2, 3)": {
+          "muestras": 25,
+          "visibles": 25
+        },
+        "(0, 2)": {
+          "muestras": 122,
+          "visibles": 122
+        },
+        "(6, 7)": {
+          "muestras": 32,
+          "visibles": 32
+        },
+        "(5, 7)": {
+          "muestras": 126,
+          "visibles": 126
+        },
+        "(1, 5)": {
+          "muestras": 160,
+          "visibles": 160
+        },
+        "(3, 7)": {
+          "muestras": 163,
+          "visibles": 163
+        },
+        "(2, 6)": {
+          "muestras": 154,
+          "visibles": 154
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 77.4,
+      "forma_media_pct": 0.183,
+      "forma_p95_pct": 0.552,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1945,
+        "pelota": 529
+      },
+      "muestras": {
+        "guias": 942,
+        "tinta": 3962
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 69,
+      "giro": 199.90300746884387,
+      "altura": 13.182816127056451,
+      "x": 0.984375,
+      "centro": [
+        0.984375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        154.1672270554115,
+        263.38456539637167
+      ],
+      "giro_pelota": -545.0471672430165,
+      "centro_relativo_x_px": -102.14076357501926,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 37,
+          "visibles": 37
+        },
+        "(1, 3)": {
+          "muestras": 130,
+          "visibles": 130
+        },
+        "(2, 3)": {
+          "muestras": 33,
+          "visibles": 33
+        },
+        "(0, 2)": {
+          "muestras": 123,
+          "visibles": 123
+        },
+        "(6, 7)": {
+          "muestras": 39,
+          "visibles": 39
+        },
+        "(5, 7)": {
+          "muestras": 126,
+          "visibles": 126
+        },
+        "(1, 5)": {
+          "muestras": 156,
+          "visibles": 156
+        },
+        "(3, 7)": {
+          "muestras": 159,
+          "visibles": 159
+        },
+        "(2, 6)": {
+          "muestras": 151,
+          "visibles": 151
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 28,
+      "por_la_mano": 28,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 83.3,
+      "forma_media_pct": 0.237,
+      "forma_p95_pct": 0.634,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1823,
+        "pelota": 547
+      },
+      "muestras": {
+        "guias": 954,
+        "tinta": 3697
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 70,
+      "giro": 206.11251888770514,
+      "altura": 12.956841672770182,
+      "x": 1.03125,
+      "centro": [
+        1.03125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        149.4206238680324,
+        260.576429900566
+      ],
+      "giro_pelota": -552.9464015508863,
+      "centro_relativo_x_px": -111.71110004199824,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 44,
+          "visibles": 44
+        },
+        "(1, 3)": {
+          "muestras": 131,
+          "visibles": 131
+        },
+        "(2, 3)": {
+          "muestras": 41,
+          "visibles": 41
+        },
+        "(0, 2)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(6, 7)": {
+          "muestras": 47,
+          "visibles": 47
+        },
+        "(5, 7)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(1, 5)": {
+          "muestras": 150,
+          "visibles": 150
+        },
+        "(3, 7)": {
+          "muestras": 152,
+          "visibles": 152
+        },
+        "(2, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 88.2,
+      "forma_media_pct": 0.176,
+      "forma_p95_pct": 0.527,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1815,
+        "pelota": 543
+      },
+      "muestras": {
+        "guias": 960,
+        "tinta": 3669
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 71,
+      "giro": 212.3285103752827,
+      "altura": 12.728910952305503,
+      "x": 1.078125,
+      "centro": [
+        1.078125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        146.24157535770325,
+        257.7064119220993
+      ],
+      "giro_pelota": -560.8456358587562,
+      "centro_relativo_x_px": -119.50663055764272,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 52,
+          "visibles": 52
+        },
+        "(1, 3)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(2, 3)": {
+          "muestras": 50,
+          "visibles": 50
+        },
+        "(0, 2)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(6, 7)": {
+          "muestras": 54,
+          "visibles": 54
+        },
+        "(5, 7)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(1, 5)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(3, 7)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(2, 6)": {
+          "muestras": 139,
+          "visibles": 139
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 92.1,
+      "forma_media_pct": 0.201,
+      "forma_p95_pct": 0.586,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1971,
+        "pelota": 464
+      },
+      "muestras": {
+        "guias": 964,
+        "tinta": 3931
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 72,
+      "giro": 218.5510385743467,
+      "altura": 12.5,
+      "x": 1.125,
+      "centro": [
+        1.125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        144.68172759208068,
+        254.83597116118295
+      ],
+      "giro_pelota": -568.744870166626,
+      "centro_relativo_x_px": -125.42650289994742,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 60,
+          "visibles": 60
+        },
+        "(1, 3)": {
+          "muestras": 133,
+          "visibles": 133
+        },
+        "(2, 3)": {
+          "muestras": 59,
+          "visibles": 59
+        },
+        "(0, 2)": {
+          "muestras": 127,
+          "visibles": 127
+        },
+        "(6, 7)": {
+          "muestras": 61,
+          "visibles": 61
+        },
+        "(5, 7)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(1, 5)": {
+          "muestras": 134,
+          "visibles": 134
+        },
+        "(3, 7)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(2, 6)": {
+          "muestras": 132,
+          "visibles": 132
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 94.8,
+      "forma_media_pct": 0.189,
+      "forma_p95_pct": 0.491,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1896,
+        "pelota": 506
+      },
+      "muestras": {
+        "guias": 966,
+        "tinta": 3875
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 73,
+      "giro": 224.7801601276671,
+      "altura": 12.271089047694502,
+      "x": 1.171875,
+      "centro": [
+        1.171875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        144.75803522220087,
+        252.02155980846567
+      ],
+      "giro_pelota": -576.6441044744959,
+      "centro_relativo_x_px": -129.40555825240244,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 68,
+          "visibles": 68
+        },
+        "(1, 3)": {
+          "muestras": 134,
+          "visibles": 134
+        },
+        "(2, 3)": {
+          "muestras": 67,
+          "visibles": 67
+        },
+        "(0, 2)": {
+          "muestras": 128,
+          "visibles": 128
+        },
+        "(6, 7)": {
+          "muestras": 68,
+          "visibles": 68
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 123,
+          "visibles": 123
+        },
+        "(3, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(2, 6)": {
+          "muestras": 123,
+          "visibles": 123
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 96.3,
+      "forma_media_pct": 0.227,
+      "forma_p95_pct": 0.574,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 1858,
+        "pelota": 466
+      },
+      "muestras": {
+        "guias": 959,
+        "tinta": 3777
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 74,
+      "giro": 231.01593167801403,
+      "altura": 12.04315832722982,
+      "x": 1.21875,
+      "centro": [
+        1.21875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        146.45630583742758,
+        249.31338423964738
+      ],
+      "giro_pelota": -584.5433387823656,
+      "centro_relativo_x_px": -131.41114972574985,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 75,
+          "visibles": 75
+        },
+        "(1, 3)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(2, 3)": {
+          "muestras": 76,
+          "visibles": 76
+        },
+        "(0, 2)": {
+          "muestras": 130,
+          "visibles": 130
+        },
+        "(6, 7)": {
+          "muestras": 74,
+          "visibles": 74
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 112,
+          "visibles": 112
+        },
+        "(3, 7)": {
+          "muestras": 111,
+          "visibles": 111
+        },
+        "(2, 6)": {
+          "muestras": 113,
+          "visibles": 113
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 5
+        }
+      },
+      "trazos": 24,
+      "por_la_mano": 23,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 1,
+      "escala_mano_px": 96.7,
+      "forma_media_pct": 0.233,
+      "forma_p95_pct": 0.652,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 1902,
+        "pelota": 443
+      },
+      "muestras": {
+        "guias": 950,
+        "tinta": 3782
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 75,
+      "giro": 237.25840986815763,
+      "altura": 11.81718387294355,
+      "x": 1.265625,
+      "centro": [
+        1.265625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        149.73545285189635,
+        246.75466483072415
+      ],
+      "giro_pelota": -592.4425730902354,
+      "centro_relativo_x_px": -131.43931274938774,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 82,
+          "visibles": 82
+        },
+        "(1, 3)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(2, 3)": {
+          "muestras": 83,
+          "visibles": 83
+        },
+        "(0, 2)": {
+          "muestras": 131,
+          "visibles": 131
+        },
+        "(6, 7)": {
+          "muestras": 79,
+          "visibles": 79
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 99,
+          "visibles": 99
+        },
+        "(3, 7)": {
+          "muestras": 98,
+          "visibles": 98
+        },
+        "(2, 6)": {
+          "muestras": 101,
+          "visibles": 101
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 34
+        }
+      },
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 95.8,
+      "forma_media_pct": 0.222,
+      "forma_p95_pct": 0.61,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 1914,
+        "pelota": 482
+      },
+      "muestras": {
+        "guias": 933,
+        "tinta": 3760
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 76,
+      "giro": 243.50765134086782,
+      "altura": 11.594133342141179,
+      "x": 1.3125,
+      "centro": [
+        1.3125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        154.53205785961268,
+        244.38135306913523
+      ],
+      "giro_pelota": -600.3418073981052,
+      "centro_relativo_x_px": -129.5106919435426,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 89,
+          "visibles": 89
+        },
+        "(1, 3)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(2, 3)": {
+          "muestras": 90,
+          "visibles": 90
+        },
+        "(0, 2)": {
+          "muestras": 133,
+          "visibles": 133
+        },
+        "(6, 7)": {
+          "muestras": 84,
+          "visibles": 84
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 86,
+          "visibles": 86
+        },
+        "(3, 7)": {
+          "muestras": 83,
+          "visibles": 83
+        },
+        "(2, 6)": {
+          "muestras": 89,
+          "visibles": 89
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 53
+        }
+      },
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 93.8,
+      "forma_media_pct": 0.187,
+      "forma_p95_pct": 0.576,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 1870,
+        "pelota": 474
+      },
+      "muestras": {
+        "guias": 915,
+        "tinta": 3717
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 77,
+      "giro": 249.76371273891482,
+      "altura": 11.374961871438938,
+      "x": 1.359375,
+      "centro": [
+        1.359375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        160.76489982550495,
+        242.22223971978806
+      ],
+      "giro_pelota": -608.241041705975,
+      "centro_relativo_x_px": -125.66656985874513,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 95,
+          "visibles": 95
+        },
+        "(1, 3)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(2, 3)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(0, 2)": {
+          "muestras": 134,
+          "visibles": 134
+        },
+        "(6, 7)": {
+          "muestras": 88,
+          "visibles": 88
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 73,
+          "visibles": 73
+        },
+        "(3, 7)": {
+          "muestras": 68,
+          "visibles": 68
+        },
+        "(2, 6)": {
+          "muestras": 75,
+          "visibles": 75
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 66
+        }
+      },
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 90.5,
+      "forma_media_pct": 0.224,
+      "forma_p95_pct": 0.622,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1797,
+        "pelota": 468
+      },
+      "muestras": {
+        "guias": 890,
+        "tinta": 3686
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 78,
+      "giro": 256.02665070506873,
+      "altura": 11.160607986722185,
+      "x": 1.40625,
+      "centro": [
+        1.40625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        168.33918226045407,
+        240.29937454774628
+      ],
+      "giro_pelota": -616.1402760138448,
+      "centro_relativo_x_px": -119.9652656411088,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 99,
+          "visibles": 99
+        },
+        "(1, 3)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(2, 3)": {
+          "muestras": 101,
+          "visibles": 101
+        },
+        "(0, 2)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(6, 7)": {
+          "muestras": 91,
+          "visibles": 91
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 60,
+          "visibles": 60
+        },
+        "(3, 7)": {
+          "muestras": 52,
+          "visibles": 52
+        },
+        "(2, 6)": {
+          "muestras": 61,
+          "visibles": 61
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 76
+        }
+      },
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 86.1,
+      "forma_media_pct": 0.193,
+      "forma_p95_pct": 0.581,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1730,
+        "pelota": 482
+      },
+      "muestras": {
+        "guias": 862,
+        "tinta": 3543
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 79,
+      "giro": 262.29652188209946,
+      "altura": 10.951989584233496,
+      "x": 1.453125,
+      "centro": [
+        1.453125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        177.150267678762,
+        238.62871518548312
+      ],
+      "giro_pelota": -624.0395103217146,
+      "centro_relativo_x_px": -112.47908921452395,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 103,
+          "visibles": 103
+        },
+        "(1, 3)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(2, 3)": {
+          "muestras": 105,
+          "visibles": 105
+        },
+        "(0, 2)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(6, 7)": {
+          "muestras": 94,
+          "visibles": 94
+        },
+        "(5, 7)": {
+          "muestras": 124,
+          "visibles": 124
+        },
+        "(1, 5)": {
+          "muestras": 48,
+          "visibles": 48
+        },
+        "(3, 7)": {
+          "muestras": 38,
+          "visibles": 38
+        },
+        "(2, 6)": {
+          "muestras": 46,
+          "visibles": 46
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 83
+        }
+      },
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 80.6,
+      "forma_media_pct": 0.211,
+      "forma_p95_pct": 0.541,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1788,
+        "pelota": 453
+      },
+      "muestras": {
+        "guias": 834,
+        "tinta": 3652
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 80,
+      "giro": 268.5733829127773,
+      "altura": 10.750000000000002,
+      "x": 1.5,
+      "centro": [
+        1.5,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        187.0868014467742,
+        237.22092751929864
+      ],
+      "giro_pelota": -631.9387446295844,
+      "centro_relativo_x_px": -103.29195871749374,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 105,
+          "visibles": 105
+        },
+        "(1, 3)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(2, 3)": {
+          "muestras": 107,
+          "visibles": 107
+        },
+        "(0, 2)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(6, 7)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(5, 7)": {
+          "muestras": 125,
+          "visibles": 125
+        },
+        "(1, 5)": {
+          "muestras": 41,
+          "visibles": 41
+        },
+        "(3, 7)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(2, 6)": {
+          "muestras": 33,
+          "visibles": 33
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 90
+        }
+      },
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 74.0,
+      "forma_media_pct": 0.225,
+      "forma_p95_pct": 0.664,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1744,
+        "pelota": 460
+      },
+      "muestras": {
+        "guias": 812,
+        "tinta": 3586
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 81,
+      "giro": 274.8572904398722,
+      "altura": 10.555504184431394,
+      "x": 1.546875,
+      "centro": [
+        1.546875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        198.03316857392235,
+        236.08226964821333
+      ],
+      "giro_pelota": -639.8379789374542,
+      "centro_relativo_x_px": -92.49772184484607,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 106,
+          "visibles": 106
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 108,
+          "visibles": 108
+        },
+        "(0, 2)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(6, 7)": {
+          "muestras": 97,
+          "visibles": 97
+        },
+        "(3, 7)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(2, 6)": {
+          "muestras": 25,
+          "visibles": 25
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 96
+        }
+      },
+      "trazos": 29,
+      "por_la_mano": 29,
+      "fuera_de_guia_por_vuelta": [
+        3,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 66.4,
+      "forma_media_pct": 0.191,
+      "forma_p95_pct": 0.637,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1374,
+        "pelota": 443
+      },
+      "muestras": {
+        "guias": 644,
+        "tinta": 2860
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 82,
+      "giro": 281.14830110615424,
+      "altura": 10.369334998469478,
+      "x": 1.59375,
+      "centro": [
+        1.59375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        209.87127437206485,
+        235.21550352080433
+      ],
+      "giro_pelota": -647.737213245324,
+      "centro_relativo_x_px": -80.1991683470483,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 106,
+          "visibles": 106
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 108,
+          "visibles": 108
+        },
+        "(0, 2)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(4, 6)": {
+          "muestras": 127,
+          "visibles": 127
+        },
+        "(6, 7)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(0, 4)": {
+          "muestras": 44,
+          "visibles": 44
+        },
+        "(3, 7)": {
+          "muestras": 38,
+          "visibles": 38
+        },
+        "(2, 6)": {
+          "muestras": 31,
+          "visibles": 31
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 102
+        }
+      },
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 62.8,
+      "forma_media_pct": 0.255,
+      "forma_p95_pct": 0.737,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1737,
+        "pelota": 470
+      },
+      "muestras": {
+        "guias": 832,
+        "tinta": 3673
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 83,
+      "giro": 287.4464715543935,
+      "altura": 10.19228964714976,
+      "x": 1.640625,
+      "centro": [
+        1.640625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        222.48167308127734,
+        234.62079079304945
+      ],
+      "giro_pelota": -655.6364475531938,
+      "centro_relativo_x_px": -66.50768170252064,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 104,
+          "visibles": 104
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 106,
+          "visibles": 106
+        },
+        "(0, 2)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(4, 6)": {
+          "muestras": 129,
+          "visibles": 129
+        },
+        "(6, 7)": {
+          "muestras": 95,
+          "visibles": 95
+        },
+        "(0, 4)": {
+          "muestras": 54,
+          "visibles": 54
+        },
+        "(3, 7)": {
+          "muestras": 54,
+          "visibles": 54
+        },
+        "(2, 6)": {
+          "muestras": 45,
+          "visibles": 45
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 110
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 58.9,
+      "forma_media_pct": 0.241,
+      "forma_p95_pct": 0.687,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1898,
+        "pelota": 482
+      },
+      "muestras": {
+        "guias": 870,
+        "tinta": 3929
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {
+          "caja>pelota": 23
+        }
+      }
+    },
+    {
+      "cuadro": 84,
+      "giro": 293.75185842736016,
+      "altura": 10.025126265847085,
+      "x": 1.6875,
+      "centro": [
+        1.6875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        235.7440890966061,
+        234.29654088089075
+      ],
+      "giro_pelota": -663.5356818610636,
+      "centro_relativo_x_px": -51.5434517843085,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 101,
+          "visibles": 101
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 102,
+          "visibles": 102
+        },
+        "(0, 2)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(4, 6)": {
+          "muestras": 130,
+          "visibles": 130
+        },
+        "(6, 7)": {
+          "muestras": 93,
+          "visibles": 93
+        },
+        "(0, 4)": {
+          "muestras": 68,
+          "visibles": 68
+        },
+        "(3, 7)": {
+          "muestras": 70,
+          "visibles": 70
+        },
+        "(2, 6)": {
+          "muestras": 62,
+          "visibles": 62
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 391
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 54.1,
+      "forma_media_pct": 0.198,
+      "forma_p95_pct": 0.596,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1936,
+        "pelota": 254
+      },
+      "muestras": {
+        "guias": 1401,
+        "tinta": 4015
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 330,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 11
+        }
+      }
+    },
+    {
+      "cuadro": 85,
+      "giro": 300.0645183678242,
+      "altura": 9.86856067382358,
+      "x": 1.734375,
+      "centro": [
+        1.734375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        249.53738582805278,
+        234.24018875644393
+      ],
+      "giro_pelota": -671.4349161689335,
+      "centro_relativo_x_px": -35.43615524395608,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 96,
+          "visibles": 96
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 97,
+          "visibles": 97
+        },
+        "(0, 2)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(4, 6)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(6, 7)": {
+          "muestras": 90,
+          "visibles": 90
+        },
+        "(0, 4)": {
+          "muestras": 84,
+          "visibles": 84
+        },
+        "(3, 7)": {
+          "muestras": 87,
+          "visibles": 87
+        },
+        "(2, 6)": {
+          "muestras": 81,
+          "visibles": 81
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 126
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 43,
+      "por_la_mano": 43,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 48.7,
+      "forma_media_pct": 0.24,
+      "forma_p95_pct": 0.661,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 2134,
+        "pelota": 73
+      },
+      "muestras": {
+        "guias": 1709,
+        "tinta": 4575
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 595,
+          "caja>marca": 161
+        },
+        "tinta": {
+          "caja>pelota": 40
+        }
+      }
+    },
+    {
+      "cuadro": 86,
+      "giro": 306.38450801855566,
+      "altura": 9.723263308980677,
+      "x": 1.78125,
+      "centro": [
+        1.78125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        263.7390403366032,
+        234.4488873402766
+      ],
+      "giro_pelota": -679.3341504768032,
+      "centro_relativo_x_px": -18.326004097195835,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 90,
+          "visibles": 90
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 90,
+          "visibles": 90
+        },
+        "(0, 2)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(4, 6)": {
+          "muestras": 133,
+          "visibles": 133
+        },
+        "(6, 7)": {
+          "muestras": 86,
+          "visibles": 86
+        },
+        "(0, 4)": {
+          "muestras": 101,
+          "visibles": 101
+        },
+        "(3, 7)": {
+          "muestras": 103,
+          "visibles": 103
+        },
+        "(2, 6)": {
+          "muestras": 99,
+          "visibles": 99
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 41,
+      "por_la_mano": 41,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 50.7,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.658,
+      "repasos": 3,
+      "pixeles": {
+        "caja": 2210
+      },
+      "muestras": {
+        "guias": 1870,
+        "tinta": 4733
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 87,
+      "giro": 312.71188402232474,
+      "altura": 9.589856356941091,
+      "x": 1.828125,
+      "centro": [
+        1.828125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        278.22418055497775,
+        234.92010426179493
+      ],
+      "giro_pelota": -687.233384784673,
+      "centro_relativo_x_px": -0.36506340344737964,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 82,
+          "visibles": 82
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 82,
+          "visibles": 82
+        },
+        "(0, 2)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(4, 6)": {
+          "muestras": 135,
+          "visibles": 135
+        },
+        "(6, 7)": {
+          "muestras": 81,
+          "visibles": 81
+        },
+        "(0, 4)": {
+          "muestras": 117,
+          "visibles": 117
+        },
+        "(3, 7)": {
+          "muestras": 117,
+          "visibles": 117
+        },
+        "(2, 6)": {
+          "muestras": 116,
+          "visibles": 116
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 37,
+      "por_la_mano": 37,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 53.4,
+      "forma_media_pct": 0.249,
+      "forma_p95_pct": 0.645,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2187
+      },
+      "muestras": {
+        "guias": 1899,
+        "tinta": 4525
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 88,
+      "giro": 319.0467030219014,
+      "altura": 9.468911086754465,
+      "x": 1.875,
+      "centro": [
+        1.875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        292.8642387828182,
+        235.65211537107206
+      ],
+      "giro_pelota": -695.1326190925428,
+      "centro_relativo_x_px": 18.281256111320772,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 74,
+          "visibles": 74
+        },
+        "(1, 3)": {
+          "muestras": 140,
+          "visibles": 140
+        },
+        "(2, 3)": {
+          "muestras": 73,
+          "visibles": 73
+        },
+        "(0, 2)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(4, 6)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(6, 7)": {
+          "muestras": 74,
+          "visibles": 74
+        },
+        "(0, 4)": {
+          "muestras": 132,
+          "visibles": 132
+        },
+        "(3, 7)": {
+          "muestras": 131,
+          "visibles": 131
+        },
+        "(2, 6)": {
+          "muestras": 132,
+          "visibles": 132
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 36,
+      "por_la_mano": 36,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 55.4,
+      "forma_media_pct": 0.232,
+      "forma_p95_pct": 0.62,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2232
+      },
+      "muestras": {
+        "guias": 1921,
+        "tinta": 4693
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 89,
+      "giro": 325.38902166005585,
+      "altura": 9.360945404635592,
+      "x": 1.921875,
+      "centro": [
+        1.921875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        307.52527268956646,
+        236.64438786176066
+      ],
+      "giro_pelota": -703.0318534004126,
+      "centro_relativo_x_px": 37.432617166571674,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 64,
+          "visibles": 64
+        },
+        "(1, 3)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(2, 3)": {
+          "muestras": 63,
+          "visibles": 63
+        },
+        "(0, 2)": {
+          "muestras": 148,
+          "visibles": 148
+        },
+        "(4, 6)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(6, 7)": {
+          "muestras": 67,
+          "visibles": 67
+        },
+        "(0, 4)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(3, 7)": {
+          "muestras": 143,
+          "visibles": 143
+        },
+        "(2, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 0
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 0
+        }
+      },
+      "trazos": 33,
+      "por_la_mano": 33,
+      "fuera_de_guia_por_vuelta": [
+        5,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 56.7,
+      "forma_media_pct": 0.229,
+      "forma_p95_pct": 0.652,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2188
+      },
+      "muestras": {
+        "guias": 1937,
+        "tinta": 4563
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 721,
+          "caja>marca": 161
+        },
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 90,
+      "giro": 331.7388965795582,
+      "altura": 9.266421636210497,
+      "x": 1.96875,
+      "centro": [
+        1.96875,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        322.06600556368545,
+        237.89784441939213
+      ],
+      "giro_pelota": -710.9310877082823,
+      "centro_relativo_x_px": 56.89216559749053,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 54,
+          "visibles": 54
+        },
+        "(1, 3)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(2, 3)": {
+          "muestras": 52,
+          "visibles": 52
+        },
+        "(0, 2)": {
+          "muestras": 148,
+          "visibles": 148
+        },
+        "(4, 6)": {
+          "muestras": 139,
+          "visibles": 139
+        },
+        "(6, 7)": {
+          "muestras": 58,
+          "visibles": 58
+        },
+        "(0, 4)": {
+          "muestras": 159,
+          "visibles": 159
+        },
+        "(3, 7)": {
+          "muestras": 153,
+          "visibles": 153
+        },
+        "(2, 6)": {
+          "muestras": 160,
+          "visibles": 160
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 304
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 32,
+      "por_la_mano": 32,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 64.2,
+      "forma_media_pct": 0.223,
+      "forma_p95_pct": 0.619,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2101,
+        "pelota": 327
+      },
+      "muestras": {
+        "guias": 1485,
+        "tinta": 4337
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 417
+        },
+        "tinta": {
+          "caja>pelota": 16
+        }
+      }
+    },
+    {
+      "cuadro": 91,
+      "giro": 338.09638442317834,
+      "altura": 9.18574454676713,
+      "x": 2.015625,
+      "centro": [
+        2.015625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        336.3356432780579,
+        239.41499667122557
+      ],
+      "giro_pelota": -718.8303220161522,
+      "centro_relativo_x_px": 76.44500359072288,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 44,
+          "visibles": 44
+        },
+        "(1, 3)": {
+          "muestras": 138,
+          "visibles": 138
+        },
+        "(2, 3)": {
+          "muestras": 40,
+          "visibles": 40
+        },
+        "(0, 2)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(4, 6)": {
+          "muestras": 141,
+          "visibles": 141
+        },
+        "(6, 7)": {
+          "muestras": 49,
+          "visibles": 49
+        },
+        "(0, 4)": {
+          "muestras": 169,
+          "visibles": 169
+        },
+        "(3, 7)": {
+          "muestras": 162,
+          "visibles": 162
+        },
+        "(2, 6)": {
+          "muestras": 171,
+          "visibles": 171
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 531
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 73.0,
+      "forma_media_pct": 0.231,
+      "forma_p95_pct": 0.647,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2092,
+        "pelota": 466
+      },
+      "muestras": {
+        "guias": 1258,
+        "tinta": 4276
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {
+          "caja>pelota": 190
+        },
+        "tinta": {
+          "caja>pelota": 18
+        }
+      }
+    },
+    {
+      "cuadro": 92,
+      "giro": 344.4615418336864,
+      "altura": 9.119259607988262,
+      "x": 2.0625,
+      "centro": [
+        2.0625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        350.1715387429603,
+        241.1999316357973
+      ],
+      "giro_pelota": -726.729556324022,
+      "centro_relativo_x_px": 95.85679858949675,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 34,
+          "visibles": 34
+        },
+        "(1, 3)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(2, 3)": {
+          "muestras": 29,
+          "visibles": 29
+        },
+        "(0, 2)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(4, 6)": {
+          "muestras": 142,
+          "visibles": 142
+        },
+        "(6, 7)": {
+          "muestras": 39,
+          "visibles": 39
+        },
+        "(0, 4)": {
+          "muestras": 177,
+          "visibles": 177
+        },
+        "(3, 7)": {
+          "muestras": 168,
+          "visibles": 168
+        },
+        "(2, 6)": {
+          "muestras": 180,
+          "visibles": 180
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 31,
+      "por_la_mano": 31,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 81.3,
+      "forma_media_pct": 0.189,
+      "forma_p95_pct": 0.541,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2118,
+        "pelota": 548
+      },
+      "muestras": {
+        "guias": 1053,
+        "tinta": 4206
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 93,
+      "giro": 350.83442545385253,
+      "altura": 9.067251518588694,
+      "x": 2.109375,
+      "centro": [
+        2.109375,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        363.39679798778997,
+        243.25812917178857
+      ],
+      "giro_pelota": -734.6287906318919,
+      "centro_relativo_x_px": 114.87260738537015,
+      "caja": {
+        "(0, 1)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(1, 3)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(2, 3)": {
+          "muestras": 19,
+          "visibles": 19
+        },
+        "(0, 2)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(4, 6)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(6, 7)": {
+          "muestras": 28,
+          "visibles": 28
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 173,
+          "visibles": 173
+        },
+        "(2, 6)": {
+          "muestras": 185,
+          "visibles": 185
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 25,
+      "por_la_mano": 25,
+      "fuera_de_guia_por_vuelta": [
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 89.1,
+      "forma_media_pct": 0.264,
+      "forma_p95_pct": 0.782,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 1984,
+        "pelota": 558
+      },
+      "muestras": {
+        "guias": 1041,
+        "tinta": 4089
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 94,
+      "giro": 357.21509192644675,
+      "altura": 9.029942985191663,
+      "x": 2.15625,
+      "centro": [
+        2.15625,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        375.81795807124195,
+        245.59608207104128
+      ],
+      "giro_pelota": -742.5280249397617,
+      "centro_relativo_x_px": 133.21601448949622,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 14,
+          "visibles": 14
+        },
+        "(0, 2)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(4, 6)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(6, 7)": {
+          "muestras": 19,
+          "visibles": 19
+        },
+        "(0, 4)": {
+          "muestras": 185,
+          "visibles": 185
+        },
+        "(3, 7)": {
+          "muestras": 175,
+          "visibles": 175
+        },
+        "(2, 6)": {
+          "muestras": 188,
+          "visibles": 188
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 30,
+      "por_la_mano": 30,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 96.5,
+      "forma_media_pct": 0.208,
+      "forma_p95_pct": 0.612,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 1880,
+        "pelota": 532
+      },
+      "muestras": {
+        "guias": 872,
+        "tinta": 3904
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 95,
+      "giro": 363.60359789423916,
+      "altura": 9.007493768664888,
+      "x": 2.203125,
+      "centro": [
+        2.203125,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        387.222918294372,
+        248.2206841563376
+      ],
+      "giro_pelota": -750.4272592476315,
+      "centro_relativo_x_px": 150.58871957227498,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(0, 2)": {
+          "muestras": 145,
+          "visibles": 145
+        },
+        "(4, 6)": {
+          "muestras": 146,
+          "visibles": 146
+        },
+        "(6, 7)": {
+          "muestras": 14,
+          "visibles": 14
+        },
+        "(5, 7)": {
+          "muestras": 136,
+          "visibles": 136
+        },
+        "(4, 5)": {
+          "muestras": 24,
+          "visibles": 24
+        },
+        "(0, 4)": {
+          "muestras": 185,
+          "visibles": 185
+        },
+        "(3, 7)": {
+          "muestras": 175,
+          "visibles": 175
+        },
+        "(2, 6)": {
+          "muestras": 188,
+          "visibles": 188
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 24,
+      "por_la_mano": 24,
+      "fuera_de_guia_por_vuelta": [
+        2,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 106.3,
+      "forma_media_pct": 0.186,
+      "forma_p95_pct": 0.612,
+      "repasos": 1,
+      "pixeles": {
+        "caja": 2034,
+        "pelota": 519
+      },
+      "muestras": {
+        "guias": 1033,
+        "tinta": 4120
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    },
+    {
+      "cuadro": 96,
+      "giro": 369.99999999999994,
+      "altura": 9.0,
+      "x": 2.25,
+      "centro": [
+        2.25,
+        0.34,
+        1.55
+      ],
+      "centro_px": [
+        397.37937460190903,
+        251.1383466777191
+      ],
+      "giro_pelota": -758.3264935555013,
+      "centro_relativo_x_px": 166.6707639692733,
+      "caja": {
+        "(2, 3)": {
+          "muestras": 30,
+          "visibles": 30
+        },
+        "(0, 2)": {
+          "muestras": 144,
+          "visibles": 144
+        },
+        "(4, 6)": {
+          "muestras": 147,
+          "visibles": 147
+        },
+        "(6, 7)": {
+          "muestras": 20,
+          "visibles": 20
+        },
+        "(5, 7)": {
+          "muestras": 137,
+          "visibles": 137
+        },
+        "(4, 5)": {
+          "muestras": 27,
+          "visibles": 27
+        },
+        "(0, 4)": {
+          "muestras": 182,
+          "visibles": 182
+        },
+        "(3, 7)": {
+          "muestras": 172,
+          "visibles": 172
+        },
+        "(2, 6)": {
+          "muestras": 185,
+          "visibles": 185
+        }
+      },
+      "pelota": {
+        "silueta": {
+          "muestras": 721,
+          "visibles": 721
+        },
+        "marca": {
+          "muestras": 161,
+          "visibles": 161
+        }
+      },
+      "trazos": 27,
+      "por_la_mano": 27,
+      "fuera_de_guia_por_vuelta": [
+        1,
+        0
+      ],
+      "de_un_toque": 0,
+      "escala_mano_px": 115.1,
+      "forma_media_pct": 0.21,
+      "forma_p95_pct": 0.551,
+      "repasos": 2,
+      "pixeles": {
+        "caja": 2120,
+        "pelota": 520
+      },
+      "muestras": {
+        "guias": 1044,
+        "tinta": 4304
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "tapados": {
+        "guias": {},
+        "tinta": {}
+      }
+    }
+  ]
+}

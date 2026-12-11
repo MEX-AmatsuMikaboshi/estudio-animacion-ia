@@ -1,0 +1,25 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "518",
+    "pares_identicos": 259,
+    "croma_min": 128,
+    "croma_max": 128
+  },
+  "alero": {
+    "comparaciones": 504680,
+    "desacuerdos": 0,
+    "dibujos_escurrimiento": 34,
+    "viento_hacia_derecha": true,
+    "pendiente_mediana_px": 3.266810487518171
+  },
+  "cuadros_reutilizados": 450,
+  "inicio_alero_s": 3.25,
+  "alero_original_s": 4.0,
+  "alero_pulido_s": 2.8333333333333335,
+  "entrada_original_s": 7.25,
+  "entrada_pulida_s": 6.083333333333333,
+  "duracion_pulida_s": 21.583333333333332
+}

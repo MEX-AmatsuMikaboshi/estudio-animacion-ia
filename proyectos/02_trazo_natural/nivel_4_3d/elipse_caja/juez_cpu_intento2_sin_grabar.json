@@ -1,0 +1,57 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/juez_cpu.py",
+ "_fecha": "2026-11-28 17:33",
+ "normalizacion": "cada trazo, lado mayor = 1; tiempo en ms",
+ "opciones": {
+  "grabar": false,
+  "sin_repetidos": false,
+  "sufijo": "_intento2_sin_grabar",
+  "cache": "trazos_mano_juez_v2.npz",
+  "epocas": 4,
+  "planeador": "v2"
+ },
+ "entreno": {
+  "humanos": 13756,
+  "mano": 4949
+ },
+ "prueba": {
+  "humanos": 25112,
+  "mano": 1924
+ },
+ "historia": [
+  {
+   "epoca": 1,
+   "perdida": 0.2650544849421942,
+   "exactitud_vigilar": 0.8315508021390374,
+   "minutos": 1.74
+  },
+  {
+   "epoca": 2,
+   "perdida": 0.18675977438970498,
+   "exactitud_vigilar": 0.8994652406417112,
+   "minutos": 3.43
+  },
+  {
+   "epoca": 3,
+   "perdida": 0.1459066940217533,
+   "exactitud_vigilar": 0.9171122994652406,
+   "minutos": 5.16
+  },
+  {
+   "epoca": 4,
+   "perdida": 0.11475996963792678,
+   "exactitud_vigilar": 0.9385026737967914,
+   "minutos": 6.85
+  }
+ ],
+ "acierto_humanos": 0.8235106721885951,
+ "acierto_mano": 0.8825363825363826,
+ "exactitud_equilibrada": 0.8530235273624889,
+ "prob_humano_media": {
+  "humanos": 0.8163090348243713,
+  "mano": 0.14947618544101715
+ },
+ "umbral": 0.6,
+ "estado": "FALLIDA",
+ "segundos": 445
+}

@@ -1,0 +1,4314 @@
+{
+  "resumen": {
+    "antes": {
+      "trazos": 4866,
+      "por_la_mano": 4613,
+      "de_un_toque": 253,
+      "muestras": 40145,
+      "desacuerdos": 0,
+      "motor_pct": 5.1993423756679,
+      "peor_forma_media_pct": 0.866,
+      "forma_media_pct": 0.5817540983606555,
+      "naturalidad": {
+        "nombre": "",
+        "n_dibujos": 61,
+        "n_trazos": 3814,
+        "n_rasgos_medidos": 12,
+        "total": 84.8,
+        "por_rasgo": {
+          "extremos_vs_centro": {
+            "nota": 89.1,
+            "ks": 0.109,
+            "n": 3364,
+            "mediana": 0.5756,
+            "mediana_humana": 0.7499,
+            "frac_en_rango_humano_p5_p95": 0.932
+          },
+          "cv_vel": {
+            "nota": 96.2,
+            "ks": 0.038,
+            "n": 3199,
+            "mediana": 0.7433,
+            "mediana_humana": 0.7234,
+            "frac_en_rango_humano_p5_p95": 0.871
+          },
+          "pos_pico": {
+            "nota": 84.9,
+            "ks": 0.151,
+            "n": 3199,
+            "mediana": 0.65,
+            "mediana_humana": 0.7442,
+            "frac_en_rango_humano_p5_p95": 0.941
+          },
+          "ley_potencia_pendiente": {
+            "nota": 87.6,
+            "ks": 0.124,
+            "n": 1470,
+            "mediana": -0.3772,
+            "mediana_humana": -0.3416,
+            "frac_en_rango_humano_p5_p95": 0.918
+          },
+          "resid_isocronia": {
+            "nota": 74.8,
+            "ks": 0.252,
+            "n": 3199,
+            "mediana": -0.4529,
+            "mediana_humana": -0.1617,
+            "frac_en_rango_humano_p5_p95": 0.959
+          },
+          "picos_por_unidad": {
+            "nota": 85.8,
+            "ks": 0.142,
+            "n": 1496,
+            "mediana": 6.2737,
+            "mediana_humana": 6.691,
+            "frac_en_rango_humano_p5_p95": 1.0
+          },
+          "temblor_rms": {
+            "nota": 72.1,
+            "ks": 0.279,
+            "n": 575,
+            "mediana": 0.0032,
+            "mediana_humana": 0.002,
+            "frac_en_rango_humano_p5_p95": 0.979
+          },
+          "vel_inicio_rel": {
+            "nota": 81.5,
+            "ks": 0.185,
+            "n": 3364,
+            "mediana": 0.1942,
+            "mediana_humana": 0.1497,
+            "frac_en_rango_humano_p5_p95": 0.934
+          },
+          "vel_final_rel": {
+            "nota": 86.4,
+            "ks": 0.136,
+            "n": 3364,
+            "mediana": 0.8057,
+            "mediana_humana": 1.1076,
+            "frac_en_rango_humano_p5_p95": 0.94
+          },
+          "gancho_inicio_grados": {
+            "nota": 87.1,
+            "ks": 0.129,
+            "n": 3364,
+            "mediana": 24.6557,
+            "mediana_humana": 35.9827,
+            "frac_en_rango_humano_p5_p95": 0.889
+          },
+          "gancho_final_grados": {
+            "nota": 95.0,
+            "ks": 0.05,
+            "n": 3364,
+            "mediana": 10.0941,
+            "mediana_humana": 11.2552,
+            "frac_en_rango_humano_p5_p95": 0.89
+          },
+          "pausa_ms": {
+            "nota": 77.2,
+            "ks": 0.228,
+            "n": 3753,
+            "mediana": 835.9137,
+            "mediana_humana": 476.544,
+            "frac_en_rango_humano_p5_p95": 1.0
+          }
+        }
+      }
+    },
+    "v4": {
+      "trazos": 3295,
+      "por_la_mano": 3295,
+      "de_un_toque": 0,
+      "muestras": 40145,
+      "desacuerdos": 0,
+      "motor_pct": 0.0,
+      "peor_forma_media_pct": 1.01,
+      "forma_media_pct": 0.4952295081967213,
+      "naturalidad": {
+        "nombre": "",
+        "n_dibujos": 61,
+        "n_trazos": 2243,
+        "n_rasgos_medidos": 12,
+        "total": 84.0,
+        "por_rasgo": {
+          "extremos_vs_centro": {
+            "nota": 90.0,
+            "ks": 0.1,
+            "n": 2230,
+            "mediana": 0.5813,
+            "mediana_humana": 0.7499,
+            "frac_en_rango_humano_p5_p95": 0.923
+          },
+          "cv_vel": {
+            "nota": 93.8,
+            "ks": 0.062,
+            "n": 2169,
+            "mediana": 0.7608,
+            "mediana_humana": 0.7234,
+            "frac_en_rango_humano_p5_p95": 0.856
+          },
+          "pos_pico": {
+            "nota": 85.3,
+            "ks": 0.147,
+            "n": 2169,
+            "mediana": 0.6923,
+            "mediana_humana": 0.7442,
+            "frac_en_rango_humano_p5_p95": 0.959
+          },
+          "ley_potencia_pendiente": {
+            "nota": 91.6,
+            "ks": 0.084,
+            "n": 1079,
+            "mediana": -0.3702,
+            "mediana_humana": -0.3416,
+            "frac_en_rango_humano_p5_p95": 0.892
+          },
+          "resid_isocronia": {
+            "nota": 77.0,
+            "ks": 0.23,
+            "n": 2169,
+            "mediana": -0.4489,
+            "mediana_humana": -0.1617,
+            "frac_en_rango_humano_p5_p95": 0.963
+          },
+          "picos_por_unidad": {
+            "nota": 77.5,
+            "ks": 0.225,
+            "n": 1094,
+            "mediana": 6.607,
+            "mediana_humana": 6.691,
+            "frac_en_rango_humano_p5_p95": 1.0
+          },
+          "temblor_rms": {
+            "nota": 71.4,
+            "ks": 0.286,
+            "n": 496,
+            "mediana": 0.0037,
+            "mediana_humana": 0.002,
+            "frac_en_rango_humano_p5_p95": 0.982
+          },
+          "vel_inicio_rel": {
+            "nota": 82.6,
+            "ks": 0.174,
+            "n": 2230,
+            "mediana": 0.1951,
+            "mediana_humana": 0.1497,
+            "frac_en_rango_humano_p5_p95": 0.936
+          },
+          "vel_final_rel": {
+            "nota": 87.9,
+            "ks": 0.121,
+            "n": 2230,
+            "mediana": 0.8099,
+            "mediana_humana": 1.1076,
+            "frac_en_rango_humano_p5_p95": 0.93
+          },
+          "gancho_inicio_grados": {
+            "nota": 85.3,
+            "ks": 0.147,
+            "n": 2230,
+            "mediana": 20.1171,
+            "mediana_humana": 35.9827,
+            "frac_en_rango_humano_p5_p95": 0.884
+          },
+          "gancho_final_grados": {
+            "nota": 89.7,
+            "ks": 0.103,
+            "n": 2230,
+            "mediana": 8.4173,
+            "mediana_humana": 11.2552,
+            "frac_en_rango_humano_p5_p95": 0.89
+          },
+          "pausa_ms": {
+            "nota": 75.3,
+            "ks": 0.247,
+            "n": 2182,
+            "mediana": 838.2023,
+            "mediana_humana": 476.544,
+            "frac_en_rango_humano_p5_p95": 1.0
+          }
+        }
+      }
+    }
+  },
+  "comprobacion": {
+    "ocultos": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "reaparece": [
+      49
+    ],
+    "retorno_px": 0.0,
+    "cortes_interiores": 0,
+    "cuadros_con_cambio": 61,
+    "max_pixeles_distintos": 28943
+  },
+  "formatos": {
+    "mp4_cuadros": 61,
+    "gif_cuadros": 61,
+    "gif_ms": 5080,
+    "dibujos_por_segundo": 12,
+    "lado_px": 480
+  },
+  "cuadros": [
+    {
+      "cuadro": 1,
+      "camara": {
+        "vuelta": 0.0,
+        "altura": 11.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 70,
+        "por_la_mano": 66,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 123.6,
+        "forma_media_pct": 0.654,
+        "forma_p95_pct": 2.037,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 154.1,
+        "muestras": 1227,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 803,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 59,
+        "por_la_mano": 59,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          3,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 123.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.607,
+        "forma_p95_pct": 3.62,
+        "muestras": 1227,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 803,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 21908
+    },
+    {
+      "cuadro": 2,
+      "camara": {
+        "vuelta": 6.0,
+        "altura": 11.745081018518519,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 70,
+        "por_la_mano": 68,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          4,
+          2,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 127.1,
+        "forma_media_pct": 0.689,
+        "forma_p95_pct": 2.556,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 154.3,
+        "muestras": 1229,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 807,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 49,
+        "por_la_mano": 49,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          1,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 127.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.506,
+        "forma_p95_pct": 2.428,
+        "muestras": 1229,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 807,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 22074
+    },
+    {
+      "cuadro": 3,
+      "camara": {
+        "vuelta": 12.0,
+        "altura": 13.835648148148149,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 95,
+        "por_la_mano": 92,
+        "fuera_de_guia_por_vuelta": [
+          14,
+          4,
+          3,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 132.7,
+        "forma_media_pct": 0.646,
+        "forma_p95_pct": 1.939,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 281.3,
+        "muestras": 1204,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 787,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 59,
+        "por_la_mano": 59,
+        "fuera_de_guia_por_vuelta": [
+          7,
+          4,
+          3,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 132.7,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.308,
+        "forma_p95_pct": 0.749,
+        "muestras": 1204,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 787,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 23475
+    },
+    {
+      "cuadro": 4,
+      "camara": {
+        "vuelta": 18.0,
+        "altura": 17.0546875,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 86,
+        "por_la_mano": 83,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          4,
+          3,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 140.2,
+        "forma_media_pct": 0.669,
+        "forma_p95_pct": 1.44,
+        "segundos": 1.3,
+        "tiempo_de_dibujo_s": 224.0,
+        "muestras": 1179,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 768,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 57,
+        "por_la_mano": 57,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          3,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 140.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.359,
+        "forma_p95_pct": 1.093,
+        "muestras": 1179,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 768,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26770
+    },
+    {
+      "cuadro": 5,
+      "camara": {
+        "vuelta": 24.0,
+        "altura": 21.185185185185187,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 90,
+        "por_la_mano": 87,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          5,
+          3,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 148.9,
+        "forma_media_pct": 0.525,
+        "forma_p95_pct": 1.556,
+        "segundos": 1.1,
+        "tiempo_de_dibujo_s": 221.0,
+        "muestras": 1129,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 734,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 59,
+        "por_la_mano": 59,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 148.9,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.361,
+        "forma_p95_pct": 1.176,
+        "muestras": 1129,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 734,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26844
+    },
+    {
+      "cuadro": 6,
+      "camara": {
+        "vuelta": 30.0,
+        "altura": 26.01012731481481,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 83,
+        "por_la_mano": 79,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 157.9,
+        "forma_media_pct": 0.579,
+        "forma_p95_pct": 2.823,
+        "segundos": 1.2,
+        "tiempo_de_dibujo_s": 186.7,
+        "muestras": 1083,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 691,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 63,
+        "por_la_mano": 63,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          5,
+          2,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 157.9,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.718,
+        "forma_p95_pct": 4.809,
+        "muestras": 1083,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 691,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28045
+    },
+    {
+      "cuadro": 7,
+      "camara": {
+        "vuelta": 36.0,
+        "altura": 31.3125,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 76,
+        "por_la_mano": 71,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          7,
+          5,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 166.1,
+        "forma_media_pct": 0.665,
+        "forma_p95_pct": 2.867,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 182.0,
+        "muestras": 1037,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 653,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          6,
+          6,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 166.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 0.63,
+        "forma_p95_pct": 3.452,
+        "muestras": 1037,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 653,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 27811
+    },
+    {
+      "cuadro": 8,
+      "camara": {
+        "vuelta": 42.0,
+        "altura": 36.875289351851855,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 83,
+        "por_la_mano": 78,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          7,
+          5,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 172.6,
+        "forma_media_pct": 0.73,
+        "forma_p95_pct": 4.081,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 201.2,
+        "muestras": 988,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 607,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          8,
+          6,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 172.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.546,
+        "forma_p95_pct": 3.327,
+        "muestras": 988,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 607,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28411
+    },
+    {
+      "cuadro": 9,
+      "camara": {
+        "vuelta": 48.0,
+        "altura": 42.48148148148148,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 83,
+        "por_la_mano": 78,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          8,
+          7,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 176.8,
+        "forma_media_pct": 0.636,
+        "forma_p95_pct": 3.384,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 250.3,
+        "muestras": 943,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 564,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 57,
+        "por_la_mano": 57,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          7,
+          4,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 176.8,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.395,
+        "forma_p95_pct": 1.856,
+        "muestras": 943,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 564,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28943
+    },
+    {
+      "cuadro": 10,
+      "camara": {
+        "vuelta": 54.0,
+        "altura": 47.9140625,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 85,
+        "por_la_mano": 83,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          10,
+          2,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 178.1,
+        "forma_media_pct": 0.475,
+        "forma_p95_pct": 1.789,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 245.8,
+        "muestras": 918,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 541,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 54,
+        "por_la_mano": 54,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          6,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 178.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.573,
+        "forma_p95_pct": 4.109,
+        "muestras": 918,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 541,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28019
+    },
+    {
+      "cuadro": 11,
+      "camara": {
+        "vuelta": 60.0,
+        "altura": 52.95601851851852,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 90,
+        "por_la_mano": 85,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          9,
+          5,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 176.5,
+        "forma_media_pct": 0.641,
+        "forma_p95_pct": 2.997,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 285.9,
+        "muestras": 896,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 519,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 55,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          14,
+          7,
+          3,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 176.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.439,
+        "forma_p95_pct": 2.075,
+        "muestras": 896,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 519,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 27813
+    },
+    {
+      "cuadro": 12,
+      "camara": {
+        "vuelta": 66.0,
+        "altura": 57.39033564814815,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 83,
+        "por_la_mano": 78,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          7,
+          6,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 172.2,
+        "forma_media_pct": 0.522,
+        "forma_p95_pct": 2.131,
+        "segundos": 1.1,
+        "tiempo_de_dibujo_s": 218.9,
+        "muestras": 888,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 512,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 55,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          6,
+          4,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 172.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.598,
+        "forma_p95_pct": 3.07,
+        "muestras": 888,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 512,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 27309
+    },
+    {
+      "cuadro": 13,
+      "camara": {
+        "vuelta": 72.0,
+        "altura": 61.00000000000001,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 84,
+        "por_la_mano": 78,
+        "fuera_de_guia_por_vuelta": [
+          16,
+          7,
+          6,
+          6
+        ],
+        "de_un_toque": 6,
+        "escala_mano_px": 165.7,
+        "forma_media_pct": 0.711,
+        "forma_p95_pct": 4.227,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 192.7,
+        "muestras": 806,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 430,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 36,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 64,
+        "por_la_mano": 64,
+        "fuera_de_guia_por_vuelta": [
+          15,
+          9,
+          8,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 165.7,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.382,
+        "forma_p95_pct": 2.217,
+        "muestras": 806,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 430,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 36,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25427
+    },
+    {
+      "cuadro": 14,
+      "camara": {
+        "vuelta": 78.0,
+        "altura": 63.56799768518518,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 68,
+        "por_la_mano": 63,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          11,
+          8,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 157.5,
+        "forma_media_pct": 0.463,
+        "forma_p95_pct": 1.148,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 161.1,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 38,
+        "por_la_mano": 38,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 157.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.511,
+        "forma_p95_pct": 1.698,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25141
+    },
+    {
+      "cuadro": 15,
+      "camara": {
+        "vuelta": 84.0,
+        "altura": 64.87731481481481,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 75,
+        "por_la_mano": 71,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          4,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 148.5,
+        "forma_media_pct": 0.473,
+        "forma_p95_pct": 1.325,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 173.2,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 54,
+        "por_la_mano": 54,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 148.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.445,
+        "forma_p95_pct": 2.333,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24659
+    },
+    {
+      "cuadro": 16,
+      "camara": {
+        "vuelta": 90.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 109,
+        "por_la_mano": 108,
+        "fuera_de_guia_por_vuelta": [
+          6,
+          3,
+          0
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 139.1,
+        "forma_media_pct": 0.615,
+        "forma_p95_pct": 2.785,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 245.2,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 54,
+        "por_la_mano": 54,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          4,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 139.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.552,
+        "forma_p95_pct": 2.807,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24544
+    },
+    {
+      "cuadro": 17,
+      "camara": {
+        "vuelta": 96.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 65,
+        "por_la_mano": 62,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          7,
+          5,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 148.4,
+        "forma_media_pct": 0.579,
+        "forma_p95_pct": 1.632,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 182.0,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 43,
+        "por_la_mano": 43,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          5,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 148.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.872,
+        "forma_p95_pct": 5.694,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24147
+    },
+    {
+      "cuadro": 18,
+      "camara": {
+        "vuelta": 102.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 69,
+        "por_la_mano": 64,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          7,
+          6,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 156.6,
+        "forma_media_pct": 0.447,
+        "forma_p95_pct": 1.138,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 169.6,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 38,
+        "por_la_mano": 38,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          5,
+          5,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 156.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 0.444,
+        "forma_p95_pct": 0.884,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24066
+    },
+    {
+      "cuadro": 19,
+      "camara": {
+        "vuelta": 108.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 62,
+        "por_la_mano": 58,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          5,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 163.6,
+        "forma_media_pct": 0.567,
+        "forma_p95_pct": 1.561,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 137.0,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 38,
+        "por_la_mano": 38,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          8,
+          7,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 163.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.383,
+        "forma_p95_pct": 0.749,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 22637
+    },
+    {
+      "cuadro": 20,
+      "camara": {
+        "vuelta": 114.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 86,
+        "por_la_mano": 82,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 169.2,
+        "forma_media_pct": 0.866,
+        "forma_p95_pct": 4.851,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 201.5,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 54,
+        "por_la_mano": 54,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          8,
+          6,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 169.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 1.01,
+        "forma_p95_pct": 6.778,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25316
+    },
+    {
+      "cuadro": 21,
+      "camara": {
+        "vuelta": 120.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 86,
+        "por_la_mano": 82,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          8,
+          5,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 173.5,
+        "forma_media_pct": 0.764,
+        "forma_p95_pct": 3.02,
+        "segundos": 1.2,
+        "tiempo_de_dibujo_s": 201.4,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 54,
+        "por_la_mano": 54,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          5,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 173.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.664,
+        "forma_p95_pct": 4.694,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25987
+    },
+    {
+      "cuadro": 22,
+      "camara": {
+        "vuelta": 126.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 74,
+        "por_la_mano": 69,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          5,
+          5,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 176.4,
+        "forma_media_pct": 0.534,
+        "forma_p95_pct": 2.587,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 179.5,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          9,
+          5,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 176.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 0.458,
+        "forma_p95_pct": 3.172,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26555
+    },
+    {
+      "cuadro": 23,
+      "camara": {
+        "vuelta": 132.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 74,
+        "por_la_mano": 69,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          8,
+          7,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 177.8,
+        "forma_media_pct": 0.649,
+        "forma_p95_pct": 2.783,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 179.4,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          10,
+          8,
+          8
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 177.8,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 8,
+        "arcos_rescatados": 8,
+        "forma_media_pct": 0.466,
+        "forma_p95_pct": 3.052,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26210
+    },
+    {
+      "cuadro": 24,
+      "camara": {
+        "vuelta": 138.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 74,
+        "por_la_mano": 69,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          9,
+          5,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 177.8,
+        "forma_media_pct": 0.511,
+        "forma_p95_pct": 1.282,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 208.5,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          8,
+          6,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 177.8,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.396,
+        "forma_p95_pct": 2.39,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26086
+    },
+    {
+      "cuadro": 25,
+      "camara": {
+        "vuelta": 144.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 73,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          9,
+          7,
+          6
+        ],
+        "de_un_toque": 6,
+        "escala_mano_px": 176.4,
+        "forma_media_pct": 0.502,
+        "forma_p95_pct": 1.513,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 199.5,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 59,
+        "por_la_mano": 59,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          6,
+          5,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 176.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 0.456,
+        "forma_p95_pct": 3.24,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26282
+    },
+    {
+      "cuadro": 26,
+      "camara": {
+        "vuelta": 150.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 75,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          9,
+          5,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 173.5,
+        "forma_media_pct": 0.481,
+        "forma_p95_pct": 1.267,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 199.8,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 59,
+        "por_la_mano": 59,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          10,
+          8,
+          7
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 173.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 7,
+        "arcos_rescatados": 7,
+        "forma_media_pct": 0.359,
+        "forma_p95_pct": 1.704,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25721
+    },
+    {
+      "cuadro": 27,
+      "camara": {
+        "vuelta": 156.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 73,
+        "fuera_de_guia_por_vuelta": [
+          14,
+          10,
+          6,
+          6
+        ],
+        "de_un_toque": 6,
+        "escala_mano_px": 169.2,
+        "forma_media_pct": 0.416,
+        "forma_p95_pct": 1.056,
+        "segundos": 1.4,
+        "tiempo_de_dibujo_s": 199.9,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          5,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 169.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.357,
+        "forma_p95_pct": 1.775,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24462
+    },
+    {
+      "cuadro": 28,
+      "camara": {
+        "vuelta": 162.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 80,
+        "por_la_mano": 77,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          3,
+          3,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 163.6,
+        "forma_media_pct": 0.484,
+        "forma_p95_pct": 1.37,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 141.6,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 39,
+        "por_la_mano": 39,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          5,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 163.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.794,
+        "forma_p95_pct": 6.011,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 23636
+    },
+    {
+      "cuadro": 29,
+      "camara": {
+        "vuelta": 168.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 70,
+        "por_la_mano": 65,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          8,
+          6,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 156.6,
+        "forma_media_pct": 0.528,
+        "forma_p95_pct": 1.215,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 175.2,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 44,
+        "por_la_mano": 44,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          4,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 156.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.562,
+        "forma_p95_pct": 2.556,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25163
+    },
+    {
+      "cuadro": 30,
+      "camara": {
+        "vuelta": 174.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 70,
+        "por_la_mano": 65,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          6,
+          5,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 148.4,
+        "forma_media_pct": 0.526,
+        "forma_p95_pct": 1.087,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 175.1,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 48,
+        "por_la_mano": 48,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          4,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 148.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.31,
+        "forma_p95_pct": 0.6,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24803
+    },
+    {
+      "cuadro": 31,
+      "camara": {
+        "vuelta": 180.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 75,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 139.1,
+        "forma_media_pct": 0.467,
+        "forma_p95_pct": 1.318,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 180.5,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 46,
+        "por_la_mano": 46,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          5,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 139.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.689,
+        "forma_p95_pct": 3.951,
+        "muestras": 372,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24157
+    },
+    {
+      "cuadro": 32,
+      "camara": {
+        "vuelta": 186.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 72,
+        "por_la_mano": 68,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 148.4,
+        "forma_media_pct": 0.519,
+        "forma_p95_pct": 1.026,
+        "segundos": 1.2,
+        "tiempo_de_dibujo_s": 173.6,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 48,
+        "por_la_mano": 48,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          3,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 148.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.309,
+        "forma_p95_pct": 0.779,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25326
+    },
+    {
+      "cuadro": 33,
+      "camara": {
+        "vuelta": 192.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 69,
+        "por_la_mano": 62,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          9,
+          7,
+          7
+        ],
+        "de_un_toque": 7,
+        "escala_mano_px": 156.6,
+        "forma_media_pct": 0.491,
+        "forma_p95_pct": 1.147,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 168.7,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 45,
+        "por_la_mano": 45,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          5,
+          5,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 156.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.516,
+        "forma_p95_pct": 1.0,
+        "muestras": 373,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24615
+    },
+    {
+      "cuadro": 34,
+      "camara": {
+        "vuelta": 198.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 62,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          15,
+          8,
+          7,
+          6
+        ],
+        "de_un_toque": 6,
+        "escala_mano_px": 163.6,
+        "forma_media_pct": 0.575,
+        "forma_p95_pct": 1.578,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 136.2,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 44,
+        "por_la_mano": 44,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          9,
+          7,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 163.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.489,
+        "forma_p95_pct": 1.529,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 22694
+    },
+    {
+      "cuadro": 35,
+      "camara": {
+        "vuelta": 204.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 82,
+        "por_la_mano": 77,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          7,
+          6,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 169.2,
+        "forma_media_pct": 0.45,
+        "forma_p95_pct": 1.281,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 177.2,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 55,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          7,
+          6,
+          5,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 169.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.4,
+        "forma_p95_pct": 1.058,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25040
+    },
+    {
+      "cuadro": 36,
+      "camara": {
+        "vuelta": 210.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 82,
+        "por_la_mano": 76,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          6,
+          6,
+          6
+        ],
+        "de_un_toque": 6,
+        "escala_mano_px": 173.5,
+        "forma_media_pct": 0.436,
+        "forma_p95_pct": 1.384,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 177.1,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 51,
+        "por_la_mano": 51,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          9,
+          8,
+          8
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 173.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 8,
+        "arcos_rescatados": 8,
+        "forma_media_pct": 0.562,
+        "forma_p95_pct": 1.922,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25903
+    },
+    {
+      "cuadro": 37,
+      "camara": {
+        "vuelta": 216.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 70,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          9,
+          9,
+          9
+        ],
+        "de_un_toque": 9,
+        "escala_mano_px": 176.4,
+        "forma_media_pct": 0.456,
+        "forma_p95_pct": 1.295,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 172.3,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 51,
+        "por_la_mano": 51,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          7,
+          7,
+          7
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 176.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 7,
+        "arcos_rescatados": 7,
+        "forma_media_pct": 0.509,
+        "forma_p95_pct": 1.506,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26258
+    },
+    {
+      "cuadro": 38,
+      "camara": {
+        "vuelta": 222.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 74,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          6,
+          6,
+          5
+        ],
+        "de_un_toque": 5,
+        "escala_mano_px": 177.8,
+        "forma_media_pct": 0.397,
+        "forma_p95_pct": 1.15,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 172.5,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 51,
+        "por_la_mano": 51,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          9,
+          6,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 177.8,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.546,
+        "forma_p95_pct": 2.185,
+        "muestras": 375,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26481
+    },
+    {
+      "cuadro": 39,
+      "camara": {
+        "vuelta": 228.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 80,
+        "por_la_mano": 76,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          5,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 177.8,
+        "forma_media_pct": 0.731,
+        "forma_p95_pct": 2.937,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 170.2,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          5,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 177.8,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.309,
+        "forma_p95_pct": 0.607,
+        "muestras": 374,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26586
+    },
+    {
+      "cuadro": 40,
+      "camara": {
+        "vuelta": 234.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 80,
+        "por_la_mano": 76,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          7,
+          5,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 176.4,
+        "forma_media_pct": 0.731,
+        "forma_p95_pct": 2.977,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 170.0,
+        "muestras": 370,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          7,
+          5,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 176.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.396,
+        "forma_p95_pct": 2.488,
+        "muestras": 370,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26859
+    },
+    {
+      "cuadro": 41,
+      "camara": {
+        "vuelta": 240.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 80,
+        "por_la_mano": 77,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          5,
+          5,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 173.5,
+        "forma_media_pct": 0.689,
+        "forma_p95_pct": 2.714,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 170.7,
+        "muestras": 369,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 55,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          8,
+          7,
+          7
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 173.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 7,
+        "arcos_rescatados": 7,
+        "forma_media_pct": 0.353,
+        "forma_p95_pct": 1.111,
+        "muestras": 369,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26324
+    },
+    {
+      "cuadro": 42,
+      "camara": {
+        "vuelta": 246.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 80,
+        "por_la_mano": 78,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          3,
+          2,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 169.2,
+        "forma_media_pct": 0.792,
+        "forma_p95_pct": 4.821,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 170.7,
+        "muestras": 368,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 55,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          10,
+          7,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 169.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.418,
+        "forma_p95_pct": 2.728,
+        "muestras": 368,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24313
+    },
+    {
+      "cuadro": 43,
+      "camara": {
+        "vuelta": 252.0,
+        "altura": 65.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 63,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          5,
+          2,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 163.6,
+        "forma_media_pct": 0.368,
+        "forma_p95_pct": 0.926,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 147.9,
+        "muestras": 364,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 38,
+        "por_la_mano": 38,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          4,
+          3,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 163.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.361,
+        "forma_p95_pct": 0.94,
+        "muestras": 364,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 21719
+    },
+    {
+      "cuadro": 44,
+      "camara": {
+        "vuelta": 258.0,
+        "altura": 64.51851851851852,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 57,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          3,
+          2,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 156.9,
+        "forma_media_pct": 0.564,
+        "forma_p95_pct": 1.824,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 148.1,
+        "muestras": 364,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 48,
+        "por_la_mano": 48,
+        "fuera_de_guia_por_vuelta": [
+          5,
+          2,
+          2,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 156.9,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.369,
+        "forma_p95_pct": 0.593,
+        "muestras": 364,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24219
+    },
+    {
+      "cuadro": 45,
+      "camara": {
+        "vuelta": 264.0,
+        "altura": 63.14814814814815,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 59,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          4,
+          3,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 149.8,
+        "forma_media_pct": 0.537,
+        "forma_p95_pct": 1.543,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 144.6,
+        "muestras": 363,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 48,
+        "por_la_mano": 48,
+        "fuera_de_guia_por_vuelta": [
+          4,
+          3,
+          2,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 149.8,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.388,
+        "forma_p95_pct": 0.991,
+        "muestras": 363,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25508
+    },
+    {
+      "cuadro": 46,
+      "camara": {
+        "vuelta": 270.0,
+        "altura": 61.00000000000001,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 90,
+        "por_la_mano": 88,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          4,
+          3,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 142.1,
+        "forma_media_pct": 0.863,
+        "forma_p95_pct": 6.485,
+        "segundos": 1.1,
+        "tiempo_de_dibujo_s": 248.9,
+        "muestras": 361,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 46,
+        "por_la_mano": 46,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          7,
+          5,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 142.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.813,
+        "forma_p95_pct": 7.356,
+        "muestras": 361,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25438
+    },
+    {
+      "cuadro": 47,
+      "camara": {
+        "vuelta": 276.0,
+        "altura": 58.1851851851852,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 76,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          4,
+          3,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 152.6,
+        "forma_media_pct": 0.469,
+        "forma_p95_pct": 0.983,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 176.4,
+        "muestras": 361,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 48,
+        "por_la_mano": 48,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          6,
+          4,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 152.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.577,
+        "forma_p95_pct": 3.743,
+        "muestras": 361,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 25329
+    },
+    {
+      "cuadro": 48,
+      "camara": {
+        "vuelta": 282.0,
+        "altura": 54.81481481481482,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 79,
+        "por_la_mano": 75,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 161.2,
+        "forma_media_pct": 0.489,
+        "forma_p95_pct": 1.168,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 173.2,
+        "muestras": 363,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 43,
+        "por_la_mano": 43,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          8,
+          7,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 161.2,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 0.606,
+        "forma_p95_pct": 3.722,
+        "muestras": 363,
+        "desacuerdos": 0,
+        "estado": "espaldas",
+        "tinta": {
+          "pixeles_firmes": 0,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 72,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24128
+    },
+    {
+      "cuadro": 49,
+      "camara": {
+        "vuelta": 288.0,
+        "altura": 50.99999999999999,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 88,
+        "por_la_mano": 86,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          4,
+          2,
+          2
+        ],
+        "de_un_toque": 2,
+        "escala_mano_px": 167.7,
+        "forma_media_pct": 0.496,
+        "forma_p95_pct": 1.749,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 197.6,
+        "muestras": 850,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 488,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 61,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          2,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 167.7,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.621,
+        "forma_p95_pct": 4.869,
+        "muestras": 850,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 488,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28125
+    },
+    {
+      "cuadro": 50,
+      "camara": {
+        "vuelta": 294.0,
+        "altura": 46.851851851851855,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 84,
+        "por_la_mano": 81,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          7,
+          6,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 171.9,
+        "forma_media_pct": 0.633,
+        "forma_p95_pct": 3.885,
+        "segundos": 0.7,
+        "tiempo_de_dibujo_s": 176.6,
+        "muestras": 865,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 503,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          17,
+          10,
+          6,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 171.9,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.429,
+        "forma_p95_pct": 2.004,
+        "muestras": 865,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 503,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28365
+    },
+    {
+      "cuadro": 51,
+      "camara": {
+        "vuelta": 300.0,
+        "altura": 42.48148148148148,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 77,
+        "por_la_mano": 73,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          10,
+          5,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 173.4,
+        "forma_media_pct": 0.561,
+        "forma_p95_pct": 2.505,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 219.4,
+        "muestras": 870,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 507,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 61,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          18,
+          8,
+          7,
+          5
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 173.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 5,
+        "arcos_rescatados": 5,
+        "forma_media_pct": 0.386,
+        "forma_p95_pct": 1.919,
+        "muestras": 870,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 507,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28766
+    },
+    {
+      "cuadro": 52,
+      "camara": {
+        "vuelta": 306.0,
+        "altura": 38.00000000000001,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 81,
+        "por_la_mano": 77,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          5,
+          5,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 172.5,
+        "forma_media_pct": 0.702,
+        "forma_p95_pct": 3.63,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 241.9,
+        "muestras": 907,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 542,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 60,
+        "por_la_mano": 60,
+        "fuera_de_guia_por_vuelta": [
+          12,
+          6,
+          6,
+          6
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 172.5,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 6,
+        "arcos_rescatados": 6,
+        "forma_media_pct": 0.405,
+        "forma_p95_pct": 1.874,
+        "muestras": 907,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 542,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28408
+    },
+    {
+      "cuadro": 53,
+      "camara": {
+        "vuelta": 312.0,
+        "altura": 33.51851851851851,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 80,
+        "por_la_mano": 72,
+        "fuera_de_guia_por_vuelta": [
+          16,
+          12,
+          8,
+          8
+        ],
+        "de_un_toque": 8,
+        "escala_mano_px": 169.4,
+        "forma_media_pct": 0.746,
+        "forma_p95_pct": 3.549,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 218.6,
+        "muestras": 971,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 595,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 56,
+        "por_la_mano": 56,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          9,
+          8,
+          8
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 169.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 8,
+        "arcos_rescatados": 8,
+        "forma_media_pct": 0.467,
+        "forma_p95_pct": 2.944,
+        "muestras": 971,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 595,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28101
+    },
+    {
+      "cuadro": 54,
+      "camara": {
+        "vuelta": 318.0,
+        "altura": 29.148148148148156,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 90,
+        "por_la_mano": 87,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          5,
+          5,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 164.4,
+        "forma_media_pct": 0.486,
+        "forma_p95_pct": 1.665,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 216.3,
+        "muestras": 1010,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 618,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 57,
+        "por_la_mano": 57,
+        "fuera_de_guia_por_vuelta": [
+          15,
+          10,
+          5,
+          3
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 164.4,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 3,
+        "arcos_rescatados": 3,
+        "forma_media_pct": 0.581,
+        "forma_p95_pct": 3.406,
+        "muestras": 1010,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 618,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 28580
+    },
+    {
+      "cuadro": 55,
+      "camara": {
+        "vuelta": 324.0,
+        "altura": 24.999999999999996,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 88,
+        "por_la_mano": 81,
+        "fuera_de_guia_por_vuelta": [
+          13,
+          8,
+          8,
+          7
+        ],
+        "de_un_toque": 7,
+        "escala_mano_px": 158.0,
+        "forma_media_pct": 0.575,
+        "forma_p95_pct": 2.23,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 220.1,
+        "muestras": 1075,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 673,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 61,
+        "por_la_mano": 61,
+        "fuera_de_guia_por_vuelta": [
+          18,
+          9,
+          8,
+          7
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 158.0,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 7,
+        "arcos_rescatados": 7,
+        "forma_media_pct": 0.365,
+        "forma_p95_pct": 1.029,
+        "muestras": 1075,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 673,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 27609
+    },
+    {
+      "cuadro": 56,
+      "camara": {
+        "vuelta": 330.0,
+        "altura": 21.18518518518519,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 96,
+        "por_la_mano": 92,
+        "fuera_de_guia_por_vuelta": [
+          9,
+          5,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 150.9,
+        "forma_media_pct": 0.595,
+        "forma_p95_pct": 1.996,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 220.6,
+        "muestras": 1108,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 703,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 64,
+        "por_la_mano": 64,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          5,
+          4,
+          4
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 150.9,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 4,
+        "arcos_rescatados": 4,
+        "forma_media_pct": 0.539,
+        "forma_p95_pct": 3.357,
+        "muestras": 1108,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 703,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 27977
+    },
+    {
+      "cuadro": 57,
+      "camara": {
+        "vuelta": 336.0,
+        "altura": 17.814814814814813,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 101,
+        "por_la_mano": 95,
+        "fuera_de_guia_por_vuelta": [
+          15,
+          6,
+          5,
+          5
+        ],
+        "de_un_toque": 6,
+        "escala_mano_px": 144.1,
+        "forma_media_pct": 0.788,
+        "forma_p95_pct": 4.816,
+        "segundos": 1.0,
+        "tiempo_de_dibujo_s": 230.8,
+        "muestras": 1138,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 731,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 68,
+        "por_la_mano": 68,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          4,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 144.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.49,
+        "forma_p95_pct": 1.292,
+        "muestras": 1138,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 731,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 27934
+    },
+    {
+      "cuadro": 58,
+      "camara": {
+        "vuelta": 342.0,
+        "altura": 15.000000000000007,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 103,
+        "por_la_mano": 100,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          5,
+          4,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 137.0,
+        "forma_media_pct": 0.611,
+        "forma_p95_pct": 1.848,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 287.6,
+        "muestras": 1165,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 753,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 64,
+        "por_la_mano": 64,
+        "fuera_de_guia_por_vuelta": [
+          6,
+          5,
+          3,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 137.0,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.483,
+        "forma_p95_pct": 1.177,
+        "muestras": 1165,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 753,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 26026
+    },
+    {
+      "cuadro": 59,
+      "camara": {
+        "vuelta": 348.0,
+        "altura": 12.851851851851851,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 110,
+        "por_la_mano": 109,
+        "fuera_de_guia_por_vuelta": [
+          11,
+          4,
+          1,
+          1
+        ],
+        "de_un_toque": 1,
+        "escala_mano_px": 131.1,
+        "forma_media_pct": 0.501,
+        "forma_p95_pct": 1.865,
+        "segundos": 0.9,
+        "tiempo_de_dibujo_s": 275.7,
+        "muestras": 1201,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 786,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 80,
+        "por_la_mano": 80,
+        "fuera_de_guia_por_vuelta": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 131.1,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.41,
+        "forma_p95_pct": 1.178,
+        "muestras": 1201,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 786,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 24861
+    },
+    {
+      "cuadro": 60,
+      "camara": {
+        "vuelta": 354.0,
+        "altura": 11.481481481481485,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 70,
+        "por_la_mano": 67,
+        "fuera_de_guia_por_vuelta": [
+          6,
+          5,
+          4,
+          3
+        ],
+        "de_un_toque": 3,
+        "escala_mano_px": 126.7,
+        "forma_media_pct": 0.568,
+        "forma_p95_pct": 1.086,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 154.0,
+        "muestras": 1244,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 823,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 55,
+        "por_la_mano": 55,
+        "fuera_de_guia_por_vuelta": [
+          6,
+          3,
+          2,
+          2
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 126.7,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 2,
+        "arcos_rescatados": 2,
+        "forma_media_pct": 0.355,
+        "forma_p95_pct": 0.69,
+        "muestras": 1244,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 823,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 21861
+    },
+    {
+      "cuadro": 61,
+      "camara": {
+        "vuelta": 360.0,
+        "altura": 11.0,
+        "distancia": 4.4
+      },
+      "antes": {
+        "mano": "v15 c3 (diseñadores, OpenSketch)",
+        "trazos": 70,
+        "por_la_mano": 66,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          6,
+          4,
+          4
+        ],
+        "de_un_toque": 4,
+        "escala_mano_px": 123.6,
+        "forma_media_pct": 0.654,
+        "forma_p95_pct": 2.037,
+        "segundos": 0.8,
+        "tiempo_de_dibujo_s": 154.1,
+        "muestras": 1227,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 803,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "v4": {
+        "trazos": 59,
+        "por_la_mano": 59,
+        "fuera_de_guia_por_vuelta": [
+          10,
+          3,
+          1,
+          1
+        ],
+        "de_un_toque": 0,
+        "escala_mano_px": 123.6,
+        "cortos_intentados": 0,
+        "cortos_rescatados": 0,
+        "arcos_intentados": 1,
+        "arcos_rescatados": 1,
+        "forma_media_pct": 0.607,
+        "forma_p95_pct": 3.62,
+        "muestras": 1227,
+        "desacuerdos": 0,
+        "estado": "libre",
+        "tinta": {
+          "pixeles_firmes": 803,
+          "firmes_fuera_franja": 0,
+          "firmes_en_franja": 0,
+          "tinta_normal_tenue": 0,
+          "tinta_construccion_tenue": 0,
+          "misma_tinta_firme": true
+        }
+      },
+      "pixeles_distintos": 21908
+    }
+  ]
+}

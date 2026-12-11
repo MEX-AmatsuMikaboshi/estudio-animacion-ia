@@ -1,0 +1,3672 @@
+{
+  "resumen": {
+    "formato": {
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "nb_read_frames": "84"
+    },
+    "dibujos": 42,
+    "pares_decodificados_identicos": 42,
+    "planos": 3,
+    "muestras_barrido": 305,
+    "minimo_barrido": {
+      "pose": 8.75,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        367.07692934309233,
+        18.0,
+        -484.05604322965087
+      ]
+    },
+    "cota_continua_mm": 1.354937886924093,
+    "contacto_taza": {
+      "error_mm": 0.0,
+      "borde_mm": 65.71249999999998,
+      "techo_mm": 258.8892000000001
+    },
+    "movimientos_en_cortes_mm": [
+      1.9273245478057297,
+      1.3677100173007501
+    ],
+    "distancia_camaras_a_eje_mm": [
+      4340.2875,
+      1620.2875,
+      620.2875
+    ],
+    "velocidad_apertura_grados_por_dibujo": [
+      0.2452021479145593,
+      9.92202951151306,
+      0.24520214791459694
+    ],
+    "taza_visible_por_plano": {
+      "General": 0,
+      "Medio": 8,
+      "Detalle": 15
+    },
+    "comparaciones": 17626624,
+    "desacuerdos": 0
+  },
+  "poses": [
+    {
+      "pose": 0.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.825,
+        18.0,
+        -369.7125
+      ]
+    },
+    {
+      "pose": 0.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.825,
+        18.0,
+        -369.7125
+      ]
+    },
+    {
+      "pose": 0.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.825,
+        18.0,
+        -369.7125
+      ]
+    },
+    {
+      "pose": 0.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.825,
+        18.0,
+        -369.7125
+      ]
+    },
+    {
+      "pose": 0.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.825,
+        18.0,
+        -369.7125
+      ]
+    },
+    {
+      "pose": 0.09267200000000003,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.8240168101684,
+        18.0,
+        -370.9282418752406
+      ]
+    },
+    {
+      "pose": 0.5079040000000001,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.7954674584517,
+        18.0,
+        -376.3754871333031
+      ]
+    },
+    {
+      "pose": 1.092096,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.6884634623837,
+        18.0,
+        -384.03858581478124
+      ]
+    },
+    {
+      "pose": 1.5073280000000002,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.5649056690033,
+        18.0,
+        -389.4845044185306
+      ]
+    },
+    {
+      "pose": 1.6,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.5319429700823,
+        18.0,
+        -390.69979974657053
+      ]
+    },
+    {
+      "pose": 1.4530864197530866,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.5832869984518,
+        18.0,
+        -388.77315922397025
+      ]
+    },
+    {
+      "pose": 1.0469135802469138,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.69952708580246,
+        18.0,
+        -383.44595144022367
+      ]
+    },
+    {
+      "pose": 0.9,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.7322708048402,
+        18.0,
+        -381.51890505743
+      ]
+    },
+    {
+      "pose": 1.1452021479145593,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.674862129877,
+        18.0,
+        -384.7351402065636
+      ]
+    },
+    {
+      "pose": 2.647135122270482,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        375.02292428241554,
+        18.0,
+        -404.4272965684365
+      ]
+    },
+    {
+      "pose": 6.1179463913845415,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        371.54406081308053,
+        18.0,
+        -449.81998678727757
+      ]
+    },
+    {
+      "pose": 11.767091092996964,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        360.02883730707657,
+        18.0,
+        -522.999331203631
+      ]
+    },
+    {
+      "pose": 19.401870500386742,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        333.1401596796438,
+        18.0,
+        -619.4045600668296
+      ]
+    },
+    {
+      "pose": 28.527970488486936,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        284.56271618886734,
+        18.0,
+        -728.6913110834008
+      ]
+    },
+    {
+      "pose": 38.449999999999996,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        212.83052829193826,
+        18.0,
+        -837.1121058099955
+      ]
+    },
+    {
+      "pose": 48.372029511513055,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        123.48947404708485,
+        18.0,
+        -931.5512477800751
+      ]
+    },
+    {
+      "pose": 57.49812949961326,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        28.056946094059356,
+        18.0,
+        -1003.6344952953796
+      ]
+    },
+    {
+      "pose": 65.13290890700303,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -59.74507599922697,
+        18.0,
+        -1051.6737922620064
+      ]
+    },
+    {
+      "pose": 70.78205360861548,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -128.41005829892862,
+        18.0,
+        -1079.4755373040396
+      ]
+    },
+    {
+      "pose": 74.25286487772955,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -171.83295870850364,
+        18.0,
+        -1093.1521793027932
+      ]
+    },
+    {
+      "pose": 75.7547978520854,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -190.8648831833736,
+        18.0,
+        -1098.2504040840495
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    },
+    {
+      "pose": 75.895744,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -192.65762557258552,
+        18.0,
+        -1098.7031964052198
+      ]
+    },
+    {
+      "pose": 75.428608,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -186.72027337155163,
+        18.0,
+        -1097.1856093770957
+      ]
+    },
+    {
+      "pose": 74.771392,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -178.38835612877554,
+        18.0,
+        -1094.9686576138924
+      ]
+    },
+    {
+      "pose": 74.304256,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -172.48192576766314,
+        18.0,
+        -1093.3348577680158
+      ]
+    },
+    {
+      "pose": 74.2,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -171.1655523119523,
+        18.0,
+        -1092.9636548362873
+      ]
+    },
+    {
+      "pose": 74.304256,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -172.48192576766314,
+        18.0,
+        -1093.3348577680158
+      ]
+    },
+    {
+      "pose": 74.771392,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -178.38835612877554,
+        18.0,
+        -1094.9686576138924
+      ]
+    },
+    {
+      "pose": 75.428608,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0000000000001137,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -186.72027337155163,
+        18.0,
+        -1097.1856093770957
+      ]
+    },
+    {
+      "pose": 75.895744,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 3.0,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -192.65762557258552,
+        18.0,
+        -1098.7031964052198
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    },
+    {
+      "pose": 76.0,
+      "par_minimo": "refrigerador_puerta_enfriador/refrigerador_frigo_lado_izq",
+      "holgura_mm": 2.9999999999998863,
+      "eje_mm": [
+        -375.825,
+        18.0,
+        -369.7125
+      ],
+      "canto_mm": [
+        -193.98440717250978,
+        18.0,
+        -1099.0352826553526
+      ]
+    }
+  ],
+  "dibujos": [
+    {
+      "dibujo": 0,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104722,
+        "tinta": 463265
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.0,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 1,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104722,
+        "tinta": 463265
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.0,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 2,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104722,
+        "tinta": 463265
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.0,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 3,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104722,
+        "tinta": 463265
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.0,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 4,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104722,
+        "tinta": 463265
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.0,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 5,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104720,
+        "tinta": 463340
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.09267200000000003,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 6,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104722,
+        "tinta": 463237
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 0.5079040000000001,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 7,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104724,
+        "tinta": 465300
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 1.092096,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 8,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104713,
+        "tinta": 465821
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 1.5073280000000002,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 9,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104711,
+        "tinta": 466091
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 1.6,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 10,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104713,
+        "tinta": 465642
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 1.4530864197530866,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 11,
+      "plano": "General",
+      "comparaciones": {
+        "guias": 104720,
+        "tinta": 465185
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": true,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": true,
+        "mesa": true,
+        "silla_1": true,
+        "silla_2": true,
+        "plato_1": true,
+        "taza_1": true,
+        "cuchara_1": true,
+        "tenedor_1": true,
+        "plato_2": true,
+        "taza_2": true,
+        "cuchara_2": true,
+        "tenedor_2": true,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 16,
+        "fregadero": 4,
+        "estufa": 49,
+        "refrigerador": 12,
+        "ficus": 21,
+        "mesa": 5,
+        "silla_1": 11,
+        "silla_2": 11,
+        "plato_1": 1,
+        "taza_1": 2,
+        "cuchara_1": 1,
+        "tenedor_1": 1,
+        "plato_2": 1,
+        "taza_2": 2,
+        "cuchara_2": 1,
+        "tenedor_2": 1,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 36.0,
+        "estufa": 36.0,
+        "refrigerador": 36.0,
+        "ficus": 36.0,
+        "mesa": 36.0,
+        "silla_1": 36.0,
+        "silla_2": 36.0,
+        "plato_1": 16.0,
+        "taza_1": 25.0,
+        "cuchara_1": 25.0,
+        "tenedor_1": 25.0,
+        "plato_2": 16.0,
+        "taza_2": 25.0,
+        "cuchara_2": 25.0,
+        "tenedor_2": 25.0,
+        "fregadero": 25.0
+      },
+      "margen_encuadre_px": 7.442,
+      "apertura_grados": 1.0469135802469138,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 12,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 133869,
+        "tinta": 412215
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 33,
+        "refrigerador": 8,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 0.9,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 13,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 133834,
+        "tinta": 412631
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 33,
+        "refrigerador": 8,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 1.1452021479145593,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 14,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 133624,
+        "tinta": 418724
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 33,
+        "refrigerador": 9,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 2.647135122270482,
+      "luz": 0.0
+    },
+    {
+      "dibujo": 15,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 132928,
+        "tinta": 422870
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 33,
+        "refrigerador": 9,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 6.1179463913845415,
+      "luz": 0.01590376090088716
+    },
+    {
+      "dibujo": 16,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 130994,
+        "tinta": 433817
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 32,
+        "refrigerador": 12,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 11.767091092996964,
+      "luz": 0.4195642226240371
+    },
+    {
+      "dibujo": 17,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 130818,
+        "tinta": 434411
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 32,
+        "refrigerador": 12,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 19.401870500386742,
+      "luz": 0.9928195915806729
+    },
+    {
+      "dibujo": 18,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 128964,
+        "tinta": 438508
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": false
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 32,
+        "refrigerador": 12,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 0
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 28.527970488486936,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 19,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 127791,
+        "tinta": 472102
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 32,
+        "refrigerador": 13,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 38.449999999999996,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 20,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 125210,
+        "tinta": 489295
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 32,
+        "refrigerador": 14,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 48.372029511513055,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 21,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 122007,
+        "tinta": 476592
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 31,
+        "refrigerador": 14,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 57.49812949961326,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 22,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 129827,
+        "tinta": 416967
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 21,
+        "refrigerador": 14,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 65.13290890700303,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 23,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 138620,
+        "tinta": 338498
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 13,
+        "refrigerador": 11,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 70.78205360861548,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 24,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 134928,
+        "tinta": 299367
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 11,
+        "refrigerador": 11,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 74.25286487772955,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 25,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 135611,
+        "tinta": 286030
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 10,
+        "refrigerador": 11,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 75.7547978520854,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 26,
+      "plano": "Medio",
+      "comparaciones": {
+        "guias": 134764,
+        "tinta": 284614
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": true,
+        "fregadero": false,
+        "estufa": true,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 1,
+        "fregadero": 0,
+        "estufa": 10,
+        "refrigerador": 11,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -1691.965,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 27,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 75.895744,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 28,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 75.428608,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 29,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 74.771392,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 30,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 74.304256,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 31,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 74.2,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 32,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 74.304256,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 33,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 74.771392,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 34,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 75.428608,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 35,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 75.895744,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 36,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 37,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 38,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 39,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 40,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    },
+    {
+      "dibujo": 41,
+      "plano": "Detalle",
+      "comparaciones": {
+        "guias": 77544,
+        "tinta": 108364
+      },
+      "desacuerdos": {
+        "guias": 0,
+        "tinta": 0
+      },
+      "color_visible": {
+        "mueble": false,
+        "fregadero": false,
+        "estufa": false,
+        "refrigerador": true,
+        "ficus": false,
+        "mesa": false,
+        "silla_1": false,
+        "silla_2": false,
+        "plato_1": false,
+        "taza_1": false,
+        "cuchara_1": false,
+        "tenedor_1": false,
+        "plato_2": false,
+        "taza_2": false,
+        "cuchara_2": false,
+        "tenedor_2": false,
+        "taza_interior": true
+      },
+      "piezas_entintadas": {
+        "mueble": 0,
+        "fregadero": 0,
+        "estufa": 0,
+        "refrigerador": 3,
+        "ficus": 0,
+        "mesa": 0,
+        "silla_1": 0,
+        "silla_2": 0,
+        "plato_1": 0,
+        "taza_1": 0,
+        "cuchara_1": 0,
+        "tenedor_1": 0,
+        "plato_2": 0,
+        "taza_2": 0,
+        "cuchara_2": 0,
+        "tenedor_2": 0,
+        "taza_interior": 2
+      },
+      "sombras_niveles_rgb": {
+        "mueble": 0.0,
+        "estufa": 0.0,
+        "refrigerador": 0.0,
+        "ficus": 0.0,
+        "mesa": 0.0,
+        "silla_1": 0.0,
+        "silla_2": 0.0,
+        "plato_1": 0.0,
+        "taza_1": 0.0,
+        "cuchara_1": 0.0,
+        "tenedor_1": 0.0,
+        "plato_2": 0.0,
+        "taza_2": 0.0,
+        "cuchara_2": 0.0,
+        "tenedor_2": 0.0,
+        "fregadero": 0.0
+      },
+      "margen_encuadre_px": -5423.234,
+      "apertura_grados": 76.0,
+      "luz": 1.0
+    }
+  ]
+}

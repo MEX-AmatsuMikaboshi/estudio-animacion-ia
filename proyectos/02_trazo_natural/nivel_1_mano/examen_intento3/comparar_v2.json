@@ -1,0 +1,68 @@
+{
+  "_como": "python -I proyectos/02_trazo_natural/nivel_1_mano/examen_intento3/comparar_v2.py",
+  "_mano_v3_paso": 34967,
+  "n": 480,
+  "persona": {
+    "llamados_humanos_juez_intento2": 396,
+    "naturalidad": 95.5,
+    "error_forma": 0.0028,
+    "puntos_max": 282,
+    "giro_mediano_rad": [
+      0.06,
+      0.095,
+      0.139
+    ],
+    "autocorrelacion_paso": [
+      0.275,
+      0.596,
+      0.811
+    ],
+    "fraccion_pasos_cortos": [
+      0.008,
+      0.058,
+      0.167
+    ]
+  },
+  "mano_v2": {
+    "llamados_humanos_juez_intento2": 30,
+    "naturalidad": 92.7,
+    "error_forma": 0.0099,
+    "puntos_max": 299,
+    "giro_mediano_rad": [
+      0.102,
+      0.142,
+      0.181
+    ],
+    "autocorrelacion_paso": [
+      0.323,
+      0.549,
+      0.755
+    ],
+    "fraccion_pasos_cortos": [
+      0.052,
+      0.123,
+      0.221
+    ]
+  },
+  "mano_v3": {
+    "llamados_humanos_juez_intento2": 32,
+    "naturalidad": 87.5,
+    "error_forma": 0.0164,
+    "puntos_max": 459,
+    "giro_mediano_rad": [
+      0.059,
+      0.111,
+      0.176
+    ],
+    "autocorrelacion_paso": [
+      0.711,
+      0.809,
+      0.877
+    ],
+    "fraccion_pasos_cortos": [
+      0.057,
+      0.126,
+      0.202
+    ]
+  }
+}

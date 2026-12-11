@@ -1,0 +1,11 @@
+[MEDIDO] Ejecución repetida en CPU con Python aislado.
+python -I proyectos/02_trazo_natural/estudio_referencias/reglas_v1/generar.py
+
+silla: 51 / 51 guias, 14189 comparaciones, 13134 pixeles distintos
+mesa: 29 / 29 guias, 9806 comparaciones, 13948 pixeles distintos
+taza: 9 / 9 guias, 8521 comparaciones, 2687 pixeles distintos
+8 PNG grises validos
+0 desacuerdos de visibilidad en 32 516 comparaciones.
+SHA-256 idéntico entre dos ejecuciones completas: 9 archivos de salida.
+SHA-256 sin cambio durante la repetición: 3 guiones, 2 herramientas de línea y 3 recortes privados.
+Enlaces locales verificados en RESULTADO.md y reglas_aprendidas.md: 15 (13 destinos distintos).

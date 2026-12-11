@@ -1,0 +1,84 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_1_mano/examen_intento2/comparar_v1.py",
+ "_juez": "nivel_1_mano/examen/juez_t06.pt (entrenado contra la v1)",
+ "persona": {
+  "llamados_humanos": 457,
+  "n": 480,
+  "p_media": 0.9387,
+  "primer_intervalo_ms": [
+   24.8,
+   53.0,
+   91.0
+  ],
+  "ultimo_intervalo_ms": [
+   15.8,
+   28.0,
+   91.0
+  ],
+  "duracion_ms": [
+   560.8,
+   1071.0,
+   1813.2
+  ],
+  "puntos": [
+   33.0,
+   61.0,
+   93.0
+  ],
+  "puntos_max": 277
+ },
+ "mano_v1": {
+  "llamados_humanos": 23,
+  "n": 480,
+  "p_media": 0.0545,
+  "primer_intervalo_ms": [
+   8.0,
+   15.0,
+   17.0
+  ],
+  "ultimo_intervalo_ms": [
+   9.0,
+   16.0,
+   20.0
+  ],
+  "duracion_ms": [
+   440.2,
+   850.5,
+   1448.0
+  ],
+  "puntos": [
+   31.0,
+   49.0,
+   77.0
+  ],
+  "puntos_max": 6527
+ },
+ "mano_v2": {
+  "llamados_humanos": 246,
+  "n": 480,
+  "p_media": 0.5137,
+  "primer_intervalo_ms": [
+   24.0,
+   49.0,
+   88.5
+  ],
+  "ultimo_intervalo_ms": [
+   16.0,
+   34.0,
+   98.8
+  ],
+  "duracion_ms": [
+   512.8,
+   999.0,
+   1572.0
+  ],
+  "puntos": [
+   30.0,
+   52.5,
+   84.0
+  ],
+  "puntos_max": 560
+ },
+ "error_forma_medio_v1": 0.0128,
+ "error_forma_medio_v2": 0.008
+}

@@ -1,0 +1,2711 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "bote_basura",
+    "nombre": "Bote exterior redondo con tapa y dos asas",
+    "constructor": "mobiliario_calle",
+    "unidad": "mm",
+    "mm_por_unidad": 160,
+    "semilla": 4446,
+    "parametros": {
+      "alto": 581.7,
+      "diametro_boca": 492.8,
+      "diametro_base": 395,
+      "diametro_tapa": 504.7,
+      "alto_tapa": 40.6,
+      "ancho_con_asas": 571.5
+    },
+    "camara": {
+      "giro_inicial": 25,
+      "alturas_hoja": [
+        -21,
+        12,
+        52
+      ],
+      "dibujos_por_segundo": 12,
+      "paso_vuelta": 10
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 98,
+    "vistas_distintas": 111,
+    "muestras": 2855704,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.196,
+    "retorno": {
+      "regreso a la altura": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      },
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 9021,
+    "de_la_mano": 8999,
+    "video": {
+      "cuadros": 110,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "alto_con_tapa_mm": 623.3000000000001,
+    "ancho_mm": 571.5,
+    "fondo_mm": 504.7,
+    "apoyo_mm": 0.0,
+    "asas_laterales": 2
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Bote exterior redondo con tapa y dos asas",
+      "n_dibujos": 111,
+      "n_trazos": 8197,
+      "n_rasgos_medidos": 12,
+      "total": 85.6,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 85.2,
+          "ks": 0.148,
+          "n": 7164,
+          "mediana": 0.5287,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.893
+        },
+        "cv_vel": {
+          "nota": 96.9,
+          "ks": 0.031,
+          "n": 6618,
+          "mediana": 0.7142,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.859
+        },
+        "pos_pico": {
+          "nota": 80.0,
+          "ks": 0.2,
+          "n": 6618,
+          "mediana": 0.6667,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.905
+        },
+        "ley_potencia_pendiente": {
+          "nota": 84.7,
+          "ks": 0.153,
+          "n": 3117,
+          "mediana": -0.3705,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.814
+        },
+        "resid_isocronia": {
+          "nota": 86.6,
+          "ks": 0.134,
+          "n": 6618,
+          "mediana": 0.0149,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.909
+        },
+        "picos_por_unidad": {
+          "nota": 68.5,
+          "ks": 0.315,
+          "n": 3137,
+          "mediana": 6.2777,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.988
+        },
+        "temblor_rms": {
+          "nota": 81.9,
+          "ks": 0.181,
+          "n": 920,
+          "mediana": 0.0029,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.918
+        },
+        "vel_inicio_rel": {
+          "nota": 89.7,
+          "ks": 0.103,
+          "n": 7164,
+          "mediana": 0.1764,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.894
+        },
+        "vel_final_rel": {
+          "nota": 80.4,
+          "ks": 0.196,
+          "n": 7164,
+          "mediana": 0.8134,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "gancho_inicio_grados": {
+          "nota": 95.0,
+          "ks": 0.05,
+          "n": 7164,
+          "mediana": 26.2767,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "gancho_final_grados": {
+          "nota": 88.8,
+          "ks": 0.112,
+          "n": 7164,
+          "mediana": 9.7827,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.875
+        },
+        "pausa_ms": {
+          "nota": 89.8,
+          "ks": 0.102,
+          "n": 8086,
+          "mediana": 776.7666,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.995
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 8197,
+          "tasa": 0.8536049774307674
+        }
+      },
+      "exactitud_equilibrada": 0.856567967900647
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_soporte_-1_-47": 5,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 4
+      },
+      "trazos": 82,
+      "muestras": 23347,
+      "forma_media_pct": 0.152,
+      "por_la_mano": 82,
+      "giro": 25,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 12,
+        "bote_tapa": 2,
+        "bote_soporte_1_-47": 6,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 3
+      },
+      "trazos": 76,
+      "muestras": 24584,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 76,
+      "giro": 70,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 2,
+        "bote_soporte_1_-47": 6,
+        "bote_soporte_1_47": 5,
+        "bote_asa_1": 3
+      },
+      "trazos": 74,
+      "muestras": 25129,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 74,
+      "giro": 115,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 13,
+        "bote_tapa": 4,
+        "bote_soporte_-1_-47": 4,
+        "bote_soporte_-1_47": 5,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 4,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 5
+      },
+      "trazos": 98,
+      "muestras": 23555,
+      "forma_media_pct": 0.14,
+      "por_la_mano": 98,
+      "giro": 160,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 4,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2
+      },
+      "trazos": 75,
+      "muestras": 23353,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 75,
+      "giro": 205,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 12,
+        "bote_tapa": 2,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3
+      },
+      "trazos": 72,
+      "muestras": 24072,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 72,
+      "giro": 250,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 2,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 68,
+      "muestras": 24007,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 68,
+      "giro": 295,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 13,
+        "bote_tapa": 4,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 4,
+        "bote_asa_-1": 5,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 92,
+      "muestras": 23067,
+      "forma_media_pct": 0.142,
+      "por_la_mano": 92,
+      "giro": 340,
+      "altura": -21
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 7,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 69,
+      "muestras": 16635,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 69,
+      "giro": 25,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2
+      },
+      "trazos": 57,
+      "muestras": 16077,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 57,
+      "giro": 70,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 7,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 64,
+      "muestras": 16680,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 63,
+      "giro": 115,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 68,
+      "muestras": 16678,
+      "forma_media_pct": 0.162,
+      "por_la_mano": 68,
+      "giro": 160,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_47": 7,
+        "bote_asa_1": 1
+      },
+      "trazos": 62,
+      "muestras": 16577,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 61,
+      "giro": 205,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 57,
+      "muestras": 15953,
+      "forma_media_pct": 0.192,
+      "por_la_mano": 57,
+      "giro": 250,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3
+      },
+      "trazos": 57,
+      "muestras": 16024,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 57,
+      "giro": 295,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 2,
+        "bote_asa_1": 1
+      },
+      "trazos": 63,
+      "muestras": 16309,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 63,
+      "giro": 340,
+      "altura": 12
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 5,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 4,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 84,
+      "muestras": 35801,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 84,
+      "giro": 25,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 82,
+      "muestras": 34749,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 82,
+      "giro": 70,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 2
+      },
+      "trazos": 81,
+      "muestras": 35088,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 81,
+      "giro": 115,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 2
+      },
+      "trazos": 76,
+      "muestras": 34515,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 76,
+      "giro": 160,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_-1_-47": 6,
+        "bote_soporte_-1_47": 5,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_47": 9,
+        "bote_asa_1": 1
+      },
+      "trazos": 98,
+      "muestras": 36532,
+      "forma_media_pct": 0.101,
+      "por_la_mano": 98,
+      "giro": 205,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 8,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2
+      },
+      "trazos": 82,
+      "muestras": 34414,
+      "forma_media_pct": 0.133,
+      "por_la_mano": 82,
+      "giro": 250,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 81,
+      "muestras": 34905,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 81,
+      "giro": 295,
+      "altura": 52
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 4,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 7,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 88,
+      "muestras": 34600,
+      "forma_media_pct": 0.152,
+      "por_la_mano": 88,
+      "giro": 340,
+      "altura": 52
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 7,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 69,
+      "muestras": 16635,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 69,
+      "giro": 25,
+      "altura": 12,
+      "cuadro": 0,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 4
+      },
+      "trazos": 58,
+      "muestras": 16724,
+      "forma_media_pct": 0.176,
+      "por_la_mano": 58,
+      "giro": 35,
+      "altura": 12,
+      "cuadro": 1,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 8,
+        "bote_asa_1": 5
+      },
+      "trazos": 66,
+      "muestras": 16821,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 65,
+      "giro": 45,
+      "altura": 12,
+      "cuadro": 2,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 63,
+      "muestras": 16761,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 62,
+      "giro": 55,
+      "altura": 12,
+      "cuadro": 3,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 7,
+        "bote_asa_1": 3
+      },
+      "trazos": 63,
+      "muestras": 16627,
+      "forma_media_pct": 0.138,
+      "por_la_mano": 62,
+      "giro": 65,
+      "altura": 12,
+      "cuadro": 4,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2
+      },
+      "trazos": 57,
+      "muestras": 15916,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 57,
+      "giro": 75,
+      "altura": 12,
+      "cuadro": 5,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 57,
+      "muestras": 15420,
+      "forma_media_pct": 0.182,
+      "por_la_mano": 57,
+      "giro": 85,
+      "altura": 12,
+      "cuadro": 6,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 58,
+      "muestras": 15477,
+      "forma_media_pct": 0.164,
+      "por_la_mano": 58,
+      "giro": 95,
+      "altura": 12,
+      "cuadro": 7,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 2
+      },
+      "trazos": 57,
+      "muestras": 16000,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 57,
+      "giro": 105,
+      "altura": 12,
+      "cuadro": 8,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 7,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 64,
+      "muestras": 16680,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 63,
+      "giro": 115,
+      "altura": 12,
+      "cuadro": 9,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 4
+      },
+      "trazos": 63,
+      "muestras": 16909,
+      "forma_media_pct": 0.17,
+      "por_la_mano": 62,
+      "giro": 125,
+      "altura": 12,
+      "cuadro": 10,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 6
+      },
+      "trazos": 63,
+      "muestras": 16590,
+      "forma_media_pct": 0.151,
+      "por_la_mano": 63,
+      "giro": 135,
+      "altura": 12,
+      "cuadro": 11,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_47": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 5
+      },
+      "trazos": 63,
+      "muestras": 16981,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 62,
+      "giro": 145,
+      "altura": 12,
+      "cuadro": 12,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_47": 7,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 3
+      },
+      "trazos": 63,
+      "muestras": 16691,
+      "forma_media_pct": 0.147,
+      "por_la_mano": 62,
+      "giro": 155,
+      "altura": 12,
+      "cuadro": 13,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 62,
+      "muestras": 16264,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 62,
+      "giro": 165,
+      "altura": 12,
+      "cuadro": 14,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 56,
+      "muestras": 15611,
+      "forma_media_pct": 0.183,
+      "por_la_mano": 56,
+      "giro": 175,
+      "altura": 12,
+      "cuadro": 15,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 55,
+      "muestras": 15563,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 55,
+      "giro": 185,
+      "altura": 12,
+      "cuadro": 16,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 60,
+      "muestras": 16172,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 60,
+      "giro": 195,
+      "altura": 12,
+      "cuadro": 17,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_47": 7,
+        "bote_asa_1": 1
+      },
+      "trazos": 62,
+      "muestras": 16577,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 61,
+      "giro": 205,
+      "altura": 12,
+      "cuadro": 18,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 4,
+        "bote_soporte_1_47": 1
+      },
+      "trazos": 61,
+      "muestras": 16714,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 61,
+      "giro": 215,
+      "altura": 12,
+      "cuadro": 19,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 5
+      },
+      "trazos": 59,
+      "muestras": 16483,
+      "forma_media_pct": 0.173,
+      "por_la_mano": 59,
+      "giro": 225,
+      "altura": 12,
+      "cuadro": 20,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 7,
+        "bote_asa_-1": 3
+      },
+      "trazos": 68,
+      "muestras": 16758,
+      "forma_media_pct": 0.147,
+      "por_la_mano": 68,
+      "giro": 235,
+      "altura": 12,
+      "cuadro": 21,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 3
+      },
+      "trazos": 56,
+      "muestras": 15995,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 56,
+      "giro": 245,
+      "altura": 12,
+      "cuadro": 22,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 6,
+        "bote_asa_-1": 2
+      },
+      "trazos": 60,
+      "muestras": 15974,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 60,
+      "giro": 255,
+      "altura": 12,
+      "cuadro": 23,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 56,
+      "muestras": 15180,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 56,
+      "giro": 265,
+      "altura": 12,
+      "cuadro": 24,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 57,
+      "muestras": 15225,
+      "forma_media_pct": 0.17,
+      "por_la_mano": 57,
+      "giro": 275,
+      "altura": 12,
+      "cuadro": 25,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 6,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 2
+      },
+      "trazos": 60,
+      "muestras": 15944,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 60,
+      "giro": 285,
+      "altura": 12,
+      "cuadro": 26,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3
+      },
+      "trazos": 57,
+      "muestras": 16024,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 57,
+      "giro": 295,
+      "altura": 12,
+      "cuadro": 27,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 7,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 4
+      },
+      "trazos": 68,
+      "muestras": 16786,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 68,
+      "giro": 305,
+      "altura": 12,
+      "cuadro": 28,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 5,
+        "bote_soporte_-1_47": 8,
+        "bote_asa_-1": 6
+      },
+      "trazos": 69,
+      "muestras": 16787,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 69,
+      "giro": 315,
+      "altura": 12,
+      "cuadro": 29,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 5,
+        "bote_soporte_1_-47": 1
+      },
+      "trazos": 61,
+      "muestras": 16725,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 60,
+      "giro": 325,
+      "altura": 12,
+      "cuadro": 30,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 5,
+        "bote_soporte_-1_47": 4,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 7,
+        "bote_asa_1": 1
+      },
+      "trazos": 70,
+      "muestras": 16555,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 70,
+      "giro": 335,
+      "altura": 12,
+      "cuadro": 31,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 2,
+        "bote_asa_1": 1
+      },
+      "trazos": 58,
+      "muestras": 16084,
+      "forma_media_pct": 0.185,
+      "por_la_mano": 58,
+      "giro": 345,
+      "altura": 12,
+      "cuadro": 32,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 60,
+      "muestras": 15686,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 60,
+      "giro": 355,
+      "altura": 12,
+      "cuadro": 33,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 5,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 58,
+      "muestras": 15640,
+      "forma_media_pct": 0.177,
+      "por_la_mano": 58,
+      "giro": 365,
+      "altura": 12,
+      "cuadro": 34,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 55,
+      "muestras": 16039,
+      "forma_media_pct": 0.186,
+      "por_la_mano": 55,
+      "giro": 375,
+      "altura": 12,
+      "cuadro": 35,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 7,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 69,
+      "muestras": 16635,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 69,
+      "giro": 385,
+      "altura": 12,
+      "cuadro": 36,
+      "fase": "regreso a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 7,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 4,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 66,
+      "muestras": 16465,
+      "forma_media_pct": 0.156,
+      "por_la_mano": 66,
+      "giro": 385,
+      "altura": 12.202546296296296,
+      "cuadro": 37,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 59,
+      "muestras": 16866,
+      "forma_media_pct": 0.162,
+      "por_la_mano": 59,
+      "giro": 395,
+      "altura": 12.787037037037036,
+      "cuadro": 38,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 7,
+        "bote_asa_1": 5
+      },
+      "trazos": 72,
+      "muestras": 18224,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 72,
+      "giro": 405,
+      "altura": 13.71875,
+      "cuadro": 39,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 4,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 3
+      },
+      "trazos": 68,
+      "muestras": 19470,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 68,
+      "giro": 415,
+      "altura": 14.962962962962962,
+      "cuadro": 40,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 3
+      },
+      "trazos": 69,
+      "muestras": 19279,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 69,
+      "giro": 425,
+      "altura": 16.484953703703702,
+      "cuadro": 41,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2
+      },
+      "trazos": 60,
+      "muestras": 19649,
+      "forma_media_pct": 0.196,
+      "por_la_mano": 60,
+      "giro": 435,
+      "altura": 18.25,
+      "cuadro": 42,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 2,
+        "bote_soporte_1_-47": 6,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 2
+      },
+      "trazos": 70,
+      "muestras": 21239,
+      "forma_media_pct": 0.167,
+      "por_la_mano": 70,
+      "giro": 445,
+      "altura": 20.223379629629633,
+      "cuadro": 43,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 10,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 76,
+      "muestras": 21923,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 75,
+      "giro": 455,
+      "altura": 22.37037037037037,
+      "cuadro": 44,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 4,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 2
+      },
+      "trazos": 66,
+      "muestras": 23375,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 66,
+      "giro": 465,
+      "altura": 24.65625,
+      "cuadro": 45,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 3,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 3
+      },
+      "trazos": 68,
+      "muestras": 24835,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 68,
+      "giro": 475,
+      "altura": 27.046296296296298,
+      "cuadro": 46,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 4
+      },
+      "trazos": 71,
+      "muestras": 26222,
+      "forma_media_pct": 0.19,
+      "por_la_mano": 71,
+      "giro": 485,
+      "altura": 29.505787037037038,
+      "cuadro": 47,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 9,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 3
+      },
+      "trazos": 72,
+      "muestras": 28048,
+      "forma_media_pct": 0.177,
+      "por_la_mano": 72,
+      "giro": 495,
+      "altura": 32.0,
+      "cuadro": 48,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 8,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 3
+      },
+      "trazos": 72,
+      "muestras": 29333,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 72,
+      "giro": 505,
+      "altura": 34.49421296296296,
+      "cuadro": 49,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 9,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 5
+      },
+      "trazos": 87,
+      "muestras": 30437,
+      "forma_media_pct": 0.142,
+      "por_la_mano": 86,
+      "giro": 515,
+      "altura": 36.95370370370371,
+      "cuadro": 50,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 9,
+        "bote_soporte_1_47": 6,
+        "bote_asa_1": 4
+      },
+      "trazos": 90,
+      "muestras": 30436,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 89,
+      "giro": 525,
+      "altura": 39.34375,
+      "cuadro": 51,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 7,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 5,
+        "bote_soporte_1_-47": 9,
+        "bote_soporte_1_47": 8,
+        "bote_asa_1": 4
+      },
+      "trazos": 103,
+      "muestras": 31062,
+      "forma_media_pct": 0.116,
+      "por_la_mano": 102,
+      "giro": 535,
+      "altura": 41.629629629629626,
+      "cuadro": 52,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 7,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 8,
+        "bote_asa_1": 3
+      },
+      "trazos": 95,
+      "muestras": 31130,
+      "forma_media_pct": 0.115,
+      "por_la_mano": 93,
+      "giro": 545,
+      "altura": 43.776620370370374,
+      "cuadro": 53,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 9,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 9,
+        "bote_asa_1": 1
+      },
+      "trazos": 92,
+      "muestras": 32791,
+      "forma_media_pct": 0.124,
+      "por_la_mano": 92,
+      "giro": 555,
+      "altura": 45.75,
+      "cuadro": 54,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 4,
+        "bote_asa_tapa": 9,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 1
+      },
+      "trazos": 86,
+      "muestras": 34166,
+      "forma_media_pct": 0.136,
+      "por_la_mano": 86,
+      "giro": 565,
+      "altura": 47.51504629629629,
+      "cuadro": 55,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 8,
+        "bote_soporte_-1_-47": 6,
+        "bote_soporte_-1_47": 9,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_47": 1
+      },
+      "trazos": 93,
+      "muestras": 36350,
+      "forma_media_pct": 0.144,
+      "por_la_mano": 93,
+      "giro": 575,
+      "altura": 49.03703703703704,
+      "cuadro": 56,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_-1_-47": 6,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2
+      },
+      "trazos": 88,
+      "muestras": 35566,
+      "forma_media_pct": 0.144,
+      "por_la_mano": 88,
+      "giro": 585,
+      "altura": 50.28125,
+      "cuadro": 57,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 7,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 83,
+      "muestras": 35269,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 83,
+      "giro": 595,
+      "altura": 51.21296296296296,
+      "cuadro": 58,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2
+      },
+      "trazos": 78,
+      "muestras": 34961,
+      "forma_media_pct": 0.194,
+      "por_la_mano": 78,
+      "giro": 605,
+      "altura": 51.79745370370371,
+      "cuadro": 59,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 7,
+        "bote_asa_-1": 2
+      },
+      "trazos": 81,
+      "muestras": 33914,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 80,
+      "giro": 615,
+      "altura": 52.0,
+      "cuadro": 60,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 8,
+        "bote_asa_-1": 2
+      },
+      "trazos": 78,
+      "muestras": 32589,
+      "forma_media_pct": 0.151,
+      "por_la_mano": 77,
+      "giro": 625,
+      "altura": 52,
+      "cuadro": 61,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 4,
+        "bote_asa_-1": 2
+      },
+      "trazos": 74,
+      "muestras": 32324,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 74,
+      "giro": 635,
+      "altura": 52,
+      "cuadro": 62,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 72,
+      "muestras": 33372,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 72,
+      "giro": 645,
+      "altura": 52,
+      "cuadro": 63,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 81,
+      "muestras": 34905,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 81,
+      "giro": 655,
+      "altura": 52,
+      "cuadro": 64,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 7,
+        "bote_asa_-1": 2
+      },
+      "trazos": 83,
+      "muestras": 35628,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 83,
+      "giro": 665,
+      "altura": 52,
+      "cuadro": 65,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 8,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 7,
+        "bote_asa_-1": 3
+      },
+      "trazos": 92,
+      "muestras": 36492,
+      "forma_media_pct": 0.14,
+      "por_la_mano": 92,
+      "giro": 675,
+      "altura": 52,
+      "cuadro": 66,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 6,
+        "bote_asa_-1": 4,
+        "bote_soporte_1_-47": 7,
+        "bote_asa_1": 1
+      },
+      "trazos": 97,
+      "muestras": 37852,
+      "forma_media_pct": 0.144,
+      "por_la_mano": 97,
+      "giro": 685,
+      "altura": 52,
+      "cuadro": 67,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 4,
+        "bote_soporte_-1_47": 5,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 6,
+        "bote_asa_1": 1
+      },
+      "trazos": 90,
+      "muestras": 35720,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 90,
+      "giro": 695,
+      "altura": 52,
+      "cuadro": 68,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 7,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 1
+      },
+      "trazos": 81,
+      "muestras": 34055,
+      "forma_media_pct": 0.165,
+      "por_la_mano": 81,
+      "giro": 705,
+      "altura": 52,
+      "cuadro": 69,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2
+      },
+      "trazos": 79,
+      "muestras": 32561,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 79,
+      "giro": 715,
+      "altura": 52,
+      "cuadro": 70,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 5,
+        "bote_soporte_-1_47": 5,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 3
+      },
+      "trazos": 89,
+      "muestras": 32700,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 89,
+      "giro": 725,
+      "altura": 52,
+      "cuadro": 71,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 7,
+        "bote_soporte_-1_47": 5,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 1,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 87,
+      "muestras": 34474,
+      "forma_media_pct": 0.129,
+      "por_la_mano": 87,
+      "giro": 735,
+      "altura": 52,
+      "cuadro": 72,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 5,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 4,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 84,
+      "muestras": 35801,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 84,
+      "giro": 745,
+      "altura": 52,
+      "cuadro": 73,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 5,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 4
+      },
+      "trazos": 86,
+      "muestras": 37506,
+      "forma_media_pct": 0.131,
+      "por_la_mano": 86,
+      "giro": 755,
+      "altura": 52,
+      "cuadro": 74,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_1_-47": 4,
+        "bote_soporte_1_47": 7,
+        "bote_asa_1": 3
+      },
+      "trazos": 92,
+      "muestras": 37333,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 92,
+      "giro": 765,
+      "altura": 52,
+      "cuadro": 75,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 81,
+      "muestras": 36156,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 81,
+      "giro": 775,
+      "altura": 52,
+      "cuadro": 76,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 86,
+      "muestras": 35642,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 86,
+      "giro": 785,
+      "altura": 52,
+      "cuadro": 77,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 77,
+      "muestras": 34114,
+      "forma_media_pct": 0.167,
+      "por_la_mano": 77,
+      "giro": 795,
+      "altura": 52,
+      "cuadro": 78,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 2
+      },
+      "trazos": 76,
+      "muestras": 32906,
+      "forma_media_pct": 0.172,
+      "por_la_mano": 76,
+      "giro": 805,
+      "altura": 52,
+      "cuadro": 79,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 3,
+        "bote_soporte_1_47": 8,
+        "bote_asa_1": 2
+      },
+      "trazos": 81,
+      "muestras": 32967,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 81,
+      "giro": 815,
+      "altura": 52,
+      "cuadro": 80,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 9,
+        "bote_asa_1": 2
+      },
+      "trazos": 81,
+      "muestras": 34162,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 80,
+      "giro": 825,
+      "altura": 52,
+      "cuadro": 81,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 2
+      },
+      "trazos": 81,
+      "muestras": 35088,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 81,
+      "giro": 835,
+      "altura": 52,
+      "cuadro": 82,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 2
+      },
+      "trazos": 78,
+      "muestras": 35547,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 78,
+      "giro": 845,
+      "altura": 52,
+      "cuadro": 83,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 4,
+        "bote_asa_1": 2
+      },
+      "trazos": 82,
+      "muestras": 36196,
+      "forma_media_pct": 0.15,
+      "por_la_mano": 82,
+      "giro": 855,
+      "altura": 52,
+      "cuadro": 84,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 2,
+        "bote_asa_1": 4
+      },
+      "trazos": 81,
+      "muestras": 36836,
+      "forma_media_pct": 0.16,
+      "por_la_mano": 81,
+      "giro": 865,
+      "altura": 52,
+      "cuadro": 85,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 1,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 5,
+        "bote_asa_1": 2
+      },
+      "trazos": 77,
+      "muestras": 35624,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 77,
+      "giro": 875,
+      "altura": 52,
+      "cuadro": 86,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 2
+      },
+      "trazos": 78,
+      "muestras": 34046,
+      "forma_media_pct": 0.169,
+      "por_la_mano": 78,
+      "giro": 885,
+      "altura": 52,
+      "cuadro": 87,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 1,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 5,
+        "bote_asa_1": 3
+      },
+      "trazos": 81,
+      "muestras": 32780,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 81,
+      "giro": 895,
+      "altura": 52,
+      "cuadro": 88,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 1,
+        "bote_asa_-1": 3,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 9,
+        "bote_asa_1": 3
+      },
+      "trazos": 89,
+      "muestras": 33086,
+      "forma_media_pct": 0.142,
+      "por_la_mano": 89,
+      "giro": 905,
+      "altura": 52,
+      "cuadro": 89,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_-47": 5,
+        "bote_soporte_1_47": 11,
+        "bote_asa_1": 2
+      },
+      "trazos": 96,
+      "muestras": 34999,
+      "forma_media_pct": 0.112,
+      "por_la_mano": 96,
+      "giro": 915,
+      "altura": 52,
+      "cuadro": 90,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_-1_-47": 6,
+        "bote_soporte_-1_47": 5,
+        "bote_asa_-1": 2,
+        "bote_soporte_1_47": 9,
+        "bote_asa_1": 1
+      },
+      "trazos": 98,
+      "muestras": 36532,
+      "forma_media_pct": 0.101,
+      "por_la_mano": 98,
+      "giro": 925,
+      "altura": 52,
+      "cuadro": 91,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 9,
+        "bote_soporte_-1_-47": 6,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 4,
+        "bote_soporte_1_47": 3,
+        "bote_asa_1": 1
+      },
+      "trazos": 96,
+      "muestras": 37925,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 96,
+      "giro": 935,
+      "altura": 52,
+      "cuadro": 92,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 8,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2
+      },
+      "trazos": 83,
+      "muestras": 36365,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 83,
+      "giro": 945,
+      "altura": 52,
+      "cuadro": 93,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 7,
+        "bote_soporte_-1_47": 2,
+        "bote_asa_-1": 2
+      },
+      "trazos": 84,
+      "muestras": 35835,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 84,
+      "giro": 955,
+      "altura": 52,
+      "cuadro": 94,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 3,
+        "bote_asa_-1": 2
+      },
+      "trazos": 79,
+      "muestras": 35149,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 79,
+      "giro": 965,
+      "altura": 52,
+      "cuadro": 95,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 5,
+        "bote_soporte_-1_-47": 2,
+        "bote_soporte_-1_47": 7,
+        "bote_asa_-1": 2
+      },
+      "trazos": 81,
+      "muestras": 33914,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 80,
+      "giro": 975,
+      "altura": 52,
+      "cuadro": 96,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 6,
+        "bote_tapa": 3,
+        "bote_asa_tapa": 1,
+        "bote_soporte_-1_-47": 3,
+        "bote_soporte_-1_47": 8,
+        "bote_asa_-1": 2
+      },
+      "trazos": 78,
+      "muestras": 32589,
+      "forma_media_pct": 0.151,
+      "por_la_mano": 77,
+      "giro": 985,
+      "altura": 52,
+      "cuadro": 97,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/diagnostico_v14.py --mano mano_v14_c4.pt --clase v14",
+ "_fecha": "2026-11-28 18:03",
+ "mano": "mano_v14_c4.pt",
+ "escala_rel": 0.46,
+ "largo_trazo_en_unidades_de_mano_p10_50_90": [
+  0.206,
+  0.398,
+  1.649
+ ],
+ "muestreo": {
+  "mano": {
+   "n": 889,
+   "puntos": [
+    8.0,
+    10.0,
+    15.0,
+    26.0,
+    46.2
+   ],
+   "ms_entre_puntos": [
+    0.8976,
+    1.8618,
+    5.7767,
+    15.0495,
+    36.6097
+   ],
+   "paso_rel_al_trazo": [
+    0.0012,
+    0.0065,
+    0.0236,
+    0.058,
+    0.1114
+   ],
+   "dur_ms": [
+    125.1604,
+    179.389,
+    265.8081,
+    411.4898,
+    622.7182
+   ],
+   "frac_dt_cero": 0.0
+  },
+  "disenadores_control": {
+   "n": 25112,
+   "puntos": [
+    10.0,
+    20.0,
+    42.0,
+    99.0,
+    204.0
+   ],
+   "ms_entre_puntos": [
+    0.0,
+    0.0,
+    4.592,
+    8.0,
+    18.0
+   ],
+   "paso_rel_al_trazo": [
+    0.0,
+    0.0,
+    0.0036,
+    0.0192,
+    0.0494
+   ],
+   "dur_ms": [
+    107.476,
+    189.0,
+    310.4435,
+    576.0,
+    1306.9
+   ],
+   "frac_dt_cero": 0.4448
+  }
+ },
+ "giro_entre_pasos": {
+  "mano": {
+   "percentiles_10_25_50_75_90": [
+    0.331,
+    0.897,
+    2.431,
+    7.972,
+    46.692
+   ],
+   "frac_menos_de_0_5_grados": 0.1497
+  },
+  "disenadores_control": {
+   "percentiles_10_25_50_75_90": [
+    0.0,
+    0.476,
+    2.391,
+    7.82,
+    25.866
+   ],
+   "frac_menos_de_0_5_grados": 0.2544
+  }
+ },
+ "forma_media_frac": 0.009340875226110268,
+ "forma_peor_frac": 0.030286982344002056,
+ "naturalidad": 84.5,
+ "por_rasgo": {
+  "extremos_vs_centro": 86.1,
+  "cv_vel": 92.1,
+  "pos_pico": 78.5,
+  "ley_potencia_pendiente": 77.7,
+  "resid_isocronia": 85.3,
+  "picos_por_unidad": 77.2,
+  "temblor_rms": 90.1,
+  "vel_inicio_rel": 88.9,
+  "vel_final_rel": 79.4,
+  "gancho_inicio_grados": 79.8,
+  "gancho_final_grados": 85.9,
+  "pausa_ms": 93.5
+ },
+ "segundos": 49
+}

@@ -1,0 +1,7 @@
+{"modo": "3d",
+ "piezas": [
+   {"nombre": "base", "figura": "caja", "tam": [1.4, 1.0, 1.0]},
+   {"nombre": "techo", "figura": "piramide", "alto": 0.9, "sobre": "base"},
+   {"nombre": "bola", "figura": "pelota", "diametro": 0.42, "en_la_punta_de": "techo"}],
+ "camara": {"vuelta": 0, "altura": 12},
+ "semilla": 1}

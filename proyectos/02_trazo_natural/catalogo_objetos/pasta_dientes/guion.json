@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "pasta_dientes",
+  "nombre": "Tubo de pasta de dientes con tapa de rosca",
+  "constructor": "ensamble_catalogo",
+  "unidad": "mm",
+  "mm_por_unidad": 45,
+  "semilla": 3111,
+  "parametros": {
+    "largo": 178,
+    "diametro_cuerpo": 35,
+    "ancho_sello": 51,
+    "grosor_sello": 2.4,
+    "alto_sello": 6,
+    "largo_transicion": 50,
+    "diametro_cuello": 16,
+    "diametro_tapa": 29,
+    "alto_tapa": 20
+  },
+  "camara": {
+    "giro_inicial": 18,
+    "alturas_hoja": [-24, 10, 52],
+    "dibujos_por_segundo": 12
+  }
+}

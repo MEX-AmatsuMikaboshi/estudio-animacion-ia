@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "id": "carrito",
+  "nombre": "Carrito de juguete",
+  "constructor": "piezas_t25",
+  "unidad": "mm",
+  "mm_por_unidad": 30,
+  "semilla": 2563,
+  "parametros": {
+    "piezas": [
+      {
+        "nombre": "carroceria",
+        "figura": "caja",
+        "tam": [
+          40.8,
+          14.4,
+          73.5
+        ],
+        "en": [
+          0,
+          10.8,
+          0
+        ]
+      },
+      {
+        "nombre": "rueda_frente_i",
+        "figura": "cilindro",
+        "tam": [
+          19.8,
+          10.2
+        ],
+        "en": [
+          -23.7,
+          4.8,
+          -24.6
+        ]
+      },
+      {
+        "nombre": "rueda_frente_d",
+        "figura": "cilindro",
+        "tam": [
+          19.8,
+          10.2
+        ],
+        "en": [
+          23.7,
+          4.8,
+          -24.6
+        ]
+      },
+      {
+        "nombre": "rueda_atras_i",
+        "figura": "cilindro",
+        "tam": [
+          19.8,
+          10.2
+        ],
+        "en": [
+          -23.7,
+          4.8,
+          24.6
+        ]
+      },
+      {
+        "nombre": "rueda_atras_d",
+        "figura": "cilindro",
+        "tam": [
+          19.8,
+          10.2
+        ],
+        "en": [
+          23.7,
+          4.8,
+          24.6
+        ]
+      }
+    ],
+    "ruedas": [
+      "rueda_frente_i",
+      "rueda_frente_d",
+      "rueda_atras_i",
+      "rueda_atras_d"
+    ]
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      -20,
+      0,
+      55
+    ],
+    "dibujos_por_segundo": 12,
+    "distancia": 4.4
+  }
+}

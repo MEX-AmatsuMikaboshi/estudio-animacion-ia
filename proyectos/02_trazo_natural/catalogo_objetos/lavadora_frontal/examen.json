@@ -1,0 +1,2301 @@
+{
+  "guion": {
+    "version": 1,
+    "id": "lavadora_frontal",
+    "nombre": "Lavadora de carga frontal",
+    "constructor": "lavanderia",
+    "unidad": "mm",
+    "mm_por_unidad": 290,
+    "semilla": 31062,
+    "parametros": {
+      "ancho": 600,
+      "fondo": 565,
+      "alto": 850,
+      "diametro_puerta": 488,
+      "saliente_puerta": 55
+    },
+    "camara": {
+      "giro_inicial": 204,
+      "alturas_hoja": [
+        0,
+        18,
+        42
+      ],
+      "dibujos_por_segundo": 12,
+      "paso_vuelta": 10
+    }
+  },
+  "mano": "v15 c3 (diseñadores, OpenSketch)",
+  "director": "v6",
+  "criterios": {
+    "error_forma_pct": 2,
+    "error_cierre_pct": 1,
+    "desacuerdos_permitidos": 0
+  },
+  "pruebas": {
+    "forma": "APROBADA",
+    "visibilidad": "APROBADA",
+    "cierre": "APROBADA",
+    "video": "APROBADA",
+    "naturalidad_medida": "APROBADA",
+    "revision_externa": "NO EJECUTADA"
+  },
+  "resumen": {
+    "vistas_hoja": 24,
+    "vistas_vuelta": 98,
+    "vistas_distintas": 111,
+    "muestras": 2718933,
+    "desacuerdos": 0,
+    "peor_forma_media_pct": 0.25,
+    "retorno": {
+      "regreso a la altura": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      },
+      "regreso desde arriba": {
+        "error_pct": 0.0,
+        "misma_visibilidad": true,
+        "imagen_identica": true
+      }
+    },
+    "trazos": 3451,
+    "de_la_mano": 3444,
+    "video": {
+      "cuadros": 110,
+      "fps": 12,
+      "lado_px": 480,
+      "valido": true
+    }
+  },
+  "geometria": {
+    "parametros_mm": {
+      "ancho": 600,
+      "fondo": 565,
+      "alto": 850,
+      "diametro_puerta": 488,
+      "saliente_puerta": 55
+    },
+    "limites_mm": [
+      [
+        -300.0,
+        0.0,
+        -282.5
+      ],
+      [
+        300.0,
+        850.0,
+        337.5
+      ]
+    ],
+    "rayos_tambor": [
+      true,
+      false,
+      false
+    ],
+    "patas": 4,
+    "profundidad_puerta_cerrada_mm": 620
+  },
+  "diagnosticos": {
+    "naturalidad": {
+      "nombre": "Lavadora de carga frontal",
+      "n_dibujos": 111,
+      "n_trazos": 3140,
+      "n_rasgos_medidos": 12,
+      "total": 85.0,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 82.4,
+          "ks": 0.176,
+          "n": 2765,
+          "mediana": 0.4735,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.902
+        },
+        "cv_vel": {
+          "nota": 94.5,
+          "ks": 0.055,
+          "n": 2740,
+          "mediana": 0.7353,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.913
+        },
+        "pos_pico": {
+          "nota": 77.3,
+          "ks": 0.227,
+          "n": 2740,
+          "mediana": 0.6667,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.905
+        },
+        "ley_potencia_pendiente": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 1559,
+          "mediana": -0.3859,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.843
+        },
+        "resid_isocronia": {
+          "nota": 79.9,
+          "ks": 0.201,
+          "n": 2740,
+          "mediana": 0.0438,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.911
+        },
+        "picos_por_unidad": {
+          "nota": 69.3,
+          "ks": 0.307,
+          "n": 1567,
+          "mediana": 4.9869,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.999
+        },
+        "temblor_rms": {
+          "nota": 80.9,
+          "ks": 0.191,
+          "n": 500,
+          "mediana": 0.0045,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.996
+        },
+        "vel_inicio_rel": {
+          "nota": 93.1,
+          "ks": 0.069,
+          "n": 2765,
+          "mediana": 0.1568,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.877
+        },
+        "vel_final_rel": {
+          "nota": 78.1,
+          "ks": 0.219,
+          "n": 2765,
+          "mediana": 0.7522,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.875
+        },
+        "gancho_inicio_grados": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 2765,
+          "mediana": 20.252,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.885
+        },
+        "gancho_final_grados": {
+          "nota": 92.6,
+          "ks": 0.074,
+          "n": 2765,
+          "mediana": 9.0315,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.88
+        },
+        "pausa_ms": {
+          "nota": 92.2,
+          "ks": 0.078,
+          "n": 3029,
+          "mediana": 851.3571,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.983
+        }
+      }
+    },
+    "control_humano": {
+      "nombre": "OpenSketch control",
+      "n_dibujos": 102,
+      "n_trazos": 12323,
+      "n_rasgos_medidos": 12,
+      "total": 86.3,
+      "por_rasgo": {
+        "extremos_vs_centro": {
+          "nota": 93.8,
+          "ks": 0.062,
+          "n": 8814,
+          "mediana": 0.7499,
+          "mediana_humana": 0.7234,
+          "frac_en_rango_humano_p5_p95": 0.852
+        },
+        "cv_vel": {
+          "nota": 95.8,
+          "ks": 0.042,
+          "n": 8606,
+          "mediana": 0.7234,
+          "mediana_humana": 0.7088,
+          "frac_en_rango_humano_p5_p95": 0.887
+        },
+        "pos_pico": {
+          "nota": 88.5,
+          "ks": 0.115,
+          "n": 8606,
+          "mediana": 0.7442,
+          "mediana_humana": 0.7778,
+          "frac_en_rango_humano_p5_p95": 0.873
+        },
+        "ley_potencia_pendiente": {
+          "nota": 81.7,
+          "ks": 0.183,
+          "n": 5444,
+          "mediana": -0.3416,
+          "mediana_humana": -0.4104,
+          "frac_en_rango_humano_p5_p95": 0.87
+        },
+        "resid_isocronia": {
+          "nota": 71.6,
+          "ks": 0.284,
+          "n": 8606,
+          "mediana": 0.3353,
+          "mediana_humana": -0.1445,
+          "frac_en_rango_humano_p5_p95": 0.753
+        },
+        "picos_por_unidad": {
+          "nota": 83.5,
+          "ks": 0.165,
+          "n": 5545,
+          "mediana": 6.691,
+          "mediana_humana": 3.6321,
+          "frac_en_rango_humano_p5_p95": 0.876
+        },
+        "temblor_rms": {
+          "nota": 76.3,
+          "ks": 0.237,
+          "n": 3675,
+          "mediana": 0.002,
+          "mediana_humana": 0.0036,
+          "frac_en_rango_humano_p5_p95": 0.851
+        },
+        "vel_inicio_rel": {
+          "nota": 86.1,
+          "ks": 0.139,
+          "n": 8814,
+          "mediana": 0.1497,
+          "mediana_humana": 0.1287,
+          "frac_en_rango_humano_p5_p95": 0.706
+        },
+        "vel_final_rel": {
+          "nota": 91.6,
+          "ks": 0.084,
+          "n": 8814,
+          "mediana": 1.1076,
+          "mediana_humana": 1.2191,
+          "frac_en_rango_humano_p5_p95": 0.838
+        },
+        "gancho_inicio_grados": {
+          "nota": 92.9,
+          "ks": 0.071,
+          "n": 8814,
+          "mediana": 35.9827,
+          "mediana_humana": 30.0916,
+          "frac_en_rango_humano_p5_p95": 0.86
+        },
+        "gancho_final_grados": {
+          "nota": 91.2,
+          "ks": 0.088,
+          "n": 8814,
+          "mediana": 11.2552,
+          "mediana_humana": 8.8314,
+          "frac_en_rango_humano_p5_p95": 0.884
+        },
+        "pausa_ms": {
+          "nota": 82.2,
+          "ks": 0.178,
+          "n": 12221,
+          "mediana": 476.544,
+          "mediana_humana": 858.5,
+          "frac_en_rango_humano_p5_p95": 0.718
+        }
+      }
+    },
+    "personas_referencia": [
+      "Professional1",
+      "Professional2",
+      "Professional3",
+      "student1",
+      "student2",
+      "student3",
+      "student4",
+      "student5"
+    ],
+    "personas_control": [
+      "Professional4",
+      "Professional5",
+      "Professional6",
+      "student6",
+      "student7",
+      "student8",
+      "student9"
+    ],
+    "juez": {
+      "modelo": "nivel_5_movimiento/cubo_rueda/juez_cpu.pt",
+      "clases": {
+        "humanos": {
+          "trazos": 12323,
+          "tasa": 0.8595309583705266
+        },
+        "mano": {
+          "trazos": 3140,
+          "tasa": 0.8299363057324841
+        }
+      },
+      "exactitud_equilibrada": 0.8447336320515053
+    }
+  },
+  "hoja": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 25,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 1,
+        "lavadora_pata_3": 5
+      },
+      "trazos": 51,
+      "muestras": 35957,
+      "forma_media_pct": 0.165,
+      "por_la_mano": 50,
+      "giro": 204,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 9
+      },
+      "trazos": 47,
+      "muestras": 21640,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 47,
+      "giro": 249,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 9,
+        "lavadora_pata_1": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 31,
+      "muestras": 19592,
+      "forma_media_pct": 0.146,
+      "por_la_mano": 31,
+      "giro": 294,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 2,
+        "lavadora_pata_1": 6,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 28,
+      "muestras": 21233,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 28,
+      "giro": 339,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 6,
+        "lavadora_pata_3": 5
+      },
+      "trazos": 30,
+      "muestras": 21020,
+      "forma_media_pct": 0.14,
+      "por_la_mano": 30,
+      "giro": 384,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 4
+      },
+      "trazos": 25,
+      "muestras": 19236,
+      "forma_media_pct": 0.16,
+      "por_la_mano": 25,
+      "giro": 429,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 12,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1,
+        "lavadora_pata_2": 7,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 44,
+      "muestras": 23881,
+      "forma_media_pct": 0.138,
+      "por_la_mano": 43,
+      "giro": 474,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 25,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 3,
+        "lavadora_pata_2": 2,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 48,
+      "muestras": 35927,
+      "forma_media_pct": 0.154,
+      "por_la_mano": 48,
+      "giro": 519,
+      "altura": 0
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 23,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 37,
+      "muestras": 35319,
+      "forma_media_pct": 0.194,
+      "por_la_mano": 37,
+      "giro": 204,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 5
+      },
+      "trazos": 38,
+      "muestras": 23036,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 38,
+      "giro": 249,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 9
+      },
+      "trazos": 29,
+      "muestras": 20705,
+      "forma_media_pct": 0.137,
+      "por_la_mano": 29,
+      "giro": 294,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 19,
+      "muestras": 20729,
+      "forma_media_pct": 0.179,
+      "por_la_mano": 19,
+      "giro": 339,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 19,
+      "muestras": 21065,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 19,
+      "giro": 384,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 5
+      },
+      "trazos": 25,
+      "muestras": 20207,
+      "forma_media_pct": 0.157,
+      "por_la_mano": 25,
+      "giro": 429,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 35,
+      "muestras": 24531,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 35,
+      "giro": 474,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 23,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 38,
+      "muestras": 35269,
+      "forma_media_pct": 0.172,
+      "por_la_mano": 38,
+      "giro": 519,
+      "altura": 18
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 20,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 37,
+      "muestras": 33675,
+      "forma_media_pct": 0.189,
+      "por_la_mano": 37,
+      "giro": 204,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 6,
+        "lavadora_dial": 2
+      },
+      "trazos": 20,
+      "muestras": 25566,
+      "forma_media_pct": 0.207,
+      "por_la_mano": 20,
+      "giro": 249,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1
+      },
+      "trazos": 17,
+      "muestras": 20644,
+      "forma_media_pct": 0.172,
+      "por_la_mano": 17,
+      "giro": 294,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21079,
+      "forma_media_pct": 0.195,
+      "por_la_mano": 16,
+      "giro": 339,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21141,
+      "forma_media_pct": 0.231,
+      "por_la_mano": 16,
+      "giro": 384,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1
+      },
+      "trazos": 17,
+      "muestras": 20679,
+      "forma_media_pct": 0.238,
+      "por_la_mano": 17,
+      "giro": 429,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 15,
+        "lavadora_puerta": 7,
+        "lavadora_dial": 2
+      },
+      "trazos": 24,
+      "muestras": 26529,
+      "forma_media_pct": 0.215,
+      "por_la_mano": 24,
+      "giro": 474,
+      "altura": 42
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 37,
+      "muestras": 33048,
+      "forma_media_pct": 0.161,
+      "por_la_mano": 37,
+      "giro": 519,
+      "altura": 42
+    }
+  ],
+  "vuelta": [
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 23,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 37,
+      "muestras": 35319,
+      "forma_media_pct": 0.194,
+      "por_la_mano": 37,
+      "giro": 204,
+      "altura": 18,
+      "cuadro": 0,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 5
+      },
+      "trazos": 51,
+      "muestras": 35309,
+      "forma_media_pct": 0.136,
+      "por_la_mano": 51,
+      "giro": 214,
+      "altura": 18,
+      "cuadro": 1,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 20,
+        "lavadora_puerta": 12,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 7
+      },
+      "trazos": 46,
+      "muestras": 32618,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 46,
+      "giro": 224,
+      "altura": 18,
+      "cuadro": 2,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 17,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 8
+      },
+      "trazos": 48,
+      "muestras": 29308,
+      "forma_media_pct": 0.135,
+      "por_la_mano": 48,
+      "giro": 234,
+      "altura": 18,
+      "cuadro": 3,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 15,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 9,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 45,
+      "muestras": 25583,
+      "forma_media_pct": 0.139,
+      "por_la_mano": 45,
+      "giro": 244,
+      "altura": 18,
+      "cuadro": 4,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 13,
+        "lavadora_puerta": 6,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 23,
+      "muestras": 20577,
+      "forma_media_pct": 0.187,
+      "por_la_mano": 23,
+      "giro": 254,
+      "altura": 18,
+      "cuadro": 5,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 10,
+        "lavadora_puerta": 2,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 23,
+      "muestras": 16806,
+      "forma_media_pct": 0.188,
+      "por_la_mano": 23,
+      "giro": 264,
+      "altura": 18,
+      "cuadro": 6,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 4,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 3
+      },
+      "trazos": 25,
+      "muestras": 17487,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 25,
+      "giro": 274,
+      "altura": 18,
+      "cuadro": 7,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 3,
+        "lavadora_pata_1": 3
+      },
+      "trazos": 27,
+      "muestras": 19165,
+      "forma_media_pct": 0.161,
+      "por_la_mano": 27,
+      "giro": 284,
+      "altura": 18,
+      "cuadro": 8,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 9
+      },
+      "trazos": 29,
+      "muestras": 20705,
+      "forma_media_pct": 0.137,
+      "por_la_mano": 29,
+      "giro": 294,
+      "altura": 18,
+      "cuadro": 9,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 8,
+        "lavadora_pata_1": 9
+      },
+      "trazos": 36,
+      "muestras": 21506,
+      "forma_media_pct": 0.102,
+      "por_la_mano": 36,
+      "giro": 304,
+      "altura": 18,
+      "cuadro": 10,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 8
+      },
+      "trazos": 27,
+      "muestras": 21765,
+      "forma_media_pct": 0.162,
+      "por_la_mano": 27,
+      "giro": 314,
+      "altura": 18,
+      "cuadro": 11,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 23,
+      "muestras": 22266,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 23,
+      "giro": 324,
+      "altura": 18,
+      "cuadro": 12,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 4
+      },
+      "trazos": 22,
+      "muestras": 21191,
+      "forma_media_pct": 0.149,
+      "por_la_mano": 22,
+      "giro": 334,
+      "altura": 18,
+      "cuadro": 13,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 19,
+      "muestras": 20479,
+      "forma_media_pct": 0.19,
+      "por_la_mano": 19,
+      "giro": 344,
+      "altura": 18,
+      "cuadro": 14,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 19,
+      "muestras": 19447,
+      "forma_media_pct": 0.204,
+      "por_la_mano": 19,
+      "giro": 354,
+      "altura": 18,
+      "cuadro": 15,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 2
+      },
+      "trazos": 21,
+      "muestras": 19348,
+      "forma_media_pct": 0.176,
+      "por_la_mano": 21,
+      "giro": 364,
+      "altura": 18,
+      "cuadro": 16,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 19,
+      "muestras": 20383,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 19,
+      "giro": 374,
+      "altura": 18,
+      "cuadro": 17,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_2": 1
+      },
+      "trazos": 19,
+      "muestras": 21065,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 19,
+      "giro": 384,
+      "altura": 18,
+      "cuadro": 18,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_2": 5,
+        "lavadora_pata_3": 5
+      },
+      "trazos": 28,
+      "muestras": 22092,
+      "forma_media_pct": 0.168,
+      "por_la_mano": 28,
+      "giro": 394,
+      "altura": 18,
+      "cuadro": 19,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_2": 5,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 23,
+      "muestras": 21416,
+      "forma_media_pct": 0.155,
+      "por_la_mano": 23,
+      "giro": 404,
+      "altura": 18,
+      "cuadro": 20,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 9,
+        "lavadora_pata_3": 5
+      },
+      "trazos": 33,
+      "muestras": 21321,
+      "forma_media_pct": 0.132,
+      "por_la_mano": 33,
+      "giro": 414,
+      "altura": 18,
+      "cuadro": 21,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 9
+      },
+      "trazos": 29,
+      "muestras": 21172,
+      "forma_media_pct": 0.142,
+      "por_la_mano": 29,
+      "giro": 424,
+      "altura": 18,
+      "cuadro": 22,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 21,
+      "muestras": 19296,
+      "forma_media_pct": 0.164,
+      "por_la_mano": 21,
+      "giro": 434,
+      "altura": 18,
+      "cuadro": 23,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 4,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 21,
+      "muestras": 17656,
+      "forma_media_pct": 0.228,
+      "por_la_mano": 21,
+      "giro": 444,
+      "altura": 18,
+      "cuadro": 24,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 3,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 27,
+      "muestras": 16428,
+      "forma_media_pct": 0.199,
+      "por_la_mano": 27,
+      "giro": 454,
+      "altura": 18,
+      "cuadro": 25,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 5,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 3
+      },
+      "trazos": 27,
+      "muestras": 19778,
+      "forma_media_pct": 0.167,
+      "por_la_mano": 27,
+      "giro": 464,
+      "altura": 18,
+      "cuadro": 26,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 35,
+      "muestras": 24531,
+      "forma_media_pct": 0.163,
+      "por_la_mano": 35,
+      "giro": 474,
+      "altura": 18,
+      "cuadro": 27,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 17,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 36,
+      "muestras": 28192,
+      "forma_media_pct": 0.167,
+      "por_la_mano": 36,
+      "giro": 484,
+      "altura": 18,
+      "cuadro": 28,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 19,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 34,
+      "muestras": 31131,
+      "forma_media_pct": 0.183,
+      "por_la_mano": 34,
+      "giro": 494,
+      "altura": 18,
+      "cuadro": 29,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 39,
+      "muestras": 34286,
+      "forma_media_pct": 0.17,
+      "por_la_mano": 39,
+      "giro": 504,
+      "altura": 18,
+      "cuadro": 30,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 23,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 38,
+      "muestras": 35337,
+      "forma_media_pct": 0.165,
+      "por_la_mano": 38,
+      "giro": 514,
+      "altura": 18,
+      "cuadro": 31,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 24,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 42,
+      "muestras": 35669,
+      "forma_media_pct": 0.184,
+      "por_la_mano": 42,
+      "giro": 524,
+      "altura": 18,
+      "cuadro": 32,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 26,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 2,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 45,
+      "muestras": 35674,
+      "forma_media_pct": 0.148,
+      "por_la_mano": 45,
+      "giro": 534,
+      "altura": 18,
+      "cuadro": 33,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 24,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 43,
+      "muestras": 35482,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 43,
+      "giro": 544,
+      "altura": 18,
+      "cuadro": 34,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 24,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 42,
+      "muestras": 35998,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 42,
+      "giro": 554,
+      "altura": 18,
+      "cuadro": 35,
+      "fase": "vuelta a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 23,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 37,
+      "muestras": 35319,
+      "forma_media_pct": 0.194,
+      "por_la_mano": 37,
+      "giro": 564,
+      "altura": 18,
+      "cuadro": 36,
+      "fase": "regreso a la altura"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 23,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 37,
+      "muestras": 35276,
+      "forma_media_pct": 0.186,
+      "por_la_mano": 37,
+      "giro": 564,
+      "altura": 18.12152777777778,
+      "cuadro": 37,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 5
+      },
+      "trazos": 50,
+      "muestras": 35349,
+      "forma_media_pct": 0.145,
+      "por_la_mano": 50,
+      "giro": 574,
+      "altura": 18.47222222222222,
+      "cuadro": 38,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 24,
+        "lavadora_puerta": 12,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 8
+      },
+      "trazos": 45,
+      "muestras": 32985,
+      "forma_media_pct": 0.143,
+      "por_la_mano": 45,
+      "giro": 584,
+      "altura": 19.03125,
+      "cuadro": 39,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 18,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 8
+      },
+      "trazos": 45,
+      "muestras": 29563,
+      "forma_media_pct": 0.141,
+      "por_la_mano": 45,
+      "giro": 594,
+      "altura": 19.77777777777778,
+      "cuadro": 40,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 8,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 51,
+      "muestras": 25946,
+      "forma_media_pct": 0.124,
+      "por_la_mano": 51,
+      "giro": 604,
+      "altura": 20.69097222222222,
+      "cuadro": 41,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 13,
+        "lavadora_puerta": 6,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 23,
+      "muestras": 21033,
+      "forma_media_pct": 0.177,
+      "por_la_mano": 23,
+      "giro": 614,
+      "altura": 21.75,
+      "cuadro": 42,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 8,
+        "lavadora_puerta": 2,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 2,
+        "lavadora_pata_1": 7
+      },
+      "trazos": 32,
+      "muestras": 17217,
+      "forma_media_pct": 0.173,
+      "por_la_mano": 31,
+      "giro": 624,
+      "altura": 22.93402777777778,
+      "cuadro": 43,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 4,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 7,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 29,
+      "muestras": 17885,
+      "forma_media_pct": 0.159,
+      "por_la_mano": 28,
+      "giro": 634,
+      "altura": 24.22222222222222,
+      "cuadro": 44,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 4
+      },
+      "trazos": 24,
+      "muestras": 19529,
+      "forma_media_pct": 0.186,
+      "por_la_mano": 24,
+      "giro": 644,
+      "altura": 25.59375,
+      "cuadro": 45,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 5
+      },
+      "trazos": 28,
+      "muestras": 20817,
+      "forma_media_pct": 0.125,
+      "por_la_mano": 28,
+      "giro": 654,
+      "altura": 27.02777777777778,
+      "cuadro": 46,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_0": 5,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 23,
+      "muestras": 21368,
+      "forma_media_pct": 0.158,
+      "por_la_mano": 23,
+      "giro": 664,
+      "altura": 28.50347222222222,
+      "cuadro": 47,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_pata_0": 4,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 21,
+      "muestras": 21525,
+      "forma_media_pct": 0.132,
+      "por_la_mano": 21,
+      "giro": 674,
+      "altura": 30.0,
+      "cuadro": 48,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21772,
+      "forma_media_pct": 0.208,
+      "por_la_mano": 16,
+      "giro": 684,
+      "altura": 31.496527777777775,
+      "cuadro": 49,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21654,
+      "forma_media_pct": 0.177,
+      "por_la_mano": 16,
+      "giro": 694,
+      "altura": 32.97222222222223,
+      "cuadro": 50,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21272,
+      "forma_media_pct": 0.192,
+      "por_la_mano": 16,
+      "giro": 704,
+      "altura": 34.40625,
+      "cuadro": 51,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3
+      },
+      "trazos": 17,
+      "muestras": 20329,
+      "forma_media_pct": 0.223,
+      "por_la_mano": 17,
+      "giro": 714,
+      "altura": 35.77777777777778,
+      "cuadro": 52,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3
+      },
+      "trazos": 17,
+      "muestras": 20269,
+      "forma_media_pct": 0.224,
+      "por_la_mano": 17,
+      "giro": 724,
+      "altura": 37.06597222222222,
+      "cuadro": 53,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21032,
+      "forma_media_pct": 0.22,
+      "por_la_mano": 16,
+      "giro": 734,
+      "altura": 38.25,
+      "cuadro": 54,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21290,
+      "forma_media_pct": 0.202,
+      "por_la_mano": 16,
+      "giro": 744,
+      "altura": 39.30902777777777,
+      "cuadro": 55,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21414,
+      "forma_media_pct": 0.182,
+      "por_la_mano": 16,
+      "giro": 754,
+      "altura": 40.22222222222223,
+      "cuadro": 56,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20851,
+      "forma_media_pct": 0.187,
+      "por_la_mano": 16,
+      "giro": 764,
+      "altura": 40.96875,
+      "cuadro": 57,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20864,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 16,
+      "giro": 774,
+      "altura": 41.52777777777778,
+      "cuadro": 58,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1
+      },
+      "trazos": 17,
+      "muestras": 20773,
+      "forma_media_pct": 0.25,
+      "por_la_mano": 17,
+      "giro": 784,
+      "altura": 41.87847222222223,
+      "cuadro": 59,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 5,
+        "lavadora_pata_3": 4
+      },
+      "trazos": 27,
+      "muestras": 21016,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 26,
+      "giro": 794,
+      "altura": 42.0,
+      "cuadro": 60,
+      "fase": "subiendo"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3,
+        "lavadora_puerta": 1,
+        "lavadora_dial": 1,
+        "lavadora_pata_2": 4,
+        "lavadora_pata_3": 8
+      },
+      "trazos": 33,
+      "muestras": 19803,
+      "forma_media_pct": 0.127,
+      "por_la_mano": 33,
+      "giro": 804,
+      "altura": 42,
+      "cuadro": 61,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3,
+        "lavadora_puerta": 1,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 4
+      },
+      "trazos": 27,
+      "muestras": 17812,
+      "forma_media_pct": 0.183,
+      "por_la_mano": 27,
+      "giro": 814,
+      "altura": 42,
+      "cuadro": 62,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 15,
+        "lavadora_puerta": 5,
+        "lavadora_dial": 2,
+        "lavadora_pata_2": 1,
+        "lavadora_pata_3": 1
+      },
+      "trazos": 22,
+      "muestras": 23517,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 22,
+      "giro": 824,
+      "altura": 42,
+      "cuadro": 63,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 15,
+        "lavadora_puerta": 7,
+        "lavadora_dial": 2
+      },
+      "trazos": 24,
+      "muestras": 26529,
+      "forma_media_pct": 0.215,
+      "por_la_mano": 24,
+      "giro": 834,
+      "altura": 42,
+      "cuadro": 64,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 15,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 33,
+      "muestras": 29007,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 33,
+      "giro": 844,
+      "altura": 42,
+      "cuadro": 65,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 18,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 33,
+      "muestras": 30545,
+      "forma_media_pct": 0.205,
+      "por_la_mano": 33,
+      "giro": 854,
+      "altura": 42,
+      "cuadro": 66,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 19,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 35,
+      "muestras": 31943,
+      "forma_media_pct": 0.202,
+      "por_la_mano": 35,
+      "giro": 864,
+      "altura": 42,
+      "cuadro": 67,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 20,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 36,
+      "muestras": 32584,
+      "forma_media_pct": 0.166,
+      "por_la_mano": 36,
+      "giro": 874,
+      "altura": 42,
+      "cuadro": 68,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 38,
+      "muestras": 33208,
+      "forma_media_pct": 0.153,
+      "por_la_mano": 38,
+      "giro": 884,
+      "altura": 42,
+      "cuadro": 69,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 19,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2
+      },
+      "trazos": 38,
+      "muestras": 32893,
+      "forma_media_pct": 0.161,
+      "por_la_mano": 38,
+      "giro": 894,
+      "altura": 42,
+      "cuadro": 70,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 19,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2
+      },
+      "trazos": 38,
+      "muestras": 33025,
+      "forma_media_pct": 0.164,
+      "por_la_mano": 38,
+      "giro": 904,
+      "altura": 42,
+      "cuadro": 71,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 21,
+        "lavadora_puerta": 10,
+        "lavadora_dial": 2
+      },
+      "trazos": 36,
+      "muestras": 33509,
+      "forma_media_pct": 0.154,
+      "por_la_mano": 36,
+      "giro": 914,
+      "altura": 42,
+      "cuadro": 72,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 20,
+        "lavadora_puerta": 13,
+        "lavadora_dial": 2
+      },
+      "trazos": 37,
+      "muestras": 33675,
+      "forma_media_pct": 0.189,
+      "por_la_mano": 37,
+      "giro": 924,
+      "altura": 42,
+      "cuadro": 73,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 20,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2
+      },
+      "trazos": 33,
+      "muestras": 33029,
+      "forma_media_pct": 0.178,
+      "por_la_mano": 33,
+      "giro": 934,
+      "altura": 42,
+      "cuadro": 74,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 18,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2
+      },
+      "trazos": 33,
+      "muestras": 31658,
+      "forma_media_pct": 0.171,
+      "por_la_mano": 33,
+      "giro": 944,
+      "altura": 42,
+      "cuadro": 75,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 15,
+        "lavadora_puerta": 11,
+        "lavadora_dial": 2
+      },
+      "trazos": 33,
+      "muestras": 30170,
+      "forma_media_pct": 0.181,
+      "por_la_mano": 33,
+      "giro": 954,
+      "altura": 42,
+      "cuadro": 76,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 9,
+        "lavadora_dial": 2
+      },
+      "trazos": 25,
+      "muestras": 27602,
+      "forma_media_pct": 0.19,
+      "por_la_mano": 25,
+      "giro": 964,
+      "altura": 42,
+      "cuadro": 77,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 14,
+        "lavadora_puerta": 5,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 1
+      },
+      "trazos": 23,
+      "muestras": 24367,
+      "forma_media_pct": 0.147,
+      "por_la_mano": 23,
+      "giro": 974,
+      "altura": 42,
+      "cuadro": 78,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 6,
+        "lavadora_puerta": 2,
+        "lavadora_dial": 2,
+        "lavadora_pata_0": 1,
+        "lavadora_pata_1": 4
+      },
+      "trazos": 27,
+      "muestras": 18412,
+      "forma_media_pct": 0.174,
+      "por_la_mano": 27,
+      "giro": 984,
+      "altura": 42,
+      "cuadro": 79,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 4,
+        "lavadora_puerta": 1,
+        "lavadora_dial": 1,
+        "lavadora_pata_0": 4,
+        "lavadora_pata_1": 4
+      },
+      "trazos": 29,
+      "muestras": 19339,
+      "forma_media_pct": 0.134,
+      "por_la_mano": 29,
+      "giro": 994,
+      "altura": 42,
+      "cuadro": 80,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_dial": 1,
+        "lavadora_pata_0": 6,
+        "lavadora_pata_1": 4
+      },
+      "trazos": 29,
+      "muestras": 20759,
+      "forma_media_pct": 0.136,
+      "por_la_mano": 28,
+      "giro": 1004,
+      "altura": 42,
+      "cuadro": 81,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1
+      },
+      "trazos": 17,
+      "muestras": 20644,
+      "forma_media_pct": 0.172,
+      "por_la_mano": 17,
+      "giro": 1014,
+      "altura": 42,
+      "cuadro": 82,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20844,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 16,
+      "giro": 1024,
+      "altura": 42,
+      "cuadro": 83,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20714,
+      "forma_media_pct": 0.214,
+      "por_la_mano": 16,
+      "giro": 1034,
+      "altura": 42,
+      "cuadro": 84,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21009,
+      "forma_media_pct": 0.211,
+      "por_la_mano": 16,
+      "giro": 1044,
+      "altura": 42,
+      "cuadro": 85,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21056,
+      "forma_media_pct": 0.18,
+      "por_la_mano": 16,
+      "giro": 1054,
+      "altura": 42,
+      "cuadro": 86,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20710,
+      "forma_media_pct": 0.182,
+      "por_la_mano": 16,
+      "giro": 1064,
+      "altura": 42,
+      "cuadro": 87,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3
+      },
+      "trazos": 17,
+      "muestras": 20272,
+      "forma_media_pct": 0.201,
+      "por_la_mano": 17,
+      "giro": 1074,
+      "altura": 42,
+      "cuadro": 88,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3
+      },
+      "trazos": 17,
+      "muestras": 20175,
+      "forma_media_pct": 0.223,
+      "por_la_mano": 17,
+      "giro": 1084,
+      "altura": 42,
+      "cuadro": 89,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20472,
+      "forma_media_pct": 0.208,
+      "por_la_mano": 16,
+      "giro": 1094,
+      "altura": 42,
+      "cuadro": 90,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21141,
+      "forma_media_pct": 0.231,
+      "por_la_mano": 16,
+      "giro": 1104,
+      "altura": 42,
+      "cuadro": 91,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 21174,
+      "forma_media_pct": 0.208,
+      "por_la_mano": 16,
+      "giro": 1114,
+      "altura": 42,
+      "cuadro": 92,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20831,
+      "forma_media_pct": 0.205,
+      "por_la_mano": 16,
+      "giro": 1124,
+      "altura": 42,
+      "cuadro": 93,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5
+      },
+      "trazos": 16,
+      "muestras": 20833,
+      "forma_media_pct": 0.196,
+      "por_la_mano": 16,
+      "giro": 1134,
+      "altura": 42,
+      "cuadro": 94,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1
+      },
+      "trazos": 17,
+      "muestras": 20758,
+      "forma_media_pct": 0.248,
+      "por_la_mano": 17,
+      "giro": 1144,
+      "altura": 42,
+      "cuadro": 95,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 5,
+        "lavadora_puerta": 1,
+        "lavadora_pata_2": 5,
+        "lavadora_pata_3": 4
+      },
+      "trazos": 27,
+      "muestras": 21016,
+      "forma_media_pct": 0.175,
+      "por_la_mano": 26,
+      "giro": 1154,
+      "altura": 42,
+      "cuadro": 96,
+      "fase": "vuelta desde arriba"
+    },
+    {
+      "desacuerdos": 0,
+      "guias": {
+        "lavadora_carcasa": 3,
+        "lavadora_puerta": 1,
+        "lavadora_dial": 1,
+        "lavadora_pata_2": 4,
+        "lavadora_pata_3": 8
+      },
+      "trazos": 33,
+      "muestras": 19803,
+      "forma_media_pct": 0.127,
+      "por_la_mano": 33,
+      "giro": 1164,
+      "altura": 42,
+      "cuadro": 97,
+      "fase": "regreso desde arriba"
+    }
+  ]
+}

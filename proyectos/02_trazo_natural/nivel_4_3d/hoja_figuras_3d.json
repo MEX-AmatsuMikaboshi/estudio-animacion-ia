@@ -1,0 +1,637 @@
+{
+ "semilla": 1400,
+ "celda_px": 300,
+ "celdas": [
+  {
+   "figura": "caja",
+   "vista": "desde arriba",
+   "giro": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 1.7
+   },
+   "trazos": 48,
+   "construccion": 18,
+   "contorno": 30,
+   "por_la_mano": 48,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.64,
+   "desvio_medio_px": 0.3,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 43.6,
+   "orden": [
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio"
+   ],
+   "peor_error_fuga_px": 1.7053025658242404e-13
+  },
+  {
+   "figura": "caja",
+   "vista": "altura de los ojos",
+   "giro": [
+    -25.0,
+    12.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 0.25
+   },
+   "trazos": 51,
+   "construccion": 18,
+   "contorno": 33,
+   "por_la_mano": 51,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.44,
+   "desvio_medio_px": 0.28,
+   "desvio_medio_frac_lado": 0.0012,
+   "lado_px": 228.0,
+   "tiempo_total_s": 49.7,
+   "orden": [
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio"
+   ],
+   "peor_error_fuga_px": 3.410605131648481e-13
+  },
+  {
+   "figura": "caja",
+   "vista": "desde abajo",
+   "giro": [
+    62.0,
+    -8.0,
+    12.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": -1.5
+   },
+   "trazos": 49,
+   "construccion": 18,
+   "contorno": 31,
+   "por_la_mano": 49,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.49,
+   "desvio_medio_px": 0.3,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 43.9,
+   "orden": [
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio"
+   ],
+   "peor_error_fuga_px": 3.730349362740526e-13
+  },
+  {
+   "figura": "pelota",
+   "vista": "desde arriba",
+   "giro": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 1.7
+   },
+   "trazos": 19,
+   "construccion": 4,
+   "contorno": 15,
+   "por_la_mano": 19,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.49,
+   "desvio_medio_px": 0.26,
+   "desvio_medio_frac_lado": 0.0012,
+   "lado_px": 228.0,
+   "tiempo_total_s": 28.4,
+   "orden": [
+    "construccion:silueta",
+    "construccion:eje",
+    "construccion:ecuador",
+    "construccion:meridiano",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "pelota",
+   "vista": "altura de los ojos",
+   "giro": [
+    -25.0,
+    12.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 0.25
+   },
+   "trazos": 21,
+   "construccion": 4,
+   "contorno": 17,
+   "por_la_mano": 21,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 3.14,
+   "desvio_medio_px": 0.28,
+   "desvio_medio_frac_lado": 0.0012,
+   "lado_px": 228.0,
+   "tiempo_total_s": 22.2,
+   "orden": [
+    "construccion:silueta",
+    "construccion:eje",
+    "construccion:ecuador",
+    "construccion:meridiano",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "pelota",
+   "vista": "desde abajo",
+   "giro": [
+    62.0,
+    -8.0,
+    12.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": -1.5
+   },
+   "trazos": 24,
+   "construccion": 4,
+   "contorno": 20,
+   "por_la_mano": 24,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.5,
+   "desvio_medio_px": 0.26,
+   "desvio_medio_frac_lado": 0.0012,
+   "lado_px": 228.0,
+   "tiempo_total_s": 25.2,
+   "orden": [
+    "construccion:silueta",
+    "construccion:eje",
+    "construccion:ecuador",
+    "construccion:meridiano",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "cilindro",
+   "vista": "desde arriba",
+   "giro": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 1.7
+   },
+   "trazos": 31,
+   "construccion": 3,
+   "contorno": 28,
+   "por_la_mano": 31,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.2,
+   "desvio_medio_px": 0.29,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 21.9,
+   "orden": [
+    "construccion:eje",
+    "construccion:elipse",
+    "construccion:elipse",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "cilindro",
+   "vista": "altura de los ojos",
+   "giro": [
+    -25.0,
+    12.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 0.25
+   },
+   "trazos": 29,
+   "construccion": 3,
+   "contorno": 26,
+   "por_la_mano": 29,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.62,
+   "desvio_medio_px": 0.29,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 27.4,
+   "orden": [
+    "construccion:eje",
+    "construccion:elipse",
+    "construccion:elipse",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "cilindro",
+   "vista": "desde abajo",
+   "giro": [
+    62.0,
+    -8.0,
+    12.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": -1.5
+   },
+   "trazos": 28,
+   "construccion": 3,
+   "contorno": 25,
+   "por_la_mano": 28,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.28,
+   "desvio_medio_px": 0.27,
+   "desvio_medio_frac_lado": 0.0012,
+   "lado_px": 228.0,
+   "tiempo_total_s": 31.8,
+   "orden": [
+    "construccion:eje",
+    "construccion:elipse",
+    "construccion:elipse",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "cono",
+   "vista": "desde arriba",
+   "giro": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 1.7
+   },
+   "trazos": 19,
+   "construccion": 2,
+   "contorno": 17,
+   "por_la_mano": 19,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 0.95,
+   "desvio_medio_px": 0.25,
+   "desvio_medio_frac_lado": 0.0011,
+   "lado_px": 228.0,
+   "tiempo_total_s": 16.0,
+   "orden": [
+    "construccion:eje",
+    "construccion:elipse",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "cono",
+   "vista": "altura de los ojos",
+   "giro": [
+    -25.0,
+    12.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 0.25
+   },
+   "trazos": 24,
+   "construccion": 2,
+   "contorno": 22,
+   "por_la_mano": 24,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.51,
+   "desvio_medio_px": 0.29,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 24.0,
+   "orden": [
+    "construccion:eje",
+    "construccion:elipse",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "cono",
+   "vista": "desde abajo",
+   "giro": [
+    62.0,
+    -8.0,
+    12.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": -1.5
+   },
+   "trazos": 23,
+   "construccion": 2,
+   "contorno": 21,
+   "por_la_mano": 23,
+   "fuera_de_guia_por_vuelta": [
+    1,
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.03,
+   "desvio_medio_px": 0.29,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 19.9,
+   "orden": [
+    "construccion:eje",
+    "construccion:elipse",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta",
+    "contorno:silueta"
+   ],
+   "peor_error_fuga_px": null
+  },
+  {
+   "figura": "piramide",
+   "vista": "desde arriba",
+   "giro": [
+    30.0,
+    0.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 1.7
+   },
+   "trazos": 32,
+   "construccion": 7,
+   "contorno": 25,
+   "por_la_mano": 32,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.89,
+   "desvio_medio_px": 0.31,
+   "desvio_medio_frac_lado": 0.0014,
+   "lado_px": 228.0,
+   "tiempo_total_s": 30.6,
+   "orden": [
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:diagonal",
+    "construccion:diagonal",
+    "construccion:eje",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista"
+   ],
+   "peor_error_fuga_px": 4.547473508864641e-13
+  },
+  {
+   "figura": "piramide",
+   "vista": "altura de los ojos",
+   "giro": [
+    -25.0,
+    12.0,
+    0.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": 0.25
+   },
+   "trazos": 40,
+   "construccion": 7,
+   "contorno": 33,
+   "por_la_mano": 40,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.02,
+   "desvio_medio_px": 0.28,
+   "desvio_medio_frac_lado": 0.0012,
+   "lado_px": 228.0,
+   "tiempo_total_s": 33.2,
+   "orden": [
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:diagonal",
+    "construccion:diagonal",
+    "construccion:eje",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista"
+   ],
+   "peor_error_fuga_px": 3.637978807091713e-12
+  },
+  {
+   "figura": "piramide",
+   "vista": "desde abajo",
+   "giro": [
+    62.0,
+    -8.0,
+    12.0
+   ],
+   "camara": {
+    "distancia": 5.0,
+    "altura": -1.5
+   },
+   "trazos": 43,
+   "construccion": 7,
+   "contorno": 36,
+   "por_la_mano": 43,
+   "fuera_de_guia_por_vuelta": [
+    0
+   ],
+   "de_un_toque": 0,
+   "escala_mano_px": 104.9,
+   "desvio_max_px": 1.14,
+   "desvio_medio_px": 0.29,
+   "desvio_medio_frac_lado": 0.0013,
+   "lado_px": 228.0,
+   "tiempo_total_s": 38.8,
+   "orden": [
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:andamio",
+    "construccion:diagonal",
+    "construccion:diagonal",
+    "construccion:eje",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista",
+    "contorno:arista"
+   ],
+   "peor_error_fuga_px": 1.1368683772161603e-12
+  }
+ ]
+}

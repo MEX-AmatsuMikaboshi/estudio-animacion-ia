@@ -1,0 +1,37 @@
+{
+  "unidad": "mm",
+  "cuadro": [1920, 1080],
+  "dibujos": 52,
+  "dibujos_por_segundo": 12,
+  "semilla": 4444,
+  "corte": 13,
+  "calle": {
+    "peralte": 150,
+    "radio_canto": 22,
+    "franjas": [150, 550, 1800, 50],
+    "extremos_x": [-7400, 4200],
+    "arroyo_desde_z": -3800,
+    "puerta_x": -650,
+    "tapa_xz": [-850, -925],
+    "bote_xz": [1580, 425]
+  },
+  "balon": {
+    "x": 90,
+    "z_inicial": 1410,
+    "velocidad_inicial": 1160,
+    "frenado_banqueta": 65,
+    "frenado_arroyo": 930,
+    "restitucion": 0.54,
+    "altura_asentamiento": 5
+  },
+  "general": {
+    "ojo_inicio": [4750, 2640, -4480],
+    "mira": [-340, 1170, 1300],
+    "campo_horizontal_grados": 49
+  },
+  "detalle": {
+    "ojo_inicio": [4900, 1680, -2850],
+    "mira": [280, 470, -155],
+    "campo_horizontal_grados": 28
+  }
+}

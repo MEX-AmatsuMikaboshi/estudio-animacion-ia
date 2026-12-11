@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "refrigerador_bebidas",
+  "nombre": "Refrigerador de bebidas con puerta de vidrio",
+  "constructor": "muebles_tiendita",
+  "unidad": "mm",
+  "mm_por_unidad": 350,
+  "semilla": 7402,
+  "parametros": {
+    "ancho": 686,
+    "alto": 1998,
+    "fondo": 759
+  },
+  "camara": {
+    "giro_inicial": 25,
+    "alturas_hoja": [
+      5,
+      19,
+      37
+    ],
+    "dibujos_por_segundo": 12,
+    "vuelta_alta_unica": true
+  }
+}

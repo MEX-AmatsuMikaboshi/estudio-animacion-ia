@@ -1,0 +1,68 @@
+{
+ "_como": "python -I proyectos/02_trazo_natural/nivel_2_figuras/cpu.py proyectos/02_trazo_natural/nivel_4_3d/elipse_caja/diagnostico_juez.py",
+ "nota": "prob = probabilidad de 'humano' que da el juez; 'acierta' = fracción que reconoce como mano (≤ 0,5)",
+ "mano": {
+  "caja|construccion": {
+   "n": 408,
+   "prob_media": 0.225,
+   "acierta": 0.85
+  },
+  "caja|construccion|andamio": {
+   "n": 288,
+   "prob_media": 0.221,
+   "acierta": 0.861
+  },
+  "caja|construccion|cruz": {
+   "n": 120,
+   "prob_media": 0.233,
+   "acierta": 0.825
+  },
+  "caja|contorno": {
+   "n": 838,
+   "prob_media": 0.211,
+   "acierta": 0.888
+  },
+  "caja|contorno|arista": {
+   "n": 838,
+   "prob_media": 0.211,
+   "acierta": 0.888
+  },
+  "elipse|construccion": {
+   "n": 24,
+   "prob_media": 0.928,
+   "acierta": 0.0
+  },
+  "elipse|construccion|elipse": {
+   "n": 24,
+   "prob_media": 0.928,
+   "acierta": 0.0
+  },
+  "elipse|contorno": {
+   "n": 482,
+   "prob_media": 0.228,
+   "acierta": 0.873
+  },
+  "elipse|contorno|elipse": {
+   "n": 482,
+   "prob_media": 0.228,
+   "acierta": 0.873
+  }
+ },
+ "disenadores_control": {
+  "construccion": {
+   "n": 11874,
+   "prob_media": 0.688,
+   "acierta": 0.716
+  },
+  "contorno": {
+   "n": 12323,
+   "prob_media": 0.755,
+   "acierta": 0.813
+  },
+  "oculta": {
+   "n": 915,
+   "prob_media": 0.733,
+   "acierta": 0.748
+  }
+ }
+}

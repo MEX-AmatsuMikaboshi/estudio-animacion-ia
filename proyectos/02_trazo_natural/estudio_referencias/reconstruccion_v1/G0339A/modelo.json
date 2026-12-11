@@ -1,0 +1,315 @@
+{
+ "id": "G0339A",
+ "objeto": "taza",
+ "obra": "Arrietty · Studio Ghibli",
+ "fuente": "https://www.ghibli.jp/gallery/karigurashi039.jpg",
+ "diseno": {
+  "alto_mm": 95,
+  "iniciales": {
+   "Rt": 35,
+   "Rb": 35,
+   "rf": 3,
+   "e": 4,
+   "ax": 34,
+   "ay": 50,
+   "arv": 22,
+   "c1": 25,
+   "d1": 3,
+   "c2": 22,
+   "d2": 5,
+   "at": 4.5,
+   "phi": 130
+  },
+  "rejilla_el": [
+   10,
+   20,
+   35
+  ],
+  "asa_modo": "curva"
+ },
+ "escala": "[SUPUESTO] taza de 95 mm de alto; todo lo demás es proporción medida",
+ "medidas": {
+  "Rt": {
+   "valor": 43.78,
+   "error_tipico": 1.44,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "radio exterior en la boca"
+  },
+  "Rb": {
+   "valor": 43.65,
+   "error_tipico": 2.51,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "radio exterior en la base"
+  },
+  "rf": {
+   "valor": 14.92,
+   "error_tipico": 8.45,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "radio del redondeo de la base"
+  },
+  "e": {
+   "valor": 10.58,
+   "error_tipico": 0.91,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "grueso de la pared en la boca"
+  },
+  "ax": {
+   "valor": 43.72,
+   "error_tipico": 47.44,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa: distancia del centro del arco al eje de la taza"
+  },
+  "ay": {
+   "valor": 50.1,
+   "error_tipico": 22.09,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa: altura del centro del arco"
+  },
+  "arv": {
+   "valor": 32.58,
+   "error_tipico": 1.65,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "asa: radio vertical del arco"
+  },
+  "c1": {
+   "valor": 29.12,
+   "error_tipico": 36.97,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa (curva): cuánto sale el punto de control de arriba",
+   "nota": "los puntos de control se compensan entre sí; lo que se juzga es la forma (ángulos de los brazos y cuánto sale)"
+  },
+  "d1": {
+   "valor": 27.68,
+   "error_tipico": 35.13,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa (curva): cuánto sube (+) o baja (-) el punto de control de arriba",
+   "nota": "los puntos de control se compensan entre sí; lo que se juzga es la forma (ángulos de los brazos y cuánto sale)"
+  },
+  "c2": {
+   "valor": 21.16,
+   "error_tipico": 27.94,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa (curva): cuánto sale el punto de control de abajo",
+   "nota": "los puntos de control se compensan entre sí; lo que se juzga es la forma (ángulos de los brazos y cuánto sale)"
+  },
+  "d2": {
+   "valor": -17.79,
+   "error_tipico": 22.09,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa (curva): cuánto sube (+) o baja (-) el punto de control de abajo",
+   "nota": "los puntos de control se compensan entre sí; lo que se juzga es la forma (ángulos de los brazos y cuánto sale)"
+  },
+  "at": {
+   "valor": 6.82,
+   "error_tipico": 0.44,
+   "unidad": "mm",
+   "estado": "medido",
+   "que_es": "asa: radio del tubo (medio grueso)"
+  },
+  "phi": {
+   "valor": 129.88,
+   "error_tipico": 50.74,
+   "unidad": "°",
+   "estado": "convención",
+   "que_es": "asa: hacia dónde apunta alrededor del eje (solo tiene sentido junto con la cámara; lo que se mide es asa_mira)"
+  },
+  "asa_mira": {
+   "valor": 39.9,
+   "error_tipico": 4.2,
+   "unidad": "°",
+   "estado": "medido",
+   "que_es": "asa: ángulo entre hacia dónde apunta y la cámara (0 = apunta a la cámara, 90 = de perfil)",
+   "metodo_error": "perfil: se reajusta en cada ángulo (paso de 10°), Δχ² <= 4",
+   "rango_perfil": [
+    36.1,
+    44.5
+   ]
+  },
+  "asa_sale": {
+   "valor": 25.8,
+   "error_tipico": 4.7,
+   "unidad": "mm",
+   "estado": "poco determinado",
+   "que_es": "asa: cuánto sale del cuerpo en su parte más salida (con el grueso del tubo)",
+   "metodo_error": "perfil: se reajusta en cada ángulo (paso de 10°), Δχ² <= 4",
+   "rango_perfil": [
+    22.8,
+    32.2
+   ]
+  },
+  "asa_brazo_arriba": {
+   "valor": 43.5,
+   "error_tipico": 26.8,
+   "unidad": "°",
+   "estado": "poco determinado",
+   "que_es": "asa: ángulo del brazo de arriba al salir del cuerpo (+ sube, - baja)"
+  },
+  "asa_brazo_abajo": {
+   "valor": -40.1,
+   "error_tipico": 56.4,
+   "unidad": "°",
+   "estado": "poco determinado",
+   "que_es": "asa: ángulo del brazo de abajo al salir del cuerpo (+ sube, - baja)"
+  }
+ },
+ "lectura_facil": {
+  "alto_mm": 95.0,
+  "diametro_boca_mm": 87.6,
+  "diametro_base_mm": 87.3,
+  "alto_entre_diametro": 1.08,
+  "redondeo_base_mm": 14.9,
+  "pared_mm": 10.6,
+  "asa_sale_mm": 25.8,
+  "asa_altura_de_lo_que_mas_sale_mm": 58.9,
+  "asa_alto_mm": 85.2,
+  "asa_grueso_mm": 13.6,
+  "asa_hueco_alto_mm": 51.5,
+  "asa_union_arriba_mm": 82.7,
+  "asa_union_abajo_mm": 17.5,
+  "asa_brazo_arriba_grados": 43.5,
+  "asa_brazo_abajo_grados": -40.1,
+  "asa_forma": "curva libre: brazo de arriba sube 44°, brazo de abajo baja 40°; sale más arriba",
+  "asa_forma_corta": "arriba sube 44° · abajo baja 40°",
+  "asa_respecto_a_camara_grados": 39.9,
+  "asa_forma_segura": false
+ },
+ "camara": {
+  "cy": 1153.947,
+  "cz": 3220.91,
+  "yaw": 5.788,
+  "pitch": 14.27,
+  "roll": 2.895,
+  "logf": 3.416,
+  "cx": 0.0
+ },
+ "camara_error_tipico": {
+  "cy": 910.715,
+  "cz": 2813.897,
+  "yaw": 5.076,
+  "pitch": 3.693,
+  "roll": 1.793,
+  "logf": 0.392,
+  "cx": 0.0
+ },
+ "ajuste": {
+  "rms_marcas_px": 0.74,
+  "ruido_estimado_px": 0.89,
+  "tinta": {
+   "muestras": 1970,
+   "mediana_px": 1.0540925533894598,
+   "cerca_2px": 0.7152284263959391,
+   "tinta_explicada": 0.8832565284178188
+  },
+  "metodo": "solo marcas; la tinta se mide al final pero no se usa para ajustar",
+  "residuos_por_marca": {
+   "cuerpo_izq": 0.11,
+   "cuerpo_der": 0.79,
+   "cuerpo_abajo": 0.44,
+   "boca_atras": 0.69,
+   "asa_afuera": 0.36,
+   "asa_adentro": 0.96,
+   "asa_union": 1.9,
+   "boca_dentro_lados_i": 0.71,
+   "boca_dentro_lados_d": 0.51
+  }
+ },
+ "perfil_asa": {
+  "filas": [
+   {
+    "angulo": 2,
+    "suma_cuadrados": 1841.31,
+    "pegado_chi2": 0.04,
+    "chi2": 2324.63,
+    "asa_sale_mm": 94.5,
+    "delta_chi2": 2292.59
+   },
+   {
+    "angulo": 10,
+    "suma_cuadrados": 1109.28,
+    "pegado_chi2": 0.0,
+    "chi2": 1400.43,
+    "asa_sale_mm": 97.0,
+    "delta_chi2": 1368.39
+   },
+   {
+    "angulo": 20,
+    "suma_cuadrados": 213.79,
+    "pegado_chi2": 0.02,
+    "chi2": 269.93,
+    "asa_sale_mm": 68.5,
+    "delta_chi2": 237.89
+   },
+   {
+    "angulo": 30,
+    "suma_cuadrados": 45.92,
+    "pegado_chi2": 0.0,
+    "chi2": 57.97,
+    "asa_sale_mm": 41.4,
+    "delta_chi2": 25.93
+   },
+   {
+    "angulo": 40,
+    "suma_cuadrados": 25.38,
+    "pegado_chi2": 0.0,
+    "chi2": 32.04,
+    "asa_sale_mm": 26.3,
+    "delta_chi2": 0.0
+   },
+   {
+    "angulo": 50,
+    "suma_cuadrados": 41.22,
+    "pegado_chi2": 0.02,
+    "chi2": 52.06,
+    "asa_sale_mm": 18.5,
+    "delta_chi2": 20.02
+   },
+   {
+    "angulo": 60,
+    "suma_cuadrados": 83.81,
+    "pegado_chi2": 0.08,
+    "chi2": 105.89,
+    "asa_sale_mm": 15.1,
+    "delta_chi2": 73.85
+   },
+   {
+    "angulo": 70,
+    "suma_cuadrados": 124.87,
+    "pegado_chi2": 0.18,
+    "chi2": 157.83,
+    "asa_sale_mm": 13.3,
+    "delta_chi2": 125.79
+   },
+   {
+    "angulo": 80,
+    "suma_cuadrados": 163.35,
+    "pegado_chi2": 0.16,
+    "chi2": 206.39,
+    "asa_sale_mm": 10.6,
+    "delta_chi2": 174.35
+   },
+   {
+    "angulo": 90,
+    "suma_cuadrados": 171.42,
+    "pegado_chi2": 0.24,
+    "chi2": 216.65,
+    "asa_sale_mm": 10.3,
+    "delta_chi2": 184.61
+   }
+  ],
+  "ruido_px": 0.89,
+  "aceptado": "delta_chi2 <= 4, con las orillas interpoladas",
+  "muestras_cuerpo": "100 x 120",
+  "nota": "se barrió el ángulo del asa respecto a la cámara; en cada uno se reajustó todo lo demás"
+ }
+}

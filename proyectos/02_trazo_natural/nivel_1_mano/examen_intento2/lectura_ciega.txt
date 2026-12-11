@@ -1,0 +1,6 @@
+Lectura a ciegas de hoja_a_ciegas.png (intento 2), hecha por Claude el 2026-11-28 ~03:50 ANTES de abrir clave.json.
+Criterio: caminos con temblor fino de dirección o esquinas raras = mano.
+Elegí como "mano": 2, 3, 7, 10, 11, 14, 16, 18, 20, 21, 22, 24
+Clave (p = persona, m = mano): 1:p 2:m 3:m 4:m 5:p 6:p 7:p 8:m 9:p 10:p 11:m 12:m 13:m 14:m 15:m 16:p 17:p 18:m 19:p 20:p 21:m 22:p 23:p 24:m
+Aciertos: 14 de 24 (58 %). Azar = 12. En el intento 1, Codex acertó 16 de 24 en su hoja.
+Comprobación: python -I -c con clave.json (el conteo se hizo comparando la lista de arriba con la clave).

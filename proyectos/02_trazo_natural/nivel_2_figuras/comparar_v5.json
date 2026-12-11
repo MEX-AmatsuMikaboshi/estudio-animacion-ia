@@ -1,0 +1,118 @@
+{
+ "n_por_figura": 40,
+ "lambda": 1.0,
+ "por_mano": {
+  "v4": {
+   "error_medio_pct": 0.79,
+   "error_mediano_pct": 0.35,
+   "trazos_error_mas_10pct": 1,
+   "trazos_error_mas_25pct": 1,
+   "trazos": 246,
+   "naturalidad": 84.0,
+   "naturalidad_por_rasgo": {
+    "extremos_vs_centro": 92.2,
+    "cv_vel": 89.8,
+    "pos_pico": 93.3,
+    "ley_potencia_pendiente": 86.4,
+    "resid_isocronia": 76.8,
+    "picos_por_unidad": 77.3,
+    "temblor_rms": 68.0,
+    "vel_inicio_rel": 87.9,
+    "vel_final_rel": 94.4,
+    "gancho_inicio_grados": 77.6,
+    "gancho_final_grados": 82.2,
+    "pausa_ms": 81.5
+   },
+   "por_figura": {
+    "circle": {
+     "error_mediano_pct": 0.31,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 40
+    },
+    "square": {
+     "error_mediano_pct": 0.31,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 43
+    },
+    "triangle": {
+     "error_mediano_pct": 0.35,
+     "trazos_error_mas_10pct": 1,
+     "trazos_error_mas_25pct": 1,
+     "trazos": 56
+    },
+    "hexagon": {
+     "error_mediano_pct": 0.39,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 61
+    },
+    "star": {
+     "error_mediano_pct": 0.38,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 46
+    }
+   }
+  },
+  "v5": {
+   "error_medio_pct": 0.72,
+   "error_mediano_pct": 0.34,
+   "trazos_error_mas_10pct": 1,
+   "trazos_error_mas_25pct": 0,
+   "trazos": 246,
+   "naturalidad": 88.0,
+   "naturalidad_por_rasgo": {
+    "extremos_vs_centro": 96.3,
+    "cv_vel": 95.7,
+    "pos_pico": 95.6,
+    "ley_potencia_pendiente": 89.3,
+    "resid_isocronia": 85.7,
+    "picos_por_unidad": 81.4,
+    "temblor_rms": 79.7,
+    "vel_inicio_rel": 93.4,
+    "vel_final_rel": 94.9,
+    "gancho_inicio_grados": 77.0,
+    "gancho_final_grados": 85.0,
+    "pausa_ms": 81.5
+   },
+   "por_figura": {
+    "circle": {
+     "error_mediano_pct": 0.31,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 40
+    },
+    "square": {
+     "error_mediano_pct": 0.3,
+     "trazos_error_mas_10pct": 1,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 43
+    },
+    "triangle": {
+     "error_mediano_pct": 0.34,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 56
+    },
+    "hexagon": {
+     "error_mediano_pct": 0.44,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 61
+    },
+    "star": {
+     "error_mediano_pct": 0.35,
+     "trazos_error_mas_10pct": 0,
+     "trazos_error_mas_25pct": 0,
+     "trazos": 46
+    }
+   }
+  }
+ },
+ "personas_reserva": {
+  "naturalidad": 93.4,
+  "n_dibujos": 200
+ }
+}

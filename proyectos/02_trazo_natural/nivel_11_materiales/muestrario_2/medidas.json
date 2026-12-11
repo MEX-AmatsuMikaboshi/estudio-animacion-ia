@@ -1,0 +1,133 @@
+{
+  "Concreto": {
+    "antes": {
+      "comparaciones": 8732,
+      "desacuerdos": 0,
+      "guias": {
+        "banqueta_base": 6
+      }
+    },
+    "despues": {
+      "comparaciones": 9711,
+      "desacuerdos": 0,
+      "guias": {
+        "banqueta_base": 6,
+        "concreto": 30
+      }
+    },
+    "pixeles_cambiados": 265
+  },
+  "Plástico": {
+    "antes": {
+      "comparaciones": 13681,
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2
+      }
+    },
+    "despues": {
+      "comparaciones": 22592,
+      "desacuerdos": 0,
+      "guias": {
+        "bote_cuerpo": 7,
+        "bote_tapa": 5,
+        "bote_asa_tapa": 4,
+        "bote_soporte_1_-47": 2,
+        "bote_soporte_1_47": 1,
+        "bote_asa_1": 2,
+        "plastico": 10
+      }
+    },
+    "pixeles_cambiados": 3586
+  },
+  "Cerámica": {
+    "antes": {
+      "comparaciones": 6033,
+      "desacuerdos": 0,
+      "guias": {
+        "taza_te_cuerpo": 13,
+        "taza_te_asa": 2
+      }
+    },
+    "despues": {
+      "comparaciones": 6792,
+      "desacuerdos": 0,
+      "guias": {
+        "taza_te_cuerpo": 13,
+        "taza_te_asa": 2,
+        "ceramica": 2
+      }
+    },
+    "pixeles_cambiados": 255
+  },
+  "Papel": {
+    "antes": {
+      "comparaciones": 41150,
+      "desacuerdos": 0,
+      "guias": {
+        "tapa_inferior": 5,
+        "paginas": 5,
+        "tapa_superior": 1,
+        "lomo": 1,
+        "portada": 1
+      }
+    },
+    "despues": {
+      "comparaciones": 77145,
+      "desacuerdos": 0,
+      "guias": {
+        "tapa_inferior": 5,
+        "paginas": 5,
+        "tapa_superior": 1,
+        "lomo": 1,
+        "portada": 1,
+        "papel": 13
+      }
+    },
+    "pixeles_cambiados": 5076
+  },
+  "Hule": {
+    "antes": {
+      "comparaciones": 28122,
+      "desacuerdos": 0,
+      "guias": {
+        "neumatico": 17,
+        "rin": 8
+      }
+    },
+    "despues": {
+      "comparaciones": 30261,
+      "desacuerdos": 0,
+      "guias": {
+        "neumatico": 17,
+        "rin": 8,
+        "hule": 10
+      }
+    },
+    "pixeles_cambiados": 470
+  },
+  "Corteza": {
+    "antes": {
+      "comparaciones": 72,
+      "desacuerdos": 0,
+      "tinta": {
+        "trazos": 84,
+        "por_la_mano": 84
+      }
+    },
+    "despues": {
+      "comparaciones": 72,
+      "desacuerdos": 0,
+      "tinta": {
+        "trazos": 133,
+        "por_la_mano": 132
+      }
+    },
+    "pixeles_cambiados": 1201
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "pasos": 216,
+  "dt_s": 0.011111111111111112,
+  "nodos": 1300,
+  "flexion": 0.22,
+  "margen_nodos_mm": 2.6,
+  "cambio_maximo_ultimo_paso_mm": 0.01257134085596535,
+  "correccion_maxima_de_pose_mm": 5.171411912455834,
+  "suavizado_del_desplazamiento_en_celdas": 0,
+  "fraccion_de_guia_horizontal": 0,
+  "cruces_propios": {
+    "pares_candidatos": 15678,
+    "pares_con_cruce": 0,
+    "indices": []
+  },
+  "estiramiento_p95_pct": 20.988499259348913,
+  "estiramiento_maximo_pct": 77.98695852599748,
+  "parametros": {
+    "titulo": "Tejido de punto",
+    "flexion": 0.22,
+    "traccion": 0.1,
+    "onda": 2.7,
+    "amplitud": 35,
+    "orilla": 0.52,
+    "pliegues": [
+      [
+        0.24,
+        0.09,
+        0.71
+      ],
+      [
+        0.53,
+        0.21,
+        0.83
+      ],
+      [
+        0.75,
+        0.11,
+        0.67
+      ]
+    ]
+  },
+  "triangulos": 2448,
+  "contactos": {
+    "silla_asiento": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 48.07008323447252
+    },
+    "silla_pata_frente_i": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 335.44322545726726
+    },
+    "silla_poste_trasero_i": {
+      "triangulos_interiores": 0,
+      "candidatos": 7,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.2000000000000455
+    },
+    "silla_larguero_i": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 78.07008323447252
+    },
+    "silla_pata_frente_d": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 335.44322545726726
+    },
+    "silla_poste_trasero_d": {
+      "triangulos_interiores": 0,
+      "candidatos": 9,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.1999999999999886
+    },
+    "silla_larguero_d": {
+      "triangulos_interiores": 0,
+      "cota_por_cajas_mm": 78.07008323447252
+    },
+    "silla_riel_inferior": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 12.49704654789204
+    },
+    "silla_travesano_superior": {
+      "triangulos_interiores": 0,
+      "candidatos": 109,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 1.1999999999999318
+    },
+    "silla_barrote_1": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 13.101787231815045
+    },
+    "silla_barrote_2": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 14.822650830596473
+    },
+    "silla_barrote_3": {
+      "triangulos_interiores": 0,
+      "candidatos": 0,
+      "muestras": 110160,
+      "holgura_muestreada_mm": 21.373156687859307
+    }
+  },
+  "gravedad_efectiva_mm_s2": 2000.0,
+  "fraccion_de_guia_en_profundidad": 0.056,
+  "caida_mm": 397.9299167655273,
+  "amplitud_borde_frontal_mm": 40.86060808532952,
+  "desplazamiento_maximo_mm": 92.18627673357287,
+  "separacion_hilera_superior_mm": 6.232940088106034,
+  "comparaciones": 43849,
+  "desacuerdos": 0,
+  "guias_de_tela": [
+    "borde_tela",
+    "borde_tela",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_0",
+    "quiebre_tela_1",
+    "quiebre_tela_2",
+    "quiebre_tela_3",
+    "quiebre_tela_4",
+    "junta_dobladillo",
+    "junta_dobladillo",
+    "junta_dobladillo",
+    "pliegue_0",
+    "pliegue_1",
+    "pliegue_2",
+    "costilla_0",
+    "costilla_1",
+    "costilla_2",
+    "costilla_3",
+    "costilla_4",
+    "costilla_5",
+    "costilla_6",
+    "costilla_7",
+    "costilla_8",
+    "costilla_9",
+    "costilla_10",
+    "costilla_11",
+    "costilla_12",
+    "costilla_13",
+    "costilla_14",
+    "costilla_15",
+    "costilla_16",
+    "costilla_17",
+    "costilla_18",
+    "costilla_19",
+    "costilla_20",
+    "costilla_21",
+    "costilla_22",
+    "costilla_23",
+    "costilla_24",
+    "costilla_25",
+    "costilla_26",
+    "costilla_27",
+    "punto_0_0",
+    "punto_0_1",
+    "punto_0_2",
+    "punto_1_0",
+    "punto_1_1",
+    "punto_1_2",
+    "punto_2_0",
+    "punto_2_1",
+    "punto_2_2",
+    "punto_3_0",
+    "punto_3_1",
+    "punto_3_2",
+    "punto_4_0",
+    "punto_4_1",
+    "punto_4_2"
+  ],
+  "tamaño_imagen": [
+    620,
+    620
+  ],
+  "camara": {
+    "ojo_inicio": [
+      1080,
+      1060,
+      -1510
+    ],
+    "ojo_fin": [
+      1080,
+      1060,
+      -1510
+    ],
+    "mira": [
+      0,
+      455,
+      3
+    ],
+    "campo_horizontal_grados": 36,
+    "cuadro": [
+      620,
+      620
+    ],
+    "semilla": 3750
+  }
+}

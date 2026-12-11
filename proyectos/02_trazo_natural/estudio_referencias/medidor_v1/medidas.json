@@ -1,0 +1,1173 @@
+{
+  "referencias": [
+    {
+      "id": "G0256",
+      "objeto": "silla",
+      "fuente": "https://www.ghibli.jp/gallery/majo006.jpg",
+      "ancho_px": 301.0,
+      "costo_recortado_px": 11.223620758733052,
+      "camara": {
+        "giro": -142.64574753967062,
+        "altura": -4.119803233579078,
+        "distancia_radios": 4.733497609290396,
+        "ladeo": 0.30529676447793486,
+        "escala_px_unidad": 170.78140059004238,
+        "centro_x_px": 168.6748673389531,
+        "centro_y_px": 261.3142919218549
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 7.525,
+          "muestras_evaluadas": 1786,
+          "cobertura": 0.6080627099664053,
+          "cobertura_15_por_mil": 0.4955207166853303,
+          "cobertura_40_por_mil": 0.6875699888017918,
+          "aristas_por_estado": {
+            "cubierta": 11,
+            "parcial": 5,
+            "sin soporte": 7
+          }
+        },
+        "interior": {
+          "umbral_px": 7.525,
+          "muestras_evaluadas": 2663,
+          "cobertura": 0.3173113030416823,
+          "cobertura_15_por_mil": 0.19226436349981224,
+          "cobertura_40_por_mil": 0.3837776943297033,
+          "aristas_por_estado": {
+            "cubierta": 8,
+            "parcial": 8,
+            "sin soporte": 23
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 16,
+          "mediana_px": 3.0649999999999995
+        },
+        "interior": {
+          "trozos": 10,
+          "mediana_px": 2.5
+        }
+      },
+      "razon_grosor_contorno_interior": 1.2259999999999998,
+      "por_zona": {
+        "asiento": {
+          "mediana_px": 20.420829666449574,
+          "p90_px": 82.69487381445337,
+          "mediana_pct_ancho": 6.78432879284039,
+          "muestras": 675
+        },
+        "patas": {
+          "mediana_px": 8.452618043480555,
+          "p90_px": 42.41229671438267,
+          "mediana_pct_ancho": 2.8081787519868953,
+          "muestras": 2244
+        },
+        "respaldo": {
+          "mediana_px": 15.02429695082316,
+          "p90_px": 37.99973494563771,
+          "mediana_pct_ancho": 4.991460781004372,
+          "muestras": 1530
+        }
+      },
+      "radios_observados": [
+        {
+          "esquina": "esquina superior derecha de la tabla del respaldo",
+          "radio_px": 10.262691372217562,
+          "radio_pct_ancho": 3.409532017348027,
+          "error_radial_px": 0.1804999927511495,
+          "centro_original_px": [
+            433.59583333333336,
+            330.0729166666667
+          ],
+          "puntos_originales": [
+            [
+              432,
+              320
+            ],
+            [
+              436,
+              320
+            ],
+            [
+              440,
+              322
+            ],
+            [
+              442,
+              324
+            ],
+            [
+              443,
+              327
+            ],
+            [
+              444,
+              331
+            ]
+          ]
+        }
+      ],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 11,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 3,
+          "varios_fragmentos": 5,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [
+        {
+          "pieza": "poste_i",
+          "aristas": [
+            "poste_i/1-3",
+            "poste_i/3-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "poste_i",
+          "aristas": [
+            "poste_i/5-7",
+            "poste_i/3-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "poste_d",
+          "aristas": [
+            "poste_d/2-3",
+            "poste_d/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_frente_i",
+          "aristas": [
+            "pata_frente_i/5-7",
+            "pata_frente_i/1-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_frente_d",
+          "aristas": [
+            "pata_frente_d/0-1",
+            "pata_frente_d/1-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_frente_d",
+          "aristas": [
+            "pata_frente_d/1-3",
+            "pata_frente_d/2-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/0-1",
+            "pata_atras_i/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/0-1",
+            "pata_atras_i/1-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/1-3",
+            "pata_atras_i/3-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_d",
+          "aristas": [
+            "pata_atras_d/0-1",
+            "pata_atras_d/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_d",
+          "aristas": [
+            "pata_atras_d/2-3",
+            "pata_atras_d/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        }
+      ],
+      "segmentos_por_tipo": {
+        "contorno": 49,
+        "interior": 22,
+        "cerca de oculta": 3,
+        "detalle": 52,
+        "sin pareja": 102
+      }
+    },
+    {
+      "id": "G0254",
+      "objeto": "silla",
+      "fuente": "https://www.ghibli.jp/gallery/majo004.jpg",
+      "ancho_px": 151.0,
+      "costo_recortado_px": 8.948699225581533,
+      "camara": {
+        "giro": 142.6400611305557,
+        "altura": 2.8489745591862894,
+        "distancia_radios": 3.9037851212275605,
+        "ladeo": 0.28752235075257915,
+        "escala_px_unidad": 106.60638543730542,
+        "centro_x_px": 48.28918118282091,
+        "centro_y_px": 170.79916153495196
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 3.7750000000000004,
+          "muestras_evaluadas": 1688,
+          "cobertura": 0.3471563981042654,
+          "cobertura_15_por_mil": 0.2292654028436019,
+          "cobertura_40_por_mil": 0.45734597156398105,
+          "aristas_por_estado": {
+            "cubierta": 5,
+            "parcial": 10,
+            "sin soporte": 12
+          }
+        },
+        "interior": {
+          "umbral_px": 3.7750000000000004,
+          "muestras_evaluadas": 1849,
+          "cobertura": 0.3780421849648459,
+          "cobertura_15_por_mil": 0.28069226608977826,
+          "cobertura_40_por_mil": 0.4413196322336398,
+          "aristas_por_estado": {
+            "cubierta": 14,
+            "parcial": 5,
+            "sin soporte": 14
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 0,
+          "mediana_px": null
+        },
+        "interior": {
+          "trozos": 0,
+          "mediana_px": null
+        }
+      },
+      "razon_grosor_contorno_interior": null,
+      "por_zona": {
+        "asiento": {
+          "mediana_px": 14.690947962195608,
+          "p90_px": 84.95512877443082,
+          "mediana_pct_ancho": 9.729104610725567,
+          "muestras": 966
+        },
+        "patas": {
+          "mediana_px": 10.31032799037564,
+          "p90_px": 69.97143091603742,
+          "mediana_pct_ancho": 6.828031781705722,
+          "muestras": 1351
+        },
+        "respaldo": {
+          "mediana_px": 5.47877176279497,
+          "p90_px": 26.38872200342874,
+          "mediana_pct_ancho": 3.628325670725146,
+          "muestras": 1220
+        }
+      },
+      "radios_observados": [],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 4,
+          "varios_fragmentos": 1,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 3,
+          "varios_fragmentos": 11,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [
+        {
+          "pieza": "asiento",
+          "aristas": [
+            "asiento/5-7",
+            "asiento/3-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "asiento",
+          "aristas": [
+            "asiento/5-7",
+            "asiento/1-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "respaldo",
+          "aristas": [
+            "respaldo/5-7",
+            "respaldo/3-7"
+          ],
+          "hueco_aparente_px": 28.764166348204185,
+          "hueco_pct_ancho": 19.04911678689019
+        },
+        {
+          "pieza": "respaldo",
+          "aristas": [
+            "respaldo/5-7",
+            "respaldo/4-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "poste_i",
+          "aristas": [
+            "poste_i/6-7",
+            "poste_i/5-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "poste_i",
+          "aristas": [
+            "poste_i/5-7",
+            "poste_i/4-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "poste_d",
+          "aristas": [
+            "poste_d/4-6",
+            "poste_d/4-5"
+          ],
+          "hueco_aparente_px": 13.329138531784622,
+          "hueco_pct_ancho": 8.827244060784517
+        },
+        {
+          "pieza": "poste_d",
+          "aristas": [
+            "poste_d/4-6",
+            "poste_d/6-7"
+          ],
+          "hueco_aparente_px": 13.454003244703802,
+          "hueco_pct_ancho": 8.909935923644902
+        },
+        {
+          "pieza": "poste_d",
+          "aristas": [
+            "poste_d/6-7",
+            "poste_d/5-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "poste_d",
+          "aristas": [
+            "poste_d/5-7",
+            "poste_d/4-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/4-6",
+            "pata_atras_i/4-5"
+          ],
+          "hueco_aparente_px": 13.29255630501739,
+          "hueco_pct_ancho": 8.803017420541318
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/5-7",
+            "pata_atras_i/4-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_d",
+          "aristas": [
+            "pata_atras_d/4-6",
+            "pata_atras_d/4-5"
+          ],
+          "hueco_aparente_px": 19.73271426056757,
+          "hueco_pct_ancho": 13.068022689117594
+        },
+        {
+          "pieza": "pata_atras_d",
+          "aristas": [
+            "pata_atras_d/5-7",
+            "pata_atras_d/4-5"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        }
+      ],
+      "segmentos_por_tipo": {
+        "contorno": 7,
+        "interior": 7,
+        "cerca de oculta": 0,
+        "detalle": 14,
+        "sin pareja": 20
+      }
+    },
+    {
+      "id": "G0319",
+      "objeto": "silla",
+      "fuente": "https://www.ghibli.jp/gallery/karigurashi019.jpg",
+      "ancho_px": 203.0,
+      "costo_recortado_px": 14.840246742743858,
+      "camara": {
+        "giro": -108.81936677596622,
+        "altura": -8.345492992062184,
+        "distancia_radios": 10.263542656792145,
+        "ladeo": 2.1062363098508516,
+        "escala_px_unidad": 132.37496222276928,
+        "centro_x_px": 135.55338078750347,
+        "centro_y_px": 204.3359663335745
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 5.075,
+          "muestras_evaluadas": 2064,
+          "cobertura": 0.2601744186046512,
+          "cobertura_15_por_mil": 0.15988372093023256,
+          "cobertura_40_por_mil": 0.37693798449612403,
+          "aristas_por_estado": {
+            "cubierta": 4,
+            "parcial": 9,
+            "sin soporte": 19
+          }
+        },
+        "interior": {
+          "umbral_px": 5.075,
+          "muestras_evaluadas": 1959,
+          "cobertura": 0.1669218989280245,
+          "cobertura_15_por_mil": 0.11638591117917305,
+          "cobertura_40_por_mil": 0.23328228688106176,
+          "aristas_por_estado": {
+            "cubierta": 2,
+            "parcial": 6,
+            "sin soporte": 26
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 3,
+          "mediana_px": null
+        },
+        "interior": {
+          "trozos": 2,
+          "mediana_px": null
+        }
+      },
+      "razon_grosor_contorno_interior": null,
+      "por_zona": {
+        "asiento": {
+          "mediana_px": 29.88278864990841,
+          "p90_px": 76.52806808905163,
+          "mediana_pct_ancho": 14.720585541826804,
+          "muestras": 676
+        },
+        "patas": {
+          "mediana_px": 27.04825215851685,
+          "p90_px": 60.15617017736996,
+          "mediana_pct_ancho": 13.324262147052634,
+          "muestras": 2136
+        },
+        "respaldo": {
+          "mediana_px": 11.381375612665902,
+          "p90_px": 25.15834186414893,
+          "mediana_pct_ancho": 5.606588971756602,
+          "muestras": 1211
+        }
+      },
+      "radios_observados": [
+        {
+          "esquina": "giro superior del canto interior del respaldo",
+          "radio_px": 12.003126386952552,
+          "radio_pct_ancho": 5.912870141355937,
+          "error_radial_px": 0.28540015273127806,
+          "centro_original_px": [
+            450.63816064997064,
+            597.2436552475083
+          ],
+          "puntos_originales": [
+            [
+              447,
+              586
+            ],
+            [
+              452,
+              585
+            ],
+            [
+              457,
+              587
+            ],
+            [
+              460,
+              590
+            ],
+            [
+              462,
+              595
+            ],
+            [
+              463,
+              598
+            ]
+          ]
+        }
+      ],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 1,
+          "varios_fragmentos": 3,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 1,
+          "varios_fragmentos": 1,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [
+        {
+          "pieza": "respaldo",
+          "aristas": [
+            "respaldo/1-3",
+            "respaldo/3-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/0-1",
+            "pata_atras_i/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/0-1",
+            "pata_atras_i/1-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/1-3",
+            "pata_atras_i/3-7"
+          ],
+          "hueco_aparente_px": 23.193575802264526,
+          "hueco_pct_ancho": 11.425406799145087
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/5-7",
+            "pata_atras_i/3-7"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_atras_i",
+          "aristas": [
+            "pata_atras_i/5-7",
+            "pata_atras_i/4-5"
+          ],
+          "hueco_aparente_px": 62.90467740815551,
+          "hueco_pct_ancho": 30.98752581682537
+        }
+      ],
+      "segmentos_por_tipo": {
+        "contorno": 12,
+        "interior": 5,
+        "cerca de oculta": 5,
+        "detalle": 2,
+        "sin pareja": 36
+      }
+    },
+    {
+      "id": "G1129",
+      "objeto": "mesa",
+      "fuente": "https://www.ghibli.jp/gallery/porco001.jpg",
+      "ancho_px": 301.0,
+      "costo_recortado_px": 8.208684654869925,
+      "camara": {
+        "giro": -86.77312139871785,
+        "altura": 0.6728859960109976,
+        "distancia_radios": 8.090513864077693,
+        "ladeo": -2.4158076003402575,
+        "escala_px_unidad": 135.0316853975165,
+        "centro_x_px": 181.04146356077896,
+        "centro_y_px": 174.10998435113908
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 7.525,
+          "muestras_evaluadas": 2036,
+          "cobertura": 0.5795677799607073,
+          "cobertura_15_por_mil": 0.4960707269155206,
+          "cobertura_40_por_mil": 0.7185658153241651,
+          "aristas_por_estado": {
+            "cubierta": 12,
+            "parcial": 5,
+            "sin soporte": 7
+          }
+        },
+        "interior": {
+          "umbral_px": 7.525,
+          "muestras_evaluadas": 387,
+          "cobertura": 1.0,
+          "cobertura_15_por_mil": 0.9948320413436692,
+          "cobertura_40_por_mil": 1.0,
+          "aristas_por_estado": {
+            "cubierta": 11,
+            "parcial": 0,
+            "sin soporte": 0
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 24,
+          "mediana_px": 3.0
+        },
+        "interior": {
+          "trozos": 5,
+          "mediana_px": 2.25
+        }
+      },
+      "razon_grosor_contorno_interior": 1.3333333333333333,
+      "por_zona": {
+        "patas": {
+          "mediana_px": 2.8460313055369753,
+          "p90_px": 20.857499517784504,
+          "mediana_pct_ancho": 0.9455253506767358,
+          "muestras": 1690
+        },
+        "tablero": {
+          "mediana_px": 4.996809178842908,
+          "p90_px": 11.728142485361047,
+          "mediana_pct_ancho": 1.6600694946321954,
+          "muestras": 733
+        }
+      },
+      "radios_observados": [],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 3,
+          "varios_fragmentos": 9,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 4,
+          "varios_fragmentos": 7,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [
+        {
+          "pieza": "pata_1",
+          "aristas": [
+            "pata_1/0-1",
+            "pata_1/1-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_1",
+          "aristas": [
+            "pata_1/1-3",
+            "pata_1/2-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_3",
+          "aristas": [
+            "pata_3/2-3",
+            "pata_3/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_4",
+          "aristas": [
+            "pata_4/1-3",
+            "pata_4/2-3"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        },
+        {
+          "pieza": "pata_4",
+          "aristas": [
+            "pata_4/2-3",
+            "pata_4/0-2"
+          ],
+          "hueco_aparente_px": 0.0,
+          "hueco_pct_ancho": 0.0
+        }
+      ],
+      "segmentos_por_tipo": {
+        "contorno": 51,
+        "interior": 11,
+        "cerca de oculta": 0,
+        "detalle": 13,
+        "sin pareja": 45
+      }
+    },
+    {
+      "id": "G0267",
+      "objeto": "taza",
+      "fuente": "https://www.ghibli.jp/gallery/majo017.jpg",
+      "ancho_px": 193.0,
+      "costo_recortado_px": 8.406551401951388,
+      "camara": {
+        "giro": -136.2479748195853,
+        "altura": 8.119088305616083,
+        "distancia_radios": 20.397232962156423,
+        "ladeo": 1.1283515891099902,
+        "escala_px_unidad": 2.130564862677563,
+        "centro_x_px": 107.25285227155784,
+        "centro_y_px": 91.42256408191096
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 4.825,
+          "muestras_evaluadas": 940,
+          "cobertura": 0.6563829787234042,
+          "cobertura_15_por_mil": 0.4734042553191489,
+          "cobertura_40_por_mil": 0.7904255319148936,
+          "aristas_por_estado": {
+            "cubierta": 2,
+            "parcial": 4,
+            "sin soporte": 0
+          }
+        },
+        "interior": {
+          "umbral_px": 4.825,
+          "muestras_evaluadas": 929,
+          "cobertura": 0.29709364908503766,
+          "cobertura_15_por_mil": 0.20667384284176535,
+          "cobertura_40_por_mil": 0.3789020452099031,
+          "aristas_por_estado": {
+            "cubierta": 0,
+            "parcial": 3,
+            "sin soporte": 2
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 4,
+          "mediana_px": null
+        },
+        "interior": {
+          "trozos": 2,
+          "mediana_px": null
+        }
+      },
+      "razon_grosor_contorno_interior": null,
+      "por_zona": {
+        "asa": {
+          "mediana_px": 2.1794369624455623,
+          "p90_px": 5.959904153125745,
+          "mediana_pct_ancho": 1.1292419494536592,
+          "muestras": 164
+        },
+        "boca": {
+          "mediana_px": 5.303169576803273,
+          "p90_px": 19.10641326622547,
+          "mediana_pct_ancho": 2.747756257411022,
+          "muestras": 1100
+        },
+        "cuerpo": {
+          "mediana_px": 11.612990181162328,
+          "p90_px": 25.301251794699137,
+          "mediana_pct_ancho": 6.017093358115195,
+          "muestras": 605
+        }
+      },
+      "radios_observados": [],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 2,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 0,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [],
+      "segmentos_por_tipo": {
+        "contorno": 9,
+        "interior": 6,
+        "cerca de oculta": 4,
+        "detalle": 0,
+        "sin pareja": 34
+      }
+    },
+    {
+      "id": "G0339A",
+      "objeto": "taza",
+      "fuente": "https://www.ghibli.jp/gallery/karigurashi039.jpg",
+      "ancho_px": 82.0,
+      "costo_recortado_px": 2.2253984130423445,
+      "camara": {
+        "giro": 115.06943637412462,
+        "altura": 14.887492700562998,
+        "distancia_radios": 16.157295676601578,
+        "ladeo": 5.882674447656693,
+        "escala_px_unidad": 0.9225440440071142,
+        "centro_x_px": 41.98719963658816,
+        "centro_y_px": 55.05358680600857
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 2.75,
+          "muestras_evaluadas": 499,
+          "cobertura": 0.48897795591182364,
+          "cobertura_15_por_mil": 0.38877755511022044,
+          "cobertura_40_por_mil": 0.5651302605210421,
+          "aristas_por_estado": {
+            "cubierta": 1,
+            "parcial": 3,
+            "sin soporte": 1
+          }
+        },
+        "interior": {
+          "umbral_px": 2.75,
+          "muestras_evaluadas": 396,
+          "cobertura": 0.8712121212121212,
+          "cobertura_15_por_mil": 0.696969696969697,
+          "cobertura_40_por_mil": 0.9141414141414141,
+          "aristas_por_estado": {
+            "cubierta": 4,
+            "parcial": 0,
+            "sin soporte": 0
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 3,
+          "mediana_px": null
+        },
+        "interior": {
+          "trozos": 4,
+          "mediana_px": null
+        }
+      },
+      "razon_grosor_contorno_interior": null,
+      "por_zona": {
+        "asa": {
+          "mediana_px": 1.2982830932737164,
+          "p90_px": 3.8513341095403724,
+          "mediana_pct_ancho": 1.5832720649679468,
+          "muestras": 153
+        },
+        "boca": {
+          "mediana_px": 2.028027383038166,
+          "p90_px": 5.717424956501041,
+          "mediana_pct_ancho": 2.4732041256563,
+          "muestras": 479
+        },
+        "cuerpo": {
+          "mediana_px": 2.0296927014457165,
+          "p90_px": 7.627943671379009,
+          "mediana_pct_ancho": 2.475235001763069,
+          "muestras": 263
+        }
+      },
+      "radios_observados": [],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 1,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 1,
+          "varios_fragmentos": 3,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [],
+      "segmentos_por_tipo": {
+        "contorno": 3,
+        "interior": 7,
+        "cerca de oculta": 0,
+        "detalle": 4,
+        "sin pareja": 12
+      }
+    },
+    {
+      "id": "G0339B",
+      "objeto": "taza",
+      "fuente": "https://www.ghibli.jp/gallery/karigurashi039.jpg",
+      "ancho_px": 78.0,
+      "costo_recortado_px": 2.369400842704932,
+      "camara": {
+        "giro": 64.99911619162464,
+        "altura": 14.46444291158189,
+        "distancia_radios": 22.21689338411546,
+        "ladeo": -1.0262446652853336,
+        "escala_px_unidad": 0.9778936828356812,
+        "centro_x_px": 56.90509967410563,
+        "centro_y_px": 60.01011314084762
+      },
+      "cobertura": {
+        "contorno": {
+          "umbral_px": 2.75,
+          "muestras_evaluadas": 522,
+          "cobertura": 0.39655172413793105,
+          "cobertura_15_por_mil": 0.25287356321839083,
+          "cobertura_40_por_mil": 0.4329501915708812,
+          "aristas_por_estado": {
+            "cubierta": 0,
+            "parcial": 4,
+            "sin soporte": 1
+          }
+        },
+        "interior": {
+          "umbral_px": 2.75,
+          "muestras_evaluadas": 432,
+          "cobertura": 0.8518518518518519,
+          "cobertura_15_por_mil": 0.6458333333333334,
+          "cobertura_40_por_mil": 0.8958333333333334,
+          "aristas_por_estado": {
+            "cubierta": 4,
+            "parcial": 0,
+            "sin soporte": 0
+          }
+        }
+      },
+      "grosores": {
+        "contorno": {
+          "trozos": 2,
+          "mediana_px": null
+        },
+        "interior": {
+          "trozos": 4,
+          "mediana_px": null
+        }
+      },
+      "razon_grosor_contorno_interior": null,
+      "por_zona": {
+        "asa": {
+          "mediana_px": 1.2412683427525475,
+          "p90_px": 2.845311082715634,
+          "mediana_pct_ancho": 1.5913696701955737,
+          "muestras": 166
+        },
+        "boca": {
+          "mediana_px": 2.2182916417454277,
+          "p90_px": 5.096906017847749,
+          "mediana_pct_ancho": 2.843963643263369,
+          "muestras": 507
+        },
+        "cuerpo": {
+          "mediana_px": 4.105634337808734,
+          "p90_px": 10.457963556159624,
+          "mediana_pct_ancho": 5.263633766421454,
+          "muestras": 281
+        }
+      },
+      "radios_observados": [],
+      "fragmentacion": {
+        "contorno": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 0,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 4,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "huecos_en_uniones": [],
+      "segmentos_por_tipo": {
+        "contorno": 3,
+        "interior": 10,
+        "cerca de oculta": 0,
+        "detalle": 14,
+        "sin pareja": 16
+      }
+    }
+  ],
+  "promedios_por_objeto": {
+    "silla": {
+      "n": 3,
+      "error_pct_ancho": 5.655178304771037,
+      "cobertura_media_por_tipo": {
+        "contorno": 0.4051311755584406,
+        "interior": 0.28742512897818423
+      },
+      "desajuste_mediano_pct_ancho_por_zona": {
+        "asiento": 10.411339648464255,
+        "patas": 7.6534908935817505,
+        "respaldo": 4.742125141162039
+      },
+      "grosor_razones_validas": 1,
+      "grosor_razon_media": 1.2259999999999998,
+      "radios_muestra_n": 2,
+      "radio_medio_pct_ancho": 4.661201079351982,
+      "uniones_muestra_n": 31,
+      "hueco_medio_pct_ancho": 3.260331274095128,
+      "fragmentacion_total": {
+        "contorno": {
+          "un_fragmento": 5,
+          "varios_fragmentos": 15,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 7,
+          "varios_fragmentos": 17,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "segmentos_por_tipo_total": {
+        "contorno": 68,
+        "interior": 34,
+        "cerca de oculta": 8,
+        "detalle": 68,
+        "sin pareja": 158
+      }
+    },
+    "mesa": {
+      "n": 1,
+      "error_pct_ancho": 2.727137759092998,
+      "cobertura_media_por_tipo": {
+        "contorno": 0.5795677799607073,
+        "interior": 1.0
+      },
+      "desajuste_mediano_pct_ancho_por_zona": {
+        "patas": 0.9455253506767358,
+        "tablero": 1.6600694946321954
+      },
+      "grosor_razones_validas": 1,
+      "grosor_razon_media": 1.3333333333333333,
+      "radios_muestra_n": 0,
+      "radio_medio_pct_ancho": null,
+      "uniones_muestra_n": 5,
+      "hueco_medio_pct_ancho": 0.0,
+      "fragmentacion_total": {
+        "contorno": {
+          "un_fragmento": 3,
+          "varios_fragmentos": 9,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 4,
+          "varios_fragmentos": 7,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "segmentos_por_tipo_total": {
+        "contorno": 51,
+        "interior": 11,
+        "cerca de oculta": 0,
+        "detalle": 13,
+        "sin pareja": 45
+      }
+    },
+    "taza": {
+      "n": 3,
+      "error_pct_ancho": 3.3691066689313804,
+      "cobertura_media_por_tipo": {
+        "contorno": 0.5139708862577196,
+        "interior": 0.6733858740496702
+      },
+      "desajuste_mediano_pct_ancho_por_zona": {
+        "asa": 1.4346278948723932,
+        "boca": 2.6883080087768967,
+        "cuerpo": 4.585320708766573
+      },
+      "grosor_razones_validas": 0,
+      "grosor_razon_media": null,
+      "radios_muestra_n": 0,
+      "radio_medio_pct_ancho": null,
+      "uniones_muestra_n": 0,
+      "hueco_medio_pct_ancho": null,
+      "fragmentacion_total": {
+        "contorno": {
+          "un_fragmento": 0,
+          "varios_fragmentos": 3,
+          "sin_fragmento_largo": 0
+        },
+        "interior": {
+          "un_fragmento": 1,
+          "varios_fragmentos": 7,
+          "sin_fragmento_largo": 0
+        }
+      },
+      "segmentos_por_tipo_total": {
+        "contorno": 15,
+        "interior": 23,
+        "cerca de oculta": 4,
+        "detalle": 18,
+        "sin pareja": 62
+      }
+    }
+  }
+}

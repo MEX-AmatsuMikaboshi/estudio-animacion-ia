@@ -1,0 +1,30 @@
+{
+ "_fuente": "OpenSketch (Gryaditskaya et al. 2019), personas de REFERENCIA de T15; medido con comun.usar_pausas_disenadores y comun.modelo_duracion [MEDIDO]",
+ "pausa_ms": {
+  "p5": 139.0,
+  "p25": 312.0,
+  "p50": 886.0225,
+  "p75": 2711.104000000001,
+  "p95": 10992.549999999967
+ },
+ "modelo_duracion": {
+  "construccion": {
+   "b": 0.2790280511079715,
+   "c": -0.9455330725168458,
+   "s": 0.6028561238528389,
+   "n": 4841
+  },
+  "contorno": {
+   "b": 0.3563560062087748,
+   "c": -0.6441565289333011,
+   "s": 0.6253826346253469,
+   "n": 7634
+  },
+  "oculta": {
+   "b": 0.3237759573519757,
+   "c": -0.6509099526806872,
+   "s": 0.590462461320046,
+   "n": 534
+  }
+ }
+}

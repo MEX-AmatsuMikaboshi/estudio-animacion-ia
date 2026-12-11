@@ -1,0 +1,4 @@
+hora,segundos,temp_c,potencia_w,memoria_mib,uso_pct,ventilador_pct,reloj_mhz,evento
+2026-11-28 02:20:09,0,66.0,29.32,1332.0,0.0,51.0,405.0,inicio: C:\Users\USUARIO\AppData\Local\Programs\Python\Python312\python.exe -I proyectos/02_trazo_natural/nivel_0_datos/prueba_gpu.py --segundos 120 --continuar
+2026-11-28 02:20:24,15,69.0,177.99,1758.0,74.0,50.0,1556.0,PARADO: más de 0.25 min
+2026-11-28 02:20:25,16,67.0,52.41,1332.0,0.0,51.0,1531.0,fin (código 5)

@@ -1,0 +1,21 @@
+# T32 · Contacto, arrastre y recuperación
+
+## Cómo mostrar que el cepillo toca la superficie
+
+- **Richard Williams, *The Animator’s Survival Kit*, edición revisada, ISBN 978-0-86547-8978.** El índice de la vista previa sitúa «Simple Overlap» en la p. 223 y «Overlapping Action» en la p. 226, dentro del capítulo de flexibilidad que empieza en la p. 217. [Ficha de Macmillan](https://us.macmillan.com/books/9780865478978/theanimatorssurvivalkit/) · [Vista previa de la edición](https://books.google.com/books/about/The_Animator_s_Survival_Kit.html?id=w1ADDQAAQBAJ).
+- **Frank Thomas y Ollie Johnston, *The Illusion of Life: Disney Animation*, ISBN 978-0-7868-6070-8.** La guía de Disney para *Dreams Come True* resume el aplastamiento y estiramiento y la acción superpuesta en los apartados 1 y 5 (p. 12). El apartado 8 (p. 13) describe movimientos secundarios que acompañan la acción principal. [Disney Editions](https://www.penguinrandomhouse.com/books/727679/illusion-of-life-the-by-frank-thomas/) · [Guía de Disney, p. 12](http://a.dolimg.com/media/en-US/disneyeducationalproductions/noma/pdf/DE1775_NOMA_TG.pdf#page=12) · [P. 13](http://a.dolimg.com/media/en-US/disneyeducationalproductions/noma/pdf/DE1775_NOMA_TG.pdf#page=13).
+- **John Lasseter, «Principles of Traditional Animation Applied to 3D Computer Animation», 1987.** El §2.1 (pp. 36–37) muestra la deformación en el golpe de una pelota. El §2.5 (pp. 39–40) distingue el arrastre de las partes flexibles y su movimiento residual. El §2.10 (p. 42) explica cómo hacer que la consecuencia del movimiento sea legible y apoye la acción principal. [Artículo de SIGGRAPH](https://doi.org/10.1145/37402.37407) · [Texto alojado en Northwestern](https://users.cs.northwestern.edu/~animation/Lasseter_1987.pdf).
+
+[DECISIÓN DE DISEÑO] El cuerpo rígido del cepillo lleva la acción. Las puntas se quedan atrás durante la pasada, cambian de inclinación con un pequeño retraso cuando cambia el sentido y terminan de enderezarse después de despegar. La altura proyectada de las cerdas disminuye al doblarse y su longitud se conserva. Una cámara lateral ligeramente elevada permite ver el arco y el apoyo juntos.
+
+## Una cerda como varita empotrada
+
+**Carol Livermore, MIT 2.001, notas de la clase 23, p. 1.** La relación entre momento y curvatura es `M = EI · κ`. La página da la curva de una viga fija por un extremo con una carga puntual en el otro. **Cirelli et al.**, *Numerical and Machine-Aided Experimental Models for Simulating the 3D Compliance of a Toothbrush*, §2, pp. 3–6, modelan la flexibilidad de las cerdas, el contacto con la superficie y la interacción entre cerdas. [Notas de MIT](https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/e5a0d036c217b7c10b335ab17b56dcad_lec21.pdf#page=1) · [Artículo, DOI 10.3390/machines11080783](https://doi.org/10.3390/machines11080783).
+
+[CÁLCULO] Si `s` mide la distancia desde la raíz, `L` es el largo y `F` es la carga lateral de punta, el momento lineal es `M(s) = F(L−s)`. Integrar `κ = M/EI` con tangente vertical en la raíz da `θ(s) = (F/EI)(Ls−s²/2)`. Al usar `u = s/L`, queda `θ(u) = A(2u−u²)`, donde `A` es el ángulo de punta. La curvatura es mayor en la raíz y llega a cero en la punta.
+
+[DECISIÓN DE DISEÑO] Para la pose de contacto se usa ese perfil de ángulos y se integra una tangente de largo unitario en 3D. El ángulo de punta se ajusta hasta que la cápsula toque el plano. Todos los ángulos quedan por debajo de 90°, por lo que cada tramo baja hacia la punta y ella es la parte más baja. Al invertir el recorrido, cada fila se abre por su lado durante la transición. Al levantar el cepillo se aplica una relajación programada. Los tiempos y ángulos sirven para leer el dibujo. Las fuerzas reales, la fricción y el contacto entre cerdas requerirían el tipo de modelo y contraste experimental del artículo de Cirelli et al.
+
+## Pasta sobre el cepillo, para después
+
+[DECISIÓN DE DISEÑO] Para una futura prueba habría que describir una masa deformable con volumen, medir cuánto se extiende bajo carga y cómo se queda adherida al retirar el tubo. El examen separaría contacto con las cerdas, volumen antes y después, y continuidad del borde cuando cambie la cámara. El comportamiento de una pasta concreta depende de su formulación [SIN VERIFICAR] [DATO NO VERIFICADO].

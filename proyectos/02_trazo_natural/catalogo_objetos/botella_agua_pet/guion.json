@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "botella_agua_pet",
+  "nombre": "Botella de agua de PET",
+  "constructor": "utiles_escolares",
+  "unidad": "mm",
+  "mm_por_unidad": 70,
+  "semilla": 8002,
+  "parametros": {"ancho": 65, "fondo": 65, "alto": 195, "abolladura": 5.5},
+  "camara": {"giro_inicial": 221, "alturas_hoja": [4, 17, 39], "dibujos_por_segundo": 12, "paso_vuelta": 10}
+}

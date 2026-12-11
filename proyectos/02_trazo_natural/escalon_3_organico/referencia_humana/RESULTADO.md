@@ -1,0 +1,21 @@
+# Referencia humana para el escalón 3
+
+Quick, Draw! ofrece las categorías `tree`, `flower`, `leaf` y `house plant` con trazos crudos y tiempo. La copia local solo contiene `leaf`. Los dibujos se hicieron para un juego con un límite de 20 segundos. Sirven para comparar la forma de un borde simple. Para medir la naturalidad de una copa en capas, de pétalos en perspectiva o de nervaduras finas hacen falta referencias humanas que incluyan esos detalles. [Google Creative Lab, The Quick, Draw! Dataset y licencia CC BY 4.0](https://github.com/googlecreativelab/quickdraw-dataset#license) · [Categorías oficiales](https://github.com/googlecreativelab/quickdraw-dataset/blob/master/categories.txt) · [Ficha de Google con el protocolo de captura](https://huggingface.co/datasets/google/quickdraw/blob/main/README.md).
+
+OpenSketch ofrece tiempo y presión de tableta, pero sus 12 modelos son objetos de diseño industrial. El artículo de los autores identifica la licencia de los datos como CC0. Sirve de antecedente de captura para encargar una referencia de botánica con tableta. [Gryaditskaya et al., OpenSketch, 2019, págs. 1 y 7](https://repo-sam.inria.fr/d3/OpenSketch/Gryaditskaya_OpenSketch_AuthorsVersion.pdf).
+
+Hay dos referencias humanas de acceso abierto para mirar la construcción. El Cleveland Museum of Art describe líneas densas en la copa del estudio de Jules Coignet y árboles más tenues al fondo. El dibujo del estudio recurre a capas de color y a trazos interiores separados para crear esa profundidad. La acuarela de William Catto muestra una margarita común y sirve como referencia del aspecto de la flor. Las fichas ofrecen imágenes fijas. [Jules Coignet, Tree Study, Cleveland Museum of Art](https://www.clevelandart.org/art/2009.459) · [William Catto, Common Daisy, Aberdeen Archives, Gallery & Museums, CC0](https://emuseum.aberdeencity.gov.uk/objects/77143/common-daisy-bellis-perennis).
+
+**Ficus, diagnóstico espacial EJECUTADO.** [DECISIÓN DE DISEÑO] Aislé el borde de cada hoja y lo dibujé de cerca con la misma pasada de línea limpia de T38. De cada dibujo humano tomé el trazo más largo si casi cerraba y tenía el tamaño mínimo en ambos ejes. Normalicé cada borde por su lado mayor y medí el cierre, la longitud y cuánto se aparta de una copia suavizada a la misma escala. La distancia KS va de 0 a 1. Un número alto indica que las distribuciones difieren. El control usa dibujos humanos separados de la referencia. `leaf` ya se usó en la escuela, así que la muestra puede incluir dibujos vistos durante el desarrollo de la mano.
+
+| Medida [MEDIDO] | Mediana, 10 hojas del ficus | Mediana, 120 contornos humanos | KS ficus/humano | KS entre grupos humanos (120/120) |
+|---|---:|---:|---:|---:|
+| Hueco del cierre (% del lado) | 0,00 | 4,52 | 0,992 | 0,150 |
+| Longitud (en lados) | 2,764 | 2,717 | 0,508 | 0,150 |
+| Desvío local (% del lado) | 0,335 | 0,358 | 0,517 | 0,117 |
+
+En la hoja mezclada identifiqué los 20 bordes por su origen al cotejar mi selección con la clave. El ficus se reconoce por las dos puntas que se repiten, la inclinación común de los acercamientos y el cierre. Los bordes humanos cambian más de silueta y de orientación. Por ese motivo, las distancias mezclan diferencias de forma y de gesto. Los puntos de la tinta final se guardan con posición y grosor, sin tiempo. El diagnóstico espacial deja pendiente el examen del movimiento de la mano. Dibujos humanos de Google Creative Lab, CC BY 4.0, recortados por trazo, normalizados y redibujados con el mismo grosor que el ficus. [Hoja mezclada](hoja_a_ciegas.png) · [Lectura de Codex](lectura_codex.json) · [Clave](clave.json) · [Medidas e índices](medidas.json).
+
+**Árbol y flor, naturalidad BLOQUEADA.** En los datos locales no hay bordes humanos de masas de follaje o de pétalos para hacer la misma prueba. Un borde de hoja no representa el solape de la copa ni el giro de un pétalo. El ficus completo y sus nervaduras también quedan pendientes. La siguiente referencia propuesta es una sesión humana de línea limpia con el mismo árbol, flor y ficus desde vistas fijas, guardando posición, tiempo y presión, con permiso explícito de uso.
+
+Desde la raíz, se regenera con `python -I proyectos/02_trazo_natural/escalon_3_organico/referencia_humana/comparar.py`.
