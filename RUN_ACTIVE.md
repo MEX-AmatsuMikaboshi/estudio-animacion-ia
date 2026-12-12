@@ -1,9 +1,18 @@
 # RUN_ACTIVE
 
-- Entrega: E-01, prueba de una regla en una taza nuestra.
-- Estado: CERRADA (2026-12-08, H-016).
-- Resultado: la unión del asa se reutiliza (4 -> 0 puntas en el aire). La banda del labio se mide en el dibujo (`catalogo_objetos/banda_medida.py`); `taza_labio_grueso` y `taza_asa_d` se regeneraron con todo APROBADO.
-- Lo que sigue (E-02): revisar a mano las 24 referencias de la forma 3 (`investigacion/17_referencias_anime/forma3_cajas/`); ojo, solo 3 son de Ghibli y el resto es clipart o modelos low-poly de Kenney.
-- 2026-12-08: Claude revisó las 24 (`forma3_cajas/REVISION_CLAUDE.md`). Quedan 15 útiles; se descartan los 9 de Kenney (de 36 a 105 px). Solo 5 son de profesionales. Se propone un segundo encargo a Codex; espera el visto bueno del usuario.
-- 2026-12-08: Codex 30 trajo 16 más (8 de Ghibli y 7 dibujos de Chippendale del Met, de dominio público y comprobados). Útiles para la forma 3: 31.
-- NEXT_ACTION (E-02, forma 3): reconstruir en 3D el librero L0045 y la alacena G0334 con el método de `reconstruccion_v1`, sacar reglas con su cita y hacer una lámina de comparación.
+- Entrega: E-03, muebles y cuartos de la casa con la nueva regla (`docs/COMO_DIBUJAMOS.md`, H-021).
+- Estado: EN_CURSO (2026-12-12). El usuario pidió lanzar a Astra y a Claude a la vez y que rinda lo más posible.
+- Claude dirige desde el chat. Cada agente escribe solo en su carpeta, para comparar sin mezclar.
+
+| Encargo | Quién | Qué | Carpeta en `proyectos/02_trazo_natural/` | Estado |
+|---|---|---|---|---|
+| 34 | Claude Opus 5.5, xhigh | Sofá, mesa de centro, comedor, estufa | `prueba_claude_objetos/` | Terminado y revisado (`REVISION_DIRECTOR.md`) |
+| 35 | Claude Opus 5.5, xhigh | La sala | `prueba_claude_sala/` | Terminado y revisado (`REVISION_DIRECTOR.md`) |
+| 33 | Astra 6.3, xhigh | Corregir la recámara, ropero y cómoda con espejo | `prueba_astra_recamara/` | Lanzado el 12 a la 1:40 |
+| 37 | Astra 6.3, xhigh | El baño | `prueba_astra_bano/` | Arranca solo si el 33 termina bien |
+| 36 | Claude Opus 5.5, xhigh | Corregir la sala y hacer la cocina | `prueba_claude_casa/` | Lanzado el 12 a la 1:40 |
+
+- Lanzador: `bash herramientas/turno_agente.sh astra|claude ENCARGO CARPETA`. Si se acaba la cuota, espera y reanuda la misma sesión. Registros: `astraN.log` y `claudeN.log` en cada carpeta; avance en `AVANCE.md`.
+- Corren en segundo plano desde el chat: si se cierra la app o se apaga la PC, se cortan. Para retomar a mano: `codex exec resume ID` o `claude -p --resume ID`; el ID está al principio de cada registro.
+- NEXT_ACTION: al terminar cada uno, (1) mirar las imágenes completas y con acercamientos, (2) repetir `generar.py` y comparar, (3) comprobar que nada cambió fuera de sus carpetas, (4) escribir `REVISION_DIRECTOR.md`. Con los tres listos: comparar para el usuario, correr `herramientas/exportar_github.py`, actualizar el `README.md` de la copia con la nueva regla, revisar datos personales e imágenes ajenas, y subir a GitHub (H-021).
+- Pendiente del usuario: decir si los objetos y la sala de Claude le convencen.

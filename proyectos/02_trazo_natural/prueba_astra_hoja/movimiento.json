@@ -1,0 +1,21 @@
+{
+  "version": 4,
+  "nota": "DECISIÓN DE DISEÑO. Segundos de acción antes de ajustar el ritmo, mm y grados. Cada pasada describe empuje y orientación de equilibrio. El integrador calcula la trayectoria y la superficie.",
+  "fps": 24,
+  "pausa_inicial": 0.125,
+  "ritmo": 1.085,
+  "suelta": [-132, 599, -12],
+  "camara": {"origen": [989, 899], "elevacion": 23, "escala": 1.30, "distancia": 3750},
+  "gravedad_escena": 1710, "descenso": 283, "planeo": 743,
+  "giro_inicial": 20,
+  "columnas": ["duración", "empuje lateral con signo", "inclinación hacia la cámara", "rumbo", "alivio en el viraje", "posición del alivio", "empuje en profundidad", "asimetría"],
+  "pasadas": [
+    [0.82,  1.09,  -4,  10, 1.97, 0.805, -48,  0.25],
+    [0.95, -0.94, -26,  33, 1.24, 0.840,  83, -0.28],
+    [0.67,  0.89,  47,  -5, 1.69, 0.745, -47,  0.12],
+    [0.52, -0.57, -10, -26, 1.02, 0.690, -23,  0.29],
+    [0.85,  0.77, -14, -11, 0.34, 0.810,  39, -0.10],
+    [0.57, -0.35,  -4,  14, 0.20, 0.780,  -8,  0.08]
+  ],
+  "contacto": {"freno": 11.6, "pulso_mm": 12.0, "desfase_s": 0.164, "reposo_s": 0.73}
+}

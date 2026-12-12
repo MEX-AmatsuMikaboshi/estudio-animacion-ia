@@ -1,0 +1,75 @@
+{
+ "sofa: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "sofa: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mesa_centro: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mesa_centro: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mueble_tv: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mueble_tv: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "planta: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "planta: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "sala_1: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.039"
+ },
+ "sala_1: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "sala_2: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.039"
+ },
+ "sala_2: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "el cuarto usa los mismos modelos que las vistas": {
+  "resultado": "APROBADA",
+  "detalle": "{'sofa': '302fe6cc96b6b97d', 'mesa_centro': 'e520a349097c8deb', 'mueble_tv': '7490d14f233b8021', 'planta': '4d09951566491688'}"
+ },
+ "indicador de pedacitos sueltos (no decide)": {
+  "resultado": "MEDIDO",
+  "detalle": {
+   "sala_1": {
+    "pedacitos": 43,
+    "piezas_de_tinta": 76
+   },
+   "sala_2": {
+    "pedacitos": 14,
+    "piezas_de_tinta": 42
+   },
+   "recamara de Astra": {
+    "pedacitos": 26,
+    "piezas_de_tinta": 76
+   },
+   "sala del encargo 34": {
+    "pedacitos": 10,
+    "piezas_de_tinta": 54
+   }
+  }
+ }
+}

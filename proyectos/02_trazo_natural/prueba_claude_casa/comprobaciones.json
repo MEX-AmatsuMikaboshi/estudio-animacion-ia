@@ -1,0 +1,155 @@
+{
+ "sofa: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "sofa: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mesa_centro: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mesa_centro: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mueble_tv: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mueble_tv: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "planta: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "planta: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "estufa: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "estufa: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mueble_tarja: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mueble_tarja: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "alacena: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "alacena: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "garrafon: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "garrafon: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mesa_cocina: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mesa_cocina: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "sala_1: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.037"
+ },
+ "sala_1: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "sala_2: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.038"
+ },
+ "sala_2: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "cocina_1: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.054"
+ },
+ "cocina_1: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "cocina_2: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.042"
+ },
+ "cocina_2: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "la cocina usa los mismos modelos que las vistas": {
+  "resultado": "APROBADA",
+  "detalle": "{'estufa': True, 'mueble_tarja': True, 'alacena': True, 'garrafon': True, 'mesa_cocina': True}"
+ },
+ "refrigerador idéntico al de Astra (geometría)": {
+  "resultado": "APROBADA",
+  "detalle": "Astra 3f1118236d4526b7 · copia 3f1118236d4526b7 "
+ },
+ "silla idéntica a la de Astra (geometría)": {
+  "resultado": "APROBADA",
+  "detalle": "Astra 136e5209549dc513 · copia 136e5209549dc513 "
+ },
+ "no se escribió nada en las carpetas que sólo se leen": {
+  "resultado": "APROBADA",
+  "detalle": "ninguno"
+ },
+ "indicadores (no deciden)": {
+  "resultado": "MEDIDO",
+  "detalle": {
+   "sala_1 (35)": {
+    "pedacitos": 43,
+    "tinta": 0.0391
+   },
+   "sala_1 (36)": {
+    "pedacitos": 46,
+    "tinta": 0.037
+   },
+   "sala_2 (35)": {
+    "pedacitos": 14,
+    "tinta": 0.0392
+   },
+   "sala_2 (36)": {
+    "pedacitos": 19,
+    "tinta": 0.0384
+   },
+   "cocina_1": {
+    "pedacitos": 39,
+    "tinta": 0.0536
+   },
+   "cocina_2": {
+    "pedacitos": 27,
+    "tinta": 0.0416
+   },
+   "recamara de Astra": {
+    "pedacitos": 26,
+    "tinta": 0.0507
+   }
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "videos": {
+    "v1": {
+      "video": "APROBADA",
+      "formato": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "4.500000",
+        "nb_frames": "108"
+      },
+      "interior": "APROBADA",
+      "minimo_interior_px": 30510,
+      "revisar_cuadros": [],
+      "cuadros_finales_identicos": 24,
+      "margen_px": 21.09365,
+      "primer_contacto": 63
+    },
+    "v2": {
+      "video": "APROBADA",
+      "formato": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "4.666667",
+        "nb_frames": "112"
+      },
+      "interior": "FALLIDA",
+      "minimo_interior_px": 0,
+      "revisar_cuadros": [
+        48,
+        49,
+        55,
+        56
+      ],
+      "cuadros_finales_identicos": 18,
+      "margen_px": 60.85757,
+      "primer_contacto": 85
+    },
+    "v3": {
+      "video": "APROBADA",
+      "formato": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "5.083333",
+        "nb_frames": "122"
+      },
+      "interior": "APROBADA",
+      "minimo_interior_px": 6980,
+      "revisar_cuadros": [],
+      "cuadros_finales_identicos": 19,
+      "margen_px": 60.98308,
+      "primer_contacto": 82
+    },
+    "final": {
+      "video": "APROBADA",
+      "formato": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "4.750000",
+        "nb_frames": "114"
+      },
+      "interior": "APROBADA",
+      "minimo_interior_px": 4829,
+      "revisar_cuadros": [],
+      "cuadros_finales_identicos": 23,
+      "margen_px": 49.90181,
+      "primer_contacto": 75
+    },
+    "servilleta": {
+      "video": "APROBADA",
+      "formato": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "duration": "5.750000",
+        "nb_frames": "138"
+      },
+      "interior": "APROBADA",
+      "minimo_interior_px": 5519,
+      "revisar_cuadros": [],
+      "cuadros_finales_identicos": 18,
+      "margen_px": 44.80149,
+      "primer_contacto": 95
+    }
+  },
+  "reutilizacion": "APROBADA",
+  "variaciones": {
+    "final": {
+      "tamano_mm": [
+        279.4,
+        215.9
+      ],
+      "masa_g": 4.825,
+      "rigidez": 1.0,
+      "primer_apoyo": 75,
+      "apoyo_continuo": "APROBADA",
+      "fraccion_en_suelo_final": 0.8657666345226616,
+      "recorrido_horizontal_px": 535.8105874653216,
+      "cambios_de_sentido": [
+        23,
+        44,
+        59,
+        70
+      ],
+      "avance_tras_roce_px": 0.19266425331352366,
+      "max_desviacion_longitud_local_pct": 1.1589353832074156,
+      "media_desviacion_longitud_local_pct": 0.03641793537198762
+    },
+    "servilleta": {
+      "tamano_mm": [
+        244.0,
+        244.0
+      ],
+      "masa_g": 1.97,
+      "rigidez": 0.19,
+      "primer_apoyo": 95,
+      "apoyo_continuo": "APROBADA",
+      "fraccion_en_suelo_final": 0.6914175506268081,
+      "recorrido_horizontal_px": 388.6953154600915,
+      "cambios_de_sentido": [
+        29,
+        54,
+        73,
+        87
+      ],
+      "avance_tras_roce_px": 2.4365185706446937,
+      "max_desviacion_longitud_local_pct": 2.305999236560674,
+      "media_desviacion_longitud_local_pct": 0.14111892277417237,
+      "mayor_cambio_centro_px": 317.4573667063842
+    },
+    "solo_tamano": {
+      "tamano_mm": [
+        244.0,
+        244.0
+      ],
+      "masa_g": 4.825,
+      "rigidez": 1.0,
+      "primer_apoyo": 72,
+      "apoyo_continuo": "APROBADA",
+      "fraccion_en_suelo_final": 0.8657666345226616,
+      "recorrido_horizontal_px": 507.8700260705193,
+      "cambios_de_sentido": [
+        22,
+        42,
+        56,
+        67
+      ],
+      "avance_tras_roce_px": 4.356212421499549,
+      "max_desviacion_longitud_local_pct": 1.5303395557175525,
+      "media_desviacion_longitud_local_pct": 0.047612484394280674,
+      "mayor_cambio_centro_px": 88.08889064211407
+    },
+    "solo_masa": {
+      "tamano_mm": [
+        279.4,
+        215.9
+      ],
+      "masa_g": 1.97,
+      "rigidez": 1.0,
+      "primer_apoyo": 98,
+      "apoyo_continuo": "APROBADA",
+      "fraccion_en_suelo_final": 0.8657666345226616,
+      "recorrido_horizontal_px": 536.2438437818181,
+      "cambios_de_sentido": [
+        30,
+        57,
+        77,
+        92
+      ],
+      "avance_tras_roce_px": 1.9416823691813079,
+      "max_desviacion_longitud_local_pct": 1.3816178617608532,
+      "media_desviacion_longitud_local_pct": 0.036375674516860565,
+      "mayor_cambio_centro_px": 353.4288642688834
+    },
+    "solo_rigidez": {
+      "tamano_mm": [
+        279.4,
+        215.9
+      ],
+      "masa_g": 4.825,
+      "rigidez": 0.19,
+      "primer_apoyo": 75,
+      "apoyo_continuo": "APROBADA",
+      "fraccion_en_suelo_final": 0.6914175506268081,
+      "recorrido_horizontal_px": 410.3175740870571,
+      "cambios_de_sentido": [
+        23,
+        44,
+        59,
+        70
+      ],
+      "avance_tras_roce_px": 0.41605277635107996,
+      "max_desviacion_longitud_local_pct": 1.9352222064527913,
+      "media_desviacion_longitud_local_pct": 0.12352285963033537,
+      "mayor_cambio_centro_px": 125.22344260045291
+    }
+  }
+}

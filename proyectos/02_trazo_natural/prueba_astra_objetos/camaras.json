@@ -1,0 +1,206 @@
+{
+  "cama": [
+    {
+      "angulo": [
+        -43,
+        9
+      ],
+      "distancia_mm": 6236.4,
+      "ojo_mm": [
+        -4197.76,
+        1511.09,
+        -4519.08
+      ],
+      "piezas": 28,
+      "trazos_interiores": 201,
+      "modelo": "a3d76ea08d894855ca25eb70abf2b294a7daad1cc802eebb36ad06db11c57f5f"
+    },
+    {
+      "angulo": [
+        32,
+        19
+      ],
+      "distancia_mm": 6236.4,
+      "ojo_mm": [
+        3127.82,
+        2565.87,
+        -5014.85
+      ],
+      "piezas": 28,
+      "trazos_interiores": 201,
+      "modelo": "a3d76ea08d894855ca25eb70abf2b294a7daad1cc802eebb36ad06db11c57f5f"
+    },
+    {
+      "angulo": [
+        -26,
+        56
+      ],
+      "distancia_mm": 6236.4,
+      "ojo_mm": [
+        -1525.67,
+        5705.71,
+        -3148.63
+      ],
+      "piezas": 28,
+      "trazos_interiores": 201,
+      "modelo": "a3d76ea08d894855ca25eb70abf2b294a7daad1cc802eebb36ad06db11c57f5f"
+    }
+  ],
+  "buro": [
+    {
+      "angulo": [
+        -36,
+        40
+      ],
+      "distancia_mm": 1802.92,
+      "ojo_mm": [
+        -811.8,
+        1435.1,
+        -1127.78
+      ],
+      "piezas": 36,
+      "trazos_interiores": 176,
+      "modelo": "2633a5ea77ea18605cd452e86a6e6191eb4c0159e7e643e279552790fee1a510"
+    },
+    {
+      "angulo": [
+        32,
+        17
+      ],
+      "distancia_mm": 1802.92,
+      "ojo_mm": [
+        913.66,
+        803.33,
+        -1472.59
+      ],
+      "piezas": 36,
+      "trazos_interiores": 176,
+      "modelo": "2633a5ea77ea18605cd452e86a6e6191eb4c0159e7e643e279552790fee1a510"
+    },
+    {
+      "angulo": [
+        24,
+        63
+      ],
+      "distancia_mm": 1802.92,
+      "ojo_mm": [
+        332.92,
+        1882.62,
+        -758.18
+      ],
+      "piezas": 36,
+      "trazos_interiores": 176,
+      "modelo": "2633a5ea77ea18605cd452e86a6e6191eb4c0159e7e643e279552790fee1a510"
+    }
+  ],
+  "silla": [
+    {
+      "angulo": [
+        32,
+        24
+      ],
+      "distancia_mm": 2431.23,
+      "ojo_mm": [
+        1176.97,
+        1428.27,
+        -1837.09
+      ],
+      "piezas": 18,
+      "trazos_interiores": 125,
+      "modelo": "136e5209549dc51304ebfc5c25934b32dfc94f439065fed0d2925826d49f9bbb"
+    },
+    {
+      "angulo": [
+        -49,
+        12
+      ],
+      "distancia_mm": 2431.23,
+      "ojo_mm": [
+        -1794.78,
+        944.88,
+        -1513.72
+      ],
+      "piezas": 18,
+      "trazos_interiores": 125,
+      "modelo": "136e5209549dc51304ebfc5c25934b32dfc94f439065fed0d2925826d49f9bbb"
+    },
+    {
+      "angulo": [
+        -27,
+        56
+      ],
+      "distancia_mm": 2431.23,
+      "ojo_mm": [
+        -617.21,
+        2454.98,
+        -1164.89
+      ],
+      "piezas": 18,
+      "trazos_interiores": 125,
+      "modelo": "136e5209549dc51304ebfc5c25934b32dfc94f439065fed0d2925826d49f9bbb"
+    }
+  ],
+  "refrigerador": [
+    {
+      "angulo": [
+        -29,
+        8
+      ],
+      "distancia_mm": 4247.28,
+      "ojo_mm": [
+        -2039.09,
+        1436.11,
+        -3734.03
+      ],
+      "piezas": 29,
+      "trazos_interiores": 191,
+      "modelo": "3f1118236d4526b77ac2ba913b8dd75e6557708c040aea8f9f36766f60cf72ea"
+    },
+    {
+      "angulo": [
+        42,
+        16
+      ],
+      "distancia_mm": 4247.28,
+      "ojo_mm": [
+        2731.89,
+        2015.71,
+        -3089.5
+      ],
+      "piezas": 29,
+      "trazos_interiores": 191,
+      "modelo": "3f1118236d4526b77ac2ba913b8dd75e6557708c040aea8f9f36766f60cf72ea"
+    },
+    {
+      "angulo": [
+        -33,
+        52
+      ],
+      "distancia_mm": 4247.28,
+      "ojo_mm": [
+        -1424.17,
+        4191.91,
+        -2248.46
+      ],
+      "piezas": 29,
+      "trazos_interiores": 191,
+      "modelo": "3f1118236d4526b77ac2ba913b8dd75e6557708c040aea8f9f36766f60cf72ea"
+    }
+  ],
+  "recamara": {
+    "angulo": [
+      28,
+      13.5
+    ],
+    "distancia_mm": 4700.0,
+    "ojo_mm": [
+      2361.55,
+      1570.19,
+      -4035.19
+    ],
+    "piezas": 105,
+    "trazos_interiores": 847,
+    "cama": "a3d76ea08d894855ca25eb70abf2b294a7daad1cc802eebb36ad06db11c57f5f",
+    "buro": "2633a5ea77ea18605cd452e86a6e6191eb4c0159e7e643e279552790fee1a510"
+  }
+}

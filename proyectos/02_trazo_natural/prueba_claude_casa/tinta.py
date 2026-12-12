@@ -1,0 +1,328 @@
+"""La pluma del estudio. Copia de prueba_astra_objetos/tinta.py (encargo 32, Astra 6.3).
+
+Cambios de Claude para la sala (encargo 35), marcados con «CLAUDE»:
+- La cámara puede estar dentro del cuarto: lo que queda detrás de ella se recorta.
+- `camara(ojo, mira)` da el giro, la elevación, el centro y la distancia.
+- `superficie_caras` acepta caras propias (para hojas con cortes).
+Lo demás es la pluma de Astra sin tocar: el contorno sale de qué pieza está adelante.
+"""
+import os
+os.environ['CUDA_VISIBLE_DEVICES']='-1'
+for key in ('OMP','MKL','OPENBLAS','NUMEXPR','NUMBA','BLIS'):
+    os.environ[key+'_NUM_THREADS']='1'
+from math import ceil, floor, sqrt, sin, pi
+import numpy as np
+from PIL import Image
+from numba import njit
+from scipy.interpolate import CubicSpline
+
+def curva(p, n=72):
+    p=np.asarray(p,dtype=float)
+    if len(p)<3:
+        return np.linspace(*p,n)
+    d=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1)**.6)]
+    return CubicSpline(d,p,bc_type="natural")(np.linspace(0,d[-1],n))
+
+def giro(a):
+    t=np.radians(a)
+    c,s=np.cos(t),np.sin(t)
+    return np.array([[c,0,-s],[0,1,0],[s,0,c]])
+
+def anillo(w,d,r,n=10,rectas=1):
+    r=min(w*.499,d*.499,r)
+    pts=[]
+    for i,(x,z) in enumerate(((1,1),(-1,1),(-1,-1),(1,-1))):
+        a=(i+np.arange(n+1)/n)*pi*.5
+        pts.append(np.c_[x*(w/2-r)+r*np.cos(a),z*(d/2-r)+r*np.sin(a)])
+    return np.concatenate([np.vstack([p,np.linspace(p[-1],pts[(i+1)%4][0],rectas+1)[1:-1]])
+                           for i,p in enumerate(pts)])
+
+def aro(c,r,eje='y',n=80,a=0,b=360):
+    t=np.linspace(np.radians(a),np.radians(b),n)
+    rx,ry=np.broadcast_to(r,2)
+    return c+np.array([rx*np.cos(t),ry*np.sin(t),0*t])[list(dict(y=(0,2,1),z=(0,1,2),x=(2,0,1))[eje])].T
+
+def malla(n,m,circular):
+    g=np.arange(n*m).reshape(n,m)
+    if circular:
+        g=np.column_stack([g,g[:,0]])
+    i,j,k,l=[a.ravel() for a in (g[:-1,:-1],g[:-1,1:],g[1:,1:],g[1:,:-1])]
+    return np.vstack([np.c_[i,j,k],np.c_[i,k,l]]).astype(np.int32)
+
+class Dibujo:
+    def __init__(self):
+        self.formas=[]
+        self.lineas=[]
+
+    def juntar(self,otro,pos=(0,0,0),angulo=0):
+        m=giro(angulo)
+        for v,f,w in otro.formas:
+            self.formas.append((v@m+pos,f,w))
+        for v,w,p,n in otro.lineas:
+            self.lineas.append((v@m+pos,w,p,None if n is None else n@m))
+
+    def superficie(self,pts,peso=2.4,circular=False,tapas=False):
+        p=np.asarray(pts,float)
+        n,m,_=p.shape
+        v=p.reshape(-1,3)
+        f=malla(n,m,circular)
+        if tapas:
+            a=np.arange(m)
+            t=np.c_[a,np.roll(a,1),a*0+len(v)]
+            f=np.vstack([f,t,t+[(n-1)*m,(n-1)*m,1]]).astype(np.int32)
+            v=np.vstack([v,p[0].mean(0),p[-1].mean(0)])
+        self.formas.append((v,f,peso))
+
+    def superficie_caras(self,v,f,peso=2.4):
+        # CLAUDE: malla con caras elegidas a mano (una hoja con cortes).
+        self.formas.append((np.asarray(v,float),np.asarray(f,np.int32),peso))
+
+    def trazo(self,p,w=1.45,puntas=.2,normal=None):
+        """Grosor en el papel. Las puntas se afinan en una fracción o en ambos extremos."""
+        if w>0:
+            self.lineas.append((np.asarray(p,float),w,puntas,None if normal is None else np.asarray(normal,float)))
+
+    def gesto(self,p,w=1.35,puntas=.32,normal=None):
+        self.trazo(curva(p),w,puntas,normal)
+
+    def caja(self,c,tam,r=4,peso=2.45,canto=1.55,*,deformar=None,bisel=None,
+             vertical=True,div=1,tapas=True):
+        """Listón con esquinas y cantos redondeados. El bisel no se encierra con tinta."""
+        x,y,z=c
+        w,h,d=tam
+        r=min(r,w*.49,d*.49)
+        b=min(h*.45,r*.94, r*.68 if bisel is None else bisel)
+        puntos=[]
+        def forma(u,v):
+            plano=anillo(w-2*v,d-2*v,r-v,10,div)
+            return np.c_[plano[:,0],plano[:,0]*0+u,plano[:,1]]
+        for signo in [-1,1]:
+            for a in np.linspace(pi/2,0,6)[::(-signo)]:
+                puntos.append(forma(signo*(h/2-b+b*np.sin(a)),b*(1-np.cos(a))))
+            if signo<0:
+                for u in np.linspace(-h/2+b,h/2-b,div+1)[1:-1]:
+                    puntos.append(forma(u,0))
+        def poner(p):
+            return (p if deformar is None else deformar(p.copy()))+np.array(c)
+        grid=poner(np.array(puntos))
+        self.superficie(grid,peso,True,tapas)
+        if tapas and deformar is not None and div>1:
+            v,f,ancho=self.formas[-1]
+            m=grid.shape[1]
+            idx=np.arange(21+div)
+            extremos=np.array([idx,m-div-idx])
+            tri=extremos.ravel()[malla(2,len(idx),False)]
+            self.formas[-1]=(v[:-2],np.vstack([f[:-2*m],tri,tri+(len(grid)-1)*m]),ancho)
+        if canto:
+            for signo in (-1,1):
+                q=poner(forma(signo*(h/2-b*.27),b*.24))
+                self.trazo(np.vstack([q,q[0]]),canto,0,(0,signo,0))
+            if vertical:
+                for i,(a,s) in enumerate(((1,1),(-1,1),(-1,-1),(1,-1))):
+                    self.trazo(grid[4:-4,i*(10+div)+5],canto,.07,(a,0,s))
+
+    def torno(self,x,z,perfil,peso=2,aros=(),n=64,transformar=None):
+        t=np.arange(n)*2*pi/n
+        m=np.array([np.c_[x+r*np.cos(t),t*0+y,z+r*np.sin(t)] for y,r in perfil])
+        if transformar is not None:
+            m=transformar(m)
+        self.superficie(m,peso,True,True)
+        for i,w in aros:
+            self.trazo(np.vstack([m[i],m[i,0]]),w,0)
+
+    def tubo(self,camino,radio,peso=2.2,n=20,eje=(1,0,0),aros=()):
+        p=np.array(camino,float)
+        tang=np.gradient(p,axis=0)
+        u=np.cross(tang,eje)
+        u/=np.linalg.norm(u,axis=1,keepdims=True)
+        v=np.cross(u,tang)
+        v/=np.linalg.norm(v,axis=1,keepdims=True)
+        a=(2*pi/n)*np.arange(n)[None,:,None]
+        r=np.broadcast_to(radio,len(p))[:,None,None]
+        pts=p[:,None,:]+r*(np.cos(a)*u[:,None,:]+np.sin(a)*v[:,None,:])
+        self.superficie(pts,peso,True,True)
+        for i,w in aros:
+            self.trazo(np.vstack([pts[i],pts[i,0]]),w,0)
+
+    def limites(self):
+        v=np.vstack([p for p,_,_ in self.formas])
+        centro=(v.min(0)+v.max(0))*.5
+        return centro,np.linalg.norm(v-centro,axis=1).max()
+
+@njit
+def proyectar_caras(pts,caras,ident,zbuf,partes):
+    alto,ancho=zbuf.shape
+    for i,j,k in caras:
+        x,y,z=pts[i]
+        u,v,b=pts[j]
+        h,l,c=pts[k]
+        x0=max(0,ceil(min(x,u,h)))
+        y0=max(0,ceil(min(y,v,l)))
+        x1=min(ancho-1,floor(max(x,u,h)))
+        y1=min(alto-1,floor(max(y,v,l)))
+        u-=x
+        h-=x
+        v-=y
+        l-=y
+        det=u*l-h*v
+        if abs(det)<1.e-10:
+            continue
+        for iy in range(y0,y1+1):
+            dy=iy-y
+            for ix in range(x0,x1+1):
+                dx=ix-x
+                a1=(dx*l-dy*h)/det
+                if a1< -1.e-7 or a1>1.0000001:
+                    continue
+                a2=(u*dy-v*dx)/det
+                if a2< -1.e-7 or a1+a2>1.0000001:
+                    continue
+                iz=z+(b-z)*a1+(c-z)*a2
+                if iz>zbuf[iy,ix]:
+                    zbuf[iy,ix]=iz
+                    partes[iy,ix]=ident
+
+@njit
+def pluma(im,x,y,r):
+    h,w=im.shape
+    for i in range(max(0,ceil(y-r-.5)),min(h,floor(y+r+.5)+1)):
+        for j in range(max(0,ceil(x-r-.5)),min(w,floor(x+r+.5)+1)):
+            d=sqrt((i-y)**2+(j-x)**2)-r
+            if d<.5:
+                im[i,j]=min(im[i,j],max(0,int(255*(.5+d))))
+
+@njit
+def contornos(im,zbuf,partes,pesos,esc,umbral):
+    h,w=im.shape
+    for i in range(1,h):
+        for j in range(1,w):
+            a=partes[i,j]
+            if a==partes[i-1,j] and a==partes[i,j-1]:
+                continue
+            for di,dj in ((-1,0),(0,-1)):
+                b=partes[i+di,j+dj]
+                if a==b:
+                    continue
+                primero=zbuf[i,j]>zbuf[i+di,j+dj]
+                peso=pesos[a if primero else b]
+                if peso<=0:
+                    continue
+                exterior=(a==0 or b==0)
+                fuerza=1.15 if exterior else .88
+                if di and i>=4 and i+3<h:
+                    if partes[i-4,j]==b and partes[i+3,j]==a:
+                        fuerza*=.965 if primero else 1.075
+                if not exterior and abs(zbuf[i,j]-zbuf[i+di,j+dj])<umbral:
+                    fuerza*=.86
+                fuerza*=1.+.099*sin((i+.51*j)/esc*.022)+.044*sin((j-.39*i)/esc*.012)
+                pluma(im,j+dj*.5,i+di*.5,peso*fuerza*esc*.5)
+
+@njit
+def pincel(im,zbuf,pts,ancho,entrar,salir,tol):
+    h,w=im.shape
+    total=0.
+    largo=np.empty(len(pts)-1)
+    for i in range(len(largo)):
+        largo[i]=sqrt((pts[i+1,0]-pts[i,0])**2+(pts[i+1,1]-pts[i,1])**2)
+        total+=largo[i]
+    if total<.1:
+        return
+    s=0.
+    for i in range(len(largo)):
+        x0,y0,z0=pts[i]
+        x1,y1,z1=pts[i+1]
+        n=max(1,ceil(largo[i]/.64))
+        for k in range(n+1):
+            t=k/n
+            x=x0+t*(x1-x0)
+            y=y0+t*(y1-y0)
+            if x<1 or y<1 or x>=w-2 or y>=h-2:
+                continue
+            u,v=int(x),int(y)
+            iz=z0+t*(z1-z0)
+            vecino=min(zbuf[v,u],zbuf[v+1,u],zbuf[v,u+1],zbuf[v+1,u+1])
+            if iz+tol<vecino:
+                continue
+            p=(s+largo[i]*t)/total
+            val=1.
+            if entrar>0:
+                val=min(val,p/entrar)
+            if salir>0:
+                val=min(val,(1-p)/salir)
+            val=(.11+.89*sqrt(max(0.,val)))*(.94+.12*sin(4.4*p+.25))
+            pluma(im,x,y,ancho*val*.5)
+        s+=largo[i]
+
+def camara(ojo,mira):
+    """CLAUDE: giro y elevación (grados), centro y distancia para `dibujar`."""
+    ojo,mira=np.asarray(ojo,float),np.asarray(mira,float)
+    d=mira-ojo
+    dist=float(np.linalg.norm(d))
+    d/=dist
+    b=np.degrees(np.arcsin(-d[1]))
+    a=np.degrees(np.arctan2(-d[0],d[2]))
+    return (float(a),float(b)),mira,dist
+
+CERCA=60.  # CLAUDE: lo que está a menos de 6 cm del ojo no se dibuja.
+
+def dibujar(obj,ang,tam=(1800,1800),lado=1610,*,centro=None,dist=None,
+            foco=None,despl=(0,0),grosor=1.,ss=3):
+    piv,radio=obj.limites()
+    if centro is None:
+        centro=piv
+    if dist is None:
+        dist=4.4*radio
+    w,h=tam
+    a,b=ang
+    c,s=np.cos(np.radians(b)),np.sin(np.radians(b))
+    mat=giro(a)@np.array([[1.,0,0],[0,-c,-s],[0,-s,c]])
+    ojo=centro+mat[:,2]*(-dist)
+    def cam(p):
+        return (p-centro)@mat+[0,0,dist]
+    def plano(q):
+        return q[:,:2]/q[:,2,None]
+    caras=[]
+    for p,f,t in obj.formas:
+        q=cam(p)
+        if q[:,2].min()<=CERCA:
+            # CLAUDE: quitar las caras que cruzan o quedan detrás del ojo.
+            f=f[(q[f,2]>CERCA).all(1)]
+            if not len(f):
+                continue
+        caras.append((q,f,t))
+    if foco is None:
+        pts=plano(np.vstack([p[np.unique(f)] for p,f,_ in caras]))
+        delta=np.ptp(pts,axis=0)
+        foco=lado/delta.max()
+        despl=-(pts.min(0)+pts.max(0))*.5*foco
+    offset=ss*(np.array([w,h])*.5+despl)-.5
+    def proy(q):
+        z=np.maximum(q[:,2],CERCA)
+        return np.c_[q[:,:2]/z[:,None]*foco*ss+offset,dist/z]
+    zbuf=np.zeros((ss*h,ss*w),np.float32)
+    partes=np.zeros(zbuf.shape,np.int16)
+    im=np.full(zbuf.shape,255,np.uint8)
+    for i,(p,f,t) in enumerate(caras,1):
+        proyectar_caras(proy(p),f,i,zbuf,partes)
+    pesos=np.array([0.]+[peso*grosor for _,_,peso in caras])
+    contornos(im,zbuf,partes,pesos,ss,4/foco)
+    for p,t,puntas,n in obj.lineas:
+        if n is not None:
+            d=ojo-p.mean(0)
+            if np.dot(d,n)/np.linalg.norm(d)/np.linalg.norm(n)<.045:
+                continue
+        q=cam(p)
+        if q[:,2].min()<=CERCA:
+            # CLAUDE: una línea que pasa detrás del ojo se conserva solo por delante.
+            dentro=q[:,2]>CERCA
+            if dentro.sum()<2:
+                continue
+            idx=np.flatnonzero(dentro)
+            q=q[idx[0]:idx[-1]+1]
+            if (q[:,2]<=CERCA).any():
+                continue
+        inicio,fin=np.broadcast_to(puntas,2)
+        pincel(im,zbuf,proy(q),ss*grosor*t,inicio,fin,.73/foco)
+    imagen=Image.fromarray(im).resize(tam,Image.Resampling.LANCZOS)
+    return imagen,dict(angulo=[round(float(a),3),round(float(b),3)],distancia_mm=round(float(dist),2),
+                       ojo_mm=np.round(ojo,2).tolist(),piezas=len(caras),trazos_interiores=len(obj.lineas))

@@ -21,7 +21,7 @@ Un estudio de animación estilo anime hecho con agentes de IA **locales** que di
 
 1. `ENFOQUE.md`: qué se hace ahora y qué está en pausa.
 2. `RUN_ACTIVE.md`, si existe: la tarea abierta y su `NEXT_ACTION`. Contrástalo con los archivos y con `git status`.
-3. `INDEX.md`: dónde está cada cosa.
+3. `INDEX.md`: dónde está cada cosa. Antes de dibujar un objeto, `docs/COMO_DIBUJAMOS.md`.
 4. `HUMAN_DECISIONS.md`: cuando la tarea toque una decisión del usuario.
 
 `PROGRESO.md` es la bitácora histórica (hasta el 2026-12-08): se busca en ella por fecha o tema, no se lee de entrada.

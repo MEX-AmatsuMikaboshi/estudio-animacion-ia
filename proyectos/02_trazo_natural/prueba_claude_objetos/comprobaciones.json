@@ -1,0 +1,65 @@
+{
+ "tamanos": {
+  "lamina_antes_despues.png": [
+   2340,
+   3280
+  ],
+  "sala.png": [
+   1920,
+   1080
+  ],
+  "sofa/ojos_34.png": [
+   1600,
+   1600
+  ],
+  "sofa/otro_34.png": [
+   1600,
+   1600
+  ],
+  "sofa/arriba.png": [
+   1600,
+   1600
+  ],
+  "mesa_centro/ojos_34.png": [
+   1600,
+   1600
+  ],
+  "mesa_centro/otro_34.png": [
+   1600,
+   1600
+  ],
+  "mesa_centro/arriba.png": [
+   1600,
+   1600
+  ],
+  "mesa/ojos_34.png": [
+   1600,
+   1600
+  ],
+  "mesa/otro_34.png": [
+   1600,
+   1600
+  ],
+  "mesa/arriba.png": [
+   1600,
+   1600
+  ],
+  "estufa/ojos_34.png": [
+   1600,
+   1800
+  ],
+  "estufa/otro_34.png": [
+   1600,
+   1800
+  ],
+  "estufa/arriba.png": [
+   1600,
+   1800
+  ]
+ },
+ "vistas_de_1600_o_mas": true,
+ "sala_1920x1080": true,
+ "misma_imagen_al_repetir_sofa_ojos": true,
+ "torch_cargado": false,
+ "CUDA_VISIBLE_DEVICES": "-1"
+}

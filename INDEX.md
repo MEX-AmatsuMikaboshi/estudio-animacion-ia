@@ -9,11 +9,12 @@ Sirve para ir de una pregunta al archivo que la responde. Se abre la fila que ha
 | Reglas para los agentes | `AGENTS.md` (Codex) y `CLAUDE.md` (Claude, que importa `AGENTS.md`) | Siempre: se cargan solos. |
 | Meta y límites del estudio | `VISION_DEL_ESTUDIO.md` | Al definir algo nuevo o si hay duda de alcance. |
 | Plan: qué sigue y qué está en pausa | `ENFOQUE.md` | Al empezar y al elegir trabajo. |
+| **Cómo dibujamos** (regla vigente) | `docs/COMO_DIBUJAMOS.md` | Antes de dibujar o rehacer cualquier objeto. |
 | Tarea abierta | `RUN_ACTIVE.md` | Solo existe mientras hay una tarea abierta de `ENFOQUE.md`. |
 | Decisiones del usuario | `HUMAN_DECISIONS.md` | Cuando la tarea toque una decisión suya o haga falta una autorización. |
 | Cómo usar las herramientas | `README.md` | Para correr, regenerar o respaldar. |
 | El método de trabajo | `docs/METODOLOGIA.md` | Por sección, cuando surja una situación (capítulo 14: qué actualizar). |
-| Decisiones técnicas | `docs/adr/` | Antes de cambiar lo que regula cada una. ADR-001: Git local. |
+| Decisiones técnicas | `docs/adr/` | Antes de cambiar lo que regula cada una. ADR-001: Git local. ADR-002: copia en GitHub. ADR-003: pluma sobre modelo detallado. |
 | Bitácora histórica | `PROGRESO.md` | Para buscar qué pasó en una fecha. No se lee de entrada. |
 
 ## Áreas de trabajo

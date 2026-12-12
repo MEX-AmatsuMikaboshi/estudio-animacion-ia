@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "nota": "DECISIÓN DE DISEÑO. Tiempos de pantalla en segundos, distancias en mm y ángulos en grados. Los impulsos cambian el empuje, no fijan posiciones.",
+  "fps": 24, "pausa_inicial": 0.125,
+  "suelta": [-140, 605, -22],
+  "camara": {"origen": [989, 899], "elevacion": 23, "escala": 1.30, "distancia": 3750},
+  "gravedad_escena": 1710, "descenso": 283, "planeo": 743,
+  "columnas": ["duración", "empuje lateral con signo", "inclinación hacia la cámara", "rumbo", "alivio en el viraje", "posición del alivio", "empuje en profundidad"],
+  "pasadas": [
+    [0.85,  1.04,  17,  10, 1.94, 0.80, -32],
+    [0.97, -1.03, -23,  32, 1.32, 0.82,  73],
+    [0.66,  0.91,  39,  -8, 1.72, 0.78, -48],
+    [0.53, -0.63,  -6, -27, 1.08, 0.73, -22],
+    [0.87,  0.62, -12, -12, 0.42, 0.80,  42],
+    [0.52, -0.35,  -3,   8, 0.14, 0.71,  10]
+  ]
+}

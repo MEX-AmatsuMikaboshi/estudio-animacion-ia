@@ -1,0 +1,28 @@
+**Encargo 33 terminado**, con las dos partes completas.
+
+### La recámara
+
+- [Antes y después](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/antes_despues_recamara.png)
+- [Cámara 1 — La cama y la ventana corregidas](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/recamara_1.png)
+- [Cámara 2 — El ropero y la cómoda](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/recamara_2.png)
+
+Trabajé los ocho puntos señalados. Elegí un piso tipo duela y añadí un rebozo, un cepillo y un atomizador. El espejo refleja la propia habitación.
+
+### Muebles nuevos
+
+| Mueble | Vistas |
+|---|---|
+| Ropero | [Antes y después en tres ángulos](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/ropero/comparacion.png) |
+| Cómoda | [Frontal](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/comoda/01_ojos.png) · [Lateral](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/comoda/02_tres_cuartos.png) · [Superior](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/comoda/03_arriba.png) |
+
+### Comprobaciones
+
+- **APROBADA.** Dimensiones, apoyos, continuidad entre cámaras y reflejo.
+- **APROBADA.** Repetición completa en CPU, con 13 de 13 imágenes idénticas byte por byte.
+- **NO EJECUTADA.** La valoración visual del usuario.
+
+Lo que menos me convence todavía son los lentes casi de perfil en la segunda cámara y los flecos cuando se reduce la imagen.
+
+El catálogo y la prueba anterior permanecen intactos.
+
+[Informe completo, fuentes y comprobaciones](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/RESULTADO.md) · [Código para repetirlo](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/generar.py) · [Lecciones para otros cuartos](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_recamara/RECETA_2.md)

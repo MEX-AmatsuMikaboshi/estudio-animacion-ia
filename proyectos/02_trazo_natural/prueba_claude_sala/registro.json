@@ -1,0 +1,300 @@
+{
+ "fecha": "2026-12-11T19:58:59",
+ "muebles": {
+  "sofa": {
+   "modelo": "302fe6cc96b6b97d",
+   "vistas": [
+    {
+     "angulo": [
+      -27.0,
+      10.904
+     ],
+     "distancia_mm": 5225.57,
+     "ojo_mm": [
+      -2299.59,
+      1449.96,
+      -4579.89
+     ],
+     "piezas": 25,
+     "trazos_interiores": 39,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      36.0,
+      23.0
+     ],
+     "distancia_mm": 5225.57,
+     "ojo_mm": [
+      2857.29,
+      2503.26,
+      -3899.43
+     ],
+     "piezas": 25,
+     "trazos_interiores": 39,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -16.0,
+      52.0
+     ],
+     "distancia_mm": 5225.57,
+     "ojo_mm": [
+      -856.83,
+      4579.27,
+      -3100.48
+     ],
+     "piezas": 25,
+     "trazos_interiores": 39,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "mesa_centro": {
+   "modelo": "e520a349097c8deb",
+   "vistas": [
+    {
+     "angulo": [
+      -30.0,
+      26.455
+     ],
+     "distancia_mm": 2747.5,
+     "ojo_mm": [
+      -1229.9,
+      1450.0,
+      -2130.25
+     ],
+     "piezas": 21,
+     "trazos_interiores": 99,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      38.0,
+      26.0
+     ],
+     "distancia_mm": 2747.5,
+     "ojo_mm": [
+      1520.34,
+      1430.43,
+      -1945.94
+     ],
+     "piezas": 21,
+     "trazos_interiores": 99,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -14.0,
+      58.0
+     ],
+     "distancia_mm": 2747.5,
+     "ojo_mm": [
+      -352.23,
+      2556.01,
+      -1412.71
+     ],
+     "piezas": 21,
+     "trazos_interiores": 99,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "mueble_tv": {
+   "modelo": "7490d14f233b8021",
+   "vistas": [
+    {
+     "angulo": [
+      -24.0,
+      12.592
+     ],
+     "distancia_mm": 3981.39,
+     "ojo_mm": [
+      -1580.43,
+      1450.01,
+      -3536.2
+     ],
+     "piezas": 31,
+     "trazos_interiores": 46,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      40.0,
+      18.0
+     ],
+     "distancia_mm": 3981.39,
+     "ojo_mm": [
+      2433.93,
+      1812.36,
+      -2887.15
+     ],
+     "piezas": 31,
+     "trazos_interiores": 46,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -20.0,
+      50.0
+     ],
+     "distancia_mm": 3981.39,
+     "ojo_mm": [
+      -875.29,
+      3631.96,
+      -2391.36
+     ],
+     "piezas": 31,
+     "trazos_interiores": 46,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "planta": {
+   "modelo": "4d09951566491688",
+   "vistas": [
+    {
+     "angulo": [
+      -20.0,
+      13.454
+     ],
+     "distancia_mm": 3277.37,
+     "ojo_mm": [
+      -1145.98,
+      1450.0,
+      -3114.6
+     ],
+     "piezas": 24,
+     "trazos_interiores": 19,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      42.0,
+      14.0
+     ],
+     "distancia_mm": 3277.37,
+     "ojo_mm": [
+      2072.03,
+      1480.34,
+      -2482.61
+     ],
+     "piezas": 24,
+     "trazos_interiores": 19,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -30.0,
+      48.0
+     ],
+     "distancia_mm": 3277.37,
+     "ojo_mm": [
+      -1152.31,
+      3123.04,
+      -2018.58
+     ],
+     "piezas": 24,
+     "trazos_interiores": 19,
+     "vista": "03_arriba"
+    }
+   ]
+  }
+ },
+ "sala": {
+  "sala_1": {
+   "angulo": [
+    38.739,
+    14.786
+   ],
+   "distancia_mm": 3487.28,
+   "ojo_mm": [
+    1350.0,
+    1450.0,
+    -1650.0
+   ],
+   "piezas": 132,
+   "trazos_interiores": 480,
+   "ojo": [
+    1350,
+    1450,
+    -1650
+   ],
+   "mira": [
+    -760,
+    560,
+    980
+   ],
+   "foco": 1500
+  },
+  "sala_2": {
+   "angulo": [
+    89.293,
+    11.852
+   ],
+   "distancia_mm": 4138.54,
+   "ojo_mm": [
+    2750.0,
+    1450.0,
+    -170.0
+   ],
+   "piezas": 132,
+   "trazos_interiores": 480,
+   "ojo": [
+    2750,
+    1450,
+    -170
+   ],
+   "mira": [
+    -1300,
+    600,
+    -120
+   ],
+   "foco": 1330
+  },
+  "posiciones_mm": {
+   "sofa": [
+    -250,
+    0,
+    1262
+   ],
+   "mesa_centro": [
+    -190,
+    0,
+    95
+   ],
+   "mueble_tv": [
+    -250,
+    0,
+    -1612
+   ],
+   "planta": [
+    -1600,
+    0,
+    1270
+   ]
+  },
+  "modelos": {
+   "sofa": "302fe6cc96b6b97d",
+   "mesa_centro": "e520a349097c8deb",
+   "mueble_tv": "7490d14f233b8021",
+   "planta": "4d09951566491688"
+  }
+ },
+ "comparacion_sofa": {
+  "angulo": [
+   -16.0,
+   10.904
+  ],
+  "distancia_mm": 5225.57,
+  "ojo_mm": [
+   -1384.41,
+   1449.96,
+   -4940.38
+  ],
+  "piezas": 25,
+  "trazos_interiores": 39
+ },
+ "segundos": 23.8
+}

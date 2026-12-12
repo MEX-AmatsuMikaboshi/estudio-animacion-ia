@@ -13,12 +13,19 @@ Estados: PENDIENTE, EN_CURSO, BLOQUEADA, HECHA y DESCARTADA. Solo una va EN_CURS
 | ID | Resultado | Cuándo está hecha | Estado | Depende de |
 |---|---|---|---|---|
 | E-01 | Prueba de una regla en una taza nuestra (abajo, "Primera tarea del paso 1") | Lámina con las 4 versiones a 0°, ~20° y ~45°, medidas, ficha breve y opinión del usuario | HECHA (H-016): la unión del asa se reutiliza; la banda, medida en el dibujo | — |
-| E-02 | Paso 1: cinco formas de profesionales | Lo que dice "Cuándo está terminado" del paso 1 | EN_CURSO: formas aprobadas (H-015); la forma 3 ya tiene referencias | E-01 |
-| E-03 | Paso 2: catálogo de la casa por cuartos | `CASA.md` y una lámina en línea por cuarto | PENDIENTE: cuartos aprobados (H-015) | E-02 |
+| E-02 | Paso 1: cinco formas de profesionales | Lo que dice "Cuándo está terminado" del paso 1 | PENDIENTE: pausada por H-021; la forma 3 ya tiene referencias | E-01 |
+| E-03 | Paso 2: catálogo de la casa por cuartos | `CASA.md` y una lámina en línea por cuarto | EN_CURSO (H-021): recámara y sala, con `docs/COMO_DIBUJAMOS.md` | — |
 | E-04 | Paso 3: los demás lugares | Se define al cerrar E-03 | PENDIENTE | E-03 |
 | T11 | Naturalidad de la mano (bucle de Codex) | Examen formal de nivel 2 con el juez en 60 % o menos | EN PAUSA (H-015): Codex pasa a buscar dibujos legales | — |
 
 El paso 4 (corto de inspiración) es una idea para después, no una entrega comprometida.
+
+## Cambio del 2026-12-11 (H-019 a H-021)
+
+- La forma de dibujar ahora es la de `docs/COMO_DIBUJAMOS.md`. Sustituye a la receta que iba a salir del paso 1.
+- El paso 2 (la casa por cuartos) se adelanta y se hace con esa regla: Astra lleva la recámara (encargo 33) y Claude por CLI lleva la sala y parte de la cocina (encargo 34).
+- El paso 1 sigue sirviendo como estudio de referencias, pero ya no detiene al paso 2.
+- La animación sigue en pausa después de la prueba de la hoja de papel.
 
 ## Por qué existe este archivo
 

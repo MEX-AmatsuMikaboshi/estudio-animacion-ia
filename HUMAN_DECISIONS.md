@@ -11,6 +11,8 @@ Aquí va lo que **decidió el usuario**, con fecha y de dónde sale, para que ni
 
 | ID | Decisión | Desde |
 |---|---|---|
+| H-021 | Nueva forma de dibujar: `docs/COMO_DIBUJAMOS.md`. Seguir con toda la casa y usar la cuota de Codex y de Claude. | 2026-12-11 |
+| H-018 | Subir a GitHub una copia desde el reinicio del 2026-11-28. | 2026-12-11 |
 | H-010 | Una sola línea de trabajo: lo que no está en `ENFOQUE.md` queda en pausa. | 2026-12-08 |
 | H-011 | No se arranca nada de `ENFOQUE.md` hasta que el usuario termine de auditar el proyecto. | 2026-12-08 |
 | H-012 | Se adopta la metodología local (`docs/METODOLOGIA.md`). | 2026-12-08 |
@@ -134,3 +136,28 @@ Aquí va lo que **decidió el usuario**, con fecha y de dónde sale, para que ni
 - Fecha y fuente: 2026-12-11, en el chat: "quiero subir desde ese punto hasta ahorita al GitHub. Encárgate tú de eso".
 - Decisión: subir a GitHub el proyecto a partir del reinicio (2026-11-28, líneas y figuras) para que lo revise la persona de Binaria Labs (BL_Alexandria).
 - Alcance: lo aplica Claude con un repositorio **privado** aparte (`docs/adr/ADR-002-copia-en-github.md`). No autoriza hacerlo público ni subir imágenes ajenas. Falta que el usuario confirme a qué cuenta se invita.
+
+### H-019 — Repositorio público y prueba con Astra
+- Estado: CONFIRMADA.
+- Fecha y fuente: 2026-12-11, en el chat: "Ponle el repo en público" y mandar la llamada con ChatGPT Astra "en un esfuerzo de X High".
+- Decisión: la copia de GitHub (H-018) pasa a ser pública. Se lanza la prueba de la hoja de papel con GPT-6.3 Astra en xhigh (`investigacion/04_cabeza/encargo_codex_31.md`).
+- Alcance: es una prueba única de animación. No reanuda la animación en general ni cambia el orden de `ENFOQUE.md`.
+
+### H-020 — La hoja se queda así; ahora, objetos más convincentes
+- Estado: CONFIRMADA.
+- Fecha y fuente: 2026-12-11, en el chat, después de ver la hoja de papel de Astra.
+- Opinión: "se ve mejor definitivamente, pero se sigue viendo raro", "demasiado robótico". Fluida, pero no natural.
+- Decisión: la animación se queda como está por ahora. Sigue usar ChatGPT Astra con las cosas normales de cada parte de la casa y hacerlas "mucho más realistas", "sin llegar al realismo", porque "se siguen viendo no convincentes".
+- Cómo lo aplica Claude: prueba con cama, buró, silla y refrigerador (`investigacion/04_cabeza/encargo_codex_32.md`). El catálogo no cambia hasta que él apruebe el resultado.
+
+### H-021 — Nueva forma de dibujar y trabajo en paralelo de Astra y Claude
+- Estado: CONFIRMADA.
+- Fecha y fuente: 2026-12-11, en el chat, después de ver `prueba_astra_objetos`.
+- Opinión: "sin duda sí me gustaron. Es un cambio abismal". Faltan detalles: la cortina, lo que se ve tras la ventana (no se entiende qué es), una almohada demasiado abombada, el piso "demasiado perfecto" y las rayas negras junto a las patas del buró.
+- Decisión:
+  1. Esta es la nueva regla de cómo se dibuja, "la que más me ha gustado". Detalle en `docs/COMO_DIBUJAMOS.md`.
+  2. Seguir dándole trabajo a Astra y gastar la cuota de Codex ("hay que acabarnos el códex entero") y la de Claude.
+  3. Claude orquesta desde el chat y lanza por CLI una sesión de Claude Code con Opus 5.5 en esfuerzo extra, con las mismas instrucciones y otros objetos, para comparar.
+  4. Al terminar el ciclo, subir todo a GitHub con esta regla como lo nuevo.
+- Alcance: levanta para este ciclo la reserva del 30 % semanal de Codex, que era cifra de Claude. No cambia H-005 (Codex libre lunes, miércoles y viernes a las 9:30).
+- Nota: cuando la aprobó, el usuario creía que se había hecho con «la mano». Claude le aclaró que no se usó esa red.

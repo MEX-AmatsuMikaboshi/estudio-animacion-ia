@@ -1,0 +1,258 @@
+{
+  "muebles": {
+    "cama": "a6a5b4fe3f602d537e2743291a7917dc6c388884f0301314875fcc53eee72d8e",
+    "buro": "537ee3d596bd9f2cdc6e3f0a60cf0e18e616a2d11795e1ca6f07e6983ee6223d",
+    "ropero": "0e3868964b4639943a2cfbf3895b1762b735aa1d65515e124e78ae029557e9ed",
+    "comoda": "f4e2b1caf02949479acca9415f6b4f5714967f2c232d053c31492dfdfc638e46"
+  },
+  "cuarto": [
+    {
+      "angulo": [
+        28,
+        13.5
+      ],
+      "distancia_mm": 4700.0,
+      "ojo_mm": [
+        2361.55,
+        1570.19,
+        -4035.19
+      ],
+      "focal_px": 2660.0,
+      "centro_mm": [
+        216,
+        473,
+        0
+      ],
+      "piezas": 245,
+      "trazos_interiores": 1405,
+      "montaje": [
+        "4ee687c2c0d065d31062c06f28a1a24f453be01b22ca12a71c73f8e82beadb0b",
+        "374e0972bfc3f87202074176bb8f4409e16c1fbe5eb77b989176bd054808aa8a"
+      ]
+    },
+    {
+      "angulo": [
+        -63.5,
+        14.6
+      ],
+      "distancia_mm": 4140.0,
+      "ojo_mm": [
+        -2045.39,
+        2018.57,
+        -2227.61
+      ],
+      "focal_px": 2040.0,
+      "centro_mm": [
+        1540,
+        975,
+        -440
+      ],
+      "piezas": 245,
+      "trazos_interiores": 1405,
+      "montaje": [
+        "4ee687c2c0d065d31062c06f28a1a24f453be01b22ca12a71c73f8e82beadb0b",
+        "374e0972bfc3f87202074176bb8f4409e16c1fbe5eb77b989176bd054808aa8a"
+      ]
+    }
+  ],
+  "medidas": {
+    "limites_mm": {
+      "cama": [
+        [
+          -845.268,
+          0.0,
+          -1064.391
+        ],
+        [
+          852.943,
+          1071.0,
+          1045.5
+        ]
+      ],
+      "buro": [
+        [
+          889.0,
+          0.0,
+          587.632
+        ],
+        [
+          1373.0,
+          575.084,
+          1027.5
+        ]
+      ],
+      "ropero": [
+        [
+          1833.695,
+          0.0,
+          -80.0
+        ],
+        [
+          2761.0,
+          1875.25,
+          1010.0
+        ]
+      ],
+      "comoda": [
+        [
+          2138.0,
+          0.0,
+          -1496.0
+        ],
+        [
+          2753.0,
+          1835.0,
+          -320.0
+        ]
+      ]
+    },
+    "cubierta_mm": 881.25,
+    "plano_espejo_x_mm": 2612.0,
+    "distancia_entre_muebles_mm": 240.0
+  },
+  "ropero": [
+    {
+      "angulo": [
+        19,
+        6
+      ],
+      "distancia_mm": 5155.16,
+      "ojo_mm": [
+        1669.16,
+        1476.49,
+        -5000.25
+      ],
+      "focal_px": 4208.1548,
+      "centro_mm": [
+        0.0,
+        937.625,
+        -152.6527
+      ],
+      "piezas": 61,
+      "trazos_interiores": 295,
+      "modelo": "0e3868964b4639943a2cfbf3895b1762b735aa1d65515e124e78ae029557e9ed"
+    },
+    {
+      "angulo": [
+        -15,
+        13
+      ],
+      "distancia_mm": 5155.16,
+      "ojo_mm": [
+        -1300.06,
+        2097.28,
+        -5004.53
+      ],
+      "focal_px": 4256.3453,
+      "centro_mm": [
+        0.0,
+        937.625,
+        -152.6527
+      ],
+      "piezas": 61,
+      "trazos_interiores": 295,
+      "modelo": "0e3868964b4639943a2cfbf3895b1762b735aa1d65515e124e78ae029557e9ed"
+    },
+    {
+      "angulo": [
+        31,
+        26
+      ],
+      "distancia_mm": 5155.16,
+      "ojo_mm": [
+        2386.39,
+        3197.5,
+        -4124.28
+      ],
+      "focal_px": 3993.3227,
+      "centro_mm": [
+        0.0,
+        937.625,
+        -152.6527
+      ],
+      "piezas": 61,
+      "trazos_interiores": 295,
+      "modelo": "0e3868964b4639943a2cfbf3895b1762b735aa1d65515e124e78ae029557e9ed"
+    }
+  ],
+  "comoda": [
+    {
+      "angulo": [
+        -14,
+        7
+      ],
+      "distancia_mm": 4848.87,
+      "ojo_mm": [
+        -1164.3,
+        1508.43,
+        -4707.27
+      ],
+      "focal_px": 4085.5061,
+      "centro_mm": [
+        0.0,
+        917.5,
+        -37.5
+      ],
+      "piezas": 68,
+      "trazos_interiores": 305,
+      "modelo": "f4e2b1caf02949479acca9415f6b4f5714967f2c232d053c31492dfdfc638e46"
+    },
+    {
+      "angulo": [
+        28,
+        17
+      ],
+      "distancia_mm": 4848.87,
+      "ojo_mm": [
+        2176.94,
+        2335.17,
+        -4131.73
+      ],
+      "focal_px": 3945.1554,
+      "centro_mm": [
+        0.0,
+        917.5,
+        -37.5
+      ],
+      "piezas": 68,
+      "trazos_interiores": 305,
+      "modelo": "f4e2b1caf02949479acca9415f6b4f5714967f2c232d053c31492dfdfc638e46"
+    },
+    {
+      "angulo": [
+        -18,
+        30
+      ],
+      "distancia_mm": 4848.87,
+      "ojo_mm": [
+        -1297.64,
+        3341.94,
+        -4031.22
+      ],
+      "focal_px": 4140.5168,
+      "centro_mm": [
+        0.0,
+        917.5,
+        -37.5
+      ],
+      "piezas": 68,
+      "trazos_interiores": 305,
+      "modelo": "f4e2b1caf02949479acca9415f6b4f5714967f2c232d053c31492dfdfc638e46"
+    }
+  ],
+  "sha256": {
+    "recamara_1.png": "b18889ca294e84fecb76175c3babbe071bec5fcd86add27e163ca8ecc7eaf8c8",
+    "recamara_2.png": "ccd45c84857fd9d29ea4c6d0ec1575bf72e43067c1594ce89d75a049a6e88150",
+    "antes_despues_recamara.png": "b0c07302c4fd3f2f6d5b9f09add8664ecf96712bdaaf5fdbe14e117e65ff6c9c",
+    "ropero/comparacion.png": "2e617c34e63bc00e9c40f3b69111125749b30891a0fda3f202ac1fb0be8f0584",
+    "ropero/01_ojos.png": "093316c7e53495e047819059413071b551a640d6f426e4d2de8b4fe620a3e982",
+    "ropero/02_tres_cuartos.png": "8961c76c515443e1586c32e0489665538e7828b16ee36992d0c97bfc557b6466",
+    "ropero/03_arriba.png": "cf01bad90295eb6d355d52b666edfd3b980f28c8cd3d9b312c7dcfb4e7f54070",
+    "ropero/antes/01_ojos.png": "135279afd8e84d40d7c54678c2dbf9e637e09e9f2938800c36098e5eccab4add",
+    "ropero/antes/02_tres_cuartos.png": "d215b6936a8409fa3da9cab48882f3a1789eaeacbd915307af4d251f0a77293f",
+    "ropero/antes/03_arriba.png": "cbf50b76c774c6c61faa010f5213861161c667b9c161e8a96969790ee3a2a3da",
+    "comoda/01_ojos.png": "04c41aed6f361a74dab5ce969f1c7fff570756ea71fce26ca5d076f542ef6b12",
+    "comoda/02_tres_cuartos.png": "e1632f0c6ff9d92671fa533c5e660f7071a3f17276e87a5bef19df43f338423d",
+    "comoda/03_arriba.png": "aef42e5f80649b35d54c17b4e6e61dbccaac59580cb31ee7ef9d684f1bc34469"
+  }
+}
