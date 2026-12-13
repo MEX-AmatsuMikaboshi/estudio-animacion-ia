@@ -1,0 +1,63 @@
+{
+ "nombre": "librero",
+ "titulo": "Librero chico",
+ "corrige": "Regla 24: las marcas se adelgazan antes de quedar de canto. El modelo no cambia.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   80,
+   20
+  ],
+  [
+   315,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_claude_cuarto",
+  "construye": "repisa.repisa",
+  "firma_modelo": "7f469ff212f42b7dbf35e046565469a8aba39dcc1ea0292c98c145af6465704f",
+  "segundos_modelo": 3.3,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 7003.3,
+   "parpadeo_medio_pct": 1.07,
+   "parpadeo_max_pct": 11.67,
+   "cuadro_parpadeo_max": 18,
+   "cambio_max_pct": 21.07,
+   "salto_pedazos_max": 119,
+   "cuadro_salto_pedazos": 16,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "regla24_c.repisa",
+  "firma_modelo": "24a635666e5f1666a58f5ebff169de2d18ea1cc46290e05a7eb1ff15b739d599",
+  "segundos_modelo": 1.8,
+  "hoja": {
+   "foco_px": 1313.409,
+   "margen_minimo_px": 24
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 6925.4,
+   "parpadeo_medio_pct": 1.07,
+   "parpadeo_max_pct": 11.58,
+   "cuadro_parpadeo_max": 18,
+   "cambio_max_pct": 21.23,
+   "salto_pedazos_max": 89,
+   "cuadro_salto_pedazos": 16,
+   "margen_minimo_px": 28
+  }
+ }
+}

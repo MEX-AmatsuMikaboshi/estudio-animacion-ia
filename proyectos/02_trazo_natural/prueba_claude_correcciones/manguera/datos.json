@@ -1,0 +1,63 @@
+{
+ "nombre": "manguera",
+ "titulo": "Manguera con su llave",
+ "corrige": "La llave sale de un tramo de muro y la bajada al piso dobla en curva, sin pico.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   180,
+   12
+  ],
+  [
+   90,
+   38
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_patio",
+  "construye": "manguera.modelo",
+  "firma_modelo": "b570bdfea1373c0c5619c1839d06ede499449f0d17ba733d57b4fa0f72ee9a76",
+  "segundos_modelo": 3.0,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 10467.6,
+   "parpadeo_medio_pct": 0.15,
+   "parpadeo_max_pct": 0.84,
+   "cuadro_parpadeo_max": 46,
+   "cambio_max_pct": 1.54,
+   "salto_pedazos_max": 5,
+   "cuadro_salto_pedazos": 4,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "manguera_c.modelo",
+  "firma_modelo": "5bde6876d133affb0d345813399708305ee8e2b06167ad1c795f7df7b226a544",
+  "segundos_modelo": 2.7,
+  "hoja": {
+   "foco_px": 1318.433,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 8463.6,
+   "parpadeo_medio_pct": 0.54,
+   "parpadeo_max_pct": 2.88,
+   "cuadro_parpadeo_max": 43,
+   "cambio_max_pct": 13.31,
+   "salto_pedazos_max": 8,
+   "cuadro_salto_pedazos": 64,
+   "margen_minimo_px": 28
+  }
+ }
+}

@@ -1,5 +1,7 @@
 # La prueba pendiente de la línea: ¿brinca, parpadea o se corta al girar?
 
+> **Nota del 2026-12-12 en la noche:** estas medidas son de los primeros 45 objetos. Once objetos del catálogo se cambiaron después (encargo 45); sus medidas nuevas están en `../prueba_claude_correcciones/RESULTADO.md`.
+
 Encargo 43, 2026-12-12. Era el límite que quedó escrito en `docs/COMO_DIBUJAMOS.md`: "falta comprobar que la línea no brinque al mover la cámara". **Aquí solo se mide y se cuenta; no se arregla nada.**
 
 ## Cómo se midió

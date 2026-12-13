@@ -1,0 +1,63 @@
+{
+ "nombre": "servicio",
+ "titulo": "Taza con plato y cucharita",
+ "corrige": "La punta del asa ya no asoma por dentro de la taza (era el pedacito suelto).",
+ "angulos_comparados": [
+  [
+   270,
+   38
+  ],
+  [
+   38,
+   38
+  ],
+  [
+   0,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_comedor",
+  "construye": "servicio.modelo",
+  "firma_modelo": "bd4d05fd5e2ac0c1ec49e5b3a47c47f29446f2eadfcf983e179466770c9c9949",
+  "segundos_modelo": 1.5,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 7500.5,
+   "parpadeo_medio_pct": 0.16,
+   "parpadeo_max_pct": 0.79,
+   "cuadro_parpadeo_max": 13,
+   "cambio_max_pct": 1.91,
+   "salto_pedazos_max": 16,
+   "cuadro_salto_pedazos": 65,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "servicio_c.modelo",
+  "firma_modelo": "764f8e86cf6df7308621d4e85f0adeb809ee89abe7856654468bb95e59eb3308",
+  "segundos_modelo": 1.5,
+  "hoja": {
+   "foco_px": 1267.126,
+   "margen_minimo_px": 24
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 7493.3,
+   "parpadeo_medio_pct": 0.16,
+   "parpadeo_max_pct": 0.81,
+   "cuadro_parpadeo_max": 13,
+   "cambio_max_pct": 1.93,
+   "salto_pedazos_max": 16,
+   "cuadro_salto_pedazos": 65,
+   "margen_minimo_px": 28
+  }
+ }
+}

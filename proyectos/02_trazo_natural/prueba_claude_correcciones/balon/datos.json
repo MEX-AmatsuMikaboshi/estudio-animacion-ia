@@ -1,0 +1,63 @@
+{
+ "nombre": "balon",
+ "titulo": "Balón",
+ "corrige": "Gajos inflados con la costura hundida, apoyado en el piso, válvula y raspones de patearlo.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   45,
+   38
+  ],
+  [
+   180,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_claude_cuarto",
+  "construye": "juguetes.balon",
+  "firma_modelo": "9417f09a33a06060034fe38665bc7e94d8e59f2cb000c588525614c407832075",
+  "segundos_modelo": 1.3,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 6225.4,
+   "parpadeo_medio_pct": 0.65,
+   "parpadeo_max_pct": 2.42,
+   "cuadro_parpadeo_max": 45,
+   "cambio_max_pct": 2.77,
+   "salto_pedazos_max": 87,
+   "cuadro_salto_pedazos": 47,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "juguetes_c.balon",
+  "firma_modelo": "4b5254eb907ac5a1026c2a530e42204e7e168e6de5db6900275ad1b6ff8f6faf",
+  "segundos_modelo": 1.4,
+  "hoja": {
+   "foco_px": 1263.622,
+   "margen_minimo_px": 24
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 5451.1,
+   "parpadeo_medio_pct": 0.31,
+   "parpadeo_max_pct": 1.14,
+   "cuadro_parpadeo_max": 60,
+   "cambio_max_pct": 2.1,
+   "salto_pedazos_max": 98,
+   "cuadro_salto_pedazos": 57,
+   "margen_minimo_px": 28
+  }
+ }
+}

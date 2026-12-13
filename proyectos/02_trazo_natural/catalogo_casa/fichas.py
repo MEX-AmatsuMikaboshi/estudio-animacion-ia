@@ -45,7 +45,7 @@ def ficha(n, txt):
     d = json.loads((AQUI / e['cuarto'] / n / 'datos.json').read_text(encoding='utf8'))
     m = d['medidas_mm']
     r = [f"# {e['titulo']}", '',
-         f"**{CUARTOS[e['cuarto']]}** · {AUTORES[e['autor']]}, encargo {e['encargos']} · "
+         f"**{CUARTOS[e['cuarto']]}** · {AUTORES[e['autor']]}{', con arreglos de Claude' if e.get('autor_original') == 'Astra' else ''}, {'encargos' if ' y ' in e['encargos'] else 'encargo'} {e['encargos']} · "
          f"**Estado: espera el visto bueno del usuario.**", '',
          f"[Hoja de 16 vistas](hoja_vistas.png) · [Vuelta completa](vuelta.mp4) · "
          f"[Vistas originales](../../../{e['vistas_originales']}/) · "

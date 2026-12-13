@@ -1,0 +1,63 @@
+{
+ "nombre": "comoda",
+ "titulo": "Cómoda con espejo",
+ "corrige": "El espejo ya tiene su tapa de atrás (triplay clavado al marco).",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   180,
+   12
+  ],
+  [
+   135,
+   38
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_recamara",
+  "construye": "comoda.comoda",
+  "firma_modelo": "90f72b876a6a9fdf3c8352ef4d2daa8d281d2762dba519c99ab4e286590bfa66",
+  "segundos_modelo": 1.5,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 12125.8,
+   "parpadeo_medio_pct": 0.83,
+   "parpadeo_max_pct": 6.91,
+   "cuadro_parpadeo_max": 18,
+   "cambio_max_pct": 13.33,
+   "salto_pedazos_max": 118,
+   "cuadro_salto_pedazos": 2,
+   "margen_minimo_px": 27
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "comoda_c.comoda",
+  "firma_modelo": "dd4a5471c36ca7c50b2c1ce40a44aeb2991d7ade6e0fe52349b5f57519addfed",
+  "segundos_modelo": 1.5,
+  "hoja": {
+   "foco_px": 1295.581,
+   "margen_minimo_px": 24
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 12101.9,
+   "parpadeo_medio_pct": 0.82,
+   "parpadeo_max_pct": 6.25,
+   "cuadro_parpadeo_max": 18,
+   "cambio_max_pct": 13.29,
+   "salto_pedazos_max": 118,
+   "cuadro_salto_pedazos": 2,
+   "margen_minimo_px": 27
+  }
+ }
+}

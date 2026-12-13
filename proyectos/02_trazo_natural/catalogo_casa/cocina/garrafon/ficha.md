@@ -1,6 +1,6 @@
 # Garrafón en su base
 
-**Cocina** · Claude (Opus 5.5, por CLI), encargo 36 y 38 · **Estado: espera el visto bueno del usuario.**
+**Cocina** · Claude (Opus 5.5, por CLI), encargos 36 y 38 · **Estado: espera el visto bueno del usuario.**
 
 [Hoja de 16 vistas](hoja_vistas.png) · [Vuelta completa](vuelta.mp4) · [Vistas originales](../../../prueba_claude_cuarto/cocina/garrafon/) · Sale de `prueba_claude_cuarto/garrafon.py`, función `garrafon.garrafon(3)`.
 

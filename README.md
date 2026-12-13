@@ -34,6 +34,7 @@ Dos agentes trabajan con la misma regla y en cuartos distintos, para comparar:
 | Claude Opus 5.5 | Primeros muebles, sin haber visto lo de Astra | `prueba_claude_objetos` |
 | Claude Opus 5.5 | Sala | `prueba_claude_sala`, corregida en `prueba_claude_casa` |
 | Claude Opus 5.5 | Cocina corregida y cuarto del hijo | `prueba_claude_cuarto` |
+| Claude Opus 5.5 | Doce objetos corregidos; [antes y después](proyectos/02_trazo_natural/prueba_claude_correcciones/lamina_antes_despues.png) | `prueba_claude_correcciones` |
 
 ![Huevos rancheros a medio hacer](proyectos/02_trazo_natural/prueba_astra_cocina/cocinando_1.png)
 
@@ -94,8 +95,7 @@ Un Claude dirige y revisa; Astra (por Codex) y otro Claude dibujan; el autor dec
 Aquí es donde más ayuda una revisión:
 
 - **El movimiento no se siente natural**, aunque pase los exámenes. Ejemplo: [el periódico con viento](proyectos/02_trazo_natural/nivel_12_peso_en_movimiento/periodico/RESULTADO.md).
-- **Al girar un objeto, lo plano se apaga en un solo cuadro** cuando queda de canto, y las telas ganan y pierden líneas. El resto de la línea no tiembla. Los objetos del encargo 44 ya casi no lo hacen ([cómo](proyectos/02_trazo_natural/prueba_astra_cocina/RECETA_8.md)); falta pasarlo a los demás. Medidas en [PRUEBA_VUELTA.md](proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md). Falta probar la cámara moviéndose dentro de un cuarto.
-- **Siete objetos se ven raros desde algún ángulo**, sobre todo por atrás. Están en los pendientes de cada índice del catálogo nuevo.
+- **Al girar un objeto, lo plano se apaga en un solo cuadro** cuando queda de canto, y las telas ganan y pierden líneas. El resto de la línea no tiembla. Adelgazar las marcas antes del perfil ([receta](proyectos/02_trazo_natural/prueba_astra_cocina/RECETA_8.md)) suaviza las de adentro, pero no el contorno ([medidas](proyectos/02_trazo_natural/prueba_claude_correcciones/RESULTADO.md)). Medidas en [PRUEBA_VUELTA.md](proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md). Falta probar la cámara moviéndose dentro de un cuarto.
 - **Las telas y los plásticos** son lo más difícil: cobijas, manteles, garrafones.
 - **El catálogo anterior todavía se ve cuadrado.** Los muebles de la casa ya se rehicieron; faltan los objetos chicos.
 - **APROBADA en un examen no quiere decir que se vea bien.** Los exámenes miden cosas como choques y tapado; la naturalidad la juzga una persona.

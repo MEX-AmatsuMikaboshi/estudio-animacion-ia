@@ -1,0 +1,63 @@
+{
+ "nombre": "regadera",
+ "titulo": "Regadera con cortina",
+ "corrige": "Los muros tienen grueso: por fuera ya no se ve el azulejo.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   180,
+   12
+  ],
+  [
+   135,
+   38
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_bano",
+  "construye": "regadera.regadera",
+  "firma_modelo": "af166131cc8bb3baf2319e12c081f4a4c2f76e69992dffdd1a252ab507e815f5",
+  "segundos_modelo": 2.8,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 10490.3,
+   "parpadeo_medio_pct": 1.56,
+   "parpadeo_max_pct": 6.09,
+   "cuadro_parpadeo_max": 35,
+   "cambio_max_pct": 14.77,
+   "salto_pedazos_max": 155,
+   "cuadro_salto_pedazos": 33,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "regadera_c.regadera",
+  "firma_modelo": "62badae413026d6ae88ddad0d67756f88fb9134d7f95564746d0e8b073e44943",
+  "segundos_modelo": 3.4,
+  "hoja": {
+   "foco_px": 1289.214,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 9325.9,
+   "parpadeo_medio_pct": 1.62,
+   "parpadeo_max_pct": 9.55,
+   "cuadro_parpadeo_max": 55,
+   "cambio_max_pct": 18.16,
+   "salto_pedazos_max": 132,
+   "cuadro_salto_pedazos": 65,
+   "margen_minimo_px": 28
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Sofá de tres plazas
 
-**Sala** · Claude (Opus 5.5, por CLI), encargo 34, 35 y 36 · **Estado: espera el visto bueno del usuario.**
+**Sala** · Claude (Opus 5.5, por CLI), encargos 34, 35 y 36 · **Estado: espera el visto bueno del usuario.**
 
 [Hoja de 16 vistas](hoja_vistas.png) · [Vuelta completa](vuelta.mp4) · [Vistas originales](../../../prueba_claude_casa/sala/muebles/sofa/) · Sale de `prueba_claude_casa/sofa.py`, función `sofa.sofa(3)`.
 

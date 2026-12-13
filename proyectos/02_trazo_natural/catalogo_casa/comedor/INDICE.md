@@ -10,10 +10,10 @@
 | ![Trastero con vitrina](vitrina/miniatura.png) | **Trastero con vitrina** (`vitrina`) | Astra, 41 | [ficha](vitrina/ficha.md) · [hoja](vitrina/hoja_vistas.png) · [vuelta](vitrina/vuelta.mp4) |
 | ![Jarra de vidrio con agua](jarra/miniatura.png) | **Jarra de vidrio con agua** (`jarra`) | Astra, 41 | [ficha](jarra/ficha.md) · [hoja](jarra/hoja_vistas.png) · [vuelta](jarra/vuelta.mp4) |
 | ![Frutero](frutero/miniatura.png) | **Frutero** (`frutero`) | Astra, 41 | [ficha](frutero/ficha.md) · [hoja](frutero/hoja_vistas.png) · [vuelta](frutero/vuelta.mp4) |
-| ![Taza con plato y cucharita](servicio/miniatura.png) | **Taza con plato y cucharita** (`servicio`) | Astra, 41 | [ficha](servicio/ficha.md) · [hoja](servicio/hoja_vistas.png) · [vuelta](servicio/vuelta.mp4) |
+| ![Taza con plato y cucharita](servicio/miniatura.png) | **Taza con plato y cucharita** (`servicio`) | Astra, 41 y 45 | [ficha](servicio/ficha.md) · [hoja](servicio/hoja_vistas.png) · [vuelta](servicio/vuelta.mp4) |
 
 ## Pendientes: ángulos donde se ve roto o raro
 
-- **Taza con plato y cucharita**: A 270° y 38° arriba, un pedacito de línea suelto junto a la cuchara.
+- Ninguno visto en las hojas.
 
 Para repetir un objeto: `python -I -B proyectos/02_trazo_natural/catalogo_casa/generar.py NOMBRE`.

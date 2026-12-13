@@ -1,0 +1,63 @@
+{
+ "nombre": "trompo",
+ "titulo": "Trompo",
+ "corrige": "Acostado como queda quieto, con botón, casquillo, ranuras, quiñas, tres vueltas de cordón y su ficha en el piso.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   45,
+   38
+  ],
+  [
+   270,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_claude_cuarto",
+  "construye": "juguetes.trompo",
+  "firma_modelo": "a30db96553783a698d9c55d629001439effd676a8ca3272ff93fd5b9363b8ad1",
+  "segundos_modelo": 1.5,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 2669.8,
+   "parpadeo_medio_pct": 0.2,
+   "parpadeo_max_pct": 1.08,
+   "cuadro_parpadeo_max": 49,
+   "cambio_max_pct": 3.64,
+   "salto_pedazos_max": 16,
+   "cuadro_salto_pedazos": 63,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "juguetes_c.trompo",
+  "firma_modelo": "10733ba297d4738df0c340cfffed88788ecd75e3470f5d95468bd8dc63feb4f0",
+  "segundos_modelo": 2.3,
+  "hoja": {
+   "foco_px": 1349.379,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 2974.3,
+   "parpadeo_medio_pct": 0.53,
+   "parpadeo_max_pct": 3.33,
+   "cuadro_parpadeo_max": 59,
+   "cambio_max_pct": 6.0,
+   "salto_pedazos_max": 32,
+   "cuadro_salto_pedazos": 40,
+   "margen_minimo_px": 28
+  }
+ }
+}

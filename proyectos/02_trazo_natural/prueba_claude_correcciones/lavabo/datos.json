@@ -1,0 +1,63 @@
+{
+ "nombre": "lavabo",
+ "titulo": "Lavabo de pedestal con espejo",
+ "corrige": "Va con su tramo de muro (el espejo ya no flota), los reflejos solo se ven del lado del vidrio y la regla 24.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   180,
+   12
+  ],
+  [
+   270,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_bano",
+  "construye": "lavabo.lavabo",
+  "firma_modelo": "d4948bae7e525e4c6f9c333c7d8b0825a57697a77b52145c67c82e7774e4c340",
+  "segundos_modelo": 2.8,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 6124.4,
+   "parpadeo_medio_pct": 0.63,
+   "parpadeo_max_pct": 10.58,
+   "cuadro_parpadeo_max": 53,
+   "cambio_max_pct": 10.78,
+   "salto_pedazos_max": 33,
+   "cuadro_salto_pedazos": 60,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "lavabo_c.lavabo",
+  "firma_modelo": "d94098941f085d8f01d655a5c235ff462bcac22b715a3c90625f71e32cd6cfbd",
+  "segundos_modelo": 2.8,
+  "hoja": {
+   "foco_px": 1268.981,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 5266.0,
+   "parpadeo_medio_pct": 0.74,
+   "parpadeo_max_pct": 5.87,
+   "cuadro_parpadeo_max": 21,
+   "cambio_max_pct": 15.75,
+   "salto_pedazos_max": 19,
+   "cuadro_salto_pedazos": 16,
+   "margen_minimo_px": 28
+  }
+ }
+}

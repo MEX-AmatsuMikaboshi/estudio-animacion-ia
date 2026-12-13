@@ -35,8 +35,7 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - reconocible: El óvalo entre sus dos postes sobre un frente de cajones horizontales; contrasta con la silueta alta del ropero.
 - huella: Un cajón quedó sin empujar hasta el fondo. El cepillo tiene el mango al alcance y el perfume está apartado para no tirarlo al tomar el cepillo.
 - falta: Director (33): se repite el mismo nudo de madera que en el ropero.
-- giro: Se sostiene en los 16 dibujos, pero el espejo se diseñó para verse de frente: desde atrás (135° a 225°) se ve el aro del marco vacío, sin tapa trasera, como si el vidrio fuera transparente. La espalda de la cómoda es una tabla lisa.
-- roto: Desde atrás (135° a 225°) el espejo es un aro vacío: le falta la tapa de atrás.
+- giro: Se sostiene en los 16 dibujos. Por atrás, el espejo tiene su tapa de triplay clavada al marco (encargo 45) y la espalda del mueble es una tabla lisa.
 - fuentes: Diseños de The Met (DP806656, mueble de la derecha) y patas de A. Damon et Cie. (The Met 358789); juegos de pino con espejo de EJ's Auction y Direct From Mexico; cepillo Kent y Tek; atomizador antiguo y frasco de The Met (239757). Ver `prueba_astra_recamara/CRITERIO.md`.
 
 ## cama_individual
@@ -45,8 +44,8 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - medidas: Colchón de 90 × 190 cm [SIN VERIFICAR, medida de uso común según su cuarto].
 - reconocible: Los barrotes de la cabecera y la cobija empujada en S hacia los pies, que cae por el lado de la salida hasta el piso.
 - huella: Se levantó tarde: aventó la cobija hacia los pies y hacia la salida; la almohada quedó aplastada y subida a los barrotes; una esquina de la sábana se zafó. Rayones de zapato abajo de la piecera, porque se sube por ahí.
-- falta: Director (38): la cobija se dobla en ángulo recto al llegar al piso, como papel; la tela pesada se amontona y hace curvas. Claude anotó que desde arriba tiene pocos pliegues comparada con la de Astra y que la esquina zafada es discreta.
-- giro: Se sostiene en los 16 dibujos. Desde el lado de la pared (225° a 315°) la cobija doblada en medio de la cama parece una segunda almohada. A 0° el tramo de cobija en el piso se ve como una tira tiesa junto a la pata.
+- falta: La cobija ya no llega al piso en ángulo recto (encargo 45). Claude anotó que en el piso hay poca tela y el montón es bajo, y que la esquina zafada de la sábana es discreta.
+- giro: Se sostiene en los 16 dibujos. La cobija da una vuelta ancha al llegar al piso y termina en ondas. Desde el lado de la pared (225° a 315°), doblada en medio de la cama, parece una segunda almohada.
 - fuentes: Spiral Atlas, *Visual Novel House Backgrounds*, "single bedroom" (CC BY 3.0), solo para el armado; la recámara de Astra por la carpintería y la tela. Ver `prueba_claude_cuarto/CRITERIO.md`.
 
 ## escritorio
@@ -70,13 +69,12 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 
 ## mochila
 - que: La mochila de la escuela del hijo. En su cuarto está en el piso, recargada en la pata del escritorio.
-- armado: Cuerpo de lona con fondo reforzado, bolsa de enfrente con cierre, bolsa de costado, dos cierres con jaladores, asa arriba, tirantes acolchados que caen por su peso y una etiqueta sin letras. Un cuaderno se asoma por la boca abierta.
+- armado: Cuerpo de lona con fondo reforzado, bolsa de enfrente con cierre, bolsa de costado, dos cierres con jaladores, asa cosida a la tapa, tirantes acolchados que se tuercen al bajar y una etiqueta sin letras. Un cuaderno de dos pastas se asoma por la boca abierta.
 - medidas: Toma la escala de la mochila del catálogo viejo: Bokhari B1201, 35 × 12 × 40 cm (ficha del fabricante). Su punto más bajo queda a 6.6 mm del piso del modelo.
 - reconocible: La bolsa de enfrente con su cierre, los dos tirantes del lado de la espalda y el asa arriba.
 - huella: Va medio vacía, así que se hunde arriba; el cierre quedó abierto y el cuaderno se asoma.
-- falta: Director (38): los pliegues de arriba todavía hacen una carita (dos cejas y una boca). Se ve también en la hoja, de frente.
-- giro: Se reconoce en los 16 dibujos, pero de lado (90°, abajo) el asa se ve como un cuadrito suelto en el aire, separado del cuerpo, y el cuaderno de canto es una tabla tiesa que sale recta hacia arriba.
-- roto: De lado (90°, 12°) el asa parece una pieza flotando aparte del cuerpo; el cuaderno de canto parece una tabla.
+- falta: Los pliegues que hacían una carita ya se corrigieron (encargo 45). Director (45): de lado y por atrás (255°), el cuaderno, el asa y la boca se juntan en picos y cuesta leerlos.
+- giro: Se reconoce en los 16 dibujos. Los pliegues nacen de la esquina del cuaderno. De lado, los tirantes se juntan con el cuerpo y ahí brinca un poco la línea.
 - fuentes: Bokhari B1201, ficha del fabricante (https://bokhari.no/wp-content/uploads/B1201-Backpack.pdf#page=1), por la escala; la mochila del catálogo viejo (`catalogo_objetos/mochila_lona`) para la comparación. Ver `prueba_claude_cuarto/RESULTADO.md`.
 
 ## balon
@@ -100,21 +98,21 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 
 ## camioneta
 - que: La camioneta de juguete del hijo, de lámina con ruedas. En su cuarto está en el piso junto a la cama, donde jugaba antes de dormir.
-- armado: Chasis, cabina con ventanas, cofre con dos faros, defensa delantera, caja de carga abierta con sus tres paredes y cuatro ruedas con rin.
+- armado: Chasis con ejes y estribos, cabina con ventanas y puertas con manija, cofre con parrilla y dos faros, defensas, salpicaderas, caja de carga con la orilla enrollada y cuatro ruedas con rin.
 - reconocible: La cabina alta entre el cofre corto y la caja abierta: se lee pickup a la primera.
-- huella: Ninguna en el juguete mismo; su historia es dónde quedó en el piso.
-- falta: El director no anotó pendientes. Visto aquí: todo es de cantos redondos parejos y nuevo; un juguete de lámina usado tendría algún golpe o la pintura gastada en las orillas.
-- giro: Completa en los 16 dibujos. En el código el frente no mira a −Z: el cofre se ve a 270° y a 0° se ve el costado.
+- huella: Una abolladura y las pestañas dobladas de un juguete de lámina que ya se usó.
+- falta: Se veía simple y miraba de lado; se corrigió en el encargo 45. El cuarto del hijo todavía tiene la versión anterior.
+- giro: Completa en los 16 dibujos, con el frente hacia la cámara de 0°. Desde arriba, dentro de la caja se ven las jorobas de las salpicaderas.
 - fuentes: Su cuarto no cita una fuente propia; el armado es [DECISIÓN DE DISEÑO] de Claude. Ver `prueba_claude_cuarto/CRITERIO.md`.
 
 ## trompo
 - que: El trompo de madera del hijo, con su cordón. En su cuarto quedó tirado en el piso entre la cama y el escritorio.
-- armado: Cuerpo torneado de madera con dos anillos marcados, botón arriba, punta de metal abajo y un cordón que lo rodea y luego se suelta.
+- armado: Cuerpo torneado de madera con ranuras, botón arriba, casquillo con punta de metal y tres vueltas de cordón que acaban en una ficha.
 - medidas: Unos 10 cm de alto, según su cuarto [DECISIÓN DE DISEÑO].
 - reconocible: El perfil de pera con la punta de metal, visto de lado.
-- huella: El cordón quedó suelto, a medio enrollar.
-- falta: Director (38): no se reconoce en `cuarto_1` y en `cuarto_2` apenas. Claude anotó que visto de punta parecía yoyo o ratón de computadora; por eso en el cuarto está acostado de lado.
-- giro: En el modelo está parado sobre su punta (en el cuarto se acuesta). A 12° se lee trompo desde todos los giros. A 38° se ve casi desde arriba y parece un tazón con un cable.
+- huella: Tres quiñas de golpes con otros trompos; el cordón quedó a medio enrollar.
+- falta: Director (45): de frente y de lado se reconoce; desde el botón (45° a 135°) parece una pelota con un cable. El cuarto del hijo todavía tiene la versión anterior.
+- giro: Está acostado, como queda un trompo quieto: se apoya en la punta y en el hombro. Se lee mejor de 225° a 0°, con la punta a la vista.
 - fuentes: Su cuarto no cita una fuente propia; el armado es [DECISIÓN DE DISEÑO] de Claude. Ver `prueba_claude_cuarto/RESULTADO.md`.
 
 ## sofa
@@ -219,8 +217,7 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - reconocible: La taza sobre su plato con la cuchara asomando: se lee "café después de comer".
 - huella: Servicio a medio recoger: la cucharita quedó adentro y hay un puntito dentro de la taza, en el mismo lugar desde todos los ángulos (parece una gota).
 - falta: El director no anotó pendientes de la taza.
-- giro: Se sostiene en los 16 dibujos; el asa se esconde detrás de la taza cuando debe. A 270° y 38° queda un pedacito de línea suelto junto a la cuchara y su orilla se corta.
-- roto: A 270° y 38° arriba, un pedacito de línea suelto junto a la cuchara.
+- giro: Se sostiene en los 16 dibujos; el asa se esconde detrás de la taza cuando debe. El pedacito suelto a 270° era la punta del asa y ya se quitó (encargo 45).
 - fuentes: Su cuarto no cita fuente propia para la taza; la loza del comedor se apoyó en el catálogo Ánfora (2021, p. 34). Ver `prueba_astra_comedor/CRITERIO.md`.
 
 ## refrigerador
@@ -304,18 +301,16 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - reconocible: La taza ovalada sobre su pie, con la mezcladora y el vaso de cepillos.
 - huella: La mamá y el hijo comparten el baño: un cepillo es más corto que el otro y el jabón está gastado.
 - falta: El director no anotó pendientes del lavabo; contra el lavabo del catálogo viejo la diferencia es "clarísima".
-- giro: El lavabo se sostiene en los 16 dibujos, pero el espejo va colgado de una pared que no es parte del objeto: aquí flota en el aire sobre la taza. Desde atrás (135° a 225°) el espejo sigue mostrando sus rayas de reflejo, como si se viera la luna por detrás.
-- roto: El espejo flota en el aire (su pared no está en el objeto) y desde atrás (135° a 225°) muestra los reflejos del vidrio en vez de su respaldo.
+- giro: Va con un tramo de muro, para que el espejo no flote (encargo 45). Desde atrás (135° a 225°) solo se ve ese muro. Los reflejos solo salen del lado del vidrio.
 - fuentes: Lavabos Ideal Standard Ellisse y Tesi; mezcladoras de arco (Hergui Musical) y de cuello alto (Rugo, Home Depot México); espejos Hogan (Home Depot) y Oikiture (Kmart); baño de Spiral Atlas (CC BY 3.0) y el lavabo del catálogo viejo. Ver `prueba_astra_bano/CRITERIO.md`.
 
 ## regadera
 - que: La regadera del baño: el rincón de azulejo con su plato, la salida, las llaves y la cortina recogida.
-- armado: Dos muros de azulejo en escuadra, plato con borde bajo y coladera; brazo curvo que nace de un chapetón y cabeza orientada al centro; dos llaves; una repisa con botellas; tubo en escuadra con la cortina de argollas recogida a un lado.
+- armado: Dos muros de 10 cm en escuadra, con azulejo por dentro; plato con borde bajo y coladera; brazo curvo que nace de un chapetón y cabeza orientada al centro; dos llaves; una repisa con botellas; tubo en escuadra con la cortina de argollas recogida a un lado.
 - reconocible: La salida de agua con su brazo sobre las dos llaves y la cortina de argollas.
 - huella: La cortina se corrió para salir: las argollas están juntas a la derecha y más abiertas hacia la última, que se arrastró.
 - falta: Director (37): los dobleces de la cortina son casi iguales y la orilla de abajo hace la misma onda cinco veces (regla 11); en `bano_1` el tubo de la cortina corre pegado a la moldura del azulejo (regla 16); algunas juntas sueltas del azulejo parecen rayas perdidas.
-- giro: Se diseñó para verse desde adentro del baño. Desde atrás (90° a 180°) solo se ven los dos muros, con el azulejo dibujado también por fuera, y la regadera desaparece.
-- roto: Desde atrás (90° a 180°) los muros llevan azulejo por fuera y tapan todo: está hecha para verse solo desde adentro.
+- giro: Se entiende desde adentro del baño. Desde atrás (90° a 180°) solo se ven los muros, que por fuera ya son lisos (encargo 45).
 - fuentes: Regadera Azyco 807CSCC y conjunto Lotta Cruz (Stretto); cortina IKEA Stavbjörnbär y bandas de Plus Nao; cenefa de talavera de My Rustica. Ver `prueba_astra_bano/CRITERIO.md`.
 
 ## toalla
@@ -354,8 +349,7 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - reconocible: Cada prenda por cómo cae: la mezclilla se quiebra en las rodillas, la camisa jala desde los hombros y la sábana se vence entre sus pinzas.
 - huella: Quedó arriba una tanda de ropa del día; los dos calcetines giran distinto.
 - falta: Director (39): en la orilla de abajo de la sábana, dos dobleces cruzan por encima de la costura en vez de doblarla. Astra dudó si la sábana pesa lo suficiente en el centro.
-- giro: Se sostiene en los 16 dibujos. Por detrás (135° a 225°) la sábana es una hoja lisa: su doblez y sus pliegues solo se dibujaron del lado de enfrente. De canto (90° y 270°) es una tira enredada.
-- roto: Por detrás (135° a 225°) la sábana queda lisa, sin su doblez ni sus pliegues: está hecha para verse de frente.
+- giro: Se sostiene en los 16 dibujos. Por detrás, la sábana ya tiene su dobladillo y sus pliegues (encargo 45). De canto (90° y 270°) es una tira enredada.
 - fuentes: Fichas de pinzas, algodón y mezclilla (Lidl Estonia), pantalones tendidos (Milieu Centraal) y la foto de calcetines de Gerry Dincher (Wikimedia Commons). Ver `prueba_astra_lavanderia/CRITERIO.md`.
 
 ## escoba
@@ -476,9 +470,8 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - armado: Llave con cruceta y chapetón, unión, y un solo tubo de 24 mm que baja al piso, da varias vueltas de distinto tamaño, se encima sobre sí mismo y termina en su punta de metal.
 - reconocible: Se puede seguir con el dedo desde la llave hasta la punta.
 - huella: Vueltas desiguales y la punta tirada hacia afuera: se dejó a medio regar.
-- falta: Director (42): en `patio_1` hace un quiebre en pico; una manguera real se dobla en curva.
-- giro: El tubo se sigue en los 16 dibujos. La llave queda en el aire, porque su muro no es parte del objeto. A 225° y 38° la llave cae justo encima de las vueltas.
-- roto: La llave flota en el aire: el muro que la sostiene no está en el objeto.
+- falta: El quiebre en pico de la bajada ya se corrigió en el objeto (encargo 45). El patio todavía tiene la versión anterior.
+- giro: La llave sale de un tramo de muro, que es parte del objeto (encargo 45). El tubo se sigue desde la llave hasta la punta; de 135° a 225° el muro tapa la llave.
 - fuentes: Llave de jardín en Wikimedia Commons; fichas de llave y manguera de Truper. Ver `prueba_astra_patio/CRITERIO.md`.
 
 ## mesa_patio
@@ -578,6 +571,6 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - armado: Tabla acolchada de punta curva, dos patas cruzadas con su perno, travesaños con tapones, plancha con suela de vapor, asa hueca y cable que cae hasta el piso.
 - reconocible: Las patas en X, la tabla en punta y la plancha parada.
 - huella: La playera está lisa donde ya pasó la plancha y arrugada donde cuelga.
-- falta: Director (44): el cuello de la playera es un óvalo suelto en medio de la tela y las mangas parecen de papel.
+- falta: El cuello y las mangas de la playera se corrigieron en el encargo 45. El director no anotó más pendientes.
 - giro: Completa en los 16 dibujos. A 90° y 270° las patas se enciman y se confunden.
 - fuentes: Burros de Corby, Joseph Joseph y Alkosto. Ver `prueba_astra_cocina/CRITERIO.md`.

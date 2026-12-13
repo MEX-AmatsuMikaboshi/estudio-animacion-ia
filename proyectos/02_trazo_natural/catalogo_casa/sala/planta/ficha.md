@@ -1,6 +1,6 @@
 # Planta grande (costilla de Adán)
 
-**Sala** · Claude (Opus 5.5, por CLI), encargo 35 y 36 · **Estado: espera el visto bueno del usuario.**
+**Sala** · Claude (Opus 5.5, por CLI), encargos 35 y 36 · **Estado: espera el visto bueno del usuario.**
 
 [Hoja de 16 vistas](hoja_vistas.png) · [Vuelta completa](vuelta.mp4) · [Vistas originales](../../../prueba_claude_casa/sala/muebles/planta/) · Sale de `prueba_claude_casa/planta.py`, función `planta.planta(3)`.
 

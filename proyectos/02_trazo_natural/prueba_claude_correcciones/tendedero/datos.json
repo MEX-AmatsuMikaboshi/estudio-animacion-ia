@@ -1,0 +1,63 @@
+{
+ "nombre": "tendedero",
+ "titulo": "Tendedero con ropa",
+ "corrige": "La hoja de atrás de la sábana ya tiene su dobladillo, sus orillas y sus pliegues.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   180,
+   12
+  ],
+  [
+   225,
+   38
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_lavanderia",
+  "construye": "tendedero.modelo",
+  "firma_modelo": "25690f64e7646961a37a1409715f10dd7557060dd4579e96aebf8c6b9c2cce48",
+  "segundos_modelo": 3.5,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 8657.2,
+   "parpadeo_medio_pct": 1.04,
+   "parpadeo_max_pct": 14.26,
+   "cuadro_parpadeo_max": 18,
+   "cambio_max_pct": 18.67,
+   "salto_pedazos_max": 12,
+   "cuadro_salto_pedazos": 63,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "tendedero_c.modelo",
+  "firma_modelo": "0f89273bc26090bbff13026b2afd26b28e5cda586e2ed0d5bd78e024cbe76d48",
+  "segundos_modelo": 3.6,
+  "hoja": {
+   "foco_px": 1305.04,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 9136.4,
+   "parpadeo_medio_pct": 0.99,
+   "parpadeo_max_pct": 13.69,
+   "cuadro_parpadeo_max": 18,
+   "cambio_max_pct": 18.54,
+   "salto_pedazos_max": 12,
+   "cuadro_salto_pedazos": 63,
+   "margen_minimo_px": 28
+  }
+ }
+}

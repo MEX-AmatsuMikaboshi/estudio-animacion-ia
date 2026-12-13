@@ -3,18 +3,18 @@
  "titulo": "Mochila",
  "cuarto": "cuarto_hijo",
  "autor": "Claude",
- "encargos": "38",
- "carpeta": "prueba_claude_cuarto",
- "construye": "mochila.mochila(3)",
- "firma_modelo": "f9ae020952be4ee9aca77d11c4f283a2e21bea4d909af92a4c118317f331f6e6",
+ "encargos": "38 y 45",
+ "carpeta": "prueba_claude_correcciones",
+ "construye": "mochila_c.mochila(3)",
+ "firma_modelo": "2afbb5b48a81c7a937c9549f6c088e0e13997c2b2bb04b36d115b02258b55def",
  "medidas_mm": {
   "ancho_x": 350.9,
-  "alto_y": 426.0,
-  "fondo_z": 203.9,
+  "alto_y": 426.2,
+  "fondo_z": 216.7,
   "piso_y": 6.6
  },
  "grosor": 0.55,
- "segundos_modelo": 1.3,
+ "segundos_modelo": 1.6,
  "hoja": {
   "giros": [
    0,
@@ -31,408 +31,408 @@
    38
   ],
   "celda_px": 640,
-  "foco_px": 1309.517,
-  "distancia_mm": 1143.1,
+  "foco_px": 1304.531,
+  "distancia_mm": 1140.0,
   "margen_minimo_px": {
-   "0/12": 65,
-   "45/12": 35,
+   "0/12": 63,
+   "45/12": 33,
    "90/12": 28,
-   "135/12": 36,
+   "135/12": 38,
    "180/12": 70,
-   "225/12": 42,
+   "225/12": 45,
    "270/12": 36,
-   "315/12": 40,
-   "0/38": 88,
-   "45/38": 42,
+   "315/12": 37,
+   "0/38": 93,
+   "45/38": 38,
    "90/38": 25,
-   "135/38": 39,
-   "180/38": 87,
-   "225/38": 48,
-   "270/38": 37,
-   "315/38": 51
+   "135/38": 43,
+   "180/38": 83,
+   "225/38": 49,
+   "270/38": 38,
+   "315/38": 47
   },
   "recortado": [],
-  "segundos": 9.8
+  "segundos": 12.4
  },
  "vuelta": {
   "cuadros": 72,
   "lado_px": 720,
   "altura": 20,
   "fps": 12,
-  "foco_px": 1430.294,
-  "margen_minimo_px": 27,
-  "tinta_media": 6882.9,
-  "cambio_medio_pct": 1.89,
-  "cambio_max_pct": 10.22,
+  "foco_px": 1429.395,
+  "margen_minimo_px": 28,
+  "tinta_media": 6766.7,
+  "cambio_medio_pct": 2.15,
+  "cambio_max_pct": 13.77,
   "cuadro_cambio_max": 51,
-  "parpadeo_max_pct": 7.11,
+  "parpadeo_max_pct": 8.78,
   "cuadro_parpadeo_max": 51,
   "pedazos_min_max": [
-   41,
-   316
+   22,
+   312
   ],
   "por_cuadro": [
    {
-    "tinta": 6887.9,
-    "pedazos": 178,
-    "puntitos": 157
+    "tinta": 7029.1,
+    "pedazos": 172,
+    "puntitos": 149
    },
    {
-    "tinta": 6824.9,
-    "pedazos": 196,
-    "puntitos": 178
+    "tinta": 6951.6,
+    "pedazos": 191,
+    "puntitos": 169
    },
    {
-    "tinta": 6745.1,
-    "pedazos": 203,
-    "puntitos": 187
+    "tinta": 6856.0,
+    "pedazos": 193,
+    "puntitos": 174
    },
    {
-    "tinta": 6725.4,
-    "pedazos": 215,
-    "puntitos": 201
+    "tinta": 7015.9,
+    "pedazos": 211,
+    "puntitos": 195
    },
    {
-    "tinta": 6808.4,
-    "pedazos": 246,
-    "puntitos": 233
-   },
-   {
-    "tinta": 6859.4,
-    "pedazos": 244,
-    "puntitos": 228
-   },
-   {
-    "tinta": 6808.9,
-    "pedazos": 251,
-    "puntitos": 241
-   },
-   {
-    "tinta": 6743.7,
-    "pedazos": 263,
-    "puntitos": 252
-   },
-   {
-    "tinta": 6675.9,
-    "pedazos": 287,
-    "puntitos": 274
-   },
-   {
-    "tinta": 6577.7,
-    "pedazos": 316,
-    "puntitos": 304
-   },
-   {
-    "tinta": 6361.4,
-    "pedazos": 313,
-    "puntitos": 297
-   },
-   {
-    "tinta": 6202.8,
-    "pedazos": 294,
-    "puntitos": 279
-   },
-   {
-    "tinta": 5972.7,
+    "tinta": 7187.2,
     "pedazos": 241,
-    "puntitos": 225
+    "puntitos": 229
    },
    {
-    "tinta": 6028.9,
-    "pedazos": 203,
-    "puntitos": 188
+    "tinta": 7252.6,
+    "pedazos": 253,
+    "puntitos": 238
    },
    {
-    "tinta": 6083.3,
-    "pedazos": 178,
-    "puntitos": 168
+    "tinta": 7162.0,
+    "pedazos": 257,
+    "puntitos": 244
    },
    {
-    "tinta": 6199.8,
-    "pedazos": 165,
-    "puntitos": 158
-   },
-   {
-    "tinta": 6263.5,
-    "pedazos": 136,
-    "puntitos": 126
-   },
-   {
-    "tinta": 6587.6,
-    "pedazos": 81,
-    "puntitos": 73
-   },
-   {
-    "tinta": 6704.1,
-    "pedazos": 73,
-    "puntitos": 60
-   },
-   {
-    "tinta": 6566.0,
-    "pedazos": 83,
-    "puntitos": 75
-   },
-   {
-    "tinta": 6130.2,
-    "pedazos": 82,
-    "puntitos": 76
-   },
-   {
-    "tinta": 5595.3,
-    "pedazos": 72,
-    "puntitos": 61
-   },
-   {
-    "tinta": 6005.0,
-    "pedazos": 84,
-    "puntitos": 72
-   },
-   {
-    "tinta": 6316.8,
-    "pedazos": 88,
-    "puntitos": 85
-   },
-   {
-    "tinta": 6314.9,
-    "pedazos": 105,
-    "puntitos": 104
-   },
-   {
-    "tinta": 6280.4,
-    "pedazos": 141,
-    "puntitos": 138
-   },
-   {
-    "tinta": 6193.7,
-    "pedazos": 167,
-    "puntitos": 163
-   },
-   {
-    "tinta": 6317.9,
-    "pedazos": 150,
-    "puntitos": 148
-   },
-   {
-    "tinta": 6506.9,
-    "pedazos": 140,
-    "puntitos": 137
-   },
-   {
-    "tinta": 6669.0,
-    "pedazos": 110,
-    "puntitos": 108
-   },
-   {
-    "tinta": 6774.8,
-    "pedazos": 92,
-    "puntitos": 91
-   },
-   {
-    "tinta": 6887.9,
-    "pedazos": 93,
-    "puntitos": 91
-   },
-   {
-    "tinta": 6915.8,
-    "pedazos": 84,
-    "puntitos": 78
-   },
-   {
-    "tinta": 6932.1,
-    "pedazos": 68,
-    "puntitos": 64
-   },
-   {
-    "tinta": 7090.7,
-    "pedazos": 60,
-    "puntitos": 56
-   },
-   {
-    "tinta": 7139.6,
-    "pedazos": 58,
-    "puntitos": 56
-   },
-   {
-    "tinta": 7179.8,
-    "pedazos": 52,
-    "puntitos": 51
-   },
-   {
-    "tinta": 7217.8,
-    "pedazos": 51,
-    "puntitos": 48
-   },
-   {
-    "tinta": 7157.0,
-    "pedazos": 41,
-    "puntitos": 40
-   },
-   {
-    "tinta": 7275.5,
-    "pedazos": 48,
-    "puntitos": 43
-   },
-   {
-    "tinta": 7537.6,
-    "pedazos": 67,
-    "puntitos": 65
-   },
-   {
-    "tinta": 7689.9,
-    "pedazos": 106,
-    "puntitos": 103
-   },
-   {
-    "tinta": 7662.0,
-    "pedazos": 105,
-    "puntitos": 104
-   },
-   {
-    "tinta": 7561.1,
-    "pedazos": 118,
-    "puntitos": 117
-   },
-   {
-    "tinta": 7461.5,
-    "pedazos": 125,
-    "puntitos": 123
-   },
-   {
-    "tinta": 7370.5,
-    "pedazos": 130,
-    "puntitos": 129
-   },
-   {
-    "tinta": 7276.1,
-    "pedazos": 110,
-    "puntitos": 108
-   },
-   {
-    "tinta": 7328.5,
-    "pedazos": 92,
-    "puntitos": 90
-   },
-   {
-    "tinta": 7329.9,
-    "pedazos": 61,
-    "puntitos": 59
-   },
-   {
-    "tinta": 7332.0,
-    "pedazos": 52,
-    "puntitos": 44
-   },
-   {
-    "tinta": 7167.7,
-    "pedazos": 53,
-    "puntitos": 42
-   },
-   {
-    "tinta": 6891.8,
-    "pedazos": 51,
-    "puntitos": 42
-   },
-   {
-    "tinta": 7595.0,
-    "pedazos": 47,
-    "puntitos": 37
-   },
-   {
-    "tinta": 7680.3,
-    "pedazos": 53,
-    "puntitos": 40
-   },
-   {
-    "tinta": 7640.7,
-    "pedazos": 54,
-    "puntitos": 41
-   },
-   {
-    "tinta": 7499.8,
-    "pedazos": 77,
-    "puntitos": 62
-   },
-   {
-    "tinta": 7174.3,
-    "pedazos": 109,
-    "puntitos": 97
-   },
-   {
-    "tinta": 7188.2,
-    "pedazos": 127,
-    "puntitos": 117
-   },
-   {
-    "tinta": 7135.2,
-    "pedazos": 133,
-    "puntitos": 120
-   },
-   {
-    "tinta": 6910.1,
-    "pedazos": 132,
-    "puntitos": 119
-   },
-   {
-    "tinta": 6841.0,
-    "pedazos": 177,
-    "puntitos": 167
-   },
-   {
-    "tinta": 7072.0,
-    "pedazos": 226,
-    "puntitos": 212
-   },
-   {
-    "tinta": 7061.1,
-    "pedazos": 261,
-    "puntitos": 245
-   },
-   {
-    "tinta": 7104.0,
-    "pedazos": 313,
-    "puntitos": 297
-   },
-   {
-    "tinta": 7188.2,
-    "pedazos": 303,
-    "puntitos": 286
-   },
-   {
-    "tinta": 7345.2,
-    "pedazos": 306,
-    "puntitos": 292
-   },
-   {
-    "tinta": 7294.7,
-    "pedazos": 305,
-    "puntitos": 284
-   },
-   {
-    "tinta": 7223.9,
-    "pedazos": 287,
+    "tinta": 7058.1,
+    "pedazos": 280,
     "puntitos": 273
    },
    {
-    "tinta": 7118.2,
-    "pedazos": 278,
-    "puntitos": 263
+    "tinta": 6959.8,
+    "pedazos": 279,
+    "puntitos": 264
    },
    {
-    "tinta": 6909.0,
-    "pedazos": 258,
-    "puntitos": 245
+    "tinta": 6779.0,
+    "pedazos": 294,
+    "puntitos": 281
    },
    {
-    "tinta": 6740.1,
-    "pedazos": 220,
-    "puntitos": 199
+    "tinta": 6542.4,
+    "pedazos": 284,
+    "puntitos": 274
    },
    {
-    "tinta": 6712.0,
+    "tinta": 6419.0,
+    "pedazos": 242,
+    "puntitos": 233
+   },
+   {
+    "tinta": 6166.5,
+    "pedazos": 181,
+    "puntitos": 170
+   },
+   {
+    "tinta": 5854.8,
+    "pedazos": 161,
+    "puntitos": 147
+   },
+   {
+    "tinta": 5845.3,
+    "pedazos": 162,
+    "puntitos": 149
+   },
+   {
+    "tinta": 5927.1,
+    "pedazos": 136,
+    "puntitos": 122
+   },
+   {
+    "tinta": 6140.8,
+    "pedazos": 133,
+    "puntitos": 117
+   },
+   {
+    "tinta": 6548.7,
+    "pedazos": 97,
+    "puntitos": 80
+   },
+   {
+    "tinta": 6824.5,
+    "pedazos": 64,
+    "puntitos": 47
+   },
+   {
+    "tinta": 6506.4,
+    "pedazos": 60,
+    "puntitos": 47
+   },
+   {
+    "tinta": 5798.6,
+    "pedazos": 57,
+    "puntitos": 50
+   },
+   {
+    "tinta": 6071.9,
+    "pedazos": 50,
+    "puntitos": 39
+   },
+   {
+    "tinta": 6211.5,
+    "pedazos": 70,
+    "puntitos": 56
+   },
+   {
+    "tinta": 6354.0,
+    "pedazos": 56,
+    "puntitos": 53
+   },
+   {
+    "tinta": 6376.6,
+    "pedazos": 53,
+    "puntitos": 52
+   },
+   {
+    "tinta": 6395.8,
+    "pedazos": 72,
+    "puntitos": 71
+   },
+   {
+    "tinta": 6423.0,
+    "pedazos": 91,
+    "puntitos": 90
+   },
+   {
+    "tinta": 6610.5,
+    "pedazos": 68,
+    "puntitos": 67
+   },
+   {
+    "tinta": 6818.4,
+    "pedazos": 69,
+    "puntitos": 68
+   },
+   {
+    "tinta": 6910.2,
+    "pedazos": 43,
+    "puntitos": 42
+   },
+   {
+    "tinta": 6929.6,
+    "pedazos": 38,
+    "puntitos": 37
+   },
+   {
+    "tinta": 6934.5,
+    "pedazos": 36,
+    "puntitos": 35
+   },
+   {
+    "tinta": 6945.2,
+    "pedazos": 40,
+    "puntitos": 38
+   },
+   {
+    "tinta": 6955.9,
+    "pedazos": 33,
+    "puntitos": 30
+   },
+   {
+    "tinta": 6936.9,
+    "pedazos": 22,
+    "puntitos": 19
+   },
+   {
+    "tinta": 6990.9,
+    "pedazos": 25,
+    "puntitos": 23
+   },
+   {
+    "tinta": 7042.4,
+    "pedazos": 29,
+    "puntitos": 27
+   },
+   {
+    "tinta": 7105.8,
+    "pedazos": 33,
+    "puntitos": 29
+   },
+   {
+    "tinta": 7112.1,
+    "pedazos": 25,
+    "puntitos": 22
+   },
+   {
+    "tinta": 7059.2,
+    "pedazos": 29,
+    "puntitos": 26
+   },
+   {
+    "tinta": 7164.4,
+    "pedazos": 30,
+    "puntitos": 28
+   },
+   {
+    "tinta": 7231.6,
+    "pedazos": 86,
+    "puntitos": 83
+   },
+   {
+    "tinta": 7246.1,
+    "pedazos": 89,
+    "puntitos": 88
+   },
+   {
+    "tinta": 7168.2,
+    "pedazos": 104,
+    "puntitos": 103
+   },
+   {
+    "tinta": 7084.6,
+    "pedazos": 109,
+    "puntitos": 108
+   },
+   {
+    "tinta": 6887.0,
+    "pedazos": 109,
+    "puntitos": 108
+   },
+   {
+    "tinta": 6645.3,
+    "pedazos": 109,
+    "puntitos": 107
+   },
+   {
+    "tinta": 6587.3,
+    "pedazos": 87,
+    "puntitos": 85
+   },
+   {
+    "tinta": 6701.3,
+    "pedazos": 62,
+    "puntitos": 60
+   },
+   {
+    "tinta": 6737.4,
+    "pedazos": 54,
+    "puntitos": 44
+   },
+   {
+    "tinta": 6411.1,
+    "pedazos": 41,
+    "puntitos": 31
+   },
+   {
+    "tinta": 6155.6,
+    "pedazos": 41,
+    "puntitos": 30
+   },
+   {
+    "tinta": 7087.7,
+    "pedazos": 45,
+    "puntitos": 33
+   },
+   {
+    "tinta": 7549.6,
+    "pedazos": 51,
+    "puntitos": 37
+   },
+   {
+    "tinta": 7384.1,
+    "pedazos": 58,
+    "puntitos": 46
+   },
+   {
+    "tinta": 6738.8,
+    "pedazos": 81,
+    "puntitos": 65
+   },
+   {
+    "tinta": 6529.1,
+    "pedazos": 127,
+    "puntitos": 114
+   },
+   {
+    "tinta": 6514.0,
+    "pedazos": 143,
+    "puntitos": 135
+   },
+   {
+    "tinta": 6635.3,
+    "pedazos": 158,
+    "puntitos": 145
+   },
+   {
+    "tinta": 6493.1,
+    "pedazos": 156,
+    "puntitos": 140
+   },
+   {
+    "tinta": 6569.9,
+    "pedazos": 172,
+    "puntitos": 154
+   },
+   {
+    "tinta": 6803.2,
+    "pedazos": 227,
+    "puntitos": 208
+   },
+   {
+    "tinta": 6874.3,
+    "pedazos": 272,
+    "puntitos": 257
+   },
+   {
+    "tinta": 6953.1,
+    "pedazos": 295,
+    "puntitos": 276
+   },
+   {
+    "tinta": 6967.7,
+    "pedazos": 312,
+    "puntitos": 296
+   },
+   {
+    "tinta": 7025.7,
+    "pedazos": 279,
+    "puntitos": 262
+   },
+   {
+    "tinta": 7056.6,
+    "pedazos": 279,
+    "puntitos": 267
+   },
+   {
+    "tinta": 7032.5,
+    "pedazos": 262,
+    "puntitos": 247
+   },
+   {
+    "tinta": 7046.1,
+    "pedazos": 242,
+    "puntitos": 227
+   },
+   {
+    "tinta": 7039.7,
+    "pedazos": 235,
+    "puntitos": 217
+   },
+   {
+    "tinta": 6953.2,
     "pedazos": 205,
-    "puntitos": 187
+    "puntitos": 182
+   },
+   {
+    "tinta": 6918.0,
+    "pedazos": 184,
+    "puntitos": 159
    }
   ],
-  "segundos": 39.7
+  "segundos": 44.5
  }
 }

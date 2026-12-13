@@ -6,7 +6,7 @@ Escrita por Claude desde el chat, viendo las dos tomas completas, las hojas de 1
 
 **Lo mejor que se ha hecho hasta ahora.** La barra se entiende sin explicación: huevos rancheros a medio hacer. Cada material se nota sin sombras: el vidrio de la licuadora, el aluminio de la olla, la madera de la tabla, la cebolla. La cámara está cerrada y nada se estira, que era la falla repetida de los cuartos. Y los seis objetos aguantan la vuelta completa, también por atrás.
 
-Además resolvió el brinco de la línea cuando algo plano queda de canto: suelta la presión del trazo poco a poco antes del perfil (`RECETA_8.md`).
+Además encontró cómo evitar que las marcas chicas se apaguen de golpe cuando algo plano queda de canto: suelta la presión del trazo poco a poco antes del perfil (`RECETA_8.md`). **Corrección del mismo día:** no resuelve el brinco del contorno; ver `prueba_claude_correcciones/REVISION_DIRECTOR.md`.
 
 ## Detalles que quedan
 
@@ -20,4 +20,4 @@ Además resolvió el brinco de la línea cuando algo plano queda de canto: suelt
 
 - Repetición: APROBADA, 22 de 22 archivos idénticos en 46 s (los dibujos grandes; las vueltas las repitió Astra).
 - Nada ajeno cambió fuera de su carpeta: APROBADA (por fecha).
-- Los seis entraron al catálogo con el mismo comando. El peor parpadeo del microondas es 3.5 %; los muebles de caja anteriores andan cerca de 10 % (alacena 11.9, librero 11.7, ropero 10.7).
+- Los seis entraron al catálogo con el mismo comando. El peor parpadeo del microondas es 3.5 %; los muebles de caja anteriores andan cerca de 10 % (alacena 11.9, librero 11.7, ropero 10.7). Son formas distintas: no prueba que la diferencia sea por la regla 24.

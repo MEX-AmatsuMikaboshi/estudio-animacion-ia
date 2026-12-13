@@ -1,0 +1,63 @@
+{
+ "nombre": "plancha_burro",
+ "titulo": "Plancha en su burro",
+ "corrige": "Playera: el escote nace en la orilla de arriba y las mangas tienen volumen, arrugas y boca.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   45,
+   38
+  ],
+  [
+   315,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_cocina",
+  "construye": "plancha.modelo",
+  "firma_modelo": "925fe73a97b0644a52da7486931994bf0aafbb8a19e90eb9efbab581c44a6b32",
+  "segundos_modelo": 1.5,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 9689.5,
+   "parpadeo_medio_pct": 0.48,
+   "parpadeo_max_pct": 3.79,
+   "cuadro_parpadeo_max": 53,
+   "cambio_max_pct": 8.15,
+   "salto_pedazos_max": 44,
+   "cuadro_salto_pedazos": 36,
+   "margen_minimo_px": 27
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "plancha_c.modelo",
+  "firma_modelo": "dbc024de26918113132006f2b077c1ce5237bf27058f7eb745dc00e685f39055",
+  "segundos_modelo": 1.5,
+  "hoja": {
+   "foco_px": 1262.598,
+   "margen_minimo_px": 24
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 9658.9,
+   "parpadeo_medio_pct": 0.48,
+   "parpadeo_max_pct": 3.76,
+   "cuadro_parpadeo_max": 53,
+   "cambio_max_pct": 8.04,
+   "salto_pedazos_max": 40,
+   "cuadro_salto_pedazos": 35,
+   "margen_minimo_px": 27
+  }
+ }
+}

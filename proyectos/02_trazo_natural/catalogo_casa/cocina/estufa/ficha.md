@@ -1,6 +1,6 @@
 # Estufa
 
-**Cocina** · Claude (Opus 5.5, por CLI), encargo 34, 36 y 38 · **Estado: espera el visto bueno del usuario.**
+**Cocina** · Claude (Opus 5.5, por CLI), encargos 34, 36 y 38 · **Estado: espera el visto bueno del usuario.**
 
 [Hoja de 16 vistas](hoja_vistas.png) · [Vuelta completa](vuelta.mp4) · [Vistas originales](../../../prueba_claude_cuarto/cocina/estufa/) · Sale de `prueba_claude_cuarto/estufa.py`, función `estufa.estufa(3)`.
 

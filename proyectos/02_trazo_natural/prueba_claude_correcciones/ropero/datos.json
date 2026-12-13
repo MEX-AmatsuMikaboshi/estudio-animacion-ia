@@ -1,0 +1,63 @@
+{
+ "nombre": "ropero",
+ "titulo": "Ropero",
+ "corrige": "Regla 24: las marcas se adelgazan antes de quedar de canto. El modelo no cambia.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   95,
+   20
+  ],
+  [
+   315,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_astra_recamara",
+  "construye": "ropero.ropero",
+  "firma_modelo": "7a65452c272c78edd7a2d40aa2957f95944648eb128c62800b687818c48d6761",
+  "segundos_modelo": 1.8,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 13239.2,
+   "parpadeo_medio_pct": 2.14,
+   "parpadeo_max_pct": 10.67,
+   "cuadro_parpadeo_max": 19,
+   "cambio_max_pct": 20.03,
+   "salto_pedazos_max": 89,
+   "cuadro_salto_pedazos": 10,
+   "margen_minimo_px": 27
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "regla24_c.ropero",
+  "firma_modelo": "81fa08806537f8b106a17fcdb1e2654c47fc3c2ccec2f0540403c7d99dafcc03",
+  "segundos_modelo": 1.9,
+  "hoja": {
+   "foco_px": 1291.373,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 12321.7,
+   "parpadeo_medio_pct": 2.28,
+   "parpadeo_max_pct": 10.82,
+   "cuadro_parpadeo_max": 1,
+   "cambio_max_pct": 22.02,
+   "salto_pedazos_max": 70,
+   "cuadro_salto_pedazos": 2,
+   "margen_minimo_px": 27
+  }
+ }
+}

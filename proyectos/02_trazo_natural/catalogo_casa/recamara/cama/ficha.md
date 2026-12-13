@@ -1,6 +1,6 @@
 # Cama matrimonial
 
-**Cuarto de la mamá** · Astra (GPT-6.3, por Codex), encargo 32 y 33 · **Estado: espera el visto bueno del usuario.**
+**Cuarto de la mamá** · Astra (GPT-6.3, por Codex), encargos 32 y 33 · **Estado: espera el visto bueno del usuario.**
 
 [Hoja de 16 vistas](hoja_vistas.png) · [Vuelta completa](vuelta.mp4) · [Vistas originales](../../../prueba_astra_objetos/cama/) · Sale de `prueba_astra_recamara/recamara.py`, función `recamara.cama()`.
 

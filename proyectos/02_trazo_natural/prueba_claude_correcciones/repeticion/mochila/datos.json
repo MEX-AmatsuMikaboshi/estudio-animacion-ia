@@ -1,0 +1,63 @@
+{
+ "nombre": "mochila",
+ "titulo": "Mochila",
+ "corrige": "Pliegues sin carita (nacen del cuaderno), asa cosida a la tapa, cuaderno con pastas y hojas, tirantes sin líneas que van y vienen.",
+ "angulos_comparados": [
+  [
+   0,
+   12
+  ],
+  [
+   90,
+   12
+  ],
+  [
+   255,
+   20
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_claude_cuarto",
+  "construye": "mochila.mochila",
+  "firma_modelo": "f9ae020952be4ee9aca77d11c4f283a2e21bea4d909af92a4c118317f331f6e6",
+  "segundos_modelo": 1.6,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 6882.9,
+   "parpadeo_medio_pct": 1.01,
+   "parpadeo_max_pct": 7.11,
+   "cuadro_parpadeo_max": 51,
+   "cambio_max_pct": 10.22,
+   "salto_pedazos_max": 55,
+   "cuadro_salto_pedazos": 16,
+   "margen_minimo_px": 27
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "mochila_c.mochila",
+  "firma_modelo": "2afbb5b48a81c7a937c9549f6c088e0e13997c2b2bb04b36d115b02258b55def",
+  "segundos_modelo": 1.6,
+  "hoja": {
+   "foco_px": 1304.531,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 6766.7,
+   "parpadeo_medio_pct": 1.14,
+   "parpadeo_max_pct": 8.78,
+   "cuadro_parpadeo_max": 51,
+   "cambio_max_pct": 13.77,
+   "salto_pedazos_max": 61,
+   "cuadro_salto_pedazos": 11,
+   "margen_minimo_px": 28
+  }
+ }
+}

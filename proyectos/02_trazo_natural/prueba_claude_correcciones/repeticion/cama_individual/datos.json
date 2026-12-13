@@ -1,0 +1,63 @@
+{
+ "nombre": "cama_individual",
+ "titulo": "Cama individual",
+ "corrige": "La cobija ya no llega al piso doblada en ángulo recto: da una vuelta ancha y la tela que sobra se amontona en ondas.",
+ "angulos_comparados": [
+  [
+   45,
+   12
+  ],
+  [
+   90,
+   38
+  ],
+  [
+   135,
+   12
+  ]
+ ],
+ "antes": {
+  "lado": "antes",
+  "carpeta": "prueba_claude_cuarto",
+  "construye": "cama.cama",
+  "firma_modelo": "09c8418eefa2dba1e75cb7adb6aea3d03d426435878c044492fa1b381c622958",
+  "segundos_modelo": 4.0,
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 10592.0,
+   "parpadeo_medio_pct": 1.04,
+   "parpadeo_max_pct": 8.63,
+   "cuadro_parpadeo_max": 52,
+   "cambio_max_pct": 9.2,
+   "salto_pedazos_max": 88,
+   "cuadro_salto_pedazos": 56,
+   "margen_minimo_px": 28
+  }
+ },
+ "despues": {
+  "lado": "despues",
+  "carpeta": "prueba_claude_correcciones",
+  "construye": "cama_c.cama",
+  "firma_modelo": "e5ae5ee91d955ca704679367eceafc21db2ef56be239ef3485fe67a245b8b674",
+  "segundos_modelo": 2.3,
+  "hoja": {
+   "foco_px": 1300.901,
+   "margen_minimo_px": 25
+  },
+  "vuelta": {
+   "cuadros": 72,
+   "lado_px": 720,
+   "altura": 20,
+   "tinta_media": 10136.7,
+   "parpadeo_medio_pct": 1.07,
+   "parpadeo_max_pct": 9.56,
+   "cuadro_parpadeo_max": 52,
+   "cambio_max_pct": 10.49,
+   "salto_pedazos_max": 77,
+   "cuadro_salto_pedazos": 57,
+   "margen_minimo_px": 28
+  }
+ }
+}
