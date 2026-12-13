@@ -6,13 +6,23 @@
 
 | Encargo | Quién | Qué | Carpeta en `proyectos/02_trazo_natural/` | Estado |
 |---|---|---|---|---|
-| 34 | Claude Opus 5.5, xhigh | Sofá, mesa de centro, comedor, estufa | `prueba_claude_objetos/` | Terminado y revisado (`REVISION_DIRECTOR.md`) |
-| 35 | Claude Opus 5.5, xhigh | La sala | `prueba_claude_sala/` | Terminado y revisado (`REVISION_DIRECTOR.md`) |
-| 33 | Astra 6.3, xhigh | Corregir la recámara, ropero y cómoda con espejo | `prueba_astra_recamara/` | Lanzado el 12 a la 1:40 |
-| 37 | Astra 6.3, xhigh | El baño | `prueba_astra_bano/` | Arranca solo si el 33 termina bien |
-| 36 | Claude Opus 5.5, xhigh | Corregir la sala y hacer la cocina | `prueba_claude_casa/` | Lanzado el 12 a la 1:40 |
+| 33 | Astra 6.3 | Recámara corregida, ropero y cómoda | `prueba_astra_recamara/` | Terminado y revisado. Lo mejor hasta ahora |
+| 34 | Claude Opus 5.5 | Sofá, mesas, estufa | `prueba_claude_objetos/` | Terminado y revisado |
+| 35 | Claude Opus 5.5 | La sala | `prueba_claude_sala/` | Terminado y revisado |
+| 36 | Claude Opus 5.5 | Sala corregida y cocina | `prueba_claude_casa/` | Terminado y revisado; falla el mantel |
+| 37 | Astra 6.3 | El baño | `prueba_astra_bano/` | Terminado a las 4:08 y revisado. Al nivel de la recámara |
+| 38 | Claude Opus 5.5 | Corregir la cocina y cuarto del hijo | `prueba_claude_cuarto/` | Terminado a las 15:37 y revisado. Lo mejor de Claude; fallan la cobija en el piso y las líneas cortadas de las cortinas |
+| 39 | Astra 6.3 | La lavandería | `prueba_astra_lavanderia/` | Terminado a las 9:08 y revisado. El tendedero, lo mejor |
+| 40 | Astra 6.3 | La bodega | `prueba_astra_bodega/` | Terminado a las 9:51 y revisado. El mejor cuarto; la bicicleta, el mejor objeto |
+| 41 | Astra 6.3 | El comedor | `prueba_astra_comedor/` | Terminado a las 14:25 y revisado. Resolvió el mantel; fallan las cortinas |
+| 42 | Astra 6.3 | La entrada y el patio (último cuarto) | `prueba_astra_patio/` | Terminado a las 19:10 y revisado. Muy buenos objetos; el patio se siente vacío y la enredadera falla |
+| 43 | Claude Opus 5.5 | Catálogo nuevo de la casa: ficha, vistas y vuelta por objeto, y `CASA.md` | `catalogo_casa/` | Terminado a las 19:32 y revisado. 45 objetos, más 10 del patio agregados desde el chat: 55 |
+| 44 | Astra 6.3 | Cosas chicas de la cocina que faltan (licuadora, sartén, olla, microondas…) y plancha con burro | `prueba_astra_cocina/` | Lanzado el 12 a las 19:30 con 30 % de la ventana y 67 % de la semana de Codex |
 
-- Lanzador: `bash herramientas/turno_agente.sh astra|claude ENCARGO CARPETA`. Si se acaba la cuota, espera y reanuda la misma sesión. Registros: `astraN.log` y `claudeN.log` en cada carpeta; avance en `AVANCE.md`.
+- Las revisiones están en `REVISION_DIRECTOR.md` de cada carpeta.
+- GitHub: actualizado el 12 en la noche con los encargos 31 a 43, las cortinas y el catálogo nuevo. Falta el 44.
+- Lanzador: `bash herramientas/turno_agente.sh astra|claude ENCARGO CARPETA`. Si se acaba la cuota, espera y reanuda la misma sesión. Registros: `astraN.log` y `claudeN.log`; avance en `AVANCE.md`.
 - Corren en segundo plano desde el chat: si se cierra la app o se apaga la PC, se cortan. Para retomar a mano: `codex exec resume ID` o `claude -p --resume ID`; el ID está al principio de cada registro.
-- NEXT_ACTION: al terminar cada uno, (1) mirar las imágenes completas y con acercamientos, (2) repetir `generar.py` y comparar, (3) comprobar que nada cambió fuera de sus carpetas, (4) escribir `REVISION_DIRECTOR.md`. Con los tres listos: comparar para el usuario, correr `herramientas/exportar_github.py`, actualizar el `README.md` de la copia con la nueva regla, revisar datos personales e imágenes ajenas, y subir a GitHub (H-021).
-- Pendiente del usuario: decir si los objetos y la sala de Claude le convencen.
+- NEXT_ACTION: al terminar 44, mirar las imágenes completas y con acercamientos, repetir `generar.py`, comprobar que nada cambió fuera de sus carpetas y escribir `REVISION_DIRECTOR.md`. Luego actualizar GitHub (ver ADR-002). Sus objetos se agregan a `catalogo_casa/objetos.json` con su ficha en `fichas_texto.md`. Codex: iba en 67 % de la semana al lanzar 44, que es el último antes del lunes para dejarle cuota al usuario, y se renueva el 18 a las 22:41. En este ciclo no hay reserva del 30 % (H-021).
+- Pendiente del usuario: su opinión de la recámara nueva, la sala, la cocina, el baño, la lavandería y la bodega; elegir las cortinas del comedor, A rectas o B amarradas (`prueba_comedor_cortinas/lamina_cortinas.png`).
+- Catálogo nuevo: 55 objetos con ficha, 16 vistas y video (H-022). Todos esperan el visto bueno del usuario. Seis de los cuartos y la manguera se ven raros desde algún ángulo: ver los pendientes en el `INDICE.md` de cada cuarto.

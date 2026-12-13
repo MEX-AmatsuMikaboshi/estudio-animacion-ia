@@ -54,7 +54,26 @@ Lo que se aprendió con la sala de Claude (encargos 34 y 35, 2026-12-11) [DECISI
 12. **La cámara no se abre de más.** Si los muebles de la orilla se ven estirados, la cámara se aleja o se cierra el encuadre.
 13. **Si una falla se puede arreglar, se arregla antes de escribirla en el informe.**
 
+Lo que se aprendió con el baño de Astra (encargo 37, 2026-12-12) [DECISIÓN DE DISEÑO]:
+
+14. **La tela recogida mide lo mismo que estirada.** Una cortina se comprueba siguiendo sus ondas: si no alcanza a cubrir su tubo, le falta tela en los dobleces.
+15. **En el cuarto se tiene que poder caminar.** Un círculo de 60 cm debe pasar de la puerta a cada lugar que se usa.
+16. **Dos líneas distintas no corren pegadas.** Si un tubo o una orilla se encima con otra línea del fondo, se mueve la pieza o la cámara.
+
+Lo que se aprendió con el comedor de Astra (encargo 41, 2026-12-12) [DECISIÓN DE DISEÑO]:
+
+17. **Lo que se jala de un lado de la tela se descuenta del otro.** El mantel se mide completo, orilla por orilla; la cenefa se dibuja con la tela extendida y se dobla junto con ella.
+18. **El vidrio mueve las líneas largas del fondo, no rompe las cosas chicas.** Asas, tazas y orillas detrás del vidrio se dibujan enteras. Si el desvío deja escalones o rayitas, se quita ahí.
+19. **Debajo del lazo, la cortina cae derecha.** Sin viento no se abre en punta ni forma un hueco redondo en la ventana. Arriba del lazo baja floja y se recoge al final.
+20. **Cada doblez es una sola línea: la orilla de la tela que queda adelante.** Se calcula dónde se voltea la tela vista desde la cámara. No se saca de diferencias de profundidad entre píxeles, porque sale en puntitos. Ejemplo en [`prueba_comedor_cortinas`](../proyectos/02_trazo_natural/prueba_comedor_cortinas/RESULTADO.md).
+
+Lo que se aprendió al juntar el catálogo de la casa (encargos 42 y 43, 2026-12-12) [DECISIÓN DE DISEÑO]:
+
+21. **El objeto se modela también por atrás.** Va a un catálogo que lo enseña en 16 vistas. Un espejo necesita su tapa y una sábana, sus pliegues del otro lado. Si algo cuelga de un muro, la ficha lo dice.
+22. **Cables, mangueras y telas se doblan en curva, nunca en pico.**
+23. **Piso y bardas no se quedan vacíos.** Pocas marcas con causa que junten los objetos: una junta completa, humedad, hojas caídas. Un patio con puros blancos se siente sin terminar.
+
 ## Límites
 
-- Solo se ha probado con muebles y telas, en dibujo fijo. Falta comprobar que la línea no brinque al mover la cámara.
+- La línea no tiembla cuando el objeto gira: se midió en 45 objetos, con 72 cuadros por vuelta ([`PRUEBA_VUELTA.md`](../proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md)). Lo plano sí se apaga de un cuadro a otro cuando queda de canto, y la tela gana y pierde líneas. Hay que arreglarlo antes de animar. Falta probar la cámara moviéndose dentro de un cuarto.
 - El catálogo anterior no se borra. Cada objeto se cambia cuando el usuario aprueba su versión nueva.

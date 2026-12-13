@@ -161,3 +161,13 @@ Aquí va lo que **decidió el usuario**, con fecha y de dónde sale, para que ni
   4. Al terminar el ciclo, subir todo a GitHub con esta regla como lo nuevo.
 - Alcance: levanta para este ciclo la reserva del 30 % semanal de Codex, que era cifra de Claude. No cambia H-005 (Codex libre lunes, miércoles y viernes a las 9:30).
 - Nota: cuando la aprobó, el usuario creía que se había hecho con «la mano». Claude le aclaró que no se usó esa red.
+
+### H-022 — El comedor gusta, menos las cortinas; primero el catálogo y luego los animales
+- Estado: CONFIRMADA.
+- Fecha y fuente: 2026-12-12, en el chat, después de ver el comedor de Astra (encargo 41).
+- Opinión: "Sin duda me agrada las nuevas imágenes, por ejemplo, el comedor". Lo único que no le gustó son las cortinas: "el arco de adentro del interior de las cortinas es demasiado circular". "Por lo demás todo bien".
+- Decisión:
+  1. Poner cortinas normales o arreglar ese problema. Claude hizo dos versiones; falta que elija (`proyectos/02_trazo_natural/prueba_comedor_cortinas/`).
+  2. "Hay que seguirle": juntar "un buen catálogo de figuras, de objetos" y después pasar a los seres vivos. "Iniciamos con animales".
+- Cómo lo aplica Claude: preguntó si cada objeto tiene su propia ficha. Los 68 del catálogo sí; los nuevos todavía no. Se les hace al terminar los cuartos de la casa [PROPUESTA DE CLAUDE].
+- Alcance: no abre todavía el frente de los animales.

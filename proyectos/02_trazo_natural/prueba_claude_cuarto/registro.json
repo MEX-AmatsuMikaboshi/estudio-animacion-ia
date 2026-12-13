@@ -1,0 +1,760 @@
+{
+ "fecha": "2026-12-12T15:32:38",
+ "muebles": {
+  "mesa_cocina": {
+   "modelo": "ac06273d9d5a1a4f",
+   "vistas": [
+    {
+     "angulo": [
+      -28.0,
+      21.441
+     ],
+     "distancia_mm": 2794.47,
+     "ojo_mm": [
+      -1209.7,
+      1450.0,
+      -2301.62
+     ],
+     "piezas": 18,
+     "trazos_interiores": 180,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      40.0,
+      20.0
+     ],
+     "distancia_mm": 2794.47,
+     "ojo_mm": [
+      1699.35,
+      1384.27,
+      -2016.6
+     ],
+     "piezas": 18,
+     "trazos_interiores": 180,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -15.0,
+      58.0
+     ],
+     "distancia_mm": 2794.47,
+     "ojo_mm": [
+      -371.84,
+      2798.35,
+      -1435.39
+     ],
+     "piezas": 18,
+     "trazos_interiores": 180,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "alacena": {
+   "modelo": "8158ea5fc1de40de",
+   "vistas": [
+    {
+     "angulo": [
+      -22.0,
+      -7.199
+     ],
+     "distancia_mm": 2992.59,
+     "ojo_mm": [
+      -1114.48,
+      1449.98,
+      -2919.93
+     ],
+     "piezas": 27,
+     "trazos_interiores": 25,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      34.0,
+      8.0
+     ],
+     "distancia_mm": 2992.59,
+     "ojo_mm": [
+      1654.88,
+      2241.49,
+      -2623.95
+     ],
+     "piezas": 27,
+     "trazos_interiores": 25,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -18.0,
+      -20.0
+     ],
+     "distancia_mm": 2992.59,
+     "ojo_mm": [
+      -871.27,
+      801.47,
+      -2841.6
+     ],
+     "piezas": 27,
+     "trazos_interiores": 25,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "mueble_tarja": {
+   "modelo": "c8ff994778bf8387",
+   "vistas": [
+    {
+     "angulo": [
+      -24.0,
+      11.846
+     ],
+     "distancia_mm": 4052.08,
+     "ojo_mm": [
+      -1613.03,
+      1450.01,
+      -3671.05
+     ],
+     "piezas": 70,
+     "trazos_interiores": 82,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      36.0,
+      22.0
+     ],
+     "distancia_mm": 4052.08,
+     "ojo_mm": [
+      2208.32,
+      2136.13,
+      -3087.63
+     ],
+     "piezas": 70,
+     "trazos_interiores": 82,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -14.0,
+      55.0
+     ],
+     "distancia_mm": 4052.08,
+     "ojo_mm": [
+      -562.27,
+      3937.46,
+      -2303.27
+     ],
+     "piezas": 70,
+     "trazos_interiores": 82,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "garrafon": {
+   "modelo": "8816dbd3ac0a831f",
+   "vistas": [
+    {
+     "angulo": [
+      -30.0,
+      49.95
+     ],
+     "distancia_mm": 1565.98,
+     "ojo_mm": [
+      -503.82,
+      1450.0,
+      -890.41
+     ],
+     "piezas": 16,
+     "trazos_interiores": 11,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      48.0,
+      18.0
+     ],
+     "distancia_mm": 1565.98,
+     "ojo_mm": [
+      1106.79,
+      735.18,
+      -1014.33
+     ],
+     "piezas": 16,
+     "trazos_interiores": 11,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -20.0,
+      55.0
+     ],
+     "distancia_mm": 1565.98,
+     "ojo_mm": [
+      -307.21,
+      1534.04,
+      -861.81
+     ],
+     "piezas": 16,
+     "trazos_interiores": 11,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "estufa": {
+   "modelo": "32ca29beeea18285",
+   "vistas": [
+    {
+     "angulo": [
+      25.0,
+      9.339
+     ],
+     "distancia_mm": 4113.29,
+     "ojo_mm": [
+      1715.31,
+      1449.99,
+      -3738.48
+     ],
+     "piezas": 80,
+     "trazos_interiores": 80,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      -38.0,
+      20.0
+     ],
+     "distancia_mm": 4113.29,
+     "ojo_mm": [
+      -2379.67,
+      2189.33,
+      -3105.82
+     ],
+     "piezas": 80,
+     "trazos_interiores": 80,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      20.0,
+      52.0
+     ],
+     "distancia_mm": 4113.29,
+     "ojo_mm": [
+      866.13,
+      4023.82,
+      -2439.65
+     ],
+     "piezas": 80,
+     "trazos_interiores": 80,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "cama": {
+   "modelo": "09c8418eefa2dba1",
+   "vistas": [
+    {
+     "angulo": [
+      35.0,
+      9.367
+     ],
+     "distancia_mm": 5833.9,
+     "ojo_mm": [
+      3486.58,
+      1450.01,
+      -4715.13
+     ],
+     "piezas": 35,
+     "trazos_interiores": 178,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      -42.0,
+      22.0
+     ],
+     "distancia_mm": 5833.9,
+     "ojo_mm": [
+      -3434.38,
+      2685.92,
+      -4019.74
+     ],
+     "piezas": 35,
+     "trazos_interiores": 178,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      18.0,
+      58.0
+     ],
+     "distancia_mm": 5833.9,
+     "ojo_mm": [
+      1140.34,
+      5447.93,
+      -2940.19
+     ],
+     "piezas": 35,
+     "trazos_interiores": 178,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "escritorio": {
+   "modelo": "3b92b42355ba8752",
+   "vistas": [
+    {
+     "angulo": [
+      -30.0,
+      15.879
+     ],
+     "distancia_mm": 3333.04,
+     "ojo_mm": [
+      -1602.93,
+      1449.98,
+      -2776.35
+     ],
+     "piezas": 35,
+     "trazos_interiores": 188,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      42.0,
+      28.0
+     ],
+     "distancia_mm": 3333.04,
+     "ojo_mm": [
+      1969.18,
+      2102.81,
+      -2187.0
+     ],
+     "piezas": 35,
+     "trazos_interiores": 188,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -12.0,
+      62.0
+     ],
+     "distancia_mm": 3333.04,
+     "ojo_mm": [
+      -325.33,
+      3480.94,
+      -1530.57
+     ],
+     "piezas": 35,
+     "trazos_interiores": 188,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "silla": {
+   "modelo": "5607d359a0191aa0",
+   "vistas": [
+    {
+     "angulo": [
+      -30.0,
+      31.639
+     ],
+     "distancia_mm": 2039.77,
+     "ojo_mm": [
+      -868.3,
+      1449.99,
+      -1483.18
+     ],
+     "piezas": 14,
+     "trazos_interiores": 61,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      140.0,
+      18.0
+     ],
+     "distancia_mm": 2039.77,
+     "ojo_mm": [
+      1246.97,
+      1010.32,
+      1506.84
+     ],
+     "piezas": 14,
+     "trazos_interiores": 61,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -20.0,
+      55.0
+     ],
+     "distancia_mm": 2039.77,
+     "ojo_mm": [
+      -400.15,
+      2050.88,
+      -1078.65
+     ],
+     "piezas": 14,
+     "trazos_interiores": 61,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "mochila": {
+   "modelo": "f9ae020952be4ee9",
+   "vistas": [
+    {
+     "angulo": [
+      -41.0,
+      17.0
+     ],
+     "distancia_mm": 1143.06,
+     "ojo_mm": [
+      -724.14,
+      553.78,
+      -811.64
+     ],
+     "piezas": 10,
+     "trazos_interiores": 29,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      145.0,
+      14.0
+     ],
+     "distancia_mm": 1143.06,
+     "ojo_mm": [
+      629.16,
+      496.11,
+      921.87
+     ],
+     "piezas": 10,
+     "trazos_interiores": 29,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -15.0,
+      55.0
+     ],
+     "distancia_mm": 1143.06,
+     "ojo_mm": [
+      -176.69,
+      1155.92,
+      -619.95
+     ],
+     "piezas": 10,
+     "trazos_interiores": 29,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "repisa": {
+   "modelo": "7f469ff212f42b7d",
+   "vistas": [
+    {
+     "angulo": [
+      -25.0,
+      18.281
+     ],
+     "distancia_mm": 2914.22,
+     "ojo_mm": [
+      -1169.44,
+      1450.0,
+      -2511.88
+     ],
+     "piezas": 84,
+     "trazos_interiores": 69,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      38.0,
+      14.0
+     ],
+     "distancia_mm": 2914.22,
+     "ojo_mm": [
+      1740.88,
+      1240.89,
+      -2232.22
+     ],
+     "piezas": 84,
+     "trazos_interiores": 69,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      -18.0,
+      52.0
+     ],
+     "distancia_mm": 2914.22,
+     "ojo_mm": [
+      -554.43,
+      2832.31,
+      -1710.36
+     ],
+     "piezas": 84,
+     "trazos_interiores": 69,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "balon": {
+   "modelo": "9417f09a33a06060",
+   "vistas": [
+    {
+     "angulo": [
+      -25.0,
+      18.0
+     ],
+     "distancia_mm": 448.8,
+     "ojo_mm": [
+      -180.39,
+      240.69,
+      -386.84
+     ],
+     "piezas": 1,
+     "trazos_interiores": 90,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      60.0,
+      4.0
+     ],
+     "distancia_mm": 448.8,
+     "ojo_mm": [
+      387.73,
+      133.31,
+      -223.85
+     ],
+     "piezas": 1,
+     "trazos_interiores": 90,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      0.0,
+      72.0
+     ],
+     "distancia_mm": 448.8,
+     "ojo_mm": [
+      0.0,
+      528.83,
+      -138.69
+     ],
+     "piezas": 1,
+     "trazos_interiores": 90,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "camioneta": {
+   "modelo": "c58eeb9b785ce527",
+   "vistas": [
+    {
+     "angulo": [
+      35.0,
+      24.0
+     ],
+     "distancia_mm": 451.97,
+     "ojo_mm": [
+      241.83,
+      234.83,
+      -338.22
+     ],
+     "piezas": 15,
+     "trazos_interiores": 23,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      -130.0,
+      14.0
+     ],
+     "distancia_mm": 451.97,
+     "ojo_mm": [
+      -330.94,
+      160.34,
+      281.89
+     ],
+     "piezas": 15,
+     "trazos_interiores": 23,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      5.0,
+      70.0
+     ],
+     "distancia_mm": 451.97,
+     "ojo_mm": [
+      18.47,
+      475.71,
+      -153.99
+     ],
+     "piezas": 15,
+     "trazos_interiores": 23,
+     "vista": "03_arriba"
+    }
+   ]
+  },
+  "trompo": {
+   "modelo": "a30db96553783a69",
+   "vistas": [
+    {
+     "angulo": [
+      30.0,
+      18.0
+     ],
+     "distancia_mm": 510.04,
+     "ojo_mm": [
+      312.05,
+      207.53,
+      -432.56
+     ],
+     "piezas": 4,
+     "trazos_interiores": 2,
+     "vista": "01_ojos"
+    },
+    {
+     "angulo": [
+      -70.0,
+      6.0
+     ],
+     "distancia_mm": 510.04,
+     "ojo_mm": [
+      -407.14,
+      103.23,
+      -185.96
+     ],
+     "piezas": 4,
+     "trazos_interiores": 2,
+     "vista": "02_tres_cuartos"
+    },
+    {
+     "angulo": [
+      10.0,
+      66.0
+     ],
+     "distancia_mm": 510.04,
+     "ojo_mm": [
+      105.54,
+      515.86,
+      -216.77
+     ],
+     "piezas": 4,
+     "trazos_interiores": 2,
+     "vista": "03_arriba"
+    }
+   ]
+  }
+ },
+ "cocina": {
+  "cocina_1": {
+   "angulo": [
+    11.177,
+    7.008
+   ],
+   "distancia_mm": 4262.08,
+   "ojo_mm": [
+    820.0,
+    1450.0,
+    -3250.0
+   ],
+   "piezas": 307,
+   "trazos_interiores": 965,
+   "ojo": [
+    820,
+    1450,
+    -3250
+   ],
+   "mira": [
+    0,
+    930,
+    900
+   ],
+   "foco": 1640
+  },
+  "cocina_2": {
+   "angulo": [
+    -31.45,
+    7.745
+   ],
+   "distancia_mm": 4081.31,
+   "ojo_mm": [
+    -1350.0,
+    1450.0,
+    -2750.0
+   ],
+   "piezas": 307,
+   "trazos_interiores": 965,
+   "ojo": [
+    -1350,
+    1450,
+    -2750
+   ],
+   "mira": [
+    760,
+    900,
+    700
+   ],
+   "foco": 1560
+  }
+ },
+ "cuarto": {
+  "cuarto_1": {
+   "angulo": [
+    24.417,
+    12.232
+   ],
+   "distancia_mm": 3539.76,
+   "ojo_mm": [
+    1050.0,
+    1450.0,
+    -2450.0
+   ],
+   "piezas": 254,
+   "trazos_interiores": 941,
+   "ojo": [
+    1050,
+    1450,
+    -2450
+   ],
+   "mira": [
+    -380,
+    700,
+    700
+   ],
+   "foco": 1480
+  },
+  "cuarto_2": {
+   "angulo": [
+    -34.164,
+    10.602
+   ],
+   "distancia_mm": 3750.13,
+   "ojo_mm": [
+    -1250.0,
+    1450.0,
+    -2350.0
+   ],
+   "piezas": 254,
+   "trazos_interiores": 941,
+   "ojo": [
+    -1250,
+    1450,
+    -2350
+   ],
+   "mira": [
+    820,
+    760,
+    700
+   ],
+   "foco": 1480
+  }
+ },
+ "segundos": 127.7
+}

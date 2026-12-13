@@ -1,0 +1,171 @@
+{
+ "mesa_cocina: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mesa_cocina: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "alacena: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "alacena: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mueble_tarja: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "mueble_tarja: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "garrafon: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "garrafon: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "estufa: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "estufa: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "cama: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "cama: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "escritorio: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "escritorio: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "silla: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "silla: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "mochila: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "repisa: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "repisa: ojo a 1.45 m en la primera vista": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "balon: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "camioneta: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "trompo: tres vistas de 1600 px o más": {
+  "resultado": "APROBADA",
+  "detalle": "[(1800, 1800), (1800, 1800), (1800, 1800)]"
+ },
+ "cocina_1: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.061"
+ },
+ "cocina_1: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "cocina_2: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.047"
+ },
+ "cocina_2: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "cuarto_1: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.052"
+ },
+ "cuarto_1: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "cuarto_2: 1920 x 1080, sólo línea": {
+  "resultado": "APROBADA",
+  "detalle": "(1920, 1080), modo L, tinta 0.046"
+ },
+ "cuarto_2: ojo de pie a 1.45 m": {
+  "resultado": "APROBADA",
+  "detalle": "1450.0 mm"
+ },
+ "las escenas usan los mismos modelos que las vistas": {
+  "resultado": "APROBADA",
+  "detalle": "{'mesa_cocina': True, 'alacena': True, 'mueble_tarja': True, 'garrafon': True, 'estufa': True, 'cama': True, 'escritorio': True, 'silla': True, 'mochila': True, 'repisa': True, 'balon': True, 'camioneta': True, 'trompo': True}"
+ },
+ "el cuaderno es el mismo modelo que el de la sala (mesa.py idéntico)": {
+  "resultado": "APROBADA",
+  "detalle": "6172 y 6172 bytes"
+ },
+ "no se escribió nada en las carpetas que sólo se leen": {
+  "resultado": "APROBADA",
+  "detalle": "ninguno"
+ },
+ "indicadores (no deciden)": {
+  "resultado": "MEDIDO",
+  "detalle": {
+   "cocina_1 (36)": {
+    "pedacitos": 39,
+    "tinta": 0.0536
+   },
+   "cocina_1 (38)": {
+    "pedacitos": 80,
+    "tinta": 0.061
+   },
+   "cocina_2 (36)": {
+    "pedacitos": 27,
+    "tinta": 0.0416
+   },
+   "cocina_2 (38)": {
+    "pedacitos": 66,
+    "tinta": 0.0473
+   },
+   "cuarto_1": {
+    "pedacitos": 35,
+    "tinta": 0.0518
+   },
+   "cuarto_2": {
+    "pedacitos": 53,
+    "tinta": 0.0463
+   },
+   "recamara_1 de Astra": {
+    "pedacitos": 21,
+    "tinta": 0.047
+   },
+   "recamara_2 de Astra": {
+    "pedacitos": 23,
+    "tinta": 0.0555
+   }
+  }
+ }
+}

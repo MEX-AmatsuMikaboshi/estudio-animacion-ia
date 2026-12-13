@@ -18,3 +18,10 @@ El historial local incluye lo anterior al reinicio, que el usuario no quiere sub
 ## Consecuencia
 
 Para actualizar GitHub se corre el guion otra vez y se hace commit en la copia. No se edita nada directamente en ella, salvo `README.md`.
+
+## Cómo actualizarla (2026-12-12)
+
+1. `python -I herramientas/exportar_github.py C:/Users/USUARIO/Documents/estudio-animacion-ia`
+2. Quitar de la copia las carpetas de encargos a medias, revisar datos personales e imágenes ajenas, y poner al día su `README.md`.
+3. Subir con la sesión de `gh`, porque el Git normal abre una ventana de inicio de sesión y se queda esperando:
+   `git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin main`

@@ -1,0 +1,1594 @@
+{
+  "medidas": {
+    "montaje": {
+      "mesa": [
+        [
+          -154,
+          0,
+          -1920
+        ],
+        0
+      ],
+      "silla": [
+        [
+          -296,
+          0,
+          -1360
+        ],
+        -6
+      ],
+      "silla1": [
+        [
+          264,
+          0,
+          -1286
+        ],
+        4
+      ],
+      "silla2": [
+        [
+          -1214,
+          0,
+          -1762
+        ],
+        -82
+      ],
+      "silla3": [
+        [
+          1074,
+          0,
+          -2079
+        ],
+        62
+      ],
+      "vitrina": [
+        [
+          1336,
+          0,
+          -276
+        ],
+        0
+      ],
+      "jarra": [
+        [
+          -718,
+          762,
+          -2107
+        ],
+        152
+      ],
+      "frutero": [
+        [
+          -190,
+          762,
+          -2168
+        ],
+        27
+      ],
+      "servicio": [
+        [
+          174,
+          762,
+          -2250
+        ],
+        -8
+      ]
+    },
+    "limites_mm": {
+      "mesa": [
+        [
+          -1061.87,
+          0.0,
+          -2482.95
+        ],
+        [
+          748.48,
+          762.0,
+          -1390.17
+        ]
+      ],
+      "silla": [
+        [
+          -525.58,
+          0.0,
+          -1623.71
+        ],
+        [
+          -57.54,
+          899.0,
+          -1061.0
+        ]
+      ],
+      "silla1": [
+        [
+          32.12,
+          0.0,
+          -1544.49
+        ],
+        [
+          485.24,
+          899.0,
+          -990.17
+        ]
+      ],
+      "silla2": [
+        [
+          -1518.03,
+          0.0,
+          -2006.81
+        ],
+        [
+          -945.08,
+          899.0,
+          -1524.36
+        ]
+      ],
+      "silla3": [
+        [
+          768.78,
+          0.0,
+          -2372.48
+        ],
+        [
+          1408.88,
+          899.0,
+          -1776.37
+        ]
+      ],
+      "vitrina": [
+        [
+          757.0,
+          0.0,
+          -630.59
+        ],
+        [
+          1915.0,
+          1923.5,
+          -46.5
+        ]
+      ],
+      "jarra": [
+        [
+          -838.95,
+          762.0,
+          -2194.0
+        ],
+        [
+          -628.77,
+          1000.06,
+          -2020.0
+        ]
+      ],
+      "frutero": [
+        [
+          -343.98,
+          762.0,
+          -2321.98
+        ],
+        [
+          -36.02,
+          1000.46,
+          -2014.02
+        ]
+      ],
+      "servicio": [
+        [
+          88.01,
+          762.0,
+          -2335.99
+        ],
+        [
+          259.99,
+          913.07,
+          -2164.01
+        ]
+      ]
+    },
+    "mantel": {
+      "plano_mm": [
+        2040,
+        1320
+      ],
+      "lados_siguiendo_el_ruedo_mm": [
+        [
+          2039.9267,
+          2039.8364
+        ],
+        [
+          1319.7481,
+          1319.972
+        ]
+      ],
+      "mayor_error_de_caida_mm": 0.2691,
+      "esquinas": [
+        {
+          "signos_xz": [
+            -1,
+            -1
+          ],
+          "plana_mm": 305.6305,
+          "en_tela_mm": 305.9325,
+          "punta_mm": [
+            -813.794,
+            462.319,
+            -463.041
+          ]
+        },
+        {
+          "signos_xz": [
+            -1,
+            1
+          ],
+          "plana_mm": 289.969,
+          "en_tela_mm": 290.2243,
+          "punta_mm": [
+            -838.821,
+            479.807,
+            455.545
+          ]
+        },
+        {
+          "signos_xz": [
+            1,
+            -1
+          ],
+          "plana_mm": 323.966,
+          "en_tela_mm": 324.2782,
+          "punta_mm": [
+            820.66,
+            448.638,
+            -507.395
+          ]
+        },
+        {
+          "signos_xz": [
+            1,
+            1
+          ],
+          "plana_mm": 309.2345,
+          "en_tela_mm": 309.5131,
+          "punta_mm": [
+            861.747,
+            472.844,
+            525.754
+          ]
+        }
+      ]
+    },
+    "loza": {
+      "sopera": {
+        "nivel": 1,
+        "base_mm": 866.0,
+        "cima_mm": 1082.0
+      },
+      "llanos": {
+        "nivel": 1,
+        "base_mm": 866.0,
+        "cima_mm": 989.3
+      },
+      "taza0": {
+        "nivel": 2,
+        "base_mm": 1142.0,
+        "cima_mm": 1218.0
+      },
+      "taza1": {
+        "nivel": 2,
+        "base_mm": 1142.0,
+        "cima_mm": 1218.0
+      },
+      "taza2": {
+        "nivel": 2,
+        "base_mm": 1142.0,
+        "cima_mm": 1218.0
+      },
+      "tazones": {
+        "nivel": 2,
+        "base_mm": 1142.0,
+        "cima_mm": 1272.0
+      },
+      "fuente-1": {
+        "nivel": 3,
+        "base_mm": 1440.0,
+        "cima_mm": 1701.181
+      },
+      "fuente1": {
+        "nivel": 3,
+        "base_mm": 1440.0,
+        "cima_mm": 1677.792
+      }
+    },
+    "paso": {
+      "rutas": {
+        "mesa": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              0,
+              -2800
+            ]
+          ],
+          "radio_libre_mm": 317.05,
+          "limite": "mesa"
+        },
+        "cabecera_izquierda": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              -1829,
+              -2940
+            ],
+            [
+              -1829,
+              -1770
+            ]
+          ],
+          "radio_libre_mm": 310.97,
+          "limite": "silla2"
+        },
+        "fondo_izquierda": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              -1829,
+              -2940
+            ],
+            [
+              -1829,
+              -627
+            ],
+            [
+              -333,
+              -627
+            ],
+            [
+              -333,
+              -746
+            ]
+          ],
+          "radio_libre_mm": 310.97,
+          "limite": "silla2"
+        },
+        "fondo_derecha": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              -1829,
+              -2940
+            ],
+            [
+              -1829,
+              -627
+            ],
+            [
+              303,
+              -627
+            ],
+            [
+              303,
+              -675
+            ]
+          ],
+          "radio_libre_mm": 310.97,
+          "limite": "silla2"
+        },
+        "ventana": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              -1829,
+              -2940
+            ],
+            [
+              -1829,
+              -627
+            ],
+            [
+              -1245,
+              -627
+            ]
+          ],
+          "radio_libre_mm": 310.97,
+          "limite": "silla2"
+        },
+        "cabecera_derecha": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              1766,
+              -2940
+            ],
+            [
+              1766,
+              -2030
+            ]
+          ],
+          "radio_libre_mm": 357.12,
+          "limite": "silla3"
+        },
+        "trastero": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              1766,
+              -2940
+            ],
+            [
+              1766,
+              -1010
+            ],
+            [
+              1340,
+              -1010
+            ]
+          ],
+          "radio_libre_mm": 357.12,
+          "limite": "silla3"
+        },
+        "entrar_al_asiento": {
+          "tramos_xz_mm": [
+            [
+              0,
+              -3540
+            ],
+            [
+              0,
+              -2940
+            ],
+            [
+              1067,
+              -2940
+            ],
+            [
+              1067,
+              -2079
+            ]
+          ],
+          "radio_libre_mm": 318.52,
+          "limite": "mesa"
+        }
+      },
+      "retiro_mm": 620,
+      "hueco_al_retirar_mm": 640.31
+    },
+    "apoyos_y_holgura": {
+      "apoyos": [
+        {
+          "objeto": "mesa",
+          "pies_locales_xz_mm": [
+            [
+              -708.0,
+              -353.0
+            ],
+            [
+              -708.0,
+              353.0
+            ],
+            [
+              708.0,
+              -353.0
+            ],
+            [
+              708.0,
+              353.0
+            ]
+          ]
+        },
+        {
+          "objeto": "vitrina",
+          "pies_locales_xz_mm": [
+            [
+              -478.0,
+              -194.0
+            ],
+            [
+              -478.0,
+              155.0
+            ],
+            [
+              478.0,
+              -194.0
+            ],
+            [
+              478.0,
+              155.0
+            ]
+          ]
+        },
+        {
+          "objeto": "silla",
+          "pies_locales_xz_mm": [
+            [
+              -184.0,
+              -191.0
+            ],
+            [
+              -176.0,
+              237.0
+            ],
+            [
+              184.0,
+              -191.0
+            ],
+            [
+              176.0,
+              237.0
+            ]
+          ]
+        },
+        {
+          "objeto": "silla1",
+          "pies_locales_xz_mm": [
+            [
+              -184.0,
+              -191.0
+            ],
+            [
+              -176.0,
+              237.0
+            ],
+            [
+              184.0,
+              -191.0
+            ],
+            [
+              176.0,
+              237.0
+            ]
+          ]
+        },
+        {
+          "objeto": "silla2",
+          "pies_locales_xz_mm": [
+            [
+              -184.0,
+              -191.0
+            ],
+            [
+              -176.0,
+              237.0
+            ],
+            [
+              184.0,
+              -191.0
+            ],
+            [
+              176.0,
+              237.0
+            ]
+          ]
+        },
+        {
+          "objeto": "silla3",
+          "pies_locales_xz_mm": [
+            [
+              -184.0,
+              -191.0
+            ],
+            [
+              -176.0,
+              237.0
+            ],
+            [
+              184.0,
+              -191.0
+            ],
+            [
+              176.0,
+              237.0
+            ]
+          ]
+        }
+      ],
+      "radio_giro_mm": 336.99,
+      "centro_al_sentarse_mm": [
+        1060,
+        0,
+        -1920
+      ],
+      "volumen_de_prueba_muslos_mm": [
+        [
+          740.946,
+          458.0,
+          -2110.0
+        ],
+        [
+          1060.0,
+          603.0,
+          -1730.0
+        ]
+      ],
+      "hueco_entre_patas_mm": 620.0,
+      "asiento_max_mm": 457.97,
+      "desde_asiento_hasta_faja_mm": 179.0,
+      "desde_asiento_hasta_mantel_mm": 68.4
+    },
+    "agua_desde_la_base_mm": 104,
+    "elevacion_frutas_mm": [
+      40.45,
+      54.73,
+      53.556,
+      56.758,
+      57.035,
+      55.48,
+      102.732,
+      121.697
+    ]
+  },
+  "camaras": {
+    "mesa/01_frente.png": {
+      "vidrios": [],
+      "angulo": [
+        31,
+        16
+      ],
+      "distancia_mm": 4670.31,
+      "ojo_mm": [
+        2309.51,
+        1668.31,
+        -3864.72
+      ],
+      "focal_px": 4453.8771,
+      "centro_mm": [
+        -2.6972,
+        381.0,
+        -16.5594
+      ],
+      "desplazamiento_px": [
+        -32.6139,
+        -52.8059
+      ],
+      "grosor": 1.15,
+      "piezas": 14,
+      "trazos_interiores": 118,
+      "modelo_sha256": "efaf1ae4f6f255a0632aede534d529ca5f469091a44ee65cdd9d9f220d953489"
+    },
+    "mesa/02_costado.png": {
+      "vidrios": [],
+      "angulo": [
+        -64,
+        8
+      ],
+      "distancia_mm": 4670.31,
+      "ojo_mm": [
+        -4159.49,
+        1030.98,
+        -2043.96
+      ],
+      "focal_px": 5322.8854,
+      "centro_mm": [
+        -2.6972,
+        381.0,
+        -16.5594
+      ],
+      "desplazamiento_px": [
+        106.0788,
+        -88.0635
+      ],
+      "grosor": 1.15,
+      "piezas": 14,
+      "trazos_interiores": 118,
+      "modelo_sha256": "efaf1ae4f6f255a0632aede534d529ca5f469091a44ee65cdd9d9f220d953489"
+    },
+    "mesa/03_arriba.png": {
+      "vidrios": [],
+      "angulo": [
+        145,
+        37
+      ],
+      "distancia_mm": 4670.31,
+      "ojo_mm": [
+        2136.67,
+        3191.66,
+        3038.78
+      ],
+      "focal_px": 4429.5668,
+      "centro_mm": [
+        -2.6972,
+        381.0,
+        -16.5594
+      ],
+      "desplazamiento_px": [
+        21.9859,
+        -37.5678
+      ],
+      "grosor": 1.15,
+      "piezas": 14,
+      "trazos_interiores": 118,
+      "modelo_sha256": "efaf1ae4f6f255a0632aede534d529ca5f469091a44ee65cdd9d9f220d953489"
+    },
+    "silla/01_frente.png": {
+      "vidrios": [],
+      "angulo": [
+        31,
+        13
+      ],
+      "distancia_mm": 2397.08,
+      "ojo_mm": [
+        1202.95,
+        988.73,
+        -1981.26
+      ],
+      "focal_px": 3808.1867,
+      "centro_mm": [
+        0.0,
+        449.5,
+        20.7813
+      ],
+      "desplazamiento_px": [
+        19.446,
+        -61.68
+      ],
+      "grosor": 1.14,
+      "piezas": 25,
+      "trazos_interiores": 49,
+      "modelo_sha256": "ff2b93cf660cdf6f594222a63b998e57b6689f3d0193ac3e1096a1e0a2c5caeb"
+    },
+    "silla/02_costado.png": {
+      "vidrios": [],
+      "angulo": [
+        -67,
+        6
+      ],
+      "distancia_mm": 2397.08,
+      "ojo_mm": [
+        -2194.44,
+        700.06,
+        -910.7
+      ],
+      "focal_px": 3916.2738,
+      "centro_mm": [
+        0.0,
+        449.5,
+        20.7813
+      ],
+      "desplazamiento_px": [
+        15.1971,
+        -49.4347
+      ],
+      "grosor": 1.14,
+      "piezas": 25,
+      "trazos_interiores": 49,
+      "modelo_sha256": "ff2b93cf660cdf6f594222a63b998e57b6689f3d0193ac3e1096a1e0a2c5caeb"
+    },
+    "silla/03_arriba.png": {
+      "vidrios": [],
+      "angulo": [
+        149,
+        35
+      ],
+      "distancia_mm": 2397.08,
+      "ojo_mm": [
+        1011.32,
+        1824.41,
+        1703.89
+      ],
+      "focal_px": 4283.9309,
+      "centro_mm": [
+        0.0,
+        449.5,
+        20.7813
+      ],
+      "desplazamiento_px": [
+        -44.6903,
+        -154.3023
+      ],
+      "grosor": 1.14,
+      "piezas": 25,
+      "trazos_interiores": 49,
+      "modelo_sha256": "ff2b93cf660cdf6f594222a63b998e57b6689f3d0193ac3e1096a1e0a2c5caeb"
+    },
+    "vitrina/01_frente.png": {
+      "vidrios": [
+        {
+          "medio": "paño",
+          "muestras_visibles": 2744839,
+          "tinta_desviada": 86623
+        },
+        {
+          "medio": "paño",
+          "muestras_visibles": 2850631,
+          "tinta_desviada": 74574
+        }
+      ],
+      "angulo": [
+        -6,
+        10
+      ],
+      "distancia_mm": 5085.97,
+      "ojo_mm": [
+        -523.55,
+        1844.92,
+        -5043.81
+      ],
+      "focal_px": 4994.7575,
+      "centro_mm": [
+        0.0,
+        961.75,
+        -62.545
+      ],
+      "desplazamiento_px": [
+        -9.8,
+        -4.5586
+      ],
+      "grosor": 1.07,
+      "piezas": 75,
+      "trazos_interiores": 121,
+      "modelo_sha256": "c7514b8dad61c0f47dca29ad88ed4887aad6aafc866316ed5fda1a6ac58b6a44"
+    },
+    "vitrina/02_costado.png": {
+      "vidrios": [
+        {
+          "medio": "paño",
+          "muestras_visibles": 1864464,
+          "tinta_desviada": 59823
+        },
+        {
+          "medio": "paño",
+          "muestras_visibles": 2653641,
+          "tinta_desviada": 49103
+        }
+      ],
+      "angulo": [
+        -36,
+        12
+      ],
+      "distancia_mm": 5085.97,
+      "ojo_mm": [
+        -2924.13,
+        2019.18,
+        -4087.26
+      ],
+      "focal_px": 4785.4477,
+      "centro_mm": [
+        0.0,
+        961.75,
+        -62.545
+      ],
+      "desplazamiento_px": [
+        50.5096,
+        -38.8654
+      ],
+      "grosor": 1.07,
+      "piezas": 75,
+      "trazos_interiores": 121,
+      "modelo_sha256": "c7514b8dad61c0f47dca29ad88ed4887aad6aafc866316ed5fda1a6ac58b6a44"
+    },
+    "vitrina/03_arriba.png": {
+      "vidrios": [
+        {
+          "medio": "paño",
+          "muestras_visibles": 1426617,
+          "tinta_desviada": 52034
+        },
+        {
+          "medio": "paño",
+          "muestras_visibles": 2177717,
+          "tinta_desviada": 43439
+        }
+      ],
+      "angulo": [
+        32,
+        24
+      ],
+      "distancia_mm": 5085.97,
+      "ojo_mm": [
+        2462.14,
+        3030.4,
+        -4002.8
+      ],
+      "focal_px": 4672.1665,
+      "centro_mm": [
+        0.0,
+        961.75,
+        -62.545
+      ],
+      "desplazamiento_px": [
+        -46.0716,
+        19.9981
+      ],
+      "grosor": 1.07,
+      "piezas": 75,
+      "trazos_interiores": 121,
+      "modelo_sha256": "c7514b8dad61c0f47dca29ad88ed4887aad6aafc866316ed5fda1a6ac58b6a44"
+    },
+    "jarra/01_frente.png": {
+      "vidrios": [
+        {
+          "medio": "agua",
+          "muestras_visibles": 6092990,
+          "tinta_desviada": 2861
+        },
+        {
+          "medio": "botella",
+          "muestras_visibles": 11730291,
+          "tinta_desviada": 39132
+        }
+      ],
+      "angulo": [
+        12,
+        18
+      ],
+      "distancia_mm": 731.75,
+      "ojo_mm": [
+        162.71,
+        345.15,
+        -680.73
+      ],
+      "focal_px": 4617.748,
+      "centro_mm": [
+        18.021,
+        119.0277,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -13.3764,
+        -27.233
+      ],
+      "grosor": 1.42,
+      "piezas": 4,
+      "trazos_interiores": 11,
+      "modelo_sha256": "04ee43bdc6c2b8e7d59c17bf40e0b2eda4c908f43f022a45848a68a222167ced"
+    },
+    "jarra/02_costado.png": {
+      "vidrios": [
+        {
+          "medio": "agua",
+          "muestras_visibles": 5181376,
+          "tinta_desviada": 4526
+        },
+        {
+          "medio": "botella",
+          "muestras_visibles": 10997973,
+          "tinta_desviada": 47249
+        }
+      ],
+      "angulo": [
+        -47,
+        4
+      ],
+      "distancia_mm": 731.75,
+      "ojo_mm": [
+        -515.84,
+        170.07,
+        -497.84
+      ],
+      "focal_px": 4469.8172,
+      "centro_mm": [
+        18.021,
+        119.0277,
+        0.0
+      ],
+      "desplazamiento_px": [
+        77.3586,
+        -15.4531
+      ],
+      "grosor": 1.42,
+      "piezas": 4,
+      "trazos_interiores": 11,
+      "modelo_sha256": "04ee43bdc6c2b8e7d59c17bf40e0b2eda4c908f43f022a45848a68a222167ced"
+    },
+    "jarra/03_arriba.png": {
+      "vidrios": [
+        {
+          "medio": "agua",
+          "muestras_visibles": 6034591,
+          "tinta_desviada": 4540
+        },
+        {
+          "medio": "botella",
+          "muestras_visibles": 10609749,
+          "tinta_desviada": 38922
+        }
+      ],
+      "angulo": [
+        141,
+        34
+      ],
+      "distancia_mm": 731.75,
+      "ojo_mm": [
+        399.8,
+        528.22,
+        471.45
+      ],
+      "focal_px": 4505.3531,
+      "centro_mm": [
+        18.021,
+        119.0277,
+        0.0
+      ],
+      "desplazamiento_px": [
+        25.443,
+        64.955
+      ],
+      "grosor": 1.42,
+      "piezas": 4,
+      "trazos_interiores": 11,
+      "modelo_sha256": "04ee43bdc6c2b8e7d59c17bf40e0b2eda4c908f43f022a45848a68a222167ced"
+    },
+    "frutero/01_frente.png": {
+      "vidrios": [],
+      "angulo": [
+        -9,
+        18
+      ],
+      "distancia_mm": 707.17,
+      "ojo_mm": [
+        -100.35,
+        337.76,
+        -664.28
+      ],
+      "focal_px": 3621.5154,
+      "centro_mm": [
+        4.8643,
+        119.2301,
+        0.0
+      ],
+      "desplazamiento_px": [
+        25.6511,
+        -39.1331
+      ],
+      "grosor": 1.39,
+      "piezas": 17,
+      "trazos_interiores": 35,
+      "modelo_sha256": "4eb1fc032ab1508be24aa757d2109207f14be172932e7719b42fd88371b998b7"
+    },
+    "frutero/02_costado.png": {
+      "vidrios": [],
+      "angulo": [
+        -58,
+        6
+      ],
+      "distancia_mm": 707.17,
+      "ojo_mm": [
+        -591.56,
+        193.15,
+        -372.69
+      ],
+      "focal_px": 3589.9095,
+      "centro_mm": [
+        4.8643,
+        119.2301,
+        0.0
+      ],
+      "desplazamiento_px": [
+        13.8334,
+        -32.2511
+      ],
+      "grosor": 1.39,
+      "piezas": 17,
+      "trazos_interiores": 35,
+      "modelo_sha256": "4eb1fc032ab1508be24aa757d2109207f14be172932e7719b42fd88371b998b7"
+    },
+    "frutero/03_arriba.png": {
+      "vidrios": [],
+      "angulo": [
+        142,
+        43
+      ],
+      "distancia_mm": 707.17,
+      "ojo_mm": [
+        323.28,
+        601.52,
+        407.55
+      ],
+      "focal_px": 3679.9761,
+      "centro_mm": [
+        4.8643,
+        119.2301,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -20.3243,
+        -59.4454
+      ],
+      "grosor": 1.39,
+      "piezas": 17,
+      "trazos_interiores": 35,
+      "modelo_sha256": "4eb1fc032ab1508be24aa757d2109207f14be172932e7719b42fd88371b998b7"
+    },
+    "servicio/01_frente.png": {
+      "vidrios": [],
+      "angulo": [
+        11,
+        17
+      ],
+      "distancia_mm": 453.99,
+      "ojo_mm": [
+        82.84,
+        208.27,
+        -426.18
+      ],
+      "focal_px": 4230.9758,
+      "centro_mm": [
+        0.0,
+        75.537,
+        0.0
+      ],
+      "desplazamiento_px": [
+        0.0364,
+        -64.2921
+      ],
+      "grosor": 1.33,
+      "piezas": 4,
+      "trazos_interiores": 6,
+      "modelo_sha256": "bba7bb15bd3d245b54122a61eee767b9e79c786f8160b115ccea4c48b0955b64"
+    },
+    "servicio/02_costado.png": {
+      "vidrios": [],
+      "angulo": [
+        -38,
+        8
+      ],
+      "distancia_mm": 453.99,
+      "ojo_mm": [
+        -276.79,
+        138.72,
+        -354.27
+      ],
+      "focal_px": 4251.3206,
+      "centro_mm": [
+        0.0,
+        75.537,
+        0.0
+      ],
+      "desplazamiento_px": [
+        0.0731,
+        -39.6557
+      ],
+      "grosor": 1.33,
+      "piezas": 4,
+      "trazos_interiores": 6,
+      "modelo_sha256": "bba7bb15bd3d245b54122a61eee767b9e79c786f8160b115ccea4c48b0955b64"
+    },
+    "servicio/03_arriba.png": {
+      "vidrios": [],
+      "angulo": [
+        142,
+        50
+      ],
+      "distancia_mm": 453.99,
+      "ojo_mm": [
+        179.66,
+        423.31,
+        229.96
+      ],
+      "focal_px": 4001.4397,
+      "centro_mm": [
+        0.0,
+        75.537,
+        0.0
+      ],
+      "desplazamiento_px": [
+        0.0419,
+        -121.8831
+      ],
+      "grosor": 1.33,
+      "piezas": 4,
+      "trazos_interiores": 6,
+      "modelo_sha256": "bba7bb15bd3d245b54122a61eee767b9e79c786f8160b115ccea4c48b0955b64"
+    },
+    "comedor_1.png": {
+      "vidrios": [
+        {
+          "medio": "paño",
+          "muestras_visibles": 321170,
+          "tinta_desviada": 10932
+        },
+        {
+          "medio": "paño",
+          "muestras_visibles": 354075,
+          "tinta_desviada": 11716
+        },
+        {
+          "medio": "agua",
+          "muestras_visibles": 32184,
+          "tinta_desviada": 194
+        },
+        {
+          "medio": "botella",
+          "muestras_visibles": 63854,
+          "tinta_desviada": 901
+        }
+      ],
+      "angulo": [
+        -10,
+        13
+      ],
+      "distancia_mm": 6320.0,
+      "ojo_mm": [
+        -1147.33,
+        2181.69,
+        -7594.46
+      ],
+      "focal_px": 2640.0,
+      "centro_mm": [
+        -78,
+        760,
+        -1530
+      ],
+      "desplazamiento_px": [
+        10,
+        30
+      ],
+      "grosor": 0.87,
+      "piezas": 269,
+      "trazos_interiores": 678,
+      "modelo_sha256": "5942ca245ac172421e943bebf516a0d0e4429760dec11ffbbe3fd45db285c217"
+    },
+    "comedor_2.png": {
+      "vidrios": [
+        {
+          "medio": "paño",
+          "muestras_visibles": 308513,
+          "tinta_desviada": 9549
+        },
+        {
+          "medio": "paño",
+          "muestras_visibles": 322070,
+          "tinta_desviada": 12029
+        },
+        {
+          "medio": "agua",
+          "muestras_visibles": 27116,
+          "tinta_desviada": 98
+        },
+        {
+          "medio": "botella",
+          "muestras_visibles": 48700,
+          "tinta_desviada": 718
+        }
+      ],
+      "angulo": [
+        9,
+        26
+      ],
+      "distancia_mm": 6360.0,
+      "ojo_mm": [
+        790.23,
+        3438.04,
+        -7195.95
+      ],
+      "focal_px": 2345.0,
+      "centro_mm": [
+        -104,
+        650,
+        -1550
+      ],
+      "desplazamiento_px": [
+        -35,
+        72
+      ],
+      "grosor": 0.87,
+      "piezas": 269,
+      "trazos_interiores": 678,
+      "modelo_sha256": "5942ca245ac172421e943bebf516a0d0e4429760dec11ffbbe3fd45db285c217"
+    }
+  },
+  "imagenes": {
+    "mesa/01_frente.png": {
+      "tamano_px": [
+        2180,
+        1660
+      ],
+      "caja_tinta_px": [
+        108,
+        284,
+        2073,
+        1376
+      ],
+      "sha256": "0c4a99b5dc73e9af52ba68777703ab1c03b1436245419e4af179b71eb8f794c1"
+    },
+    "mesa/02_costado.png": {
+      "tamano_px": [
+        2180,
+        1660
+      ],
+      "caja_tinta_px": [
+        108,
+        253,
+        2072,
+        1407
+      ],
+      "sha256": "02651e52e635446c450c74547476530c68405bfdf479dea68e5eed5959935062"
+    },
+    "mesa/03_arriba.png": {
+      "tamano_px": [
+        2180,
+        1660
+      ],
+      "caja_tinta_px": [
+        108,
+        101,
+        2072,
+        1560
+      ],
+      "sha256": "616fbe770e16478cdb1ca62510cd40700ef96d8d87a7db189a0d8fe68f02f373"
+    },
+    "silla/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        405,
+        93,
+        1395,
+        1707
+      ],
+      "sha256": "4a077de44d1ad7bffcf9c5154dbe7b9606358a5aab7dae2fd2e4a2c0414de18a"
+    },
+    "silla/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        378,
+        93,
+        1422,
+        1707
+      ],
+      "sha256": "c4b4c3c71cec95c4fb99a37a33fc6cc150774867620e82a6c52d3cb77724b043"
+    },
+    "silla/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        320,
+        93,
+        1480,
+        1707
+      ],
+      "sha256": "a16ad0dd1c408c7cb9d6e4a52cd4e2295bbe72c887f96e34d1ea6fffc084a63e"
+    },
+    "vitrina/01_frente.png": {
+      "tamano_px": [
+        1800,
+        2120
+      ],
+      "caja_tinta_px": [
+        295,
+        88,
+        1505,
+        2032
+      ],
+      "sha256": "be69c3b06a5fcaacbec9ccaa9c7113e97dc12639d58fbdfb5fddb298620a662c"
+    },
+    "vitrina/02_costado.png": {
+      "tamano_px": [
+        1800,
+        2120
+      ],
+      "caja_tinta_px": [
+        313,
+        88,
+        1487,
+        2032
+      ],
+      "sha256": "ad2277b34a55a63d3f0b07cd1d566bc456caee4b2dc95f27b152b29074c82bdd"
+    },
+    "vitrina/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        2120
+      ],
+      "caja_tinta_px": [
+        298,
+        88,
+        1502,
+        2032
+      ],
+      "sha256": "634346ef93486164cb79ddb447c4b888198df27f7d2e010b352fc86588b434db"
+    },
+    "jarra/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        141,
+        93,
+        1660,
+        1706
+      ],
+      "sha256": "351e665824f72c28b4440fc1cad52eeddec80083e4f0a0cce81ccd1d83a971f4"
+    },
+    "jarra/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        355,
+        93,
+        1445,
+        1706
+      ],
+      "sha256": "d922767b6fbdda22c62600ff8b50d033ee3c6006e6213215a23fc0ab2eda5720"
+    },
+    "jarra/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        266,
+        93,
+        1533,
+        1706
+      ],
+      "sha256": "873400b82ffe065a73ad9654fc90ad8c88dcd67c54031bfb551d4e67f6aa9f31"
+    },
+    "frutero/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        92,
+        225,
+        1708,
+        1577
+      ],
+      "sha256": "5309803cf591e497283d86d9821387835ba825c5cccaa8a2c0cb39843cacecf7"
+    },
+    "frutero/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        92,
+        235,
+        1708,
+        1566
+      ],
+      "sha256": "3fcf074725cd3eb1953cdde00787d40b98274e0d94068e04c88ba1bd6e3b9bdc"
+    },
+    "frutero/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        92,
+        263,
+        1708,
+        1539
+      ],
+      "sha256": "b6cff046ef6f5f063ba3bf142166799a892e0fe19f7c17967c7f77a7257fa7c2"
+    },
+    "servicio/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        113,
+        93,
+        1687,
+        1707
+      ],
+      "sha256": "f2ea9c14e3848457d47c465ba67b031b86e25e75012167be29ad5a5895fa18a2"
+    },
+    "servicio/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        93,
+        133,
+        1707,
+        1667
+      ],
+      "sha256": "e5250cdebf78d313d56c7e5ea9996dbb46e691bb656516926ea08110481e984f"
+    },
+    "servicio/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        202,
+        93,
+        1597,
+        1707
+      ],
+      "sha256": "b470969635d7bdaf0a641483a345754c725c23ef7f9399ad0878e8b31bc07a4f"
+    },
+    "comedor_1.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_tinta_px": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sha256": "1b7722a5b15642297301569761be2ec9a30832463953c847338baa8efdf485e9"
+    },
+    "comedor_2.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_tinta_px": [
+        0,
+        0,
+        1848,
+        1080
+      ],
+      "sha256": "29d5b62a252a0854c48f35e758c93b1ceb25496f374c00a7d77f28caa9f63f75"
+    },
+    "antes_despues_silla.png": {
+      "tamano_px": [
+        2200,
+        1580
+      ],
+      "caja_tinta_px": [
+        68,
+        51,
+        2133,
+        1545
+      ],
+      "sha256": "becfdffad51651f79be2d478487dc6193ed6ebcd9b1832e818642d17afb93c6a"
+    }
+  },
+  "antes_catalogo_sha256": [
+    "0390765f3e8a07d3c30880ac32a57ef7b35be2a25a8df24a629ab37a5ce0dee5"
+  ]
+}

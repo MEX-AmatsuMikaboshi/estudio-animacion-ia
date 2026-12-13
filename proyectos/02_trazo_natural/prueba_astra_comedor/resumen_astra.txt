@@ -1,0 +1,27 @@
+## Encargo 41 completado — El comedor
+
+Entregué las dos vistas del comedor de la misma casa mexicana, dibujadas en línea y desde un único montaje.
+
+- [Comedor 1 — Vista frontal](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_comedor/comedor_1.png)
+- [Comedor 2 — Vista elevada](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_comedor/comedor_2.png)
+- [Antes y después de la silla](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_comedor/antes_despues_silla.png)
+- [Plano de circulación](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_comedor/proceso/paso/planta.png)
+- [Informe completo](C:/Users/USUARIO/Documents/Estudio_Animacion_IA/proyectos/02_trazo_natural/prueba_astra_comedor/RESULTADO.md)
+
+### Comprobaciones
+
+| Prueba | Resultado |
+|---|---|
+| 21 imágenes con las resoluciones solicitadas | APROBADA |
+| Medidas y pliegues del mantel | APROBADA |
+| Vidrio, apoyos y circulación | APROBADA |
+| Coincidencia entre ambas cámaras | APROBADA |
+| Segunda generación idéntica, byte por byte | APROBADA |
+
+También quedaron guardados los seis modelos independientes, sus tres ángulos, el código reproducible, las correcciones y `RECETA_6.md`.
+
+**Limitaciones:** a 480 píxeles cuesta distinguir algunos platos apilados y el grosor del vidrio. La consulta directa de algunas fotografías comerciales quedó BLOQUEADA y utilicé sus descripciones indexadas.
+
+Todo se ejecutó exclusivamente con CPU, sin instalaciones ni commits. `AVANCE.md` quedó actualizado como terminado.
+
+**La valoración artística final queda en tus manos.**

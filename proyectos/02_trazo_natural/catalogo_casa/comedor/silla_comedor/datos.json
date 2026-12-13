@@ -1,0 +1,438 @@
+{
+ "nombre": "silla_comedor",
+ "titulo": "Silla de comedor de tres barrotes",
+ "cuarto": "comedor",
+ "autor": "Astra",
+ "encargos": "41",
+ "carpeta": "prueba_astra_comedor",
+ "construye": "silla.modelo()",
+ "firma_modelo": "0b1dbf7536ee2e6b0e9be9fce5cee086efc044df6d6f9c2a2507180418f670ab",
+ "medidas_mm": {
+  "ancho_x": 435.9,
+  "alto_y": 899.0,
+  "fondo_z": 549.7,
+  "piso_y": 0.0
+ },
+ "grosor": 0.627,
+ "segundos_modelo": 2.1,
+ "hoja": {
+  "giros": [
+   0,
+   45,
+   90,
+   135,
+   180,
+   225,
+   270,
+   315
+  ],
+  "alturas": [
+   12,
+   38
+  ],
+  "celda_px": 640,
+  "foco_px": 1285.567,
+  "distancia_mm": 2397.1,
+  "margen_minimo_px": {
+   "0/12": 43,
+   "45/12": 26,
+   "90/12": 49,
+   "135/12": 25,
+   "180/12": 41,
+   "225/12": 25,
+   "270/12": 49,
+   "315/12": 26,
+   "0/38": 35,
+   "45/38": 25,
+   "90/38": 52,
+   "135/38": 35,
+   "180/38": 60,
+   "225/38": 35,
+   "270/38": 52,
+   "315/38": 25
+  },
+  "recortado": [],
+  "segundos": 8.8
+ },
+ "vuelta": {
+  "cuadros": 72,
+  "lado_px": 720,
+  "altura": 20,
+  "fps": 12,
+  "foco_px": 1429.836,
+  "margen_minimo_px": 28,
+  "tinta_media": 11313.8,
+  "cambio_medio_pct": 2.24,
+  "cambio_max_pct": 6.59,
+  "cuadro_cambio_max": 55,
+  "parpadeo_max_pct": 3.91,
+  "cuadro_parpadeo_max": 54,
+  "pedazos_min_max": [
+   44,
+   146
+  ],
+  "por_cuadro": [
+   {
+    "tinta": 10897.0,
+    "pedazos": 72,
+    "puntitos": 64
+   },
+   {
+    "tinta": 10822.0,
+    "pedazos": 77,
+    "puntitos": 69
+   },
+   {
+    "tinta": 11359.3,
+    "pedazos": 96,
+    "puntitos": 72
+   },
+   {
+    "tinta": 11833.7,
+    "pedazos": 90,
+    "puntitos": 67
+   },
+   {
+    "tinta": 11952.6,
+    "pedazos": 98,
+    "puntitos": 79
+   },
+   {
+    "tinta": 12028.2,
+    "pedazos": 109,
+    "puntitos": 93
+   },
+   {
+    "tinta": 12087.1,
+    "pedazos": 110,
+    "puntitos": 98
+   },
+   {
+    "tinta": 12112.8,
+    "pedazos": 124,
+    "puntitos": 111
+   },
+   {
+    "tinta": 11951.2,
+    "pedazos": 118,
+    "puntitos": 103
+   },
+   {
+    "tinta": 11945.2,
+    "pedazos": 122,
+    "puntitos": 103
+   },
+   {
+    "tinta": 11962.0,
+    "pedazos": 130,
+    "puntitos": 112
+   },
+   {
+    "tinta": 11921.5,
+    "pedazos": 133,
+    "puntitos": 116
+   },
+   {
+    "tinta": 11769.4,
+    "pedazos": 129,
+    "puntitos": 109
+   },
+   {
+    "tinta": 11391.2,
+    "pedazos": 134,
+    "puntitos": 111
+   },
+   {
+    "tinta": 10956.9,
+    "pedazos": 130,
+    "puntitos": 116
+   },
+   {
+    "tinta": 10788.2,
+    "pedazos": 118,
+    "puntitos": 102
+   },
+   {
+    "tinta": 10342.8,
+    "pedazos": 121,
+    "puntitos": 109
+   },
+   {
+    "tinta": 9638.5,
+    "pedazos": 105,
+    "puntitos": 94
+   },
+   {
+    "tinta": 8899.2,
+    "pedazos": 95,
+    "puntitos": 88
+   },
+   {
+    "tinta": 9040.8,
+    "pedazos": 71,
+    "puntitos": 66
+   },
+   {
+    "tinta": 9272.5,
+    "pedazos": 68,
+    "puntitos": 49
+   },
+   {
+    "tinta": 9941.7,
+    "pedazos": 127,
+    "puntitos": 115
+   },
+   {
+    "tinta": 10402.3,
+    "pedazos": 130,
+    "puntitos": 112
+   },
+   {
+    "tinta": 10687.2,
+    "pedazos": 146,
+    "puntitos": 129
+   },
+   {
+    "tinta": 10937.2,
+    "pedazos": 131,
+    "puntitos": 114
+   },
+   {
+    "tinta": 11162.3,
+    "pedazos": 132,
+    "puntitos": 110
+   },
+   {
+    "tinta": 11595.1,
+    "pedazos": 119,
+    "puntitos": 95
+   },
+   {
+    "tinta": 11719.4,
+    "pedazos": 124,
+    "puntitos": 107
+   },
+   {
+    "tinta": 11954.8,
+    "pedazos": 110,
+    "puntitos": 93
+   },
+   {
+    "tinta": 12195.9,
+    "pedazos": 115,
+    "puntitos": 96
+   },
+   {
+    "tinta": 12187.2,
+    "pedazos": 107,
+    "puntitos": 82
+   },
+   {
+    "tinta": 12169.6,
+    "pedazos": 91,
+    "puntitos": 59
+   },
+   {
+    "tinta": 12083.8,
+    "pedazos": 83,
+    "puntitos": 54
+   },
+   {
+    "tinta": 12011.1,
+    "pedazos": 80,
+    "puntitos": 48
+   },
+   {
+    "tinta": 11768.1,
+    "pedazos": 67,
+    "puntitos": 35
+   },
+   {
+    "tinta": 11311.6,
+    "pedazos": 47,
+    "puntitos": 27
+   },
+   {
+    "tinta": 11080.2,
+    "pedazos": 44,
+    "puntitos": 21
+   },
+   {
+    "tinta": 11282.4,
+    "pedazos": 44,
+    "puntitos": 26
+   },
+   {
+    "tinta": 11776.0,
+    "pedazos": 74,
+    "puntitos": 41
+   },
+   {
+    "tinta": 12038.5,
+    "pedazos": 83,
+    "puntitos": 51
+   },
+   {
+    "tinta": 12132.6,
+    "pedazos": 88,
+    "puntitos": 59
+   },
+   {
+    "tinta": 12243.1,
+    "pedazos": 104,
+    "puntitos": 73
+   },
+   {
+    "tinta": 12282.2,
+    "pedazos": 121,
+    "puntitos": 96
+   },
+   {
+    "tinta": 12321.1,
+    "pedazos": 122,
+    "puntitos": 105
+   },
+   {
+    "tinta": 12116.5,
+    "pedazos": 121,
+    "puntitos": 105
+   },
+   {
+    "tinta": 11903.8,
+    "pedazos": 130,
+    "puntitos": 115
+   },
+   {
+    "tinta": 11792.8,
+    "pedazos": 131,
+    "puntitos": 109
+   },
+   {
+    "tinta": 11366.6,
+    "pedazos": 131,
+    "puntitos": 113
+   },
+   {
+    "tinta": 11149.7,
+    "pedazos": 122,
+    "puntitos": 107
+   },
+   {
+    "tinta": 10890.3,
+    "pedazos": 139,
+    "puntitos": 124
+   },
+   {
+    "tinta": 10598.4,
+    "pedazos": 119,
+    "puntitos": 105
+   },
+   {
+    "tinta": 10110.5,
+    "pedazos": 115,
+    "puntitos": 102
+   },
+   {
+    "tinta": 9420.4,
+    "pedazos": 70,
+    "puntitos": 56
+   },
+   {
+    "tinta": 9158.1,
+    "pedazos": 62,
+    "puntitos": 58
+   },
+   {
+    "tinta": 9000.0,
+    "pedazos": 88,
+    "puntitos": 83
+   },
+   {
+    "tinta": 9726.9,
+    "pedazos": 99,
+    "puntitos": 93
+   },
+   {
+    "tinta": 10472.0,
+    "pedazos": 118,
+    "puntitos": 108
+   },
+   {
+    "tinta": 10942.3,
+    "pedazos": 120,
+    "puntitos": 107
+   },
+   {
+    "tinta": 11109.5,
+    "pedazos": 126,
+    "puntitos": 113
+   },
+   {
+    "tinta": 11544.7,
+    "pedazos": 131,
+    "puntitos": 113
+   },
+   {
+    "tinta": 11916.6,
+    "pedazos": 125,
+    "puntitos": 109
+   },
+   {
+    "tinta": 12063.9,
+    "pedazos": 140,
+    "puntitos": 125
+   },
+   {
+    "tinta": 12098.0,
+    "pedazos": 140,
+    "puntitos": 122
+   },
+   {
+    "tinta": 12074.6,
+    "pedazos": 133,
+    "puntitos": 114
+   },
+   {
+    "tinta": 12073.6,
+    "pedazos": 124,
+    "puntitos": 108
+   },
+   {
+    "tinta": 12228.7,
+    "pedazos": 125,
+    "puntitos": 112
+   },
+   {
+    "tinta": 12197.7,
+    "pedazos": 101,
+    "puntitos": 89
+   },
+   {
+    "tinta": 12130.4,
+    "pedazos": 90,
+    "puntitos": 75
+   },
+   {
+    "tinta": 12039.2,
+    "pedazos": 82,
+    "puntitos": 63
+   },
+   {
+    "tinta": 11908.5,
+    "pedazos": 82,
+    "puntitos": 62
+   },
+   {
+    "tinta": 11415.4,
+    "pedazos": 77,
+    "puntitos": 52
+   },
+   {
+    "tinta": 10887.0,
+    "pedazos": 66,
+    "puntitos": 56
+   }
+  ],
+  "segundos": 15.5
+ }
+}

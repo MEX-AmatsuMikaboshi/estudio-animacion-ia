@@ -1,0 +1,1643 @@
+{
+  "medidas": {
+    "apoyos_mm": {
+      "puerta": 0.0,
+      "hule": 0.0,
+      "cinta": 0.0,
+      "nopal": 0.0,
+      "manguera": 0.0,
+      "mesa": 0.0,
+      "pies_mesa": [
+        [
+          612.0,
+          -3033.88
+        ],
+        [
+          1067.88,
+          -3002.0
+        ],
+        [
+          580.12,
+          -2578.0
+        ],
+        [
+          1036.0,
+          -2546.12
+        ]
+      ],
+      "silla": 0.0,
+      "pies_silla": [
+        [
+          1481.13,
+          -2591.16
+        ],
+        [
+          1903.08,
+          -2641.31
+        ],
+        [
+          1461.45,
+          -2966.65
+        ],
+        [
+          1886.34,
+          -2960.88
+        ]
+      ],
+      "bote": 0.0,
+      "patin": 0.0,
+      "avion": 0.0,
+      "tapete": 145.0
+    },
+    "altura_asiento_a_faja_mm": 135,
+    "recorridos": {
+      "entrada": {
+        "radio_libre_conservador_mm": 310.5,
+        "mas_proximo": "puerta 9",
+        "centro_xz_mm": [
+          [
+            -37.0,
+            1300.0
+          ],
+          [
+            -37.0,
+            795.0
+          ],
+          [
+            -58.0,
+            540.0
+          ],
+          [
+            -58.0,
+            472.0
+          ],
+          [
+            -77.59,
+            471.38
+          ],
+          [
+            -97.1,
+            469.54
+          ],
+          [
+            -116.46,
+            466.47
+          ],
+          [
+            -135.59,
+            462.2
+          ],
+          [
+            -154.41,
+            456.73
+          ],
+          [
+            -172.85,
+            450.09
+          ],
+          [
+            -190.84,
+            442.31
+          ],
+          [
+            -208.31,
+            433.41
+          ],
+          [
+            -225.18,
+            423.43
+          ],
+          [
+            -241.39,
+            412.41
+          ],
+          [
+            -256.88,
+            400.4
+          ],
+          [
+            -271.58,
+            387.44
+          ],
+          [
+            -285.44,
+            373.58
+          ],
+          [
+            -298.4,
+            358.88
+          ],
+          [
+            -310.41,
+            343.39
+          ],
+          [
+            -321.43,
+            327.18
+          ],
+          [
+            -331.41,
+            310.31
+          ],
+          [
+            -340.31,
+            292.84
+          ],
+          [
+            -348.09,
+            274.85
+          ],
+          [
+            -354.73,
+            256.41
+          ],
+          [
+            -360.2,
+            237.59
+          ],
+          [
+            -364.47,
+            218.46
+          ],
+          [
+            -367.54,
+            199.1
+          ],
+          [
+            -369.38,
+            179.59
+          ],
+          [
+            -370.0,
+            160.0
+          ],
+          [
+            -370.0,
+            -652.0
+          ],
+          [
+            -235.0,
+            -1700.0
+          ]
+        ]
+      },
+      "llave": {
+        "radio_libre_conservador_mm": 345.96,
+        "mas_proximo": "manguera",
+        "centro_xz_mm": [
+          [
+            -235,
+            -1700
+          ],
+          [
+            38,
+            -2200
+          ],
+          [
+            38,
+            -3970
+          ],
+          [
+            -1300,
+            -3970
+          ],
+          [
+            -1810,
+            -3890
+          ]
+        ]
+      },
+      "silla": {
+        "radio_libre_conservador_mm": 348.48,
+        "mas_proximo": "silla",
+        "centro_xz_mm": [
+          [
+            -235,
+            -1700
+          ],
+          [
+            1590,
+            -1700
+          ],
+          [
+            1630,
+            -2220
+          ]
+        ]
+      },
+      "reja": {
+        "radio_libre_conservador_mm": 396.0,
+        "mas_proximo": "fondo",
+        "centro_xz_mm": [
+          [
+            -235,
+            -1700
+          ],
+          [
+            40,
+            -2200
+          ],
+          [
+            40,
+            -4050
+          ],
+          [
+            484,
+            -5130
+          ],
+          [
+            484,
+            -6650
+          ]
+        ]
+      },
+      "bote": {
+        "radio_libre_conservador_mm": 381.75,
+        "mas_proximo": "patin",
+        "centro_xz_mm": [
+          [
+            484,
+            -5130
+          ],
+          [
+            -650,
+            -5130
+          ],
+          [
+            -650,
+            -5960
+          ]
+        ]
+      }
+    },
+    "distancia_horizontal_llave_mm": 616.0,
+    "riego": {
+      "secciones": 2861,
+      "diametro_mm": 24.0,
+      "centros_en_cruce_mm": 24.0,
+      "secciones_a_ras": 2137,
+      "longitud_eje_mm": 8593.52
+    },
+    "hoja_grados": 56,
+    "colocacion_mm_grados": {
+      "puerta": [
+        [
+          -497,
+          0,
+          0
+        ],
+        0
+      ],
+      "hule": [
+        [
+          -1590,
+          0,
+          -397
+        ],
+        -15
+      ],
+      "cinta": [
+        [
+          -1573,
+          0,
+          -1140
+        ],
+        -9
+      ],
+      "nopal": [
+        [
+          479,
+          0,
+          -809
+        ],
+        22
+      ],
+      "manguera": [
+        [
+          -2310,
+          0,
+          -2920
+        ],
+        -90
+      ],
+      "mesa": [
+        [
+          824,
+          0,
+          -2790
+        ],
+        -4
+      ],
+      "silla": [
+        [
+          1683,
+          0,
+          -2790
+        ],
+        93
+      ],
+      "bote": [
+        [
+          -737,
+          0,
+          -6610
+        ],
+        -17
+      ],
+      "patin": [
+        [
+          -1425,
+          0,
+          -6085
+        ],
+        -23
+      ],
+      "avion": [
+        [
+          -499,
+          0,
+          -3400
+        ],
+        51
+      ],
+      "tapete": [
+        [
+          -461,
+          145,
+          -271
+        ],
+        -4
+      ]
+    }
+  },
+  "camaras": {
+    "puerta/01_frente.png": {
+      "angulo": [
+        7,
+        7
+      ],
+      "distancia_mm": 6813.49,
+      "ojo_mm": [
+        824.17,
+        2024.11,
+        -6549.15
+      ],
+      "focal_px": 4663.2705,
+      "centro_mm": [
+        0.0,
+        1193.75,
+        163.1407
+      ],
+      "desplazamiento_px": [
+        54.9053,
+        -65.4256
+      ],
+      "grosor": 1.12,
+      "piezas": 78,
+      "trazos_interiores": 220,
+      "modelo_sha256": "64a2830896f8455d8da9f544091d3951048ebd918fd503e035222e64737df9ba"
+    },
+    "puerta/02_costado.png": {
+      "angulo": [
+        -126,
+        11
+      ],
+      "distancia_mm": 6813.49,
+      "ojo_mm": [
+        -5410.95,
+        2493.82,
+        4094.43
+      ],
+      "focal_px": 4894.7127,
+      "centro_mm": [
+        0.0,
+        1193.75,
+        163.1407
+      ],
+      "desplazamiento_px": [
+        -104.5761,
+        -27.6168
+      ],
+      "grosor": 1.12,
+      "piezas": 78,
+      "trazos_interiores": 220,
+      "modelo_sha256": "64a2830896f8455d8da9f544091d3951048ebd918fd503e035222e64737df9ba"
+    },
+    "puerta/03_arriba.png": {
+      "angulo": [
+        18,
+        38
+      ],
+      "distancia_mm": 6813.49,
+      "ojo_mm": [
+        1659.14,
+        5388.55,
+        -4943.18
+      ],
+      "focal_px": 4407.8737,
+      "centro_mm": [
+        0.0,
+        1193.75,
+        163.1407
+      ],
+      "desplazamiento_px": [
+        85.3016,
+        -57.5613
+      ],
+      "grosor": 1.12,
+      "piezas": 78,
+      "trazos_interiores": 220,
+      "modelo_sha256": "64a2830896f8455d8da9f544091d3951048ebd918fd503e035222e64737df9ba"
+    },
+    "macetas/01_frente.png": {
+      "angulo": [
+        4,
+        12
+      ],
+      "distancia_mm": 4874.29,
+      "ojo_mm": [
+        318.67,
+        1737.04,
+        -4836.59
+      ],
+      "focal_px": 5150.6048,
+      "centro_mm": [
+        -13.9141,
+        723.6208,
+        -80.4254
+      ],
+      "desplazamiento_px": [
+        49.5011,
+        -26.0381
+      ],
+      "grosor": 1.1,
+      "piezas": 85,
+      "trazos_interiores": 206,
+      "modelo_sha256": "40c069a5c909c1ea5c61ad7558af4483363e52b2fb47af392b1e0e5a0e5c4253"
+    },
+    "macetas/02_costado.png": {
+      "angulo": [
+        -27,
+        24
+      ],
+      "distancia_mm": 4874.29,
+      "ojo_mm": [
+        -2035.48,
+        2706.17,
+        -4047.98
+      ],
+      "focal_px": 4639.2269,
+      "centro_mm": [
+        -13.9141,
+        723.6208,
+        -80.4254
+      ],
+      "desplazamiento_px": [
+        7.7465,
+        -88.6787
+      ],
+      "grosor": 1.1,
+      "piezas": 85,
+      "trazos_interiores": 206,
+      "modelo_sha256": "40c069a5c909c1ea5c61ad7558af4483363e52b2fb47af392b1e0e5a0e5c4253"
+    },
+    "macetas/03_arriba.png": {
+      "angulo": [
+        34,
+        47
+      ],
+      "distancia_mm": 4874.29,
+      "ojo_mm": [
+        1844.99,
+        4288.45,
+        -2836.36
+      ],
+      "focal_px": 5580.503,
+      "centro_mm": [
+        -13.9141,
+        723.6208,
+        -80.4254
+      ],
+      "desplazamiento_px": [
+        39.8095,
+        -11.1643
+      ],
+      "grosor": 1.1,
+      "piezas": 85,
+      "trazos_interiores": 206,
+      "modelo_sha256": "40c069a5c909c1ea5c61ad7558af4483363e52b2fb47af392b1e0e5a0e5c4253"
+    },
+    "hule/01_frente.png": {
+      "angulo": [
+        6,
+        9
+      ],
+      "distancia_mm": 3269.17,
+      "ojo_mm": [
+        337.96,
+        1235.03,
+        -3210.9
+      ],
+      "focal_px": 4006.2042,
+      "centro_mm": [
+        0.4461,
+        723.6208,
+        0.3292
+      ],
+      "desplazamiento_px": [
+        4.329,
+        -8.0667
+      ],
+      "grosor": 1.15,
+      "piezas": 34,
+      "trazos_interiores": 69,
+      "modelo_sha256": "a9ba482eed730517a6a5d6f48eac6728a10593737b4bcb4dd40d71af07d42fc2"
+    },
+    "hule/02_costado.png": {
+      "angulo": [
+        -48,
+        15
+      ],
+      "distancia_mm": 3269.17,
+      "ojo_mm": [
+        -2346.24,
+        1569.74,
+        -2112.63
+      ],
+      "focal_px": 4037.6082,
+      "centro_mm": [
+        0.4461,
+        723.6208,
+        0.3292
+      ],
+      "desplazamiento_px": [
+        -23.9011,
+        4.6915
+      ],
+      "grosor": 1.15,
+      "piezas": 34,
+      "trazos_interiores": 69,
+      "modelo_sha256": "a9ba482eed730517a6a5d6f48eac6728a10593737b4bcb4dd40d71af07d42fc2"
+    },
+    "hule/03_arriba.png": {
+      "angulo": [
+        35,
+        43
+      ],
+      "distancia_mm": 3269.17,
+      "ojo_mm": [
+        1371.82,
+        2953.19,
+        -1958.2
+      ],
+      "focal_px": 5084.997,
+      "centro_mm": [
+        0.4461,
+        723.6208,
+        0.3292
+      ],
+      "desplazamiento_px": [
+        10.2302,
+        12.5296
+      ],
+      "grosor": 1.15,
+      "piezas": 34,
+      "trazos_interiores": 69,
+      "modelo_sha256": "a9ba482eed730517a6a5d6f48eac6728a10593737b4bcb4dd40d71af07d42fc2"
+    },
+    "cinta/01_frente.png": {
+      "angulo": [
+        5,
+        14
+      ],
+      "distancia_mm": 1772.89,
+      "ojo_mm": [
+        90.35,
+        640.35,
+        -1731.88
+      ],
+      "focal_px": 4077.9708,
+      "centro_mm": [
+        -59.5755,
+        211.4454,
+        -18.1983
+      ],
+      "desplazamiento_px": [
+        41.509,
+        -34.6485
+      ],
+      "grosor": 1.17,
+      "piezas": 27,
+      "trazos_interiores": 14,
+      "modelo_sha256": "1fbd348fbc4cce61365bb1545c56fec5f51dfefec5fe07d74833b4c3c6663c33"
+    },
+    "cinta/02_costado.png": {
+      "angulo": [
+        -36,
+        21
+      ],
+      "distancia_mm": 1772.89,
+      "ojo_mm": [
+        -1032.44,
+        846.79,
+        -1357.23
+      ],
+      "focal_px": 5696.07,
+      "centro_mm": [
+        -59.5755,
+        211.4454,
+        -18.1983
+      ],
+      "desplazamiento_px": [
+        14.3465,
+        -15.8974
+      ],
+      "grosor": 1.17,
+      "piezas": 27,
+      "trazos_interiores": 14,
+      "modelo_sha256": "1fbd348fbc4cce61365bb1545c56fec5f51dfefec5fe07d74833b4c3c6663c33"
+    },
+    "cinta/03_arriba.png": {
+      "angulo": [
+        42,
+        49
+      ],
+      "distancia_mm": 1772.89,
+      "ojo_mm": [
+        718.7,
+        1549.46,
+        -882.57
+      ],
+      "focal_px": 4784.4541,
+      "centro_mm": [
+        -59.5755,
+        211.4454,
+        -18.1983
+      ],
+      "desplazamiento_px": [
+        74.821,
+        -91.1792
+      ],
+      "grosor": 1.17,
+      "piezas": 27,
+      "trazos_interiores": 14,
+      "modelo_sha256": "1fbd348fbc4cce61365bb1545c56fec5f51dfefec5fe07d74833b4c3c6663c33"
+    },
+    "nopal/01_frente.png": {
+      "angulo": [
+        -10,
+        11
+      ],
+      "distancia_mm": 1661.42,
+      "ojo_mm": [
+        -291.01,
+        630.58,
+        -1606.11
+      ],
+      "focal_px": 4085.6884,
+      "centro_mm": [
+        -7.8085,
+        313.5665,
+        0.0
+      ],
+      "desplazamiento_px": [
+        41.5213,
+        -29.2796
+      ],
+      "grosor": 1.19,
+      "piezas": 24,
+      "trazos_interiores": 123,
+      "modelo_sha256": "b952e81313523889e15b52a44f512c7df7a68428349b2a446c19784ecc4323fb"
+    },
+    "nopal/02_costado.png": {
+      "angulo": [
+        53,
+        25
+      ],
+      "distancia_mm": 1661.42,
+      "ojo_mm": [
+        1194.74,
+        1015.71,
+        -906.19
+      ],
+      "focal_px": 4068.2815,
+      "centro_mm": [
+        -7.8085,
+        313.5665,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -54.8167,
+        -6.9846
+      ],
+      "grosor": 1.19,
+      "piezas": 24,
+      "trazos_interiores": 123,
+      "modelo_sha256": "b952e81313523889e15b52a44f512c7df7a68428349b2a446c19784ecc4323fb"
+    },
+    "nopal/03_arriba.png": {
+      "angulo": [
+        -26,
+        48
+      ],
+      "distancia_mm": 1661.42,
+      "ojo_mm": [
+        -495.15,
+        1548.24,
+        -999.19
+      ],
+      "focal_px": 4377.7783,
+      "centro_mm": [
+        -7.8085,
+        313.5665,
+        0.0
+      ],
+      "desplazamiento_px": [
+        95.7205,
+        93.6647
+      ],
+      "grosor": 1.19,
+      "piezas": 24,
+      "trazos_interiores": 123,
+      "modelo_sha256": "b952e81313523889e15b52a44f512c7df7a68428349b2a446c19784ecc4323fb"
+    },
+    "manguera/01_frente.png": {
+      "angulo": [
+        22,
+        28
+      ],
+      "distancia_mm": 4039.04,
+      "ojo_mm": [
+        1376.96,
+        2312.93,
+        -3799.69
+      ],
+      "focal_px": 4505.085,
+      "centro_mm": [
+        41.0174,
+        416.7111,
+        -493.1056
+      ],
+      "desplazamiento_px": [
+        53.7157,
+        -95.765
+      ],
+      "grosor": 1.12,
+      "piezas": 87,
+      "trazos_interiores": 27,
+      "modelo_sha256": "543195b26e83fd6e2548c9c39f8da8177fea18af35c6a51c0baa4e4dce0afd0b"
+    },
+    "manguera/02_costado.png": {
+      "angulo": [
+        -49,
+        24
+      ],
+      "distancia_mm": 4039.04,
+      "ojo_mm": [
+        -2743.75,
+        2059.54,
+        -2913.86
+      ],
+      "focal_px": 4510.4033,
+      "centro_mm": [
+        41.0174,
+        416.7111,
+        -493.1056
+      ],
+      "desplazamiento_px": [
+        43.0706,
+        -172.6992
+      ],
+      "grosor": 1.12,
+      "piezas": 87,
+      "trazos_interiores": 27,
+      "modelo_sha256": "543195b26e83fd6e2548c9c39f8da8177fea18af35c6a51c0baa4e4dce0afd0b"
+    },
+    "manguera/03_arriba.png": {
+      "angulo": [
+        -3,
+        66
+      ],
+      "distancia_mm": 4039.04,
+      "ojo_mm": [
+        -44.96,
+        4106.56,
+        -2133.68
+      ],
+      "focal_px": 5305.6465,
+      "centro_mm": [
+        41.0174,
+        416.7111,
+        -493.1056
+      ],
+      "desplazamiento_px": [
+        1.6254,
+        26.6856
+      ],
+      "grosor": 1.12,
+      "piezas": 87,
+      "trazos_interiores": 27,
+      "modelo_sha256": "543195b26e83fd6e2548c9c39f8da8177fea18af35c6a51c0baa4e4dce0afd0b"
+    },
+    "mesa/01_frente.png": {
+      "angulo": [
+        23,
+        19
+      ],
+      "distancia_mm": 2525.3,
+      "ojo_mm": [
+        932.95,
+        1182.16,
+        -2197.9
+      ],
+      "focal_px": 4462.0714,
+      "centro_mm": [
+        0.0,
+        360.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        50.2426,
+        -48.3116
+      ],
+      "grosor": 1.0,
+      "piezas": 28,
+      "trazos_interiores": 101,
+      "modelo_sha256": "b2a654f517958a4ea6813671cc41f7ac739a350ac399f647ae41e361c8dcee06"
+    },
+    "mesa/02_costado.png": {
+      "angulo": [
+        -54,
+        21
+      ],
+      "distancia_mm": 2525.3,
+      "ojo_mm": [
+        -1907.31,
+        1264.99,
+        -1385.74
+      ],
+      "focal_px": 4311.8207,
+      "centro_mm": [
+        0.0,
+        360.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        21.708,
+        -46.8922
+      ],
+      "grosor": 1.0,
+      "piezas": 28,
+      "trazos_interiores": 101,
+      "modelo_sha256": "b2a654f517958a4ea6813671cc41f7ac739a350ac399f647ae41e361c8dcee06"
+    },
+    "mesa/03_arriba.png": {
+      "angulo": [
+        138,
+        41
+      ],
+      "distancia_mm": 2525.3,
+      "ojo_mm": [
+        1275.27,
+        2016.74,
+        1416.33
+      ],
+      "focal_px": 3872.1299,
+      "centro_mm": [
+        0.0,
+        360.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -5.5819,
+        26.2345
+      ],
+      "grosor": 1.0,
+      "piezas": 28,
+      "trazos_interiores": 101,
+      "modelo_sha256": "b2a654f517958a4ea6813671cc41f7ac739a350ac399f647ae41e361c8dcee06"
+    },
+    "silla/01_frente.png": {
+      "angulo": [
+        23,
+        11
+      ],
+      "distancia_mm": 2267.04,
+      "ojo_mm": [
+        869.53,
+        841.82,
+        -2034.58
+      ],
+      "focal_px": 3941.0505,
+      "centro_mm": [
+        0.0,
+        409.25,
+        13.9013
+      ],
+      "desplazamiento_px": [
+        24.2814,
+        -76.8127
+      ],
+      "grosor": 1.0,
+      "piezas": 38,
+      "trazos_interiores": 89,
+      "modelo_sha256": "66f590ca0b76d1213b5e95c7d35224ff88517f640d3b1abb19869b742001af77"
+    },
+    "silla/02_costado.png": {
+      "angulo": [
+        -61,
+        27
+      ],
+      "distancia_mm": 2267.04,
+      "ojo_mm": [
+        -1766.68,
+        1438.46,
+        -965.39
+      ],
+      "focal_px": 3663.7936,
+      "centro_mm": [
+        0.0,
+        409.25,
+        13.9013
+      ],
+      "desplazamiento_px": [
+        26.5312,
+        -25.2687
+      ],
+      "grosor": 1.0,
+      "piezas": 38,
+      "trazos_interiores": 89,
+      "modelo_sha256": "66f590ca0b76d1213b5e95c7d35224ff88517f640d3b1abb19869b742001af77"
+    },
+    "silla/03_arriba.png": {
+      "angulo": [
+        142,
+        38
+      ],
+      "distancia_mm": 2267.04,
+      "ojo_mm": [
+        1099.85,
+        1804.98,
+        1421.64
+      ],
+      "focal_px": 4409.0756,
+      "centro_mm": [
+        0.0,
+        409.25,
+        13.9013
+      ],
+      "desplazamiento_px": [
+        -41.029,
+        -136.031
+      ],
+      "grosor": 1.0,
+      "piezas": 38,
+      "trazos_interiores": 89,
+      "modelo_sha256": "66f590ca0b76d1213b5e95c7d35224ff88517f640d3b1abb19869b742001af77"
+    },
+    "tapete/01_frente.png": {
+      "angulo": [
+        11,
+        34
+      ],
+      "distancia_mm": 1899.78,
+      "ojo_mm": [
+        300.52,
+        1069.35,
+        -1546.05
+      ],
+      "focal_px": 3771.7852,
+      "centro_mm": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        42.3264,
+        -40.0699
+      ],
+      "grosor": 1.0,
+      "piezas": 2,
+      "trazos_interiores": 66,
+      "modelo_sha256": "c455b6db75d8a1305c3dac328ff3c69617d9eba04ed3822fc6030a403dc2050f"
+    },
+    "tapete/02_costado.png": {
+      "angulo": [
+        -55,
+        18
+      ],
+      "distancia_mm": 1899.78,
+      "ojo_mm": [
+        -1480.05,
+        594.07,
+        -1036.34
+      ],
+      "focal_px": 4042.8573,
+      "centro_mm": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        80.0753,
+        -67.2578
+      ],
+      "grosor": 1.0,
+      "piezas": 2,
+      "trazos_interiores": 66,
+      "modelo_sha256": "c455b6db75d8a1305c3dac328ff3c69617d9eba04ed3822fc6030a403dc2050f"
+    },
+    "tapete/03_arriba.png": {
+      "angulo": [
+        149,
+        65
+      ],
+      "distancia_mm": 1899.78,
+      "ojo_mm": [
+        413.52,
+        1728.79,
+        688.21
+      ],
+      "focal_px": 3644.8188,
+      "centro_mm": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        4.8514,
+        -56.4433
+      ],
+      "grosor": 1.0,
+      "piezas": 2,
+      "trazos_interiores": 66,
+      "modelo_sha256": "c455b6db75d8a1305c3dac328ff3c69617d9eba04ed3822fc6030a403dc2050f"
+    },
+    "bote/01_frente.png": {
+      "angulo": [
+        16,
+        21
+      ],
+      "distancia_mm": 1726.12,
+      "ojo_mm": [
+        444.18,
+        959.92,
+        -1549.77
+      ],
+      "focal_px": 3726.9887,
+      "centro_mm": [
+        0.0,
+        341.3303,
+        -0.7229
+      ],
+      "desplazamiento_px": [
+        -7.5859,
+        -60.5785
+      ],
+      "grosor": 1.0,
+      "piezas": 12,
+      "trazos_interiores": 57,
+      "modelo_sha256": "ef7facb8388220551c7bebee6e2aff8757d1e8e2463ebfc3b29c72ed68284897"
+    },
+    "bote/02_costado.png": {
+      "angulo": [
+        -64,
+        29
+      ],
+      "distancia_mm": 1726.12,
+      "ojo_mm": [
+        -1356.91,
+        1178.17,
+        -662.53
+      ],
+      "focal_px": 3763.3385,
+      "centro_mm": [
+        0.0,
+        341.3303,
+        -0.7229
+      ],
+      "desplazamiento_px": [
+        1.6227,
+        -51.9523
+      ],
+      "grosor": 1.0,
+      "piezas": 12,
+      "trazos_interiores": 57,
+      "modelo_sha256": "ef7facb8388220551c7bebee6e2aff8757d1e8e2463ebfc3b29c72ed68284897"
+    },
+    "bote/03_arriba.png": {
+      "angulo": [
+        162,
+        43
+      ],
+      "distancia_mm": 1726.12,
+      "ojo_mm": [
+        390.1,
+        1518.54,
+        1199.9
+      ],
+      "focal_px": 3864.7047,
+      "centro_mm": [
+        0.0,
+        341.3303,
+        -0.7229
+      ],
+      "desplazamiento_px": [
+        7.954,
+        -9.721
+      ],
+      "grosor": 1.0,
+      "piezas": 12,
+      "trazos_interiores": 57,
+      "modelo_sha256": "ef7facb8388220551c7bebee6e2aff8757d1e8e2463ebfc3b29c72ed68284897"
+    },
+    "patio_1.png": {
+      "angulo": [
+        -5.7,
+        4.9
+      ],
+      "distancia_mm": 5600.0,
+      "ojo_mm": [
+        -760.0,
+        1300.0,
+        -7040.0
+      ],
+      "focal_px": 1670.0,
+      "centro_mm": [
+        -205.8421,
+        821.6652,
+        -1488.054
+      ],
+      "desplazamiento_px": [
+        0,
+        -3
+      ],
+      "grosor": 0.96,
+      "piezas": 685,
+      "trazos_interiores": 1370,
+      "modelo_sha256": "e28e7a9a5c9f02282716e23f14928ba3d2c667692df3f19f8dcb836410ec2918"
+    },
+    "patio_2.png": {
+      "angulo": [
+        184.1,
+        9.6
+      ],
+      "distancia_mm": 4410.0,
+      "ojo_mm": [
+        -215.0,
+        1490.0,
+        -12.0
+      ],
+      "focal_px": 1125.0,
+      "centro_mm": [
+        95.8882,
+        754.5498,
+        -4349.1144
+      ],
+      "desplazamiento_px": [
+        0,
+        -44
+      ],
+      "grosor": 0.96,
+      "piezas": 685,
+      "trazos_interiores": 1370,
+      "modelo_sha256": "e28e7a9a5c9f02282716e23f14928ba3d2c667692df3f19f8dcb836410ec2918"
+    }
+  },
+  "imagenes": {
+    "puerta/01_frente.png": {
+      "tamano_px": [
+        1760,
+        2000
+      ],
+      "caja_tinta_px": [
+        363,
+        93,
+        1397,
+        1908
+      ],
+      "sha256": "b568f3c59074cdbb94500528c9097aa78651ccb66bac864992112a3ce33bc57c"
+    },
+    "puerta/02_costado.png": {
+      "tamano_px": [
+        1760,
+        2000
+      ],
+      "caja_tinta_px": [
+        272,
+        93,
+        1488,
+        1908
+      ],
+      "sha256": "9cba6348a9b84d25148644d102de4a8283bf97580b0777c63b5dc6ac729c1705"
+    },
+    "puerta/03_arriba.png": {
+      "tamano_px": [
+        1760,
+        2000
+      ],
+      "caja_tinta_px": [
+        416,
+        93,
+        1344,
+        1908
+      ],
+      "sha256": "fe4e59df5c1f13c23292e969bd539a1f0d891dcfc89b2d1d1466c69c0f517241"
+    },
+    "macetas/01_frente.png": {
+      "tamano_px": [
+        2048,
+        1770
+      ],
+      "caja_tinta_px": [
+        124,
+        71,
+        1925,
+        1699
+      ],
+      "sha256": "dd8a9bde375a88924ed1487f57a51e430b0dddd6297cf5642e2a1dd9ef47afcd"
+    },
+    "macetas/02_costado.png": {
+      "tamano_px": [
+        2048,
+        1770
+      ],
+      "caja_tinta_px": [
+        450,
+        71,
+        1599,
+        1698
+      ],
+      "sha256": "6a4110ebd737c806652c1b8a1ca305bdeeca006ba213c0c3fb689ee14fe1bee5"
+    },
+    "macetas/03_arriba.png": {
+      "tamano_px": [
+        2048,
+        1770
+      ],
+      "caja_tinta_px": [
+        92,
+        80,
+        1956,
+        1691
+      ],
+      "sha256": "186a945fbd79bc5e104b0b10e65d88a080cc7d33ec3b70555fc5d82f85f389ee"
+    },
+    "hule/01_frente.png": {
+      "tamano_px": [
+        1720,
+        2010
+      ],
+      "caja_tinta_px": [
+        408,
+        89,
+        1312,
+        1922
+      ],
+      "sha256": "e4d60cd97354e3d8071496a4d1f0e43bb3280bc34dc6c8a1ae9a2831c3e15cde"
+    },
+    "hule/02_costado.png": {
+      "tamano_px": [
+        1720,
+        2010
+      ],
+      "caja_tinta_px": [
+        485,
+        88,
+        1235,
+        1922
+      ],
+      "sha256": "02db2ca3c4d9a4c638d04b1e1c9e4f371050ca6c2028050c35aee90c66ca2dfa"
+    },
+    "hule/03_arriba.png": {
+      "tamano_px": [
+        1720,
+        2010
+      ],
+      "caja_tinta_px": [
+        335,
+        88,
+        1385,
+        1922
+      ],
+      "sha256": "11dc22eace6dc39e0b9235bf036302fb295f15146b83416b1d280caf1d1b95cd"
+    },
+    "cinta/01_frente.png": {
+      "tamano_px": [
+        1900,
+        1640
+      ],
+      "caja_tinta_px": [
+        78,
+        312,
+        1821,
+        1328
+      ],
+      "sha256": "2b065242644c680fc64aa60bebecf7ade3fd6c8624b8afde2a7f91a45dc618cb"
+    },
+    "cinta/02_costado.png": {
+      "tamano_px": [
+        1900,
+        1640
+      ],
+      "caja_tinta_px": [
+        116,
+        71,
+        1784,
+        1569
+      ],
+      "sha256": "1f6a90ff110a9d85798948375930c80511f651df1720af19164c8f50e393651b"
+    },
+    "cinta/03_arriba.png": {
+      "tamano_px": [
+        1900,
+        1640
+      ],
+      "caja_tinta_px": [
+        78,
+        270,
+        1822,
+        1370
+      ],
+      "sha256": "223596a1479275c6cde6bbd0e6d272fa2ea640f88c33ae2d527bef330e3180b0"
+    },
+    "nopal/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        287,
+        83,
+        1515,
+        1718
+      ],
+      "sha256": "c5566624cc6e774ecf9c74dcbe3399259c3e0746529afbcdb57e682089055748"
+    },
+    "nopal/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        385,
+        83,
+        1414,
+        1718
+      ],
+      "sha256": "01f2c6b922f339807b6ec3de98b08ffd5804a18f557c24bce1c3209ec34514c7"
+    },
+    "nopal/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        253,
+        83,
+        1547,
+        1717
+      ],
+      "sha256": "77c1ade1d1e968864f0bcd495e18288067d96795d0ce8cfd1d11ff84f7a88961"
+    },
+    "manguera/01_frente.png": {
+      "tamano_px": [
+        1900,
+        1680
+      ],
+      "caja_tinta_px": [
+        348,
+        71,
+        1552,
+        1609
+      ],
+      "sha256": "234b8f0b3dc9a224a456e437f1757944bfd04da2e04a71d9fe7ab3206a67a7db"
+    },
+    "manguera/02_costado.png": {
+      "tamano_px": [
+        1900,
+        1680
+      ],
+      "caja_tinta_px": [
+        78,
+        269,
+        1822,
+        1412
+      ],
+      "sha256": "cc8267920e5fa2cba3e892a3646ddf4f7be8c78120e929a296c9578ec85a8cb3"
+    },
+    "manguera/03_arriba.png": {
+      "tamano_px": [
+        1900,
+        1680
+      ],
+      "caja_tinta_px": [
+        78,
+        78,
+        1822,
+        1602
+      ],
+      "sha256": "ff32bc56aae9bb0c4cc3ccfc6acaac4d2ef771494ebfed331475c0d706cbf22e"
+    },
+    "mesa/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        120,
+        93,
+        1680,
+        1707
+      ],
+      "sha256": "17805ac23037c1d7b406bc83b86f97a9d85d97fcf04175a480105ac604a78b54"
+    },
+    "mesa/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        98,
+        93,
+        1703,
+        1707
+      ],
+      "sha256": "3e39d67305d8c3e2f0ab2bdf0794e2d373b702f40ed8a9516f87ae835a43c217"
+    },
+    "mesa/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        138,
+        93,
+        1662,
+        1707
+      ],
+      "sha256": "2b20678fc9a315f74a64cfe06b839032015e0c0d890da4538a45b780e0eab7a1"
+    },
+    "silla/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        378,
+        93,
+        1422,
+        1707
+      ],
+      "sha256": "dac85d4c0dff81ff1607ee1b855c441dc6cf29afee8108df4176201a25972d16"
+    },
+    "silla/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        360,
+        93,
+        1439,
+        1707
+      ],
+      "sha256": "ee9b81f42735c3366e8db16208581d1cb2ec0dc950d72133969f00d7a684e32c"
+    },
+    "silla/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        245,
+        93,
+        1555,
+        1707
+      ],
+      "sha256": "dd3eb27d5bb33de86fcc4baf1d77801c2d92a99334c64ce3bb257af475f71e92"
+    },
+    "tapete/01_frente.png": {
+      "tamano_px": [
+        1820,
+        1620
+      ],
+      "caja_tinta_px": [
+        83,
+        493,
+        1737,
+        1127
+      ],
+      "sha256": "7bc6c2a7183ea3cb3819e7a994f9fd8473a0fe635e9ed79ae1824cf51e7dbe9c"
+    },
+    "tapete/02_costado.png": {
+      "tamano_px": [
+        1820,
+        1620
+      ],
+      "caja_tinta_px": [
+        83,
+        501,
+        1737,
+        1119
+      ],
+      "sha256": "24daf6d5a2c18ab0bcdfbb7880a1392428d81351da25394fdd99803c00de88b9"
+    },
+    "tapete/03_arriba.png": {
+      "tamano_px": [
+        1820,
+        1620
+      ],
+      "caja_tinta_px": [
+        83,
+        162,
+        1737,
+        1459
+      ],
+      "sha256": "e0e62ba6f865aa84bb47ee0e5193ace05f7b8d0784e71c173cc0772615122fca"
+    },
+    "bote/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        248,
+        93,
+        1552,
+        1707
+      ],
+      "sha256": "7aa8175ec9feb473d73700943f3e87f8bf9145e3235e02df9d1977bc087d3bd3"
+    },
+    "bote/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        301,
+        93,
+        1499,
+        1707
+      ],
+      "sha256": "22bbd0a68f480cacb2bc7fe7919cbaa08219b485f5893b40dc47f83e2401e5c3"
+    },
+    "bote/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        205,
+        93,
+        1595,
+        1707
+      ],
+      "sha256": "03f02ddaddc6ce6e210e5cc0189bcf128fc04cc13fd8538307140f2a501413a6"
+    },
+    "patio_1.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_tinta_px": [
+        0,
+        0,
+        1920,
+        1068
+      ],
+      "sha256": "adede463dddaf1ced7e16368896edcbcff8d7848204ccaadb2109ba88dd7ceea"
+    },
+    "patio_2.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_tinta_px": [
+        0,
+        17,
+        1920,
+        1033
+      ],
+      "sha256": "a0aa11758013066ec21ba54e978bbf3e0f186a6a813164ba7569d2146ab0bf5b"
+    },
+    "antes_despues_puerta.png": {
+      "tamano_px": [
+        2200,
+        1580
+      ],
+      "caja_tinta_px": [
+        68,
+        51,
+        2133,
+        1546
+      ],
+      "sha256": "e0c44275d01ef64a0602030c0ac3c62f7beca5c7d33700dcedb4b86db170ff39"
+    }
+  },
+  "antes_catalogo_sha256": [
+    "4fc89db835762bd22afd8c3be2058e0101de4e27bbbc5621c6eac6a2d4915b1d",
+    "e9aec8c4986f7ffb481aac24a1e58a822011fd28c699069714b25d71984bdb7f",
+    "ecf7b602f636d6410ee2ebc43041c9702b1067bdfe66b4331d2e5f4daf7499d1"
+  ]
+}

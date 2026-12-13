@@ -23,21 +23,38 @@ Dos agentes trabajan con la misma regla y en cuartos distintos, para comparar:
 
 | Agente | Qué dibujó | Dónde (en `proyectos/02_trazo_natural/`) |
 |---|---|---|
-| GPT-6.3 Astra | Cama, buró, silla y refrigerador; [antes y después](proyectos/02_trazo_natural/prueba_astra_objetos/lamina_antes_despues.png) | `prueba_astra_objetos` |
-| GPT-6.3 Astra | Recámara completa, con ropero y cómoda | `prueba_astra_recamara` |
-| Claude Opus 5.5 | Sofá, mesas y estufa, sin haber visto lo de Astra | `prueba_claude_objetos` |
-| Claude Opus 5.5 | Sala, ya con la regla | `prueba_claude_sala` |
-| Claude Opus 5.5 | Sala corregida y cocina, con el refrigerador y las sillas de Astra | `prueba_claude_casa` |
+| GPT-6.3 Astra | Primeros cuatro muebles; [antes y después](proyectos/02_trazo_natural/prueba_astra_objetos/lamina_antes_despues.png) | `prueba_astra_objetos` |
+| GPT-6.3 Astra | Recámara de la mamá | `prueba_astra_recamara` |
+| GPT-6.3 Astra | Baño | `prueba_astra_bano` |
+| GPT-6.3 Astra | Lavandería | `prueba_astra_lavanderia` |
+| GPT-6.3 Astra | Bodega | `prueba_astra_bodega` |
+| GPT-6.3 Astra | Comedor; aparte, [dos versiones de sus cortinas](proyectos/02_trazo_natural/prueba_comedor_cortinas/RESULTADO.md) | `prueba_astra_comedor` |
+| GPT-6.3 Astra | Entrada y patio | `prueba_astra_patio` |
+| Claude Opus 5.5 | Primeros muebles, sin haber visto lo de Astra | `prueba_claude_objetos` |
+| Claude Opus 5.5 | Sala | `prueba_claude_sala`, corregida en `prueba_claude_casa` |
+| Claude Opus 5.5 | Cocina corregida y cuarto del hijo | `prueba_claude_cuarto` |
 
-![Cocina](proyectos/02_trazo_natural/prueba_claude_casa/cocina/cocina_1.png)
+![La bodega](proyectos/02_trazo_natural/prueba_astra_bodega/bodega_1.png)
 
-Las carpetas de los cuartos y la de Claude con los primeros objetos traen un `REVISION_DIRECTOR.md` con lo que todavía se ve falso.
+![El patio](proyectos/02_trazo_natural/prueba_astra_patio/patio_1.png)
+
+![El cuarto del hijo](proyectos/02_trazo_natural/prueba_claude_cuarto/cuarto/cuarto_2.png)
+
+Cada cuarto trae un `REVISION_DIRECTOR.md` con lo que todavía se ve falso.
+
+### El catálogo nuevo: 55 objetos
+
+Cada objeto tiene ficha, hoja de 16 vistas y un video dando la vuelta. Todos esperan el visto bueno del autor. El inventario por cuarto está en [CASA.md](proyectos/02_trazo_natural/catalogo_casa/CASA.md).
+
+![Los 55 objetos](proyectos/02_trazo_natural/catalogo_casa/lamina_general.png)
+
+![La bicicleta en 16 vistas](proyectos/02_trazo_natural/catalogo_casa/bodega/bicicleta/hoja_vistas.png)
 
 ## Por dónde empezar
 
 1. [VISION_DEL_ESTUDIO.md](VISION_DEL_ESTUDIO.md): la meta y lo que ha ido opinando el autor.
 2. [ENFOQUE.md](ENFOQUE.md): qué se hace ahora y qué está en pausa.
-3. [Catálogo de objetos](proyectos/02_trazo_natural/catalogo_objetos/INDICE.md): 68 entradas.
+3. [Catálogo nuevo de la casa](proyectos/02_trazo_natural/catalogo_casa/CASA.md): 55 objetos con la regla nueva. El [anterior](proyectos/02_trazo_natural/catalogo_objetos/INDICE.md) tiene 68.
 4. [INDEX.md](INDEX.md): mapa del proyecto. Algunas rutas llevan a material que no se subió.
 
 ## Cómo funciona
@@ -67,16 +84,17 @@ Un Claude dirige y revisa; Astra (por Codex) y otro Claude dibujan; el autor dec
 | Cortos de prueba | `nivel_15_corto` |
 | Cómo dibujan los profesionales | `estudio_referencias` |
 | Prueba de animación con Astra | `prueba_astra_hoja` |
-| **Lo más reciente: la nueva regla** | `prueba_astra_objetos`, `prueba_astra_recamara`, `prueba_claude_sala`, `prueba_claude_casa` |
+| **Lo más reciente: la nueva regla** | `catalogo_casa` y las carpetas `prueba_astra_*` y `prueba_claude_*` de la tabla de arriba |
 
 ## Problemas abiertos
 
 Aquí es donde más ayuda una revisión:
 
 - **El movimiento no se siente natural**, aunque pase los exámenes. Ejemplo: [el periódico con viento](proyectos/02_trazo_natural/nivel_12_peso_en_movimiento/periodico/RESULTADO.md).
-- **La nueva regla solo se ha probado en dibujo fijo.** No sabemos si la línea brinca al mover la cámara.
+- **Al girar un objeto, lo plano se apaga en un solo cuadro** cuando queda de canto, y las telas ganan y pierden líneas. El resto de la línea no tiembla. Medidas en [PRUEBA_VUELTA.md](proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md). Falta probar la cámara moviéndose dentro de un cuarto.
+- **Siete objetos se ven raros desde algún ángulo**, sobre todo por atrás. Están en los pendientes de cada índice del catálogo nuevo.
 - **Las telas y los plásticos** son lo más difícil: cobijas, manteles, garrafones.
-- **El catálogo anterior todavía se ve cuadrado.** Falta rehacerlo con la nueva regla.
+- **El catálogo anterior todavía se ve cuadrado.** Los muebles de la casa ya se rehicieron; faltan los objetos chicos.
 - **APROBADA en un examen no quiere decir que se vea bien.** Los exámenes miden cosas como choques y tapado; la naturalidad la juzga una persona.
 
 ## Qué no se incluye

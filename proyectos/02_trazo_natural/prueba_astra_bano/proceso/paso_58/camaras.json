@@ -1,0 +1,493 @@
+{
+  "cuarto": [
+    {
+      "angulo": [
+        12,
+        8.0
+      ],
+      "distancia_mm": 3290.0,
+      "ojo_mm": [
+        697.37,
+        1493.88,
+        -3746.79
+      ],
+      "focal_px": 1192.0,
+      "centro_mm": [
+        20,
+        1036,
+        -560
+      ],
+      "desplazamiento_px": [
+        10,
+        -11
+      ],
+      "grosor": 0.97,
+      "piezas": 146,
+      "trazos_interiores": 490,
+      "montaje": [
+        "f571a890428a385775d901c11ad22622944a17e598be5bdc2ac56ebda71acab7",
+        "fe6a9947ece9d3f0db082bfffe4daf74d2f625047c3ca48884136fc7a1108252"
+      ]
+    },
+    {
+      "angulo": [
+        -14.5,
+        19
+      ],
+      "distancia_mm": 3140.0,
+      "ojo_mm": [
+        -853.36,
+        2052.28,
+        -3434.36
+      ],
+      "focal_px": 1205.0,
+      "centro_mm": [
+        -110,
+        1030,
+        -560
+      ],
+      "desplazamiento_px": [
+        -6,
+        -5
+      ],
+      "grosor": 0.96,
+      "piezas": 146,
+      "trazos_interiores": 490,
+      "montaje": [
+        "f571a890428a385775d901c11ad22622944a17e598be5bdc2ac56ebda71acab7",
+        "fe6a9947ece9d3f0db082bfffe4daf74d2f625047c3ca48884136fc7a1108252"
+      ]
+    }
+  ],
+  "medidas": {
+    "cuarto_mm": [
+      3000,
+      1950
+    ],
+    "limites_mm": {
+      "lavabo": [
+        [
+          -1241.0,
+          0.0,
+          -496.0
+        ],
+        [
+          -627.0,
+          1905.0,
+          0.0
+        ]
+      ],
+      "excusado": [
+        [
+          -321.727,
+          0.0,
+          -685.0
+        ],
+        [
+          132.5,
+          859.0,
+          0.0
+        ]
+      ],
+      "toalla": [
+        [
+          -1500.0,
+          524.267,
+          -1214.0
+        ],
+        [
+          -1296.867,
+          1283.0,
+          -558.0
+        ]
+      ],
+      "regadera": [
+        [
+          390.0,
+          0.0,
+          -1120.0
+        ],
+        [
+          1500.0,
+          2300.0,
+          0.0
+        ]
+      ],
+      "papel": [
+        [
+          -579.0,
+          449.278,
+          -152.162
+        ],
+        [
+          -375.0,
+          624.0,
+          0.0
+        ]
+      ]
+    },
+    "repisa_lavabo_mm": 836,
+    "vidrio_z_mm": -26,
+    "puerta_mm": 800,
+    "paso_frente_excusado_mm": 1265.0,
+    "franja_seca_frente_regadera_mm": 830.0,
+    "entre_taza_y_bordo_mm": 257.5,
+    "abertura_frontal_cortina_mm": 581.81,
+    "largo_riel_mm": 1877.79,
+    "tela_minima_mm": 2076.67,
+    "borde_inferior_sobre_plato_mm": 42.89,
+    "argollas": 11
+  },
+  "comparacion": [
+    [
+      8,
+      13
+    ],
+    [
+      -34,
+      10
+    ],
+    [
+      -4,
+      53
+    ]
+  ],
+  "catalogo": "22381dba58a016996fe7326e453f472792c646d9859dbd1bcda873467e6de7d4",
+  "excusado": [
+    {
+      "angulo": [
+        29,
+        18
+      ],
+      "distancia_mm": 2464.43,
+      "ojo_mm": [
+        1135.69,
+        1191.05,
+        -2392.44
+      ],
+      "focal_px": 4257.4563,
+      "centro_mm": [
+        -0.6134,
+        429.5,
+        -342.5
+      ],
+      "desplazamiento_px": [
+        -61.0307,
+        17.575
+      ],
+      "grosor": 1.0,
+      "piezas": 25,
+      "trazos_interiores": 18,
+      "modelo": "88659e5b1c6bb5fe02a2c1680384c7454483b274d2a892753d0fa56037a3afdf"
+    },
+    {
+      "angulo": [
+        -49,
+        14
+      ],
+      "distancia_mm": 2464.43,
+      "ojo_mm": [
+        -1805.29,
+        1025.7,
+        -1911.28
+      ],
+      "focal_px": 4356.894,
+      "centro_mm": [
+        -0.6134,
+        429.5,
+        -342.5
+      ],
+      "desplazamiento_px": [
+        62.0561,
+        0.0559
+      ],
+      "grosor": 1.0,
+      "piezas": 25,
+      "trazos_interiores": 18,
+      "modelo": "88659e5b1c6bb5fe02a2c1680384c7454483b274d2a892753d0fa56037a3afdf"
+    },
+    {
+      "angulo": [
+        -15,
+        48
+      ],
+      "distancia_mm": 2464.43,
+      "ojo_mm": [
+        -427.41,
+        2260.93,
+        -1935.33
+      ],
+      "focal_px": 4268.2884,
+      "centro_mm": [
+        -0.6134,
+        429.5,
+        -342.5
+      ],
+      "desplazamiento_px": [
+        74.6629,
+        169.615
+      ],
+      "grosor": 1.0,
+      "piezas": 25,
+      "trazos_interiores": 18,
+      "modelo": "88659e5b1c6bb5fe02a2c1680384c7454483b274d2a892753d0fa56037a3afdf"
+    }
+  ],
+  "lavabo": [
+    {
+      "angulo": [
+        7,
+        11
+      ],
+      "distancia_mm": 4319.89,
+      "ojo_mm": [
+        516.79,
+        1776.77,
+        -4456.91
+      ],
+      "focal_px": 3651.3729,
+      "centro_mm": [
+        0.0,
+        952.5,
+        -248.0
+      ],
+      "desplazamiento_px": [
+        -2.8779,
+        14.2174
+      ],
+      "grosor": 1.0,
+      "piezas": 34,
+      "trazos_interiores": 34,
+      "modelo": "f0cf20f6986b749ba7da27b1f4750a420ae6e877c85feaf1efaba8c48aef8be2"
+    },
+    {
+      "angulo": [
+        -32,
+        8
+      ],
+      "distancia_mm": 4319.89,
+      "ojo_mm": [
+        -2266.91,
+        1553.71,
+        -3875.82
+      ],
+      "focal_px": 3643.5168,
+      "centro_mm": [
+        0.0,
+        952.5,
+        -248.0
+      ],
+      "desplazamiento_px": [
+        28.7641,
+        2.555
+      ],
+      "grosor": 1.0,
+      "piezas": 34,
+      "trazos_interiores": 34,
+      "modelo": "f0cf20f6986b749ba7da27b1f4750a420ae6e877c85feaf1efaba8c48aef8be2"
+    },
+    {
+      "angulo": [
+        -3,
+        44
+      ],
+      "distancia_mm": 4319.89,
+      "ojo_mm": [
+        -162.63,
+        3953.35,
+        -3351.21
+      ],
+      "focal_px": 4283.9072,
+      "centro_mm": [
+        0.0,
+        952.5,
+        -248.0
+      ],
+      "desplazamiento_px": [
+        2.3638,
+        147.7513
+      ],
+      "grosor": 1.0,
+      "piezas": 34,
+      "trazos_interiores": 34,
+      "modelo": "f0cf20f6986b749ba7da27b1f4750a420ae6e877c85feaf1efaba8c48aef8be2"
+    }
+  ],
+  "regadera": [
+    {
+      "angulo": [
+        -16,
+        5
+      ],
+      "distancia_mm": 6135.0,
+      "ojo_mm": [
+        -1129.6,
+        1684.7,
+        -6434.9
+      ],
+      "focal_px": 3889.5391,
+      "centro_mm": [
+        555.0,
+        1150.0,
+        -560.0
+      ],
+      "desplazamiento_px": [
+        -28.3146,
+        -39.5794
+      ],
+      "grosor": 1.0,
+      "piezas": 43,
+      "trazos_interiores": 169,
+      "modelo": "c2befa8f93e6f1421ad82b6c25c3cf0cefb041341c007e784cb84b13e6bf5674"
+    },
+    {
+      "angulo": [
+        -37,
+        14
+      ],
+      "distancia_mm": 6135.0,
+      "ojo_mm": [
+        -3027.46,
+        2634.19,
+        -5314.09
+      ],
+      "focal_px": 3765.8044,
+      "centro_mm": [
+        555.0,
+        1150.0,
+        -560.0
+      ],
+      "desplazamiento_px": [
+        -9.4143,
+        -62.1582
+      ],
+      "grosor": 1.0,
+      "piezas": 43,
+      "trazos_interiores": 169,
+      "modelo": "c2befa8f93e6f1421ad82b6c25c3cf0cefb041341c007e784cb84b13e6bf5674"
+    },
+    {
+      "angulo": [
+        -9,
+        32
+      ],
+      "distancia_mm": 6135.0,
+      "ojo_mm": [
+        -258.89,
+        4401.06,
+        -5698.72
+      ],
+      "focal_px": 3760.3862,
+      "centro_mm": [
+        555.0,
+        1150.0,
+        -560.0
+      ],
+      "desplazamiento_px": [
+        -31.1226,
+        9.4838
+      ],
+      "grosor": 1.0,
+      "piezas": 43,
+      "trazos_interiores": 169,
+      "modelo": "c2befa8f93e6f1421ad82b6c25c3cf0cefb041341c007e784cb84b13e6bf5674"
+    }
+  ],
+  "toalla": [
+    {
+      "angulo": [
+        -14,
+        5
+      ],
+      "distancia_mm": 2192.9,
+      "ojo_mm": [
+        -528.49,
+        1094.76,
+        -2221.23
+      ],
+      "focal_px": 4785.0991,
+      "centro_mm": [
+        0.0,
+        903.6337,
+        -101.5666
+      ],
+      "desplazamiento_px": [
+        48.7098,
+        28.2016
+      ],
+      "grosor": 1.0,
+      "piezas": 4,
+      "trazos_interiores": 41,
+      "modelo": "4f93a23643b82f758ccc4826ff81734023b95b87b89874c472e48ccac980bfa8"
+    },
+    {
+      "angulo": [
+        41,
+        13
+      ],
+      "distancia_mm": 2192.9,
+      "ojo_mm": [
+        1401.8,
+        1396.93,
+        -1714.15
+      ],
+      "focal_px": 4479.9239,
+      "centro_mm": [
+        0.0,
+        903.6337,
+        -101.5666
+      ],
+      "desplazamiento_px": [
+        -119.9522,
+        8.3299
+      ],
+      "grosor": 1.0,
+      "piezas": 4,
+      "trazos_interiores": 41,
+      "modelo": "4f93a23643b82f758ccc4826ff81734023b95b87b89874c472e48ccac980bfa8"
+    },
+    {
+      "angulo": [
+        -32,
+        30
+      ],
+      "distancia_mm": 2192.9,
+      "ojo_mm": [
+        -1006.37,
+        2000.08,
+        -1712.1
+      ],
+      "focal_px": 4666.3179,
+      "centro_mm": [
+        0.0,
+        903.6337,
+        -101.5666
+      ],
+      "desplazamiento_px": [
+        106.9047,
+        144.2847
+      ],
+      "grosor": 1.0,
+      "piezas": 4,
+      "trazos_interiores": 41,
+      "modelo": "4f93a23643b82f758ccc4826ff81734023b95b87b89874c472e48ccac980bfa8"
+    }
+  ],
+  "sha256": {
+    "bano_1.png": "48ddc7def243459381494cd998334b3fdec8be6852e78c11adaf5c31cf71e33f",
+    "bano_2.png": "87c6fba8c77de93a8baf33c32cf73cee69a58f9ad1a8f7f5728653ee44dd5f31",
+    "excusado/01_frente.png": "0f0da8edd886655826cef3752a89af67496a205af08560a9a8623a6571092d4d",
+    "excusado/02_costado.png": "107bcb4bf7937bc0ff6926b0658eb12e6a89704fd01e272aeabbaf90002f6a07",
+    "excusado/03_arriba.png": "9ad11c7b850b8b3ec6a748de90b3b901d0b40fb553449a26a1a1388985f5eae6",
+    "lavabo/01_frente.png": "d80a4215b5cf2e5da773fcbb6d0e957b468566ba9ad6a0abc15ed2a3ffd022d8",
+    "lavabo/02_costado.png": "6f8bb29c3c499df3e899f60e28d24b116eafb312a3f9fa6fcc9b8446c8252a8b",
+    "lavabo/03_arriba.png": "84991ff81690ee3813a7dd1e1571963f3687dd16ba3cf8e335338f4d82eea983",
+    "regadera/01_frente.png": "f60d889de8f4c9e6225f1b4d38ae6fca9d96fa26ee493b7b81aa924f3ba6eb7f",
+    "regadera/02_costado.png": "3e3508ebd2690d7901fc0bd75cbf1a17c87fba5f4316a8c8cb0cff00125fcfef",
+    "regadera/03_arriba.png": "4ed698a7761f8e7783ff246b5b1740b2551af17667a97d0958579ec5d6d979ee",
+    "toalla/01_frente.png": "b70e116bc1c6fc7da438a3c73c489fbf3833f0d651f28b9438fa24ec8eb6d43e",
+    "toalla/02_costado.png": "74df93f38fab4dc9f439ca75bcf7b62fce8843fa09ebfdb96d0c6edccbb819f7",
+    "toalla/03_arriba.png": "84618b9885a2dfe977790e2ea3724304d92b341f9cbad88bf4503ac6bf7352ed",
+    "antes_despues_lavabo.png": "65e5db803b8ebf32b192aae012ea3083b667e212ed809cf1f34e5181bbe0ab4c"
+  }
+}

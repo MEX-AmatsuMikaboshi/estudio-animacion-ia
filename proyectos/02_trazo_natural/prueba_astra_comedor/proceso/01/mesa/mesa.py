@@ -1,0 +1,127 @@
+"""Patrón de tela en mm. Las líneas del borde se cortan en el paño plano."""
+from taller import *
+from scipy.optimize import brentq
+from scipy.interpolate import CubicSpline
+VISTAS=[(28,14),(-57,6),(145,37)]
+PAPEL=dict(tam=(2180,1660),lado=1960,grosor=1.15)
+A,B,H=798,448,762
+R=10.
+C=R*pi/2
+VX={-1:209,1:235}
+VZ={-1:223,1:201}
+
+def largo(p):
+    return np.linalg.norm(np.diff(p,axis=0),axis=1).sum()
+
+def pata(o,x,z):
+    perfil=[(0,22),(4,25),(12,25),(18,23),(25,22),(37,29),(49,30),(66,26),
+             (81,20),(99,19),(110,22),(115,24),(121,22),(128,21),
+             (340,31),(383,33),(397,31),(409,25),(415,26),(419,32),(431,32),
+             (438,27),(456,34),(484,43),(510,40),(544,26),(565,22),
+             (575,25),(586,36),(597,35),(605,30),(620,34)]
+    o.torno(x,z,perfil,2.7,[(3,1.15),(12,1.53),(19,1.38),(21,1.45),(29,1.3)],72,suave=True)
+    o.caja((x,674,z),(79,114,79),6,2.45,1.05,vertical=False)
+    if x*z<0:
+        for t in [.18,1.52,2.87,4.16]:
+            alturas=np.linspace(166,363,44)
+            radios=np.interp(alturas,*np.array(perfil).T)+.6
+            u=t+.078*np.sin((alturas-174)*.018)
+            o.trazo(np.c_[x+radios*np.cos(u),alturas,z+radios*np.sin(u)],Fino(.96),.48)
+
+def pendiente(e,s,t):
+    # Inclinación lateral y memoria de las dobleces de guardado.
+    g=lambda c,d:np.exp(-((t-c)/d)**2)
+    if e==2:
+        return (.045+.049*np.cos(.009*t+s)+.126*g(-680,46)-.095*g(-555,64)
+              +.123*g(665+s*48,72)+.06*g(-190*s,100)-.071*g(381*s,71)
+              +.028*np.sin(t*.021+s))
+    return .072+.059*np.cos(t*.015+s*2)-.075*g(-268*s,49)+.098*g(354,43)+.032*np.sin(t*.026+s)
+
+def costado(e,s,t,u):
+    t,u=np.broadcast_arrays(t,u)
+    theta=pendiente(e,s,t)
+    a=np.minimum(u/R,pi/2)
+    d=np.maximum(0,u-C)
+    # Conservar la longitud de la caída. La punta del tablero queda dentro del arco.
+    y=H-R*(1-np.cos(a))-d*np.cos(theta)
+    v=s*((A if e==0 else B)+R*np.sin(a)+d*np.sin(theta))
+    return np.stack([v,y,t] if e==0 else [t,y,v],axis=-1)
+
+class Esquina:
+    def __init__(self,i,j):
+        self.i,self.j=i,j
+        self.a,self.b=VX[i],VZ[j]
+        # Abanico de generatrices. Dos lomos y un valle de alturas desiguales.
+        self.u=np.linspace(0,1,1501)
+        t=self.u
+        l=pendiente(0,i,j*B)
+        h=pendiente(2,j,i*A)
+        f=.27+i*.042+j*.017
+        g=.76-j*.055
+        self.base=l*(1-t)+h*t
+        self.ondas=CubicSpline([0,f*.36,f,(f+g)*.5,g,g+.67*(1-g),1],
+                    [0,.34,1,.19+.06*i,.84-.23*j,.22,0])(t)
+        self.phi=t*pi/2
+        self.rumbo(0.4)
+        self.k=brentq(self.error,.04,.94)
+        self.rumbo(self.k)
+    def rumbo(self,k):
+        a=self.base+self.ondas*k
+        self.vec=np.c_[np.sin(a)*np.cos(self.phi),-np.cos(a),np.sin(a)*np.sin(self.phi)]
+        self.arco=np.r_[0,np.cumsum(np.linalg.norm(np.diff(self.vec,axis=0),axis=1))]
+        self.arco*=pi*.5/self.arco[-1]
+    def punto(self,u,v):
+        u,v=np.broadcast_arrays(u,v)
+        r=np.hypot(u,v)
+        a=np.arctan2(v,u)
+        d=np.maximum(r-C,0)
+        q=np.stack([np.interp(a,self.arco,x) for x in self.vec.T],axis=-1)
+        b=np.minimum(r/R,pi/2)
+        plano=np.stack([np.cos(a)*np.sin(b),np.cos(b)-1,np.sin(a)*np.sin(b)],axis=-1)
+        return (q*d[...,None]+plano*R+[A,H,B])*[self.i,1,self.j]
+    def orillas(self,m=0):
+        u,v=self.a-m,self.b-m
+        return self.punto(u,np.linspace(0,v,181)),self.punto(np.linspace(u,0,181),v)
+    def error(self,k):
+        self.rumbo(k)
+        return sum(map(largo,self.orillas()))-self.a-self.b
+    def panel(self):
+        # Las dos aristas de cada esquina usan los mismos puntos que las faldas.
+        u,v=np.meshgrid(np.linspace(0,self.a,106),np.linspace(0,self.b,106))
+        return self.punto(u,v)
+
+def modelo():
+    o=Dibujo()
+    for i in [-1,1]:
+        for j in [-1,1]:
+            pata(o,i*708,j*353)
+        o.caja((0,683,i*353),(1354,92,36),5,2.3,0)
+        o.caja((i*708,683,0),(36,92,643),5,2.3,0)
+    o.caja((0,744,0),(1610,34,910),10,2.38,0)
+    o.material='tela'
+    ini=len(o.formas)
+    o.superficie([[[-A,H,-B],[A,H,-B]],[[-A,H,B],[A,H,B]]])
+    o.esquinas=[]
+    o.faldas=[]
+    for s in [-1,1]:
+        for j in [-1,1]:
+            c=Esquina(s,j)
+            o.esquinas.append(c)
+            o.superficie(c.panel())
+            for m,w in [(14,1.53),(43,1.13)]:
+                a,b=c.orillas(m)
+                o.trazo(np.vstack([a,b[1:]]),w,0)
+        for e,fin,vuelo in [(0,B,VX[s]),(2,A,VZ[s])]:
+            t,u=np.meshgrid(np.linspace(-fin,fin,341),np.linspace(0,vuelo,106))
+            p=costado(e,s,t,u)
+            o.faldas.append((e,s,p))
+            o.superficie(p)
+            for m,w in [(14,1.53),(43,1.13)]:
+                o.trazo(costado(e,s,t[0],vuelo-m),w,0)
+            o.trazo(costado(e,s,t[0],9),1.58,.035,s*np.eye(3)[e]+Y)
+            for c,l,d in ([(-693,96,42),(-511,58,-13),(-137*s,97,-20),(595+s*65,123,41),
+                           (735,60,14)] if e==2 else [(-369,123,26),(284,88,-45),(393,73,25)]):
+                f=np.linspace(0,1,72)
+                o.trazo(costado(e,s,c+d*f**1.5,vuelo-55-l*f),1.46,.39,s*np.eye(3)[e])
+    unir(o,ini,2.76)
+    return o

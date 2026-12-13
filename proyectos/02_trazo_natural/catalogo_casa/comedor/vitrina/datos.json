@@ -1,0 +1,438 @@
+{
+ "nombre": "vitrina",
+ "titulo": "Trastero con vitrina",
+ "cuarto": "comedor",
+ "autor": "Astra",
+ "encargos": "41",
+ "carpeta": "prueba_astra_comedor",
+ "construye": "vitrina.modelo()",
+ "firma_modelo": "fb32f396a87028eabc1c45c0d6124b06f1e911be8bcaba6daf1e9a5581fd2158",
+ "medidas_mm": {
+  "ancho_x": 1158.0,
+  "alto_y": 1923.5,
+  "fondo_z": 584.1,
+  "piso_y": 0.0
+ },
+ "grosor": 0.589,
+ "segundos_modelo": 2.2,
+ "hoja": {
+  "giros": [
+   0,
+   45,
+   90,
+   135,
+   180,
+   225,
+   270,
+   315
+  ],
+  "alturas": [
+   12,
+   38
+  ],
+  "celda_px": 640,
+  "foco_px": 1293.544,
+  "distancia_mm": 5086.0,
+  "margen_minimo_px": {
+   "0/12": 69,
+   "45/12": 41,
+   "90/12": 36,
+   "135/12": 34,
+   "180/12": 64,
+   "225/12": 34,
+   "270/12": 36,
+   "315/12": 41,
+   "0/38": 63,
+   "45/38": 25,
+   "90/38": 28,
+   "135/38": 35,
+   "180/38": 79,
+   "225/38": 35,
+   "270/38": 28,
+   "315/38": 25
+  },
+  "recortado": [],
+  "segundos": 11.6
+ },
+ "vuelta": {
+  "cuadros": 72,
+  "lado_px": 720,
+  "altura": 20,
+  "fps": 12,
+  "foco_px": 1480.425,
+  "margen_minimo_px": 27,
+  "tinta_media": 12367.0,
+  "cambio_medio_pct": 3.86,
+  "cambio_max_pct": 19.31,
+  "cuadro_cambio_max": 16,
+  "parpadeo_max_pct": 7.88,
+  "cuadro_parpadeo_max": 18,
+  "pedazos_min_max": [
+   1,
+   578
+  ],
+  "por_cuadro": [
+   {
+    "tinta": 20460.0,
+    "pedazos": 147,
+    "puntitos": 121
+   },
+   {
+    "tinta": 20235.4,
+    "pedazos": 225,
+    "puntitos": 133
+   },
+   {
+    "tinta": 20544.4,
+    "pedazos": 307,
+    "puntitos": 264
+   },
+   {
+    "tinta": 20549.5,
+    "pedazos": 422,
+    "puntitos": 387
+   },
+   {
+    "tinta": 20407.8,
+    "pedazos": 481,
+    "puntitos": 457
+   },
+   {
+    "tinta": 19881.7,
+    "pedazos": 503,
+    "puntitos": 466
+   },
+   {
+    "tinta": 19066.0,
+    "pedazos": 548,
+    "puntitos": 511
+   },
+   {
+    "tinta": 18294.9,
+    "pedazos": 573,
+    "puntitos": 531
+   },
+   {
+    "tinta": 17658.6,
+    "pedazos": 578,
+    "puntitos": 540
+   },
+   {
+    "tinta": 17309.0,
+    "pedazos": 538,
+    "puntitos": 514
+   },
+   {
+    "tinta": 16814.7,
+    "pedazos": 460,
+    "puntitos": 428
+   },
+   {
+    "tinta": 15907.8,
+    "pedazos": 418,
+    "puntitos": 393
+   },
+   {
+    "tinta": 15023.1,
+    "pedazos": 346,
+    "puntitos": 323
+   },
+   {
+    "tinta": 14088.7,
+    "pedazos": 249,
+    "puntitos": 236
+   },
+   {
+    "tinta": 12757.8,
+    "pedazos": 167,
+    "puntitos": 154
+   },
+   {
+    "tinta": 12095.0,
+    "pedazos": 157,
+    "puntitos": 145
+   },
+   {
+    "tinta": 11594.6,
+    "pedazos": 130,
+    "puntitos": 123
+   },
+   {
+    "tinta": 9206.0,
+    "pedazos": 45,
+    "puntitos": 25
+   },
+   {
+    "tinta": 7463.9,
+    "pedazos": 9,
+    "puntitos": 7
+   },
+   {
+    "tinta": 7671.3,
+    "pedazos": 31,
+    "puntitos": 13
+   },
+   {
+    "tinta": 7330.0,
+    "pedazos": 49,
+    "puntitos": 42
+   },
+   {
+    "tinta": 7289.6,
+    "pedazos": 63,
+    "puntitos": 59
+   },
+   {
+    "tinta": 7540.1,
+    "pedazos": 84,
+    "puntitos": 80
+   },
+   {
+    "tinta": 7770.9,
+    "pedazos": 114,
+    "puntitos": 111
+   },
+   {
+    "tinta": 7946.9,
+    "pedazos": 139,
+    "puntitos": 135
+   },
+   {
+    "tinta": 8187.7,
+    "pedazos": 160,
+    "puntitos": 157
+   },
+   {
+    "tinta": 8412.1,
+    "pedazos": 173,
+    "puntitos": 165
+   },
+   {
+    "tinta": 8590.9,
+    "pedazos": 148,
+    "puntitos": 141
+   },
+   {
+    "tinta": 8714.6,
+    "pedazos": 136,
+    "puntitos": 127
+   },
+   {
+    "tinta": 8821.8,
+    "pedazos": 135,
+    "puntitos": 118
+   },
+   {
+    "tinta": 8881.6,
+    "pedazos": 119,
+    "puntitos": 102
+   },
+   {
+    "tinta": 8909.5,
+    "pedazos": 124,
+    "puntitos": 116
+   },
+   {
+    "tinta": 8884.8,
+    "pedazos": 149,
+    "puntitos": 131
+   },
+   {
+    "tinta": 8809.4,
+    "pedazos": 127,
+    "puntitos": 100
+   },
+   {
+    "tinta": 8500.6,
+    "pedazos": 79,
+    "puntitos": 26
+   },
+   {
+    "tinta": 7933.6,
+    "pedazos": 30,
+    "puntitos": 2
+   },
+   {
+    "tinta": 7886.0,
+    "pedazos": 1,
+    "puntitos": 0
+   },
+   {
+    "tinta": 7979.9,
+    "pedazos": 29,
+    "puntitos": 1
+   },
+   {
+    "tinta": 8739.9,
+    "pedazos": 69,
+    "puntitos": 17
+   },
+   {
+    "tinta": 8834.2,
+    "pedazos": 96,
+    "puntitos": 67
+   },
+   {
+    "tinta": 8926.6,
+    "pedazos": 87,
+    "puntitos": 65
+   },
+   {
+    "tinta": 8942.7,
+    "pedazos": 100,
+    "puntitos": 90
+   },
+   {
+    "tinta": 8925.9,
+    "pedazos": 95,
+    "puntitos": 82
+   },
+   {
+    "tinta": 8873.3,
+    "pedazos": 89,
+    "puntitos": 74
+   },
+   {
+    "tinta": 8769.8,
+    "pedazos": 72,
+    "puntitos": 65
+   },
+   {
+    "tinta": 8635.9,
+    "pedazos": 78,
+    "puntitos": 67
+   },
+   {
+    "tinta": 8459.3,
+    "pedazos": 75,
+    "puntitos": 61
+   },
+   {
+    "tinta": 8242.3,
+    "pedazos": 73,
+    "puntitos": 62
+   },
+   {
+    "tinta": 8021.6,
+    "pedazos": 68,
+    "puntitos": 51
+   },
+   {
+    "tinta": 7879.7,
+    "pedazos": 58,
+    "puntitos": 49
+   },
+   {
+    "tinta": 7660.7,
+    "pedazos": 62,
+    "puntitos": 54
+   },
+   {
+    "tinta": 7456.6,
+    "pedazos": 52,
+    "puntitos": 37
+   },
+   {
+    "tinta": 8037.8,
+    "pedazos": 59,
+    "puntitos": 35
+   },
+   {
+    "tinta": 8373.0,
+    "pedazos": 48,
+    "puntitos": 24
+   },
+   {
+    "tinta": 7892.5,
+    "pedazos": 27,
+    "puntitos": 21
+   },
+   {
+    "tinta": 9340.1,
+    "pedazos": 67,
+    "puntitos": 42
+   },
+   {
+    "tinta": 10870.3,
+    "pedazos": 130,
+    "puntitos": 108
+   },
+   {
+    "tinta": 11511.3,
+    "pedazos": 186,
+    "puntitos": 165
+   },
+   {
+    "tinta": 12855.2,
+    "pedazos": 195,
+    "puntitos": 176
+   },
+   {
+    "tinta": 14160.9,
+    "pedazos": 250,
+    "puntitos": 222
+   },
+   {
+    "tinta": 15008.5,
+    "pedazos": 280,
+    "puntitos": 246
+   },
+   {
+    "tinta": 15375.9,
+    "pedazos": 335,
+    "puntitos": 294
+   },
+   {
+    "tinta": 16167.1,
+    "pedazos": 398,
+    "puntitos": 347
+   },
+   {
+    "tinta": 17224.7,
+    "pedazos": 472,
+    "puntitos": 434
+   },
+   {
+    "tinta": 18239.7,
+    "pedazos": 488,
+    "puntitos": 458
+   },
+   {
+    "tinta": 18841.5,
+    "pedazos": 526,
+    "puntitos": 493
+   },
+   {
+    "tinta": 19721.8,
+    "pedazos": 518,
+    "puntitos": 489
+   },
+   {
+    "tinta": 20177.8,
+    "pedazos": 486,
+    "puntitos": 442
+   },
+   {
+    "tinta": 20594.5,
+    "pedazos": 448,
+    "puntitos": 420
+   },
+   {
+    "tinta": 20724.2,
+    "pedazos": 374,
+    "puntitos": 331
+   },
+   {
+    "tinta": 20972.9,
+    "pedazos": 309,
+    "puntitos": 255
+   },
+   {
+    "tinta": 20543.8,
+    "pedazos": 233,
+    "puntitos": 138
+   }
+  ],
+  "segundos": 34.8
+ }
+}

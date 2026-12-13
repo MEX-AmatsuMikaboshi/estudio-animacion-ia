@@ -1,0 +1,1204 @@
+{
+  "medidas": {
+    "montaje": {
+      "tendedero": [
+        [
+          0,
+          0,
+          -461
+        ],
+        0
+      ],
+      "lavadero": [
+        [
+          348,
+          0,
+          0
+        ],
+        0
+      ],
+      "lavadora": [
+        [
+          1241,
+          0,
+          0
+        ],
+        0
+      ],
+      "cubeta": [
+        [
+          -668,
+          0,
+          -412
+        ],
+        -34
+      ],
+      "escoba": [
+        [
+          1564.8780381580111,
+          0,
+          -1160
+        ],
+        -23
+      ],
+      "canasta": [
+        [
+          -1052,
+          0,
+          -1525
+        ],
+        -11
+      ]
+    },
+    "limites_mm": {
+      "tendedero": [
+        [
+          -1780.0,
+          826.13,
+          -642.79
+        ],
+        [
+          1780.0,
+          2155.0,
+          -408.06
+        ]
+      ],
+      "lavadero": [
+        [
+          -152.0,
+          0.0,
+          -702.14
+        ],
+        [
+          848.0,
+          1206.21,
+          1.53
+        ]
+      ],
+      "lavadora": [
+        [
+          941.0,
+          0.0,
+          -766.0
+        ],
+        [
+          1541.0,
+          1075.5,
+          0.0
+        ]
+      ],
+      "cubeta": [
+        [
+          -834.0,
+          0.0,
+          -578.01
+        ],
+        [
+          -498.74,
+          289.0,
+          -246.0
+        ]
+      ],
+      "escoba": [
+        [
+          1393.47,
+          0.0,
+          -1253.69
+        ],
+        [
+          1780.0,
+          1424.52,
+          -1062.32
+        ]
+      ],
+      "canasta": [
+        [
+          -1351.66,
+          0.0,
+          -1767.95
+        ],
+        [
+          -752.34,
+          350.88,
+          -1308.45
+        ]
+      ]
+    },
+    "sagita_cuerda_mm": 209.21,
+    "eje_a_tela_en_pinzas_mm": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      5.13,
+      5.16,
+      5.0,
+      5.0
+    ],
+    "largo_central_sabana_mm": 2260.91,
+    "salidas_al_muro_mm": {
+      "lavadero": {
+        "alimentacion": [
+          614,
+          1124,
+          0
+        ],
+        "desague": [
+          460,
+          355,
+          0
+        ]
+      },
+      "lavadora": {
+        "alimentacion": [
+          1281,
+          1024,
+          0
+        ],
+        "desague": [
+          1106,
+          632,
+          0
+        ]
+      }
+    },
+    "separacion_con_llaves_mm": {
+      "lavadero": 232.26,
+      "lavadora": 394.52
+    },
+    "paso_detras_canasta_mm": 665.66,
+    "fondo_delante_del_lavadero_mm": 1517.86,
+    "recorridos": {
+      "canasta": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            -398,
+            -1680
+          ],
+          [
+            -398,
+            -1500
+          ]
+        ],
+        "radio_libre_mm": 354.34,
+        "limite": "canasta"
+      },
+      "cubeta": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            -398,
+            -1680
+          ],
+          [
+            -398,
+            -975
+          ],
+          [
+            -675,
+            -975
+          ]
+        ],
+        "radio_libre_mm": 332.21,
+        "limite": "tendedero"
+      },
+      "sabana": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            -398,
+            -1680
+          ],
+          [
+            -398,
+            -975
+          ],
+          [
+            -1170,
+            -975
+          ]
+        ],
+        "radio_libre_mm": 332.21,
+        "limite": "tendedero"
+      },
+      "mezclilla": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            -398,
+            -1680
+          ],
+          [
+            -398,
+            -975
+          ],
+          [
+            -492,
+            -975
+          ]
+        ],
+        "radio_libre_mm": 332.21,
+        "limite": "tendedero"
+      },
+      "calcetines": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            15,
+            -1680
+          ],
+          [
+            15,
+            -1040
+          ]
+        ],
+        "radio_libre_mm": 337.86,
+        "limite": "lavadero"
+      },
+      "camisa": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            1010,
+            -1680
+          ],
+          [
+            1010,
+            -1100
+          ]
+        ],
+        "radio_libre_mm": 334.0,
+        "limite": "lavadora"
+      },
+      "tallador": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            137,
+            -1680
+          ],
+          [
+            137,
+            -1040
+          ]
+        ],
+        "radio_libre_mm": 337.86,
+        "limite": "lavadero"
+      },
+      "pileta": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            614,
+            -1680
+          ],
+          [
+            614,
+            -1040
+          ]
+        ],
+        "radio_libre_mm": 337.86,
+        "limite": "lavadero"
+      },
+      "lavadora": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            1050,
+            -1680
+          ],
+          [
+            1050,
+            -1100
+          ]
+        ],
+        "radio_libre_mm": 334.0,
+        "limite": "lavadora"
+      },
+      "escoba": {
+        "centros_xz_mm": [
+          [
+            0,
+            -2220
+          ],
+          [
+            0,
+            -1680
+          ],
+          [
+            1320,
+            -1680
+          ],
+          [
+            1320,
+            -1590
+          ]
+        ],
+        "radio_libre_mm": 344.24,
+        "limite": "escoba"
+      }
+    }
+  },
+  "camaras": {
+    "tendedero/01_frente.png": {
+      "angulo": [
+        4,
+        3
+      ],
+      "distancia_mm": 11800.0,
+      "ojo_mm": [
+        822.0,
+        2108.13,
+        -11819.55
+      ],
+      "focal_px": 9865.8058,
+      "centro_mm": [
+        0.0,
+        1490.5663,
+        -64.4282
+      ],
+      "desplazamiento_px": [
+        -17.4447,
+        3.5784
+      ],
+      "grosor": 1.17,
+      "piezas": 50,
+      "trazos_interiores": 125,
+      "modelo_sha256": "c3c2f9c83b40829c9ff5763e96ce0d1530347c9f080d37afc1eccaac3bfb8cbb"
+    },
+    "tendedero/02_costado.png": {
+      "angulo": [
+        -33,
+        7
+      ],
+      "distancia_mm": 11800.0,
+      "ojo_mm": [
+        -6378.84,
+        2928.62,
+        -9886.98
+      ],
+      "focal_px": 11481.6629,
+      "centro_mm": [
+        0.0,
+        1490.5663,
+        -64.4282
+      ],
+      "desplazamiento_px": [
+        152.0782,
+        -9.5719
+      ],
+      "grosor": 1.17,
+      "piezas": 50,
+      "trazos_interiores": 125,
+      "modelo_sha256": "c3c2f9c83b40829c9ff5763e96ce0d1530347c9f080d37afc1eccaac3bfb8cbb"
+    },
+    "tendedero/03_arriba.png": {
+      "angulo": [
+        30,
+        20
+      ],
+      "distancia_mm": 11800.0,
+      "ojo_mm": [
+        5544.19,
+        5526.4,
+        -9667.24
+      ],
+      "focal_px": 11021.7467,
+      "centro_mm": [
+        0.0,
+        1490.5663,
+        -64.4282
+      ],
+      "desplazamiento_px": [
+        -133.8522,
+        205.996
+      ],
+      "grosor": 1.17,
+      "piezas": 50,
+      "trazos_interiores": 125,
+      "modelo_sha256": "c3c2f9c83b40829c9ff5763e96ce0d1530347c9f080d37afc1eccaac3bfb8cbb"
+    },
+    "lavadero/01_frente.png": {
+      "angulo": [
+        26,
+        29
+      ],
+      "distancia_mm": 3568.89,
+      "ojo_mm": [
+        1368.34,
+        2333.34,
+        -3155.82
+      ],
+      "focal_px": 4144.223,
+      "centro_mm": [
+        0.0,
+        603.105,
+        -350.305
+      ],
+      "desplazamiento_px": [
+        14.8139,
+        -89.9891
+      ],
+      "grosor": 1.0,
+      "piezas": 29,
+      "trazos_interiores": 72,
+      "modelo_sha256": "999aacb212e1d33a4bbd3796aa0e3575321a353ea239dfb85e302ca265f1422f"
+    },
+    "lavadero/02_costado.png": {
+      "angulo": [
+        -7,
+        -4
+      ],
+      "distancia_mm": 3568.89,
+      "ojo_mm": [
+        -433.88,
+        354.15,
+        -3883.97
+      ],
+      "focal_px": 4806.9934,
+      "centro_mm": [
+        0.0,
+        603.105,
+        -350.305
+      ],
+      "desplazamiento_px": [
+        -45.866,
+        -66.6831
+      ],
+      "grosor": 1.0,
+      "piezas": 29,
+      "trazos_interiores": 72,
+      "modelo_sha256": "999aacb212e1d33a4bbd3796aa0e3575321a353ea239dfb85e302ca265f1422f"
+    },
+    "lavadero/03_arriba.png": {
+      "angulo": [
+        -16,
+        54
+      ],
+      "distancia_mm": 3568.89,
+      "ojo_mm": [
+        -578.22,
+        3490.4,
+        -2366.79
+      ],
+      "focal_px": 4258.4526,
+      "centro_mm": [
+        0.0,
+        603.105,
+        -350.305
+      ],
+      "desplazamiento_px": [
+        -22.5232,
+        47.2367
+      ],
+      "grosor": 1.0,
+      "piezas": 29,
+      "trazos_interiores": 72,
+      "modelo_sha256": "999aacb212e1d33a4bbd3796aa0e3575321a353ea239dfb85e302ca265f1422f"
+    },
+    "lavadora/01_frente.png": {
+      "angulo": [
+        7,
+        9
+      ],
+      "distancia_mm": 2924.71,
+      "ojo_mm": [
+        352.04,
+        995.28,
+        -3250.17
+      ],
+      "focal_px": 4017.6279,
+      "centro_mm": [
+        0.0,
+        537.75,
+        -383.0
+      ],
+      "desplazamiento_px": [
+        46.3865,
+        -64.3154
+      ],
+      "grosor": 1.0,
+      "piezas": 29,
+      "trazos_interiores": 90,
+      "modelo_sha256": "bfc8987edb8b00f6810039d5091dbb9272ed989bb039675b9d90085e967c3923"
+    },
+    "lavadora/02_costado.png": {
+      "angulo": [
+        -29,
+        15
+      ],
+      "distancia_mm": 2924.71,
+      "ojo_mm": [
+        -1369.61,
+        1294.72,
+        -2853.84
+      ],
+      "focal_px": 3801.7596,
+      "centro_mm": [
+        0.0,
+        537.75,
+        -383.0
+      ],
+      "desplazamiento_px": [
+        -47.834,
+        -66.6717
+      ],
+      "grosor": 1.0,
+      "piezas": 29,
+      "trazos_interiores": 90,
+      "modelo_sha256": "bfc8987edb8b00f6810039d5091dbb9272ed989bb039675b9d90085e967c3923"
+    },
+    "lavadora/03_arriba.png": {
+      "angulo": [
+        25,
+        34
+      ],
+      "distancia_mm": 2924.71,
+      "ojo_mm": [
+        1024.72,
+        2173.23,
+        -2580.52
+      ],
+      "focal_px": 3674.994,
+      "centro_mm": [
+        0.0,
+        537.75,
+        -383.0
+      ],
+      "desplazamiento_px": [
+        45.7738,
+        -21.0408
+      ],
+      "grosor": 1.0,
+      "piezas": 29,
+      "trazos_interiores": 90,
+      "modelo_sha256": "bfc8987edb8b00f6810039d5091dbb9272ed989bb039675b9d90085e967c3923"
+    },
+    "cubeta/01_frente.png": {
+      "angulo": [
+        23,
+        16
+      ],
+      "distancia_mm": 1006.25,
+      "ojo_mm": [
+        377.94,
+        421.86,
+        -903.38
+      ],
+      "focal_px": 4624.007,
+      "centro_mm": [
+        0.0,
+        144.5,
+        -13.0043
+      ],
+      "desplazamiento_px": [
+        -35.5939,
+        -37.0122
+      ],
+      "grosor": 1.0,
+      "piezas": 9,
+      "trazos_interiores": 13,
+      "modelo_sha256": "e3adfaa655c2ae934820f175df3b2a15e6989869f6fc47d3423436918e0c18ad"
+    },
+    "cubeta/02_costado.png": {
+      "angulo": [
+        -53,
+        22
+      ],
+      "distancia_mm": 1006.25,
+      "ojo_mm": [
+        -745.11,
+        521.45,
+        -574.48
+      ],
+      "focal_px": 4523.5774,
+      "centro_mm": [
+        0.0,
+        144.5,
+        -13.0043
+      ],
+      "desplazamiento_px": [
+        34.2466,
+        -17.7975
+      ],
+      "grosor": 1.0,
+      "piezas": 9,
+      "trazos_interiores": 13,
+      "modelo_sha256": "e3adfaa655c2ae934820f175df3b2a15e6989869f6fc47d3423436918e0c18ad"
+    },
+    "cubeta/03_arriba.png": {
+      "angulo": [
+        33,
+        56
+      ],
+      "distancia_mm": 1006.25,
+      "ojo_mm": [
+        306.46,
+        978.72,
+        -484.91
+      ],
+      "focal_px": 4210.6437,
+      "centro_mm": [
+        0.0,
+        144.5,
+        -13.0043
+      ],
+      "desplazamiento_px": [
+        -33.4078,
+        138.6511
+      ],
+      "grosor": 1.0,
+      "piezas": 9,
+      "trazos_interiores": 13,
+      "modelo_sha256": "e3adfaa655c2ae934820f175df3b2a15e6989869f6fc47d3423436918e0c18ad"
+    },
+    "escoba/01_frente.png": {
+      "angulo": [
+        12,
+        4
+      ],
+      "distancia_mm": 3244.27,
+      "ojo_mm": [
+        699.51,
+        938.57,
+        -3165.65
+      ],
+      "focal_px": 3924.2935,
+      "centro_mm": [
+        26.6297,
+        712.2619,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -4.6431,
+        10.26
+      ],
+      "grosor": 1.18,
+      "piezas": 5,
+      "trazos_interiores": 31,
+      "modelo_sha256": "3281edc0e150564101e9c235cbebd4305b500bfdba76aabbbad8f9d5e7a06166"
+    },
+    "escoba/02_costado.png": {
+      "angulo": [
+        -56,
+        10
+      ],
+      "distancia_mm": 3244.27,
+      "ojo_mm": [
+        -2622.13,
+        1275.62,
+        -1786.61
+      ],
+      "focal_px": 3865.5042,
+      "centro_mm": [
+        26.6297,
+        712.2619,
+        0.0
+      ],
+      "desplazamiento_px": [
+        9.875,
+        -9.8921
+      ],
+      "grosor": 1.18,
+      "piezas": 5,
+      "trazos_interiores": 31,
+      "modelo_sha256": "3281edc0e150564101e9c235cbebd4305b500bfdba76aabbbad8f9d5e7a06166"
+    },
+    "escoba/03_arriba.png": {
+      "angulo": [
+        39,
+        36
+      ],
+      "distancia_mm": 3244.27,
+      "ojo_mm": [
+        1678.39,
+        2619.2,
+        -2039.75
+      ],
+      "focal_px": 4885.1612,
+      "centro_mm": [
+        26.6297,
+        712.2619,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -33.8295,
+        38.3842
+      ],
+      "grosor": 1.18,
+      "piezas": 5,
+      "trazos_interiores": 31,
+      "modelo_sha256": "3281edc0e150564101e9c235cbebd4305b500bfdba76aabbbad8f9d5e7a06166"
+    },
+    "canasta/01_frente.png": {
+      "angulo": [
+        16,
+        11
+      ],
+      "distancia_mm": 1391.01,
+      "ojo_mm": [
+        376.37,
+        440.85,
+        -1329.35
+      ],
+      "focal_px": 3691.1962,
+      "centro_mm": [
+        0.0,
+        175.4376,
+        -16.7962
+      ],
+      "desplazamiento_px": [
+        -5.484,
+        -48.4649
+      ],
+      "grosor": 1.0,
+      "piezas": 12,
+      "trazos_interiores": 105,
+      "modelo_sha256": "c4075ed49f94b335026c70e67d08153127799d9f16a5937ce4be3f8bb70e2426"
+    },
+    "canasta/02_costado.png": {
+      "angulo": [
+        -49,
+        22
+      ],
+      "distancia_mm": 1391.01,
+      "ojo_mm": [
+        -973.37,
+        696.52,
+        -862.93
+      ],
+      "focal_px": 3902.2245,
+      "centro_mm": [
+        0.0,
+        175.4376,
+        -16.7962
+      ],
+      "desplazamiento_px": [
+        84.6874,
+        -104.3163
+      ],
+      "grosor": 1.0,
+      "piezas": 12,
+      "trazos_interiores": 105,
+      "modelo_sha256": "c4075ed49f94b335026c70e67d08153127799d9f16a5937ce4be3f8bb70e2426"
+    },
+    "canasta/03_arriba.png": {
+      "angulo": [
+        31,
+        47
+      ],
+      "distancia_mm": 1391.01,
+      "ojo_mm": [
+        488.6,
+        1192.76,
+        -829.96
+      ],
+      "focal_px": 3615.7335,
+      "centro_mm": [
+        0.0,
+        175.4376,
+        -16.7962
+      ],
+      "desplazamiento_px": [
+        -37.7222,
+        -24.6538
+      ],
+      "grosor": 1.0,
+      "piezas": 12,
+      "trazos_interiores": 105,
+      "modelo_sha256": "c4075ed49f94b335026c70e67d08153127799d9f16a5937ce4be3f8bb70e2426"
+    },
+    "lavanderia_1.png": {
+      "angulo": [
+        4,
+        7
+      ],
+      "distancia_mm": 4340.0,
+      "ojo_mm": [
+        300.49,
+        1547.91,
+        -5036.16
+      ],
+      "focal_px": 1635.0,
+      "centro_mm": [
+        0,
+        1019,
+        -739
+      ],
+      "desplazamiento_px": [
+        -4,
+        -12
+      ],
+      "grosor": 0.94,
+      "piezas": 170,
+      "trazos_interiores": 617,
+      "modelo_sha256": "6b28973d0e102f2b3aa216cc005e23c533a36c22d57469beadeb180bf35fc543"
+    },
+    "lavanderia_2.png": {
+      "angulo": [
+        -10,
+        21
+      ],
+      "distancia_mm": 4440.0,
+      "ojo_mm": [
+        -734.79,
+        2486.15,
+        -4887.12
+      ],
+      "focal_px": 1590.0,
+      "centro_mm": [
+        -15,
+        895,
+        -805
+      ],
+      "desplazamiento_px": [
+        18,
+        -4
+      ],
+      "grosor": 0.94,
+      "piezas": 170,
+      "trazos_interiores": 617,
+      "modelo_sha256": "6b28973d0e102f2b3aa216cc005e23c533a36c22d57469beadeb180bf35fc543"
+    }
+  },
+  "imagenes": {
+    "tendedero/01_frente.png": {
+      "tamano_px": [
+        3200,
+        1930
+      ],
+      "caja_tinta_px": [
+        113,
+        410,
+        3087,
+        1520
+      ],
+      "sha256": "0697a403ff8b89f1ebe70298e7a94f319fac4200f88b3c610b391736982a64ad"
+    },
+    "tendedero/02_costado.png": {
+      "tamano_px": [
+        3200,
+        1930
+      ],
+      "caja_tinta_px": [
+        113,
+        247,
+        3087,
+        1684
+      ],
+      "sha256": "5cb8ee4af4ce14259e968eda7f90868d53fdd0ba38a640bbe2a0610b63d5e37f"
+    },
+    "tendedero/03_arriba.png": {
+      "tamano_px": [
+        3200,
+        1930
+      ],
+      "caja_tinta_px": [
+        113,
+        330,
+        3087,
+        1600
+      ],
+      "sha256": "230f2d1dc6076640572ba2cb1138e8cab619436f9bdf84dedada74c55b29a5ac"
+    },
+    "lavadero/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        185,
+        93,
+        1615,
+        1707
+      ],
+      "sha256": "d0b843ee64c64f834662941b6af1ddf0c1ab9863cb2b91a82eb71622004ddb43"
+    },
+    "lavadero/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        163,
+        94,
+        1638,
+        1707
+      ],
+      "sha256": "a6fe2b7c28042b44f12f3fe46a3cc6d5cd39164c62d49d0b1fa2e33eea91a298"
+    },
+    "lavadero/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        179,
+        93,
+        1622,
+        1707
+      ],
+      "sha256": "fe1bfa72fb0a2088702cd58179ac2414d749cf908f7f5914d3387bfb71b1140c"
+    },
+    "lavadora/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        425,
+        93,
+        1375,
+        1707
+      ],
+      "sha256": "9491b94962cc7b1ee03432ed1bc7a61cea2c5300e9a074eeb8c362a62d07686e"
+    },
+    "lavadora/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        361,
+        93,
+        1439,
+        1707
+      ],
+      "sha256": "db49fe0d0bfd4562da93839865828653cecc2f8732c0e10cdc567d9aea948e89"
+    },
+    "lavadora/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        373,
+        93,
+        1427,
+        1707
+      ],
+      "sha256": "d2679b42d0c29b007c27d69a192d9da2f6df265dd200d4837bacfdb2ed5f6578"
+    },
+    "cubeta/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        93,
+        120,
+        1707,
+        1680
+      ],
+      "sha256": "dafc5c4859c310d9fede6dc08c68d13b86f224744c24765a83b972bb7ae7217c"
+    },
+    "cubeta/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        93,
+        97,
+        1707,
+        1703
+      ],
+      "sha256": "1594f8845db9887024859ffbbeb2cc938a96e7441b11b6066b0332b003307069"
+    },
+    "cubeta/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        119,
+        93,
+        1681,
+        1707
+      ],
+      "sha256": "f27e24d81b6b09fa1d6344419ce66cad7d48227436c7197cd5cf25c6f994a159"
+    },
+    "escoba/01_frente.png": {
+      "tamano_px": [
+        1640,
+        1920
+      ],
+      "caja_tinta_px": [
+        557,
+        88,
+        1069,
+        1832
+      ],
+      "sha256": "4aa3f09b283bd4cdd797dabd364ef91ead93aa44041c306479fd2e61131e9cea"
+    },
+    "escoba/02_costado.png": {
+      "tamano_px": [
+        1640,
+        1920
+      ],
+      "caja_tinta_px": [
+        668,
+        88,
+        971,
+        1833
+      ],
+      "sha256": "980d820cb65ebb9833903c18303e01674b4c5c2d478ab2688adaee641ba73360"
+    },
+    "escoba/03_arriba.png": {
+      "tamano_px": [
+        1640,
+        1920
+      ],
+      "caja_tinta_px": [
+        551,
+        88,
+        1077,
+        1833
+      ],
+      "sha256": "fb49e36a3f0b4458873c006154935e896a92a0b5fa6cfbf2eede3058ecdc4daa"
+    },
+    "canasta/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        93,
+        378,
+        1707,
+        1422
+      ],
+      "sha256": "6e82d63a89687d952fc993d929362c0e48e697fd55ddb2d6425d0dd4ef5e2eda"
+    },
+    "canasta/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        93,
+        284,
+        1707,
+        1516
+      ],
+      "sha256": "0fe852a17120b51861380afde5cac7787b13a73e2f78902c8b9f506629b9f1ae"
+    },
+    "canasta/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_tinta_px": [
+        93,
+        286,
+        1707,
+        1514
+      ],
+      "sha256": "ccc44bfd9117626593ea744dc6e276e15d3f07c44cc3bfe4e673767f88d15c25"
+    },
+    "lavanderia_1.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_tinta_px": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sha256": "117ad986e5e60c15b8a36a0be0afda4873bb2218475143ee5e431b2749150fd1"
+    },
+    "lavanderia_2.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_tinta_px": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sha256": "7eda763dcb0b989128eff058c0d901a021c0b8e3dc7770e982750320986be985"
+    },
+    "antes_despues_lavadora.png": {
+      "tamano_px": [
+        1860,
+        1250
+      ],
+      "caja_tinta_px": [
+        65,
+        56,
+        1796,
+        1208
+      ],
+      "sha256": "1d61222c2661c389760d4cac1942b3983c2b93e273444d1ab7126639b75e657a"
+    }
+  },
+  "antes_catalogo_sha256": "52cccfbcbb00b8077fb3e599bd5a6dcaa0bb1fa52f1da51f51018c5e4705aa0b"
+}
