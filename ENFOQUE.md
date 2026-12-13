@@ -14,7 +14,7 @@ Estados: PENDIENTE, EN_CURSO, BLOQUEADA, HECHA y DESCARTADA. Solo una va EN_CURS
 |---|---|---|---|---|
 | E-01 | Prueba de una regla en una taza nuestra (abajo, "Primera tarea del paso 1") | Lámina con las 4 versiones a 0°, ~20° y ~45°, medidas, ficha breve y opinión del usuario | HECHA (H-016): la unión del asa se reutiliza; la banda, medida en el dibujo | — |
 | E-02 | Paso 1: cinco formas de profesionales | Lo que dice "Cuándo está terminado" del paso 1 | PENDIENTE: pausada por H-021; la forma 3 ya tiene referencias | E-01 |
-| E-03 | Paso 2: catálogo de la casa por cuartos | `CASA.md`, una lámina en línea por cuarto y los objetos nuevos en el catálogo con su ficha (H-022) | EN_CURSO (H-021): los nueve lugares ya están dibujados; 55 objetos con ficha en `catalogo_casa/`; faltan las cosas chicas de la cocina (encargo 44) y el visto bueno del usuario | — |
+| E-03 | Paso 2: catálogo de la casa por cuartos | `CASA.md`, una lámina en línea por cuarto y los objetos nuevos en el catálogo con su ficha (H-022) | EN_CURSO (H-021): los nueve lugares ya están dibujados; 61 objetos con ficha en `catalogo_casa/`; falta el visto bueno del usuario | — |
 | E-04 | Paso 3: los demás lugares | Se define al cerrar E-03 | PENDIENTE | E-03 |
 | T11 | Naturalidad de la mano (bucle de Codex) | Examen formal de nivel 2 con el juez en 60 % o menos | EN PAUSA (H-015): Codex pasa a buscar dibujos legales | — |
 

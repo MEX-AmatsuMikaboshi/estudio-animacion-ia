@@ -1,5 +1,5 @@
 {
- "_como_agregar": "Cada objeto dice de qué carpeta sale y qué función de esa carpeta lo construye. Para agregar las piezas del patio: copiar una entrada, cambiar carpeta, modulo, funcion y cuarto 'entrada_patio', y correr generar.py con su nombre. Nada se copia de la carpeta original: solo se importa en un proceso aparte.",
+ "_como_agregar": "Cada objeto dice de qué carpeta sale y qué función de esa carpeta lo construye. Para agregar piezas nuevas: copiar una entrada, cambiar carpeta, modulo, funcion y cuarto, y correr generar.py con su nombre. Nada se copia de la carpeta original: solo se importa en un proceso aparte.",
  "cuartos": {"recamara": "Cuarto de la mamá", "cuarto_hijo": "Cuarto del hijo", "sala": "Sala", "comedor": "Comedor", "cocina": "Cocina", "bano": "Baño", "lavanderia": "Lavandería", "bodega": "Bodega", "entrada_patio": "Entrada y patio"},
  "objetos": {
   "cama": {"titulo": "Cama matrimonial", "cuarto": "recamara", "autor": "Astra", "encargos": "32 y 33", "carpeta": "prueba_astra_recamara", "modulo": "recamara", "funcion": "cama", "args": [], "vistas_originales": "prueba_astra_objetos/cama"},
@@ -56,6 +56,12 @@
   "silla_patio": {"titulo": "Silla plegable de listones", "cuarto": "entrada_patio", "autor": "Astra", "encargos": "42", "carpeta": "prueba_astra_patio", "modulo": "silla", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_patio/silla"},
   "tapete_entrada": {"titulo": "Tapete de entrada", "cuarto": "entrada_patio", "autor": "Astra", "encargos": "42", "carpeta": "prueba_astra_patio", "modulo": "tapete", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_patio/tapete"},
   "bote_basura": {"titulo": "Bote de basura", "cuarto": "entrada_patio", "autor": "Astra", "encargos": "42", "carpeta": "prueba_astra_patio", "modulo": "bote", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_patio/bote"},
-  "patin": {"titulo": "Patín del diablo", "cuarto": "entrada_patio", "autor": "Astra", "encargos": "42", "carpeta": "prueba_astra_patio", "modulo": "familia", "funcion": "patin", "args": [], "vistas_originales": "prueba_astra_patio/patio_2.png"}
+  "patin": {"titulo": "Patín del diablo", "cuarto": "entrada_patio", "autor": "Astra", "encargos": "42", "carpeta": "prueba_astra_patio", "modulo": "familia", "funcion": "patin", "args": [], "vistas_originales": "prueba_astra_patio/patio_2.png"},
+  "licuadora": {"titulo": "Licuadora", "cuarto": "cocina", "autor": "Astra", "encargos": "44", "carpeta": "prueba_astra_cocina", "modulo": "licuadora", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_cocina/licuadora"},
+  "tabla_picar": {"titulo": "Tabla de picar con cuchillo", "cuarto": "cocina", "autor": "Astra", "encargos": "44", "carpeta": "prueba_astra_cocina", "modulo": "tabla", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_cocina/tabla"},
+  "sarten": {"titulo": "Sartén", "cuarto": "cocina", "autor": "Astra", "encargos": "44", "carpeta": "prueba_astra_cocina", "modulo": "sarten", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_cocina/sarten"},
+  "olla": {"titulo": "Olla de aluminio con tapa", "cuarto": "cocina", "autor": "Astra", "encargos": "44", "carpeta": "prueba_astra_cocina", "modulo": "olla", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_cocina/olla"},
+  "microondas": {"titulo": "Microondas", "cuarto": "cocina", "autor": "Astra", "encargos": "44", "carpeta": "prueba_astra_cocina", "modulo": "microondas", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_cocina/microondas"},
+  "plancha_burro": {"titulo": "Plancha en su burro", "cuarto": "lavanderia", "autor": "Astra", "encargos": "44", "carpeta": "prueba_astra_cocina", "modulo": "plancha", "funcion": "modelo", "args": [], "vistas_originales": "prueba_astra_cocina/plancha"}
  }
 }

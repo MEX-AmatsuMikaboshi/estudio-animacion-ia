@@ -1,0 +1,1128 @@
+{
+  "medidas": {
+    "apoyos": {
+      "licuadora": {
+        "apoyo_mm": -0.0,
+        "margenes_px": [
+          51.8,
+          52.0
+        ]
+      },
+      "tabla": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          166.1,
+          145.3
+        ]
+      },
+      "sarten": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          204.7,
+          197.6
+        ]
+      },
+      "olla": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          147.7,
+          137.8
+        ]
+      },
+      "microondas": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          82.5,
+          129.9
+        ]
+      },
+      "taza": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          365.4,
+          246.8
+        ]
+      },
+      "servilleta": {
+        "apoyo_mm": -87.609,
+        "margenes_px": [
+          39.7,
+          -122.3
+        ]
+      },
+      "tortillas": {
+        "apoyo_mm": 4.0,
+        "margenes_px": [
+          194.5,
+          54.4
+        ]
+      },
+      "huevos": {
+        "apoyo_mm": 6.0,
+        "margenes_px": [
+          292.8,
+          399.3
+        ]
+      },
+      "palita": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          69.4,
+          251.7
+        ]
+      },
+      "chile0": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          417.2,
+          449.0
+        ]
+      },
+      "tomate0": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          455.7,
+          433.0
+        ]
+      },
+      "tomate2": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          487.7,
+          493.9
+        ]
+      },
+      "chile1": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          459.4,
+          490.8
+        ]
+      },
+      "cascara1": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          219.4,
+          308.1
+        ]
+      },
+      "cascara2": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          202.1,
+          314.2
+        ]
+      },
+      "tomate1": {
+        "apoyo_mm": 0.0,
+        "margenes_px": [
+          420.3,
+          424.2
+        ]
+      }
+    },
+    "solapes_mm": [],
+    "paso_planta_mm": 0.35,
+    "campo_horizontal_grados": [
+      20.05,
+      21.57
+    ],
+    "cables": {
+      "licuadora": {
+        "largo_eje_mm": 404.98,
+        "paso_max_mm": 1.181,
+        "giro_max_grados": 5.185,
+        "muestras": 380
+      },
+      "plancha": {
+        "largo_eje_mm": 1545.54,
+        "paso_max_mm": 3.062,
+        "giro_max_grados": 5.608,
+        "muestras": 548
+      }
+    },
+    "centros_y_giros": {
+      "licuadora": [
+        [
+          146,
+          0,
+          237
+        ],
+        7
+      ],
+      "tabla": [
+        [
+          -40,
+          0,
+          -209
+        ],
+        9
+      ],
+      "sarten": [
+        [
+          300,
+          0,
+          -130
+        ],
+        37
+      ],
+      "olla": [
+        [
+          455,
+          0,
+          247
+        ],
+        -13
+      ],
+      "microondas": [
+        [
+          -372,
+          0,
+          223
+        ],
+        12
+      ],
+      "taza": [
+        [
+          -357,
+          0,
+          -87
+        ],
+        154
+      ],
+      "servilleta": [
+        [
+          -380,
+          0,
+          -262
+        ],
+        0
+      ],
+      "tortillas": [
+        [
+          -377,
+          4,
+          -270
+        ],
+        0
+      ],
+      "tomate0": [
+        [
+          -94,
+          0,
+          29
+        ],
+        0
+      ],
+      "tomate1": [
+        [
+          -14,
+          0,
+          -1
+        ],
+        0
+      ],
+      "tomate2": [
+        [
+          -12,
+          0,
+          79
+        ],
+        0
+      ],
+      "chile0": [
+        [
+          113,
+          0,
+          -12
+        ],
+        -6
+      ],
+      "chile1": [
+        [
+          104,
+          0,
+          46
+        ],
+        -37
+      ],
+      "cascara1": [
+        [
+          208,
+          0,
+          -281
+        ],
+        0
+      ],
+      "cascara2": [
+        [
+          262,
+          0,
+          -301
+        ],
+        0
+      ],
+      "palita": [
+        [
+          544,
+          0,
+          42
+        ],
+        14
+      ],
+      "huevos": [
+        [
+          300,
+          6,
+          -130
+        ],
+        -8
+      ]
+    },
+    "ajustes": [
+      {
+        "ang": [
+          2,
+          32
+        ],
+        "centro": [
+          -13,
+          103,
+          0
+        ],
+        "dist": 4180,
+        "foco": 5430,
+        "despl": [
+          0,
+          -9
+        ],
+        "grosor": 1.01
+      },
+      {
+        "ang": [
+          -24,
+          41
+        ],
+        "centro": [
+          -25,
+          74,
+          0
+        ],
+        "dist": 4290,
+        "foco": 5040,
+        "despl": [
+          0,
+          35
+        ],
+        "grosor": 1.02
+      }
+    ],
+    "vidrio": [
+      {
+        "muestras_borradas": 0,
+        "muestras_anadidas": 5344
+      },
+      {
+        "muestras_borradas": 0,
+        "muestras_anadidas": 4645
+      }
+    ]
+  },
+  "camaras": {
+    "licuadora/01_frente.png": {
+      "angulo": [
+        10,
+        14
+      ],
+      "distancia_mm": 1188.43,
+      "ojo_mm": [
+        148.36,
+        479.01,
+        -1108.54
+      ],
+      "focal_px": 4617.0083,
+      "centro_mm": [
+        -51.8815,
+        191.5,
+        27.066
+      ],
+      "desplazamiento_px": [
+        1.772,
+        -57.8498
+      ],
+      "grosor": 1.29,
+      "piezas": 41,
+      "trazos_interiores": 97,
+      "modelo_sha256": "20d34a3837e28da18624fe075101753bd195e0adf073b325c2bbca9a95d0d45c"
+    },
+    "licuadora/02_costado.png": {
+      "angulo": [
+        -42,
+        10
+      ],
+      "distancia_mm": 1188.43,
+      "ojo_mm": [
+        -835.02,
+        397.87,
+        -842.69
+      ],
+      "focal_px": 4375.9196,
+      "centro_mm": [
+        -51.8815,
+        191.5,
+        27.066
+      ],
+      "desplazamiento_px": [
+        -31.0341,
+        -88.7783
+      ],
+      "grosor": 1.29,
+      "piezas": 41,
+      "trazos_interiores": 97,
+      "modelo_sha256": "20d34a3837e28da18624fe075101753bd195e0adf073b325c2bbca9a95d0d45c"
+    },
+    "licuadora/03_arriba.png": {
+      "angulo": [
+        144,
+        38
+      ],
+      "distancia_mm": 1188.43,
+      "ojo_mm": [
+        498.58,
+        923.17,
+        784.71
+      ],
+      "focal_px": 4819.3546,
+      "centro_mm": [
+        -51.8815,
+        191.5,
+        27.066
+      ],
+      "desplazamiento_px": [
+        128.2056,
+        -53.9412
+      ],
+      "grosor": 1.29,
+      "piezas": 41,
+      "trazos_interiores": 97,
+      "modelo_sha256": "20d34a3837e28da18624fe075101753bd195e0adf073b325c2bbca9a95d0d45c"
+    },
+    "tabla/01_frente.png": {
+      "angulo": [
+        12,
+        37
+      ],
+      "distancia_mm": 964.31,
+      "ojo_mm": [
+        160.12,
+        610.86,
+        -753.3
+      ],
+      "focal_px": 3765.5054,
+      "centro_mm": [
+        0.0,
+        30.5225,
+        0.0
+      ],
+      "desplazamiento_px": [
+        41.8727,
+        -109.7841
+      ],
+      "grosor": 1.3,
+      "piezas": 22,
+      "trazos_interiores": 77,
+      "modelo_sha256": "09a0fe88b5434d612c578a5b29703c3c2c4e70625d1867c32eb0059bb504ec2d"
+    },
+    "tabla/02_costado.png": {
+      "angulo": [
+        -51,
+        22
+      ],
+      "distancia_mm": 964.31,
+      "ojo_mm": [
+        -694.84,
+        391.76,
+        -562.67
+      ],
+      "focal_px": 3769.2775,
+      "centro_mm": [
+        0.0,
+        30.5225,
+        0.0
+      ],
+      "desplazamiento_px": [
+        51.6742,
+        -146.0162
+      ],
+      "grosor": 1.3,
+      "piezas": 22,
+      "trazos_interiores": 77,
+      "modelo_sha256": "09a0fe88b5434d612c578a5b29703c3c2c4e70625d1867c32eb0059bb504ec2d"
+    },
+    "tabla/03_arriba.png": {
+      "angulo": [
+        156,
+        58
+      ],
+      "distancia_mm": 964.31,
+      "ojo_mm": [
+        207.85,
+        848.31,
+        466.83
+      ],
+      "focal_px": 3631.5087,
+      "centro_mm": [
+        0.0,
+        30.5225,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -10.2222,
+        -93.2698
+      ],
+      "grosor": 1.3,
+      "piezas": 22,
+      "trazos_interiores": 77,
+      "modelo_sha256": "09a0fe88b5434d612c578a5b29703c3c2c4e70625d1867c32eb0059bb504ec2d"
+    },
+    "sarten/01_frente.png": {
+      "angulo": [
+        -9,
+        38
+      ],
+      "distancia_mm": 937.41,
+      "ojo_mm": [
+        -25.81,
+        619.41,
+        -729.6
+      ],
+      "focal_px": 3855.1974,
+      "centro_mm": [
+        89.7517,
+        42.2795,
+        0.0
+      ],
+      "desplazamiento_px": [
+        15.4811,
+        -80.2618
+      ],
+      "grosor": 1.32,
+      "piezas": 11,
+      "trazos_interiores": 31,
+      "modelo_sha256": "b36d11ebe1e24b98a052b7146cab01e7f1f0891bb1d2f9577f266a85741c5ae3"
+    },
+    "sarten/02_costado.png": {
+      "angulo": [
+        55,
+        16
+      ],
+      "distancia_mm": 937.41,
+      "ojo_mm": [
+        827.89,
+        300.67,
+        -516.85
+      ],
+      "focal_px": 5133.6079,
+      "centro_mm": [
+        89.7517,
+        42.2795,
+        0.0
+      ],
+      "desplazamiento_px": [
+        18.8098,
+        22.9452
+      ],
+      "grosor": 1.32,
+      "piezas": 11,
+      "trazos_interiores": 31,
+      "modelo_sha256": "b36d11ebe1e24b98a052b7146cab01e7f1f0891bb1d2f9577f266a85741c5ae3"
+    },
+    "sarten/03_arriba.png": {
+      "angulo": [
+        153,
+        54
+      ],
+      "distancia_mm": 937.41,
+      "ojo_mm": [
+        339.9,
+        800.66,
+        490.94
+      ],
+      "focal_px": 4025.6078,
+      "centro_mm": [
+        89.7517,
+        42.2795,
+        0.0
+      ],
+      "desplazamiento_px": [
+        18.7266,
+        99.6175
+      ],
+      "grosor": 1.32,
+      "piezas": 11,
+      "trazos_interiores": 31,
+      "modelo_sha256": "b36d11ebe1e24b98a052b7146cab01e7f1f0891bb1d2f9577f266a85741c5ae3"
+    },
+    "olla/01_frente.png": {
+      "angulo": [
+        21,
+        19
+      ],
+      "distancia_mm": 785.58,
+      "ojo_mm": [
+        266.19,
+        356.76,
+        -693.45
+      ],
+      "focal_px": 3594.1151,
+      "centro_mm": [
+        0.0,
+        101.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        -32.6809,
+        -84.1225
+      ],
+      "grosor": 1.24,
+      "piezas": 16,
+      "trazos_interiores": 25,
+      "modelo_sha256": "e0045a83c9021ace7ca93ad015c934fb3f16a23f36e604671dc218b5afb180ee"
+    },
+    "olla/02_costado.png": {
+      "angulo": [
+        -56,
+        26
+      ],
+      "distancia_mm": 785.58,
+      "ojo_mm": [
+        -585.36,
+        445.38,
+        -394.83
+      ],
+      "focal_px": 4642.2173,
+      "centro_mm": [
+        0.0,
+        101.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        62.5922,
+        -125.334
+      ],
+      "grosor": 1.24,
+      "piezas": 16,
+      "trazos_interiores": 25,
+      "modelo_sha256": "e0045a83c9021ace7ca93ad015c934fb3f16a23f36e604671dc218b5afb180ee"
+    },
+    "olla/03_arriba.png": {
+      "angulo": [
+        147,
+        42
+      ],
+      "distancia_mm": 785.58,
+      "ojo_mm": [
+        317.96,
+        626.66,
+        489.62
+      ],
+      "focal_px": 3782.9339,
+      "centro_mm": [
+        0.0,
+        101.0,
+        0.0
+      ],
+      "desplazamiento_px": [
+        52.6893,
+        -112.4765
+      ],
+      "grosor": 1.24,
+      "piezas": 16,
+      "trazos_interiores": 25,
+      "modelo_sha256": "e0045a83c9021ace7ca93ad015c934fb3f16a23f36e604671dc218b5afb180ee"
+    },
+    "microondas/01_frente.png": {
+      "angulo": [
+        10,
+        16
+      ],
+      "distancia_mm": 2420.0,
+      "ojo_mm": [
+        398.2,
+        805.04,
+        -2440.17
+      ],
+      "focal_px": 7961.2894,
+      "centro_mm": [
+        -5.7494,
+        138.0,
+        -149.2624
+      ],
+      "desplazamiento_px": [
+        -39.1357,
+        -28.0074
+      ],
+      "grosor": 1.24,
+      "piezas": 38,
+      "trazos_interiores": 150,
+      "modelo_sha256": "6c7206e4387e84aaff43c80e78cdbdd7ba3c17a4fd529d87145e0b1458236340"
+    },
+    "microondas/02_costado.png": {
+      "angulo": [
+        -39,
+        11
+      ],
+      "distancia_mm": 2420.0,
+      "ojo_mm": [
+        -1500.72,
+        599.76,
+        -1995.4
+      ],
+      "focal_px": 7480.6829,
+      "centro_mm": [
+        -5.7494,
+        138.0,
+        -149.2624
+      ],
+      "desplazamiento_px": [
+        247.4938,
+        -13.4128
+      ],
+      "grosor": 1.24,
+      "piezas": 38,
+      "trazos_interiores": 150,
+      "modelo_sha256": "6c7206e4387e84aaff43c80e78cdbdd7ba3c17a4fd529d87145e0b1458236340"
+    },
+    "microondas/03_arriba.png": {
+      "angulo": [
+        143,
+        35
+      ],
+      "distancia_mm": 2420.0,
+      "ojo_mm": [
+        1187.26,
+        1526.05,
+        1433.91
+      ],
+      "focal_px": 6592.0552,
+      "centro_mm": [
+        -5.7494,
+        138.0,
+        -149.2624
+      ],
+      "desplazamiento_px": [
+        -220.4554,
+        -116.1488
+      ],
+      "grosor": 1.24,
+      "piezas": 38,
+      "trazos_interiores": 150,
+      "modelo_sha256": "6c7206e4387e84aaff43c80e78cdbdd7ba3c17a4fd529d87145e0b1458236340"
+    },
+    "plancha/01_frente.png": {
+      "angulo": [
+        -16,
+        26
+      ],
+      "distancia_mm": 3908.25,
+      "ojo_mm": [
+        -852.6,
+        2273.27,
+        -3383.86
+      ],
+      "focal_px": 4684.5564,
+      "centro_mm": [
+        115.6318,
+        560.0,
+        -7.2226
+      ],
+      "desplazamiento_px": [
+        65.0638,
+        -51.687
+      ],
+      "grosor": 1.12,
+      "piezas": 54,
+      "trazos_interiores": 105,
+      "modelo_sha256": "4cff5075e598142067162e3a26316046d21d308fe98fc265662ddce7dc71285f"
+    },
+    "plancha/02_costado.png": {
+      "angulo": [
+        38,
+        14
+      ],
+      "distancia_mm": 3908.25,
+      "ojo_mm": [
+        2450.32,
+        1505.49,
+        -2995.49
+      ],
+      "focal_px": 4939.505,
+      "centro_mm": [
+        115.6318,
+        560.0,
+        -7.2226
+      ],
+      "desplazamiento_px": [
+        -22.4603,
+        -102.5745
+      ],
+      "grosor": 1.12,
+      "piezas": 54,
+      "trazos_interiores": 105,
+      "modelo_sha256": "4cff5075e598142067162e3a26316046d21d308fe98fc265662ddce7dc71285f"
+    },
+    "plancha/03_arriba.png": {
+      "angulo": [
+        161,
+        39
+      ],
+      "distancia_mm": 3908.25,
+      "ojo_mm": [
+        1104.47,
+        3019.54,
+        2864.59
+      ],
+      "focal_px": 4780.8524,
+      "centro_mm": [
+        115.6318,
+        560.0,
+        -7.2226
+      ],
+      "desplazamiento_px": [
+        -30.7005,
+        -113.6553
+      ],
+      "grosor": 1.12,
+      "piezas": 54,
+      "trazos_interiores": 105,
+      "modelo_sha256": "4cff5075e598142067162e3a26316046d21d308fe98fc265662ddce7dc71285f"
+    },
+    "cocinando_1.png": {
+      "angulo": [
+        2,
+        32
+      ],
+      "distancia_mm": 4180.0,
+      "ojo_mm": [
+        110.71,
+        2318.06,
+        -3542.68
+      ],
+      "focal_px": 5430.0,
+      "centro_mm": [
+        -13,
+        103,
+        0
+      ],
+      "desplazamiento_px": [
+        0,
+        -9
+      ],
+      "grosor": 1.01,
+      "piezas": 178,
+      "trazos_interiores": 560,
+      "modelo_sha256": "53e6dad58429f144781733ca6196e109e841c75a28db562dab60641ae2fcc1e7"
+    },
+    "cocinando_2.png": {
+      "angulo": [
+        -24,
+        41
+      ],
+      "distancia_mm": 4290.0,
+      "ojo_mm": [
+        -1341.89,
+        2888.49,
+        -2957.79
+      ],
+      "focal_px": 5040.0,
+      "centro_mm": [
+        -25,
+        74,
+        0
+      ],
+      "desplazamiento_px": [
+        0,
+        35
+      ],
+      "grosor": 1.02,
+      "piezas": 178,
+      "trazos_interiores": 560,
+      "modelo_sha256": "53e6dad58429f144781733ca6196e109e841c75a28db562dab60641ae2fcc1e7"
+    }
+  },
+  "imagenes": {
+    "licuadora/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        158,
+        93,
+        1643,
+        1707
+      ],
+      "sha256": "75c1d0c2014c3132c117e5074f6a4b577b4e4976bb3f730b65576d34f1321ff2"
+    },
+    "licuadora/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        384,
+        93,
+        1417,
+        1707
+      ],
+      "sha256": "144e2ce8a034abce3736dedca1e0a1692b76dea5972abc0884884d849c705cd4"
+    },
+    "licuadora/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        264,
+        93,
+        1535,
+        1707
+      ],
+      "sha256": "a5a6b2a64856b1af6a1ed10e068b6747b79bafa1099f9051cc818434f0ee1ee6"
+    },
+    "tabla/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        497,
+        1707,
+        1303
+      ],
+      "sha256": "3a5ac494d1e8a756def92b6e11c9e6eda562a783ab7a2235929069b9bcfbe83c"
+    },
+    "tabla/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        522,
+        1707,
+        1279
+      ],
+      "sha256": "4833df2876fbda7b5ddd9c68cc5e7e6a6363f63fc14d83c5b450879ea12b7cfa"
+    },
+    "tabla/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        302,
+        1707,
+        1498
+      ],
+      "sha256": "a6025326743c914cd2f741c1deaca4177df4f21f7ced56abbb8e046eeaf12e1d"
+    },
+    "sarten/01_frente.png": {
+      "tamano_px": [
+        1920,
+        1660
+      ],
+      "caja_px": [
+        87,
+        473,
+        1833,
+        1188
+      ],
+      "sha256": "fe046df849b7bf5e97f3a9ce4caa26a032947d490d233d78345d54af390a0dec"
+    },
+    "sarten/02_costado.png": {
+      "tamano_px": [
+        1920,
+        1660
+      ],
+      "caja_px": [
+        87,
+        568,
+        1832,
+        1092
+      ],
+      "sha256": "a2d3b96ea8beb060398c2342d7e77cf067d661e6a46b47f374e6a114f46894a6"
+    },
+    "sarten/03_arriba.png": {
+      "tamano_px": [
+        1920,
+        1660
+      ],
+      "caja_px": [
+        88,
+        394,
+        1833,
+        1265
+      ],
+      "sha256": "b4e2e1841a790156a7bc323a823c6cc500943405a5bb4dd029aa68d14d2940b0"
+    },
+    "olla/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        346,
+        1707,
+        1454
+      ],
+      "sha256": "606e9c5be7d041e1f23f4a2393b81e79789ee42df4c4a4108e7af651a8797f51"
+    },
+    "olla/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        173,
+        1708,
+        1628
+      ],
+      "sha256": "c5135279da7799ec0f4f0cbb6ff64a798f5319eba8bee994134699db25aaf2a4"
+    },
+    "olla/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        302,
+        1707,
+        1499
+      ],
+      "sha256": "7687043277f9118267b95d801932f16305e81b53db988032d3403cf5a6f11fb0"
+    },
+    "microondas/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        220,
+        1707,
+        1580
+      ],
+      "sha256": "e9e75eb0ae8b74ea41afba234c54a144f07c0afb83d58a41c7ab409fb3880ece"
+    },
+    "microondas/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        329,
+        1707,
+        1471
+      ],
+      "sha256": "321dccafa4028d0a181f9b83209bbdc5bf4a0b1e6c202fa480cd1048a5d29221"
+    },
+    "microondas/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        117,
+        93,
+        1683,
+        1707
+      ],
+      "sha256": "65b4390a41debc3451afd5ab567a18aa5e87f07ce17955a81c43799b99609cb6"
+    },
+    "plancha/01_frente.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        158,
+        1707,
+        1643
+      ],
+      "sha256": "164128b19a0e9e0faf30b78dd0b899d4b698d27a42df9a8910b28ba551609d4d"
+    },
+    "plancha/02_costado.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        195,
+        93,
+        1604,
+        1707
+      ],
+      "sha256": "d5951db9df3cf77c48dfa8329003f46a7cfe2895b956943218dc7e169ce387cd"
+    },
+    "plancha/03_arriba.png": {
+      "tamano_px": [
+        1800,
+        1800
+      ],
+      "caja_px": [
+        93,
+        272,
+        1707,
+        1528
+      ],
+      "sha256": "80f9b46096afa3fb9c73e446e3b1788007066df6988039c4f6beca3b869234fa"
+    },
+    "cocinando_1.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_px": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sha256": "868e140f99784444b3342d856c4e105c5c2d6da7aadd686410fe92a63e1014ca"
+    },
+    "cocinando_2.png": {
+      "tamano_px": [
+        1920,
+        1080
+      ],
+      "caja_px": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "sha256": "f529056adecde8c237c0ed1270e8838d72e8705aa191bd1b1ea12ee3addd5708"
+    },
+    "piezas.png": {
+      "tamano_px": [
+        2160,
+        1530
+      ],
+      "caja_px": [
+        48,
+        67,
+        2112,
+        1449
+      ],
+      "sha256": "d687c086ee7e9191f78552fe2b468a01fecabaf6cc794e3d62172111b2d29f96"
+    }
+  }
+}

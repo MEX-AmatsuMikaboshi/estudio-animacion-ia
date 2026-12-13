@@ -30,9 +30,12 @@ Dos agentes trabajan con la misma regla y en cuartos distintos, para comparar:
 | GPT-6.3 Astra | Bodega | `prueba_astra_bodega` |
 | GPT-6.3 Astra | Comedor; aparte, [dos versiones de sus cortinas](proyectos/02_trazo_natural/prueba_comedor_cortinas/RESULTADO.md) | `prueba_astra_comedor` |
 | GPT-6.3 Astra | Entrada y patio | `prueba_astra_patio` |
+| GPT-6.3 Astra | Cosas de la cocina y plancha con burro | `prueba_astra_cocina` |
 | Claude Opus 5.5 | Primeros muebles, sin haber visto lo de Astra | `prueba_claude_objetos` |
 | Claude Opus 5.5 | Sala | `prueba_claude_sala`, corregida en `prueba_claude_casa` |
 | Claude Opus 5.5 | Cocina corregida y cuarto del hijo | `prueba_claude_cuarto` |
+
+![Huevos rancheros a medio hacer](proyectos/02_trazo_natural/prueba_astra_cocina/cocinando_1.png)
 
 ![La bodega](proyectos/02_trazo_natural/prueba_astra_bodega/bodega_1.png)
 
@@ -42,11 +45,11 @@ Dos agentes trabajan con la misma regla y en cuartos distintos, para comparar:
 
 Cada cuarto trae un `REVISION_DIRECTOR.md` con lo que todavía se ve falso.
 
-### El catálogo nuevo: 55 objetos
+### El catálogo nuevo: 61 objetos
 
 Cada objeto tiene ficha, hoja de 16 vistas y un video dando la vuelta. Todos esperan el visto bueno del autor. El inventario por cuarto está en [CASA.md](proyectos/02_trazo_natural/catalogo_casa/CASA.md).
 
-![Los 55 objetos](proyectos/02_trazo_natural/catalogo_casa/lamina_general.png)
+![Los 61 objetos](proyectos/02_trazo_natural/catalogo_casa/lamina_general.png)
 
 ![La bicicleta en 16 vistas](proyectos/02_trazo_natural/catalogo_casa/bodega/bicicleta/hoja_vistas.png)
 
@@ -54,7 +57,7 @@ Cada objeto tiene ficha, hoja de 16 vistas y un video dando la vuelta. Todos esp
 
 1. [VISION_DEL_ESTUDIO.md](VISION_DEL_ESTUDIO.md): la meta y lo que ha ido opinando el autor.
 2. [ENFOQUE.md](ENFOQUE.md): qué se hace ahora y qué está en pausa.
-3. [Catálogo nuevo de la casa](proyectos/02_trazo_natural/catalogo_casa/CASA.md): 55 objetos con la regla nueva. El [anterior](proyectos/02_trazo_natural/catalogo_objetos/INDICE.md) tiene 68.
+3. [Catálogo nuevo de la casa](proyectos/02_trazo_natural/catalogo_casa/CASA.md): 61 objetos con la regla nueva. El [anterior](proyectos/02_trazo_natural/catalogo_objetos/INDICE.md) tiene 68.
 4. [INDEX.md](INDEX.md): mapa del proyecto. Algunas rutas llevan a material que no se subió.
 
 ## Cómo funciona
@@ -91,7 +94,7 @@ Un Claude dirige y revisa; Astra (por Codex) y otro Claude dibujan; el autor dec
 Aquí es donde más ayuda una revisión:
 
 - **El movimiento no se siente natural**, aunque pase los exámenes. Ejemplo: [el periódico con viento](proyectos/02_trazo_natural/nivel_12_peso_en_movimiento/periodico/RESULTADO.md).
-- **Al girar un objeto, lo plano se apaga en un solo cuadro** cuando queda de canto, y las telas ganan y pierden líneas. El resto de la línea no tiembla. Medidas en [PRUEBA_VUELTA.md](proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md). Falta probar la cámara moviéndose dentro de un cuarto.
+- **Al girar un objeto, lo plano se apaga en un solo cuadro** cuando queda de canto, y las telas ganan y pierden líneas. El resto de la línea no tiembla. Los objetos del encargo 44 ya casi no lo hacen ([cómo](proyectos/02_trazo_natural/prueba_astra_cocina/RECETA_8.md)); falta pasarlo a los demás. Medidas en [PRUEBA_VUELTA.md](proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md). Falta probar la cámara moviéndose dentro de un cuarto.
 - **Siete objetos se ven raros desde algún ángulo**, sobre todo por atrás. Están en los pendientes de cada índice del catálogo nuevo.
 - **Las telas y los plásticos** son lo más difícil: cobijas, manteles, garrafones.
 - **El catálogo anterior todavía se ve cuadrado.** Los muebles de la casa ya se rehicieron; faltan los objetos chicos.

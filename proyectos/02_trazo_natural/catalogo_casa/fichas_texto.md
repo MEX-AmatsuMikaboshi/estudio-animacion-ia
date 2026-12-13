@@ -525,3 +525,59 @@ Lo escribió Claude (encargo 43) mirando la hoja de 16 vistas de cada objeto y l
 - falta: El director no anotó pendientes del patín.
 - giro: Completo en los 16 dibujos, con la pata de apoyo en su lado.
 - fuentes: Patines infantiles de Decathlon y uniones de Razor. Ver `prueba_astra_patio/CRITERIO.md`.
+
+<!-- Cosas de la cocina y plancha: los escribió Claude desde el chat el 2026-12-12, con el encargo 44 ya terminado y mirando sus hojas de 16 vistas. -->
+
+## licuadora
+- que: La licuadora de la cocina, desconectada y con el vaso limpio.
+- armado: Pies de goma, motor de hombro suave con perilla, collar, vaso de vidrio con pico y asa gruesa, aspas levantadas alrededor de su tuerca, tapa con tapón y cable hasta la clavija.
+- reconocible: El vaso que se abre hacia arriba sobre el motor ancho, con las aspas a la vista.
+- huella: Roce junto a la perilla; el cable quedó suelto, como al desconectarla.
+- falta: El director no anotó pendientes de la licuadora en el encargo 44.
+- giro: Completa en los 16 dibujos, con ventilas por atrás. El asa se ve a través del vaso cuando queda del otro lado.
+- fuentes: Fichas y manual de licuadoras Oster. Ver `prueba_astra_cocina/CRITERIO.md`.
+
+## tabla_picar
+- que: Tabla de picar con cuchillo y media cebolla a medio cortar.
+- armado: Tabla gruesa de madera con su agarradera calada, cuchillo de espiga con tres remaches, media cebolla con raíz, rebanadas en abanico y cuadritos ya picados.
+- reconocible: Los aros de la cebolla cortada y el cuchillo acostado.
+- huella: Marcas donde corta el filo; alguien dejó la cebolla a la mitad.
+- falta: El director no anotó pendientes de la tabla.
+- giro: Completa en los 16 dibujos. A 12° las rebanadas se enciman y cuesta más leerlas.
+- fuentes: Fotos públicas de cebolla cortada en 1000.menu y A Flavor Journal, consultadas por su descripción. Ver `prueba_astra_cocina/CRITERIO.md`.
+
+## sarten
+- que: Sartén de todos los días, sin nada adentro.
+- armado: Fondo plano, pared en curva, labio, pieza de metal remachada y atornillada, y mango de baquelita con ojal para colgarla.
+- reconocible: El mango largo que sale del borde redondo.
+- huella: Disco gastado en el fondo y arrastres que siguen la cuchara.
+- falta: Astra (44): a 90° y 12° el mango se ve de punta y parece un botón.
+- giro: Completa en los 16 dibujos, con el mango de punta a 90° y 12°.
+- fuentes: Fichas de sartenes de Casa Andrade y Anforama. Ver `prueba_astra_cocina/CRITERIO.md`.
+
+## olla
+- que: Olla de aluminio con su tapa.
+- armado: Cuerpo abombado al pie, escalón donde asienta la tapa, dos asas arqueadas con placas remachadas y pomo con arandela.
+- reconocible: Las dos asas con su agarradera y el pomo de la tapa.
+- huella: Un golpe bajo el borde, de frente.
+- falta: El director no anotó pendientes de la olla.
+- giro: Completa en los 16 dibujos. Los brillos largos siguen la curva del metal y no brincan.
+- fuentes: Budineras de aluminio Vasconia y Lamex. Ver `prueba_astra_cocina/CRITERIO.md`.
+
+## microondas
+- que: Microondas con la puerta abierta y el plato adentro.
+- armado: Caja con pies, hueco con plato sobre su guía, puerta hueca con ventana que gira a la izquierda, tirador, dos seguros y dos perillas.
+- reconocible: La puerta abierta con su ventana, el plato redondo y las perillas.
+- huella: Se quedó abierto, como cuando alguien acaba de sacar algo.
+- falta: El director no anotó pendientes del microondas.
+- giro: Completo en los 16 dibujos, con tapa y ventilas por atrás. De frente (0°) la puerta se encima con el plato.
+- fuentes: Dibujos libres de Wikimedia Commons y Openclipart; fichas de Samsung y Russell Hobbs. Ver `prueba_astra_cocina/CRITERIO.md`.
+
+## plancha_burro
+- que: Plancha parada en su burro, con una playera a medio planchar. Va en la lavandería.
+- armado: Tabla acolchada de punta curva, dos patas cruzadas con su perno, travesaños con tapones, plancha con suela de vapor, asa hueca y cable que cae hasta el piso.
+- reconocible: Las patas en X, la tabla en punta y la plancha parada.
+- huella: La playera está lisa donde ya pasó la plancha y arrugada donde cuelga.
+- falta: Director (44): el cuello de la playera es un óvalo suelto en medio de la tela y las mangas parecen de papel.
+- giro: Completa en los 16 dibujos. A 90° y 270° las patas se enciman y se confunden.
+- fuentes: Burros de Corby, Joseph Joseph y Alkosto. Ver `prueba_astra_cocina/CRITERIO.md`.

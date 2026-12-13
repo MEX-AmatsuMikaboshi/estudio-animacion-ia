@@ -1,6 +1,6 @@
 # Lavandería
 
-6 objetos. Cada uno: hoja de 16 vistas, vuelta de 72 cuadros y ficha. Todos **esperan el visto bueno del usuario**.
+7 objetos. Cada uno: hoja de 16 vistas, vuelta de 72 cuadros y ficha. Todos **esperan el visto bueno del usuario**.
 
 | | Objeto | Autor y encargo | Archivos |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | ![Cubeta](cubeta/miniatura.png) | **Cubeta** (`cubeta`) | Astra, 39 | [ficha](cubeta/ficha.md) · [hoja](cubeta/hoja_vistas.png) · [vuelta](cubeta/vuelta.mp4) |
 | ![Escoba](escoba/miniatura.png) | **Escoba** (`escoba`) | Astra, 39 | [ficha](escoba/ficha.md) · [hoja](escoba/hoja_vistas.png) · [vuelta](escoba/vuelta.mp4) |
 | ![Canasta de ropa](canasta/miniatura.png) | **Canasta de ropa** (`canasta`) | Astra, 39 | [ficha](canasta/ficha.md) · [hoja](canasta/hoja_vistas.png) · [vuelta](canasta/vuelta.mp4) |
+| ![Plancha en su burro](plancha_burro/miniatura.png) | **Plancha en su burro** (`plancha_burro`) | Astra, 44 | [ficha](plancha_burro/ficha.md) · [hoja](plancha_burro/hoja_vistas.png) · [vuelta](plancha_burro/vuelta.mp4) |
 
 ## Pendientes: ángulos donde se ve roto o raro
 

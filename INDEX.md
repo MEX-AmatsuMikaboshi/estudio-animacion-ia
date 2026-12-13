@@ -21,7 +21,7 @@ Sirve para ir de una pregunta al archivo que la responde. Se abre la fila que ha
 
 | Área | Dónde empezar | Comprobación | Reglas o decisión |
 |---|---|---|---|
-| **Catálogo nuevo de la casa** (55 objetos con la regla vigente) | `proyectos/02_trazo_natural/catalogo_casa/CASA.md`, `lamina_general.png` y `generar.py` | `RESULTADO.md`, `PRUEBA_VUELTA.md` y `REVISION_DIRECTOR.md` | H-021, H-022 |
+| **Catálogo nuevo de la casa** (61 objetos con la regla vigente) | `proyectos/02_trazo_natural/catalogo_casa/CASA.md`, `lamina_general.png` y `generar.py` | `RESULTADO.md`, `PRUEBA_VUELTA.md` y `REVISION_DIRECTOR.md` | H-021, H-022 |
 | Catálogo anterior (68 entradas) | `proyectos/02_trazo_natural/catalogo_objetos/INDICE.md` y `generar.py` | `verificar_catalogo.py` (resultado en `verificacion.json`) | `FORMATO.md`; H-006, H-008 |
 | Objetos aprendidos de referencias | `catalogo_objetos/referencias_estudiadas.py` | `lamina_referencias.png`, `lamina_puntas_asa.png` | H-009 |
 | Reconstrucción 3D de dibujos de referencia | `herramientas/reconstruir_silla.py` y `herramientas/reconstruir_taza.py` | `proyectos/02_trazo_natural/estudio_referencias/reconstruccion_v1/README.md` | H-009 |

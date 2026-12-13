@@ -72,8 +72,9 @@ Lo que se aprendió al juntar el catálogo de la casa (encargos 42 y 43, 2026-12
 21. **El objeto se modela también por atrás.** Va a un catálogo que lo enseña en 16 vistas. Un espejo necesita su tapa y una sábana, sus pliegues del otro lado. Si algo cuelga de un muro, la ficha lo dice.
 22. **Cables, mangueras y telas se doblan en curva, nunca en pico.**
 23. **Piso y bardas no se quedan vacíos.** Pocas marcas con causa que junten los objetos: una junta completa, humedad, hojas caídas. Un patio con puros blancos se siente sin terminar.
+24. **Antes de quedar de canto, la línea se suelta poco a poco.** Las marcas de adentro adelgazan conforme su cara se voltea; la silueta no cambia. Así no se apagan de golpe al girar. La fórmula está en [`RECETA_8.md`](../proyectos/02_trazo_natural/prueba_astra_cocina/RECETA_8.md) (encargo 44).
 
 ## Límites
 
-- La línea no tiembla cuando el objeto gira: se midió en 45 objetos, con 72 cuadros por vuelta ([`PRUEBA_VUELTA.md`](../proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md)). Lo plano sí se apaga de un cuadro a otro cuando queda de canto, y la tela gana y pierde líneas. Hay que arreglarlo antes de animar. Falta probar la cámara moviéndose dentro de un cuarto.
+- La línea no tiembla cuando el objeto gira: se midió en 45 objetos, con 72 cuadros por vuelta ([`PRUEBA_VUELTA.md`](../proyectos/02_trazo_natural/catalogo_casa/PRUEBA_VUELTA.md)). Lo plano sí se apaga de un cuadro a otro cuando queda de canto, y la tela gana y pierde líneas. La regla 24 ya lo arregla en los objetos nuevos; falta pasarla a los anteriores y resolver las telas antes de animar. Falta también probar la cámara moviéndose dentro de un cuarto.
 - El catálogo anterior no se borra. Cada objeto se cambia cuando el usuario aprueba su versión nueva.
